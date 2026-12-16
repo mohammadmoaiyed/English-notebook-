@@ -1,0 +1,1220 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>دفتر زبان انگلیسی</title>
+<meta name="theme-color" content="#2b4bbd">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="دفتر زبان">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<style>
+:root{--bg:#f3f5f9;--card:#fff;--tx:#14213d;--mu:#5b6578;--bd:#d5dbe7;--dn:#b3261e;--ok:#1f7a3c;--ac:#2b4bbd;--acs:#e6ebfb}
+:root{color-scheme:light dark;--bg:light-dark(#f3f5f9,#10141f);--card:light-dark(#fff,#1a2030);--tx:light-dark(#14213d,#e8ecf5);--mu:light-dark(#5b6578,#9aa5bd);--bd:light-dark(#d5dbe7,#2d364d);--dn:light-dark(#b3261e,#f2a09a);--ok:light-dark(#1f7a3c,#7fd69a);--ac:light-dark(#2b4bbd,#8fa8ff);--acs:light-dark(#e6ebfb,#222c4d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+body[data-app=g]{--ac:#1f7a5c;--acs:#e0f3ec;--ac:light-dark(#1f7a5c,#6fd1ab);--acs:light-dark(#e0f3ec,#16332b)}
+body[data-app=e]{--ac:#b4501a;--acs:#fbeadf;--ac:light-dark(#b4501a,#f0a074);--acs:light-dark(#fbeadf,#3a241a)}
+body[data-app=s]{--ac:#5a43b5;--acs:#ebe7fa;--ac:light-dark(#5a43b5,#b4a2f5);--acs:light-dark(#ebe7fa,#2a2447)}
+body[data-app=o]{--ac:#44505f;--acs:#e8ebef;--ac:light-dark(#44505f,#b8c2cf);--acs:light-dark(#e8ebef,#252b35)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.7 Tahoma,"Segoe UI",system-ui,sans-serif;overflow-x:clip;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+.wrap{max-width:780px;margin:0 auto;padding:16px}
+h1{font-size:24px;margin:4px 0 2px;line-height:1.3}
+h3{font-size:16px;margin:4px 0 6px}
+.sub{color:var(--mu);margin:0 0 14px;font-size:14px}
+.hint{color:var(--mu);font-size:13px;margin:2px 0 0}
+.sync{font-size:13px;border-radius:10px;padding:8px 12px;margin:6px 0 12px;background:var(--acs);color:var(--tx);border:1px solid var(--bd)}
+.sync.bad{border-color:var(--dn)}
+.apps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin-bottom:12px}
+.apps button{padding:10px 2px;border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:12px;font:inherit;font-size:14px;cursor:pointer;min-height:44px}
+.apps button.on{background:var(--ac);color:var(--bg);border-color:var(--ac);font-weight:bold}
+nav.tabs{display:flex;gap:6px;margin-bottom:14px}
+nav.tabs button{flex:1;padding:8px 4px;border:1px solid var(--bd);background:transparent;color:var(--tx);border-radius:10px;font:inherit;cursor:pointer;min-height:44px}
+nav.tabs button.on{background:var(--acs);color:var(--ac);border-color:var(--ac);font-weight:bold}
+.box{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:14px;margin-bottom:12px}
+label{display:block;font-size:13px;color:var(--mu);margin:10px 0 3px}
+input,select,textarea{width:100%;padding:9px 10px;border:1px solid var(--bd);border-radius:8px;background:var(--bg);color:var(--tx);font:inherit;font-size:16px}
+input[type=checkbox]{width:auto;accent-color:var(--ac)}
+input:focus,select:focus,textarea:focus,button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--ac);outline-offset:1px}
+.en{direction:ltr;text-align:left}
+textarea{resize:vertical;overflow:hidden;min-height:44px;line-height:1.6}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.row3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.row4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.row21{display:grid;grid-template-columns:2fr 1fr;gap:10px}
+@media(max-width:560px){.row,.row3{grid-template-columns:minmax(0,1fr)}.row4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.btn{padding:10px 16px;border-radius:8px;border:1px solid var(--ac);background:var(--ac);color:var(--bg);font:inherit;cursor:pointer;margin-top:14px;margin-inline-end:6px;min-height:44px}
+.btn.alt{background:transparent;color:var(--ac)}
+.btn.red{background:transparent;color:var(--dn);border-color:var(--dn)}
+.btn.sm{padding:2px 10px;margin:0;min-height:36px;font-size:14px}
+.btn:disabled{opacity:.55;cursor:wait}
+.ai{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:10px}
+.ai .btn{margin:0}
+.ai .st{font-size:13px;color:var(--mu)}
+.src a{font-size:12px;color:var(--ac);margin-inline-end:8px;direction:ltr;display:inline-block}
+.w{font-size:20px;font-weight:bold;direction:ltr;text-align:left}
+.pos{color:var(--mu);font-size:14px;direction:ltr;text-align:left}
+.f{margin-top:6px;font-size:15px}.f b{color:var(--mu);font-weight:normal;font-size:13px;display:block}
+.f .v{direction:ltr;text-align:left;display:block;white-space:pre-wrap}
+.f div{white-space:pre-wrap}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;align-items:center}
+.tools .btn{margin:0}
+.chk{display:flex;align-items:center;gap:6px;margin:0;font-size:14px;color:var(--tx)}
+.empty{text-align:center;color:var(--mu);padding:30px 10px}
+.card{text-align:center;padding:22px 14px}
+.card .w{text-align:center;font-size:30px}
+.card .pos{text-align:center}
+.card .fa{font-size:24px;font-weight:bold}
+.hide{display:none!important}
+.cnt{display:inline-block;background:var(--acs);color:var(--ac);border-radius:20px;padding:0 10px;font-size:13px;margin-inline-end:6px}
+.pr{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:8px;direction:ltr;justify-content:flex-start}
+.card .pr{justify-content:center}
+.spk{border:1px solid var(--ac);background:var(--acs);color:var(--ac);border-radius:8px;padding:4px 10px;font:inherit;font-size:14px;cursor:pointer;min-height:36px}
+.pr a{color:var(--ac);font-size:13px;border:1px solid var(--bd);border-radius:8px;padding:4px 8px;text-decoration:none;min-height:36px;display:inline-flex;align-items:center}
+.pr a.yg{border-color:var(--ac)}
+.rate{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:16px}
+.rate button{border-radius:10px;border:1px solid var(--bd);background:var(--card);color:var(--tx);font:inherit;padding:8px 4px;cursor:pointer;min-height:56px;line-height:1.3}
+.rate button small{display:block;color:var(--mu);font-size:12px}
+.rate .r1{border-color:var(--dn);color:var(--dn)}.rate .r3{border-color:var(--ok);color:var(--ok)}.rate .r4{border-color:var(--ac);color:var(--ac)}
+.rate .sug{box-shadow:0 0 0 2px currentColor}
+.qc{display:flex;justify-content:center;gap:12px;font-size:14px;margin-bottom:6px;direction:ltr}
+.qc .n{color:var(--ac)}.qc .l{color:var(--dn)}.qc .r{color:var(--ok)}
+.minor{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:10px}
+.ok{color:var(--ok)}.no{color:var(--dn)}
+.bar{height:10px;background:var(--acs);border-radius:6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--ac)}
+.big{font-size:30px;font-weight:bold}
+.k{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:14px;margin-top:10px}
+.it{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 0;border-top:1px solid var(--bd);font-size:15px;flex-wrap:wrap}
+.ew{font-size:17px;font-weight:bold;cursor:pointer;white-space:pre-wrap}
+.kp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;text-align:center}
+.kp div{background:var(--acs);border-radius:10px;padding:8px 4px}.kp b{display:block;font-size:22px;color:var(--ac)}.kp span{font-size:12px;color:var(--mu)}
+@media(max-width:560px){.kp{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.hm{display:grid;grid-auto-flow:column;grid-template-rows:repeat(7,1fr);gap:3px;direction:ltr;overflow-x:auto;padding-bottom:4px}
+.hm i{width:13px;height:13px;border-radius:3px;background:var(--acs);display:block}
+.hm i.l1{background:color-mix(in srgb,var(--ac) 30%,var(--acs))}.hm i.l2{background:color-mix(in srgb,var(--ac) 55%,var(--acs))}.hm i.l3{background:color-mix(in srgb,var(--ac) 80%,var(--acs))}.hm i.l4{background:var(--ac)}
+.fc{display:flex;align-items:flex-end;gap:4px;height:90px;direction:ltr;margin-top:8px}
+.fc div{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;font-size:11px;color:var(--mu)}
+.fc div i{display:block;width:100%;background:var(--ac);border-radius:3px 3px 0 0;min-height:1px}
+details.adv{margin-top:12px;border-top:1px dashed var(--bd);padding-top:8px}
+details summary{cursor:pointer;color:var(--ac);font-size:14px;min-height:36px;display:list-item}
+#toast{position:fixed;inset-inline:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));margin:auto;max-width:520px;background:var(--tx);color:var(--bg);padding:10px 14px;border-radius:10px;font-size:14px;z-index:9;text-align:center}
+.found{color:var(--mu);font-size:13px}
+.set .k input,.set .k select{width:120px;flex:none}
+.set .k{border-top:1px solid var(--bd);padding-top:8px}
+.set .k span{flex:1}
+@media (prefers-reduced-motion:no-preference){.apps button,nav.tabs button{transition:background .15s}}
+</style>
+</head>
+<body data-app="v">
+<div class="wrap">
+<h1>دفتر زبان انگلیسی</h1>
+<div id="sync" class="sync"></div>
+
+<nav class="apps" id="apps">
+<button data-a="app" data-v="v" class="on">واژگان</button>
+<button data-a="app" data-v="g">گرامر</button>
+<button data-a="app" data-v="e">اشتباه‌ها</button>
+<button data-a="app" data-v="s">مطالعه</button>
+<button data-a="app" data-v="o">تنظیمات</button>
+</nav>
+
+<!-- ============ VOCAB ============ -->
+<section id="app-v">
+<p class="sub" id="v-count"></p>
+<nav class="tabs">
+<button id="v-t-add" class="on" data-a="tab" data-k="v" data-v="add">افزودن</button>
+<button id="v-t-list" data-a="tab" data-k="v" data-v="list">لیست</button>
+<button id="v-t-rev" data-a="tab" data-k="v" data-v="rev">مرور</button>
+<button id="v-t-st" data-a="tab" data-k="v" data-v="st">آمار</button>
+</nav>
+<div id="v-p-add"><div class="box">
+<div class="row">
+<div><label for="v-word">کلمه (English)</label><textarea id="v-word" rows="1" class="en" autocomplete="off" autocapitalize="off"></textarea></div>
+<div><label for="v-ipa">تلفظ (IPA)</label><textarea id="v-ipa" rows="1" class="en" placeholder="/ɪnˈkriːs/"></textarea></div>
+</div>
+<div class="ai" id="v-ai"><button class="btn alt" data-a="fill" data-k="v">✨ پر کردن خودکار</button><span class="st" id="v-ai-st">کلمه را بنویس و این دکمه را بزن؛ از دیکشنری‌های رایگان پر می‌شود و بعد می‌توانی هر فیلد را ویرایش کنی.</span></div>
+<div class="src" id="v-ai-src"></div><input type="hidden" id="v-auk"><input type="hidden" id="v-aus">
+<div class="pr" id="v-prev"></div>
+<div class="row">
+<div><label for="v-pos">نقش دستوری</label><input id="v-pos" class="en" list="dl-pos" autocomplete="off"><datalist id="dl-pos"><option>noun</option><option>verb</option><option>adjective</option><option>adverb</option><option>preposition</option><option>conjunction</option><option>phrasal verb</option><option>idiom</option><option>phrase</option></datalist></div>
+<div><label for="v-fa">معنی فارسی</label><textarea id="v-fa" rows="1"></textarea><div class="src" id="v-falinks"></div></div>
+</div>
+<label for="v-def">تعریف انگلیسی ساده</label><textarea id="v-def" rows="1" class="en"></textarea>
+<div class="row">
+<div><label for="v-syn">مترادف</label><textarea id="v-syn" rows="1" class="en" placeholder="rise, grow"></textarea></div>
+<div><label for="v-ant">متضاد</label><textarea id="v-ant" rows="1" class="en" placeholder="decrease"></textarea></div>
+</div>
+<label for="v-ex">جمله مثال انگلیسی</label><textarea id="v-ex" rows="3" class="en"></textarea>
+<label for="v-forms">شکل‌های دیگر کلمه (برای مرور جای‌خالی، مثلاً went, gone)</label><textarea id="v-forms" rows="1" class="en" placeholder="went, gone"></textarea>
+<label for="v-col">Collocation</label><textarea id="v-col" rows="1" class="en" placeholder="increase sharply, a slight increase"></textarea>
+<label for="v-fam">خانواده کلمه (Word family)</label><textarea id="v-fam" rows="1" class="en" placeholder="increase (n/v), increasingly (adv)"></textarea>
+<div class="row"><div><label for="v-tag">موضوع (Topic)</label><input id="v-tag" list="v-tags" class="en" placeholder="Environment" autocomplete="off"><datalist id="v-tags"></datalist></div><div><label for="v-reg">رسمی یا غیررسمی</label><input id="v-reg" class="en" list="dl-reg" autocomplete="off"><datalist id="dl-reg"><option>formal</option><option>neutral</option><option>informal</option></datalist></div></div>
+<label for="v-mine">جمله خودم</label><textarea id="v-mine" rows="3" class="en"></textarea>
+<label for="v-note">اشتباه رایج یا نکته</label><textarea id="v-note" rows="1"></textarea>
+<div id="v-srs"></div>
+<button class="btn" data-a="save" data-k="v" id="v-sv">ذخیره کلمه</button>
+<button class="btn alt hide" id="v-cn" data-a="clear" data-k="v">لغو ویرایش</button>
+<button class="btn red hide" id="v-del" data-a="delitem" data-k="v">حذف کامل</button>
+</div></div>
+<div id="v-p-list" class="hide">
+<div class="tools">
+<input id="v-q" placeholder="جستجو..." style="flex:1;min-width:140px" data-r="v">
+<select id="v-ft" style="width:auto" data-r="v"></select>
+<select id="v-fst" style="width:auto" data-r="v"><option value="">همه وضعیت‌ها</option><option value="new">جدید</option><option value="learn">در حال یادگیری</option><option value="due">آماده مرور</option><option value="young">جوان (کمتر از ۲۱ روز)</option><option value="mature">پخته</option></select>
+<select id="v-so" style="width:auto" data-r="v"><option value="">جدیدترین</option><option value="old">قدیمی‌ترین</option><option value="az">الفبایی</option><option value="err">بیشترین اشتباه</option><option value="due">نزدیک‌ترین مرور</option></select>
+<label class="chk"><input type="checkbox" id="v-sw" data-r="v"> ضعیف‌ها</label>
+<label class="chk"><input type="checkbox" id="v-sa" data-r="v"> آرشیو</label>
+<button class="btn alt" data-a="tgall" data-v="v-list">باز/بسته کردن همه</button>
+<button class="btn alt" data-a="csv" data-v="v">CSV</button>
+</div>
+<div id="v-list"></div>
+</div>
+<div id="v-p-rev" class="hide">
+<div class="tools">
+<select id="v-rm" style="width:auto" data-set="vmode"><option value="f">انگلیسی ← فارسی</option><option value="r">فارسی ← انگلیسی (برعکس)</option><option value="t">تایپی (فارسی را ببین، انگلیسی بنویس)</option><option value="a">شنیداری (بشنو، معنی را بگو)</option><option value="b">جای‌خالی</option><option value="mix">ترکیبی (همه نوع‌ها)</option></select>
+<label class="chk">جدید امروز <input type="number" min="0" style="width:70px" data-set="srs.newDay" data-num="1"></label>
+<label class="chk">سقف مرور <input type="number" min="0" style="width:80px" data-set="srs.revDay" data-num="1"></label>
+</div>
+<div id="v-rev"></div>
+</div>
+<div id="v-p-st" class="hide"><div id="v-st"></div></div>
+</section>
+
+<!-- ============ GRAMMAR ============ -->
+<section id="app-g" class="hide">
+<p class="sub" id="g-count"></p>
+<nav class="tabs">
+<button id="g-t-add" class="on" data-a="tab" data-k="g" data-v="add">افزودن</button>
+<button id="g-t-list" data-a="tab" data-k="g" data-v="list">لیست</button>
+<button id="g-t-rev" data-a="tab" data-k="g" data-v="rev">مرور</button>
+<button id="g-t-st" data-a="tab" data-k="g" data-v="st">آمار</button>
+</nav>
+<div id="g-p-add"><div class="box">
+<div class="row21">
+<div><label for="g-topic">عنوان مبحث</label><textarea id="g-topic" rows="1" dir="auto" placeholder="Present Perfect"></textarea></div>
+<div><label for="g-lvl">سطح</label><input id="g-lvl" list="dl-lvl" autocomplete="off"><datalist id="dl-lvl"><option>A1</option><option>A2</option><option>B1</option><option>B2</option><option>C1</option><option>C2</option></datalist></div>
+</div>
+<div class="ai"><button class="btn alt" data-a="fill" data-k="g">✨ پر کردن خودکار</button><span class="st" id="g-ai-st">عنوان مبحث را بنویس و این دکمه را بزن (برای گرامر کلید هوش مصنوعی لازم است).</span></div>
+<div class="src" id="g-ai-src"></div>
+<label for="g-formula">فرمول (Structure)</label><textarea id="g-formula" rows="2" dir="auto" placeholder="have/has + past participle"></textarea>
+<label for="g-use">کاربردها (چه موقع و چرا؟)</label><textarea id="g-use" rows="3" dir="auto"></textarea>
+<label for="g-ex">مثال‌ها (سطح IELTS)</label><textarea id="g-ex" rows="3" dir="auto"></textarea>
+<label for="g-err">اشتباه رایج (غلط ← درست)</label><textarea id="g-err" rows="3" dir="auto" placeholder="✗ I have seen him yesterday.&#10;✓ I saw him yesterday."></textarea>
+<label for="g-diff">تفاوت با ساختار مشابه</label><textarea id="g-diff" rows="2" dir="auto"></textarea>
+<label for="g-ielts">کاربرد در Writing و Speaking</label><textarea id="g-ielts" rows="2" dir="auto"></textarea>
+<label for="g-mine">جمله‌های خودم</label><textarea id="g-mine" rows="3" dir="auto"></textarea>
+<label for="g-note">نکته یا یادداشت</label><textarea id="g-note" rows="1" dir="auto"></textarea>
+<div id="g-srs"></div>
+<button class="btn" data-a="save" data-k="g" id="g-sv">ذخیره مبحث</button>
+<button class="btn alt hide" id="g-cn" data-a="clear" data-k="g">لغو ویرایش</button>
+<button class="btn red hide" id="g-del" data-a="delitem" data-k="g">حذف کامل</button>
+</div></div>
+<div id="g-p-list" class="hide">
+<div class="tools">
+<input id="g-q" placeholder="جستجو..." style="flex:1;min-width:140px" data-r="g">
+<select id="g-fl" style="width:auto" data-r="g"><option value="">همه سطح‌ها</option><option>A1</option><option>A2</option><option>B1</option><option>B2</option><option>C1</option><option>C2</option></select>
+<select id="g-so" style="width:auto" data-r="g"><option value="">جدیدترین</option><option value="old">قدیمی‌ترین</option><option value="az">الفبایی</option><option value="err">بیشترین اشتباه</option><option value="due">نزدیک‌ترین مرور</option></select>
+<label class="chk"><input type="checkbox" id="g-sw" data-r="g"> ضعیف‌ها</label>
+<label class="chk"><input type="checkbox" id="g-sa" data-r="g"> آرشیو</label>
+<button class="btn alt" data-a="tgall" data-v="g-list">باز/بسته کردن همه</button>
+<button class="btn alt" data-a="csv" data-v="g">CSV</button>
+</div>
+<div id="g-list"></div>
+</div>
+<div id="g-p-rev" class="hide">
+<div class="tools">
+<label class="chk">جدید امروز <input type="number" min="0" style="width:70px" data-set="srs.newDay" data-num="1"></label>
+<label class="chk">سقف مرور <input type="number" min="0" style="width:80px" data-set="srs.revDay" data-num="1"></label>
+</div>
+<div id="g-rev"></div>
+</div>
+<div id="g-p-st" class="hide"><div id="g-st"></div></div>
+</section>
+
+<!-- ============ ERRORS ============ -->
+<section id="app-e" class="hide">
+<p class="sub" id="e-count"></p>
+<nav class="tabs">
+<button id="e-t-add" class="on" data-a="tab" data-k="e" data-v="add">افزودن</button>
+<button id="e-t-list" data-a="tab" data-k="e" data-v="list">لیست</button>
+<button id="e-t-st" data-a="tab" data-k="e" data-v="st">آمار</button>
+</nav>
+<div id="e-p-add"><div class="box">
+<label for="e-wrong">جمله غلط (آنچه نوشتم یا گفتم)</label><textarea id="e-wrong" rows="2" dir="auto"></textarea>
+<div class="ai"><button class="btn alt" data-a="fill" data-k="e">✨ اصلاح و توضیح خودکار</button><span class="st" id="e-ai-st">جمله غلط را بنویس؛ با بررسی‌کننده رایگان LanguageTool (یا هوش مصنوعی اگر کلید گذاشته باشی) اصلاح می‌شود.</span></div>
+<label for="e-right">جمله درست</label><textarea id="e-right" rows="2" dir="auto"></textarea>
+<div class="row"><div><label for="e-type">نوع اشتباه</label><input id="e-type" list="dl-et" class="en" autocomplete="off"><datalist id="dl-et"></datalist></div><div><label for="e-skill">مهارت</label><input id="e-skill" list="dl-es" class="en" autocomplete="off"><datalist id="dl-es"></datalist></div></div>
+<label for="e-why">دلیل یا قانون (چرا غلط بود؟)</label><textarea id="e-why" rows="3" dir="auto"></textarea>
+<details class="adv"><summary>شمارنده‌ها و تاریخ</summary>
+<div class="row3"><div><label for="e-rep">تکرار اشتباه</label><input id="e-rep" type="number" min="0"></div><div><label for="e-rc">دفعات مرور</label><input id="e-rc" type="number" min="0"></div><div><label for="e-date">تاریخ ثبت</label><input id="e-date" type="date"></div></div>
+</details>
+<button class="btn" data-a="save" data-k="e" id="e-sv">ذخیره اشتباه</button>
+<button class="btn alt hide" id="e-cn" data-a="clear" data-k="e">لغو ویرایش</button>
+<button class="btn red hide" id="e-del" data-a="delitem" data-k="e">حذف کامل</button>
+</div></div>
+<div id="e-p-list" class="hide">
+<div class="tools">
+<input id="e-q" placeholder="جستجو..." style="flex:1;min-width:140px" data-r="e">
+<select id="e-ft" style="width:auto" data-r="e"></select>
+<select id="e-fs" style="width:auto" data-r="e"></select>
+<select id="e-so" style="width:auto" data-r="e"><option value="">جدیدترین</option><option value="rep">بیشترین تکرار</option></select>
+<label class="chk"><input type="checkbox" id="e-sa" data-r="e"> آرشیو</label>
+<button class="btn alt" data-a="tgall" data-v="e-list">باز/بسته کردن همه</button>
+<button class="btn alt" data-a="csv" data-v="e">CSV</button>
+</div>
+<div id="e-list"></div>
+</div>
+<div id="e-p-st" class="hide"><div id="e-st"></div></div>
+</section>
+
+<!-- ============ STUDY ============ -->
+<section id="app-s" class="hide">
+<p class="sub" id="s-wl"></p>
+<div class="box" id="s-sum"></div>
+<div class="box" id="s-sk"></div>
+<div class="box">
+<b id="s-ttl">ثبت مطالعه جدید</b>
+<div class="row4">
+<div><label for="s-d">تاریخ</label><input id="s-d" type="date"></div>
+<div><label for="s-t">ساعت شروع</label><input id="s-t" type="time"></div>
+<div><label for="s-s">بخش</label><input id="s-s" list="dl-ss" autocomplete="off"><datalist id="dl-ss"></datalist></div>
+<div><label for="s-m">مدت (دقیقه)</label><input id="s-m" type="number" min="1" inputmode="numeric" placeholder="45"></div>
+</div>
+<label for="s-n">یادداشت (اختیاری)</label><input id="s-n" dir="auto">
+<button class="btn" id="s-ab" data-a="save" data-k="s">ثبت</button>
+<button class="btn alt hide" id="s-cn" data-a="clear" data-k="s">لغو ویرایش</button>
+</div>
+<div class="box">
+<b>هدف هفتگی هر بخش (ساعت)</b>
+<div id="s-tgs"></div>
+<label for="s-ws">شروع هفته از</label>
+<select id="s-ws"><option value="6">شنبه</option><option value="0">یکشنبه</option><option value="1">دوشنبه</option><option value="2">سه‌شنبه</option><option value="3">چهارشنبه</option><option value="4">پنجشنبه</option><option value="5">جمعه</option></select>
+<p class="hint">هدف کل هفته = جمع هدف‌های بخش‌ها. نام بخش‌ها را در «تنظیمات» عوض کن یا بخش جدید اضافه کن.</p>
+</div>
+<div class="box"><div class="k" style="margin:0"><b>ثبت‌ها</b><select id="s-flt" style="width:auto"><option value="w">این هفته</option><option value="m">۳۰ روز اخیر</option><option value="a">همه</option></select></div><div id="s-ls"></div>
+<div class="tools" style="margin-top:12px"><button class="btn alt" data-a="csv" data-v="s">CSV</button></div></div>
+</section>
+
+<!-- ============ SETTINGS ============ -->
+<section id="app-o" class="hide set">
+<div class="box">
+<h3>زمان‌بندی مرور (مثل Anki)</h3>
+<p class="hint">این تنظیمات برای واژگان و گرامر است. پیش‌فرض‌ها همان پیش‌فرض‌های Anki است.</p>
+<div id="o-srs"></div>
+</div>
+<div class="box">
+<h3>کارت‌های واژگان</h3>
+<div class="k"><span>نوع پیش‌فرض مرور</span><select data-set="vmode"><option value="f">انگلیسی ← فارسی</option><option value="r">فارسی ← انگلیسی</option><option value="t">تایپی</option><option value="a">شنیداری</option><option value="b">جای‌خالی</option><option value="mix">ترکیبی</option></select></div>
+<div class="k"><span>لهجه پیش‌فرض صدا در کارت شنیداری</span><select data-set="acc"><option value="uk">بریتانیایی</option><option value="us">آمریکایی</option></select></div>
+<div class="k"><span>جمله جای‌خالی از کجا بیاید</span><select data-set="bl.src"><option value="ex">جمله مثال</option><option value="mine">جمله خودم</option><option value="both">هر دو (تصادفی)</option></select></div>
+<div class="k"><span>همه تکرارهای کلمه در جمله خالی شود</span><input type="checkbox" data-set="bl.all"></div>
+<div class="k"><span>در جای‌خالی و تایپی فقط شکل پایه قبول شود</span><input type="checkbox" data-set="bl.strict"></div>
+<div class="k"><span>بزرگی و کوچکی حروف مهم باشد</span><input type="checkbox" data-set="bl.cs"></div>
+</div>
+<div class="box" id="sy-box">
+<h3>همگام‌سازی بین گوشی‌ها (رایگان، با حساب GitHub)</h3>
+<p class="hint">داده‌ها همیشه روی همین دستگاه ذخیره می‌شوند. اگر می‌خواهی روی چند گوشی یا کامپیوتر همان داده‌ها را داشته باشی، یک بار یک «کلید» از GitHub بساز و روی هر دستگاه همین‌جا واردش کن. از آن به بعد هر تغییر خودکار بین دستگاه‌ها جابه‌جا می‌شود و داده‌ها در یک یادداشت خصوصی (Secret Gist) در حساب خودت نگه داشته می‌شود.</p>
+<ol class="hint" style="padding-inline-start:18px">
+<li>در <a href="https://github.com/signup" target="_blank" rel="noopener">GitHub</a> یک حساب رایگان بساز (اگر نداری).</li>
+<li><a href="https://github.com/settings/tokens/new?scopes=gist&amp;description=English%20notebook%20sync" target="_blank" rel="noopener">این صفحه</a> را باز کن. تیک gist از قبل زده شده؛ در Expiration گزینه No expiration را انتخاب کن و پایین صفحه Generate token را بزن.</li>
+<li>کلیدی را که با ghp_ شروع می‌شود کپی کن، اینجا بچسبان و «روشن کردن» را بزن. روی گوشی‌های دیگر هم همین کلید را وارد کن.</li>
+</ol>
+<label for="sy-token">کلید GitHub</label><input id="sy-token" type="password" class="en" autocomplete="off" spellcheck="false" placeholder="ghp_...">
+<button class="btn" data-a="syon">روشن کردن همگام‌سازی</button><button class="btn alt" data-a="synow">همگام‌سازی همین الان</button><button class="btn red" data-a="syoff">خاموش کردن روی این دستگاه</button>
+<p id="sy-msg" class="hint"></p>
+<p class="hint">کلید فقط روی همین دستگاه می‌ماند. آن را به کسی نده؛ هر کس آن را داشته باشد می‌تواند Gistهای تو را ببیند و تغییر دهد.</p>
+</div>
+<div class="box">
+<h3>پر کردن خودکار</h3>
+<p class="hint">بدون هیچ تنظیمی، لغت‌ها از دیکشنری رایگان (Free Dictionary)، صدای ضبط‌شده واقعی، Datamuse برای collocation و ترجمه ماشینی MyMemory برای معنی فارسی پر می‌شوند؛ اشتباه‌ها هم با LanguageTool اصلاح می‌شوند. ترجمه ماشینی همیشه دقیق نیست و خانواده کلمه و نکته را خالی می‌گذارد؛ برای همین کنار معنی فارسی لینک آبادیس و فست‌دیک هست.</p>
+<div class="k"><span>فیلدهایی که خودم پر کرده‌ام هم جایگزین شوند</span><input type="checkbox" data-set="ai.over"></div>
+<h3 style="margin-top:14px">کیفیت بیشتر با هوش مصنوعی (اختیاری)</h3>
+<p class="hint">اگر یک کلید API از <a href="https://console.anthropic.com/settings/keys" target="_blank" rel="noopener">console.anthropic.com</a> بسازی (جدا از اشتراک Claude است و هزینه هر بار پر کردن حدود یک سنت یا کمتر است)، معنی فارسی دقیق، خانواده کلمه، نکته، گرامر و توضیح فارسی اشتباه‌ها هم پر می‌شود. کلید فقط روی همین دستگاه نگه داشته می‌شود.</p>
+<label for="ai-key">کلید API</label><input id="ai-key" type="password" class="en" autocomplete="off" spellcheck="false" placeholder="sk-ant-...">
+<label for="ai-model">مدل</label><input id="ai-model" class="en" autocomplete="off" placeholder="claude-opus-5-5">
+<div class="k"><span>برای لغت‌ها هم از هوش مصنوعی استفاده شود (اگر کلید هست)</span><input type="checkbox" id="ai-vocab"></div>
+<button class="btn alt sm" style="margin-top:10px" data-a="aisave">ذخیره کلید</button> <span class="hint" id="ai-msg"></span>
+</div>
+<div class="box">
+<h3>لیست‌ها (هر مورد در یک خط)</h3>
+<label for="o-ss">بخش‌های ساعت مطالعه</label><textarea id="o-ss" rows="4" dir="auto" data-list="SS"></textarea>
+<label for="o-et">نوع‌های اشتباه</label><textarea id="o-et" rows="4" class="en" data-list="ET"></textarea>
+<label for="o-es">مهارت‌ها</label><textarea id="o-es" rows="3" class="en" data-list="ES"></textarea>
+<label for="o-tg">موضوع‌های پیشنهادی لغت</label><textarea id="o-tg" rows="3" class="en" data-list="TG"></textarea>
+</div>
+<div class="box" id="io">
+<h3>انتقال پشتیبان‌های قدیمی و پشتیبان اضافه</h3>
+<p class="sub" style="margin-top:4px">فایل‌های پشتیبان قبلی (vocab-backup.json، grammar-backup.json، errors-backup.json، study-backup.json) را اینجا انتخاب کن؛ می‌توانی هر چهار تا را با هم انتخاب کنی. برنامه خودش تشخیص می‌دهد هر فایل مال کدام دفتر است و موارد تکراری را دوباره اضافه نمی‌کند.</p>
+<input id="io-file" type="file" accept=".json,application/json" multiple>
+<p id="io-msg" class="sub" style="margin-top:8px"></p>
+<p class="hint">فایل پشتیبان نسخه داخل Claude را هم می‌توانی همین‌جا وارد کنی. اگر خواستی یک نسخه اضافه داشته باشی:</p>
+<button class="btn alt" data-a="backup">دانلود پشتیبان کامل (JSON)</button>
+</div>
+</section>
+</div>
+<div id="toast" class="hide" role="status" aria-live="polite"></div>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const DAY=864e5,MIN=6e4,OLDINT=[0,1,3,7,14,30];
+const D={v:[],g:[],e:[],s:[]};
+const KIND={v:"vocab",g:"grammar",e:"errors",s:"study"};
+const DEF={
+  P:{"واژگان":6,"گرامر":5,"Listening":6,"Reading":4,"Writing":3,"Speaking":3,"مرور":0,"آزمون":0},WS:6,
+  SS:["واژگان","گرامر","Listening","Reading","Writing","Speaking","مرور","آزمون"],
+  ET:["Tense","Article","Preposition","Word form","Collocation","Vocabulary choice","Spelling","Punctuation","Sentence structure","Other"],
+  ES:["Writing","Speaking","Listening","Reading","Exercise"],
+  TG:["Environment","Education","Technology","Health","Work","Society","Government","Crime","Media","Travel","Family","Culture","Science"],
+  srs:{newDay:20,revDay:200,steps:"1 10",lsteps:"10",grad:1,easy:4,ease:2.5,bonus:1.3,hard:1.2,mod:1,max:365,lapse:0,leech:8},
+  vmode:"f",acc:"uk",bl:{src:"ex",all:true,strict:false,cs:false},ai:{tier:"default",web:false,over:false}
+};
+const clone=o=>JSON.parse(JSON.stringify(o));
+function merge(a,b){for(const k in b){if(b[k]&&typeof b[k]==="object"&&!Array.isArray(b[k])&&a[k]&&typeof a[k]==="object"&&!Array.isArray(a[k]))merge(a[k],b[k]);else if(b[k]!==undefined)a[k]=b[k]}return a}
+let SET=clone(DEF);
+let RL={};
+let lastErr="";
+const LK="eng_nb_v2_";
+
+let tt=null;
+function toast(m){const t=$("toast");t.textContent=m;t.classList.remove("hide");clearTimeout(tt);tt=setTimeout(()=>t.classList.add("hide"),3500)}
+
+/* ================= storage (this device + optional GitHub sync) ================= */
+let TS={v:{},g:{},e:{},s:{}};
+let SY={token:"",gist:"",last:0,on:false},AI={key:"",model:"claude-opus-5-5",vocab:true};
+try{SY=Object.assign(SY,JSON.parse(localStorage.getItem(LK+"sync")||"{}"))}catch(e){}
+try{AI=Object.assign(AI,JSON.parse(localStorage.getItem(LK+"ai")||"{}"))}catch(e){}
+const saveSY=()=>{try{localStorage.setItem(LK+"sync",JSON.stringify(SY))}catch(e){}};
+const saveAI=()=>{try{localStorage.setItem(LK+"ai",JSON.stringify(AI))}catch(e){}};
+let syncing=false,again=false,localDirty=false,syncErr="";
+const hm2=t=>{const x=new Date(t);return pad(x.getHours())+":"+pad(x.getMinutes())};
+function syncUI(){
+  const s=$("sync");s.classList.toggle("bad",!!(lastErr||syncErr));
+  let t=lastErr||"همه چیز خودکار روی همین دستگاه ذخیره می‌شود و بدون اینترنت هم کار می‌کند.";
+  if(SY.on&&SY.token)t+=syncing?" در حال همگام‌سازی…":syncErr?" "+syncErr:" همگام‌سازی بین دستگاه‌ها روشن است"+(SY.last?" (آخرین بار "+hm2(SY.last)+")":"")+".";
+  else t+=" برای داشتن همین داده‌ها روی گوشی دیگر، در «تنظیمات» همگام‌سازی را روشن کن.";
+  s.textContent=t;
+  const m=$("sy-msg");if(m)m.textContent=SY.on&&SY.token?("روشن است"+(SY.gist?" (فضای ذخیره: Gist "+SY.gist.slice(0,7)+"…)":"")+(SY.last?"؛ آخرین همگام‌سازی "+dkey(SY.last)+" "+hm2(SY.last):"")+(syncErr?"؛ "+syncErr:"")):"خاموش است.";
+}
+function localLoad(){
+  for(const k in D){try{D[k]=JSON.parse(localStorage.getItem(LK+k)||"[]")}catch(e){D[k]=[]}}
+  try{const s=JSON.parse(localStorage.getItem(LK+"set")||"null");if(s)SET=merge(clone(DEF),s)}catch(e){}
+  try{RL=JSON.parse(localStorage.getItem(LK+"rl")||"{}")||{}}catch(e){RL={}}
+  try{TS=Object.assign({v:{},g:{},e:{},s:{}},JSON.parse(localStorage.getItem(LK+"del")||"{}"))}catch(e){}
+}
+function store(key,val){try{localStorage.setItem(LK+key,JSON.stringify(val));if(lastErr){lastErr="";syncUI()}}catch(e){lastErr="حافظه مرورگر پر است یا اجازه ذخیره ندارد. از «تنظیمات» یک پشتیبان بگیر.";syncUI()}}
+const localSave=k=>store(k,D[k]);
+function persistAll(){for(const k in D)localSave(k);store("set",SET);store("rl",RL);store("del",TS)}
+function dirty(){localDirty=true;if(SY.on&&SY.token)debounced("sync",()=>syncNow(),2500)}
+function write(k,item){item.u=Date.now();localSave(k);dirty();return Promise.resolve()}
+function removeItem(k,id){D[k]=D[k].filter(x=>x.id!=id);TS[k][String(id)]=Date.now();localSave(k);store("del",TS);dirty()}
+const deb={};
+function debounced(key,fn,ms){clearTimeout(deb[key]);deb[key]=setTimeout(fn,ms)}
+function saveSet(){SET.u=Date.now();store("set",SET);dirty()}
+function saveRL(){store("rl",RL);dirty()}
+function ready(){return true}
+const byId=(a,b)=>(b.id||0)-(a.id||0);
+function firstEmpty(){if(!D.v.length&&!D.g.length&&!D.e.length&&!D.s.length&&!(SY.on&&SY.token))toast("برای آوردن داده‌های قبلی به «تنظیمات» ← انتقال پشتیبان‌ها برو.")}
+
+/* ---------- GitHub Gist sync ---------- */
+const GH="https://api.github.com",FN="english-notebook.json",DESC="english-notebook-sync";
+async function gh(path,opt){
+  opt=opt||{};const h={"Authorization":"Bearer "+SY.token,"Accept":"application/vnd.github+json"};if(opt.body)h["Content-Type"]="application/json";
+  const r=await fetch(GH+path,Object.assign({},opt,{headers:h,cache:"no-store"}));
+  if(!r.ok){const e=new Error("http "+r.status);e.status=r.status;throw e}
+  return r.status===204?null:r.json();
+}
+const snap=()=>({app:"english-notebook",version:3,v:D.v,g:D.g,e:D.e,s:D.s,del:TS,set:SET,rl:RL});
+async function findOrCreate(){
+  if(SY.gist)return false;
+  for(let page=1;page<=5;page++){
+    const list=await gh("/gists?per_page=100&page="+page);
+    const g=list.find(x=>x.description===DESC&&x.files&&x.files[FN]);
+    if(g){SY.gist=g.id;saveSY();return false}
+    if(list.length<100)break;
+  }
+  const c=await gh("/gists",{method:"POST",body:JSON.stringify({description:DESC,public:false,files:{[FN]:{content:JSON.stringify(snap())}}})});
+  SY.gist=c.id;saveSY();return true;
+}
+async function pull(){
+  const g=await gh("/gists/"+SY.gist);const f=g.files&&g.files[FN];if(!f)return null;
+  let txt=f.content;if(f.truncated){const r=await fetch(f.raw_url,{cache:"no-store"});txt=await r.text()}
+  try{return JSON.parse(txt)}catch(e){return null}
+}
+function mergeIn(r){
+  for(const k of ["v","g","e","s"]){
+    const rd=(r.del&&r.del[k])||{};for(const id in rd)TS[k][id]=Math.max(TS[k][id]||0,+rd[id]||0);
+    const map=new Map(D[k].map(x=>[String(x.id),x]));
+    (Array.isArray(r[k])?r[k]:[]).forEach(x=>{if(!x||x.id==null)return;const id=String(x.id),l=map.get(id);if(!l||(x.u||0)>(l.u||0))map.set(id,x)});
+    D[k]=[...map.values()].filter(x=>!((TS[k][String(x.id)]||0)>=(x.u||1))).sort(byId);
+  }
+  if(r.set&&(r.set.u||0)>(SET.u||0))SET=merge(clone(DEF),r.set);
+  if(r.rl)for(const d in r.rl)for(const k in r.rl[d]){const a=((RL[d]=RL[d]||{})[k]=RL[d][k]||[0,0,0]);(r.rl[d][k]||[]).forEach((x,i)=>a[i]=Math.max(a[i]||0,+x||0))}
+}
+async function syncNow(manual){
+  if(!(SY.on&&SY.token))return;
+  if(syncing){again=true;return}
+  if(!navigator.onLine){syncErr="الان آفلاین هستی؛ وقتی اینترنت وصل شد همگام می‌شود.";syncUI();return}
+  syncing=true;syncUI();const wasDirty=localDirty;localDirty=false;
+  try{
+    const created=await findOrCreate();
+    const before=JSON.stringify(snap());
+    const remote=created?null:await pull();
+    if(remote)mergeIn(remote);
+    const after=JSON.stringify(snap());
+    if(after!==before){persistAll();setUI();refreshAll()}
+    if(!created&&(wasDirty||!remote||after!==before)){
+      await gh("/gists/"+SY.gist,{method:"PATCH",body:JSON.stringify({files:{[FN]:{content:after}}})});
+    }
+    SY.last=Date.now();saveSY();syncErr="";
+    if(manual)toast("همگام‌سازی انجام شد.");
+  }catch(e){
+    if(wasDirty)localDirty=true;
+    syncErr=e.status===401?"کلید GitHub نامعتبر یا منقضی است؛ در تنظیمات کلید تازه بگذار.":e.status===404?"فضای همگام‌سازی پیدا نشد؛ دوباره «روشن کردن» را بزن.":e.status===403||e.status===429?"GitHub موقتاً درخواست‌ها را محدود کرده؛ کمی بعد خودش دوباره امتحان می‌کند.":"همگام‌سازی انجام نشد (اینترنت؟)؛ بعداً خودکار دوباره امتحان می‌شود.";
+    if(e.status===404){SY.gist="";saveSY()}
+    if(manual)toast(syncErr);
+  }finally{syncing=false;syncUI();if(again){again=false;setTimeout(()=>syncNow(),800)}}
+}
+
+/* ================= dates ================= */
+const pad=n=>("0"+n).slice(-2);
+const fmt=x=>x.getFullYear()+"-"+pad(x.getMonth()+1)+"-"+pad(x.getDate());
+const dkey=(t)=>fmt(t?new Date(t):new Date());
+function dayStart(t){const x=new Date(t||Date.now());x.setHours(0,0,0,0);return x.getTime()}
+const dayEnd=()=>dayStart()+DAY-1;
+function toLocalInput(ms){if(!ms)return"";const x=new Date(ms);return fmt(x)+"T"+pad(x.getHours())+":"+pad(x.getMinutes())}
+function fromLocalInput(s){if(!s)return 0;const t=new Date(s).getTime();return isNaN(t)?0:t}
+function nowTime(){const x=new Date();return pad(x.getHours())+":"+pad(x.getMinutes())}
+
+/* ================= SRS (Anki-style) ================= */
+const parseSteps=s=>String(s||"").split(/[\s,،]+/).map(Number).filter(x=>x>0);
+function st(w){if(w.st)return w.st;return((w.rc||0)>0||(w.box||0)>0)?"review":"new"}
+function ivlOf(w){if(w.ivl!=null)return +w.ivl||0;return w.box?OLDINT[w.box]||1:((w.rc||0)>0?1:0)}
+const easeOf=w=>+w.ease||+SET.srs.ease||2.5;
+function nextState(w,r){
+  const S=SET.srs,now=Date.now(),state=st(w);
+  const steps=parseSteps(S.steps),ls=parseSteps(S.lsteps);if(!steps.length)steps.push(1);
+  let ivl=ivlOf(w),ease=easeOf(w),step=+w.step||0,lapses=+w.lapses||0;
+  const mx=Math.max(1,+S.max||365),mod=+S.mod||1;
+  const days=d=>Math.min(mx,Math.max(1,Math.round(d)));
+  const rev=(i,e,l)=>({st:"review",step:0,ivl:i,ease:Math.round(e*100)/100,lapses:l,due:dayStart(now)+i*DAY});
+  if(state==="new"||state==="learn"){
+    const s=state==="new"?0:Math.min(step,steps.length-1);
+    if(r===1)return{st:"learn",step:0,ivl:0,ease,lapses,due:now+steps[0]*MIN};
+    if(r===2){const a=steps[s],b=steps[s+1]??steps[s]*1.5;return{st:"learn",step:s,ivl:0,ease,lapses,due:now+Math.round((s===0?(a+b)/2:a))*MIN}}
+    if(r===3){if(s+1<steps.length)return{st:"learn",step:s+1,ivl:0,ease,lapses,due:now+steps[s+1]*MIN};return rev(days(+S.grad||1),ease,lapses)}
+    return rev(days(+S.easy||4),ease,lapses);
+  }
+  if(state==="relearn"){
+    const s=Math.min(step,Math.max(0,ls.length-1));
+    if(r===1)return{st:"relearn",step:0,ivl,ease,lapses,due:now+(ls[0]||10)*MIN};
+    if(r===2)return{st:"relearn",step:s,ivl,ease,lapses,due:now+Math.round((ls[s]||10)*1.5)*MIN};
+    if(r===3){if(s+1<ls.length)return{st:"relearn",step:s+1,ivl,ease,lapses,due:now+ls[s+1]*MIN};return rev(days(ivl),ease,lapses)}
+    return rev(days(ivl+1),ease,lapses);
+  }
+  // review
+  if(r===1){lapses++;ease=Math.max(1.3,ease-.2);const ni=days(ivl*(+S.lapse||0));if(ls.length)return{st:"relearn",step:0,ivl:ni,ease:Math.round(ease*100)/100,lapses,due:now+ls[0]*MIN};return rev(ni,ease,lapses)}
+  const hi=days(Math.max(ivl+1,ivl*(+S.hard||1.2)*mod));
+  if(r===2)return rev(hi,Math.max(1.3,ease-.15),lapses);
+  const gi=days(Math.max(hi+1,ivl*ease*mod));
+  if(r===3)return rev(gi,ease,lapses);
+  return rev(days(Math.max(gi+1,ivl*ease*(+S.bonus||1.3)*mod)),ease+.15,lapses);
+}
+function lbl(p){
+  const d=p.due-Date.now();
+  if(p.st!=="review"){const m=Math.max(1,Math.round(d/MIN));return m<60?m+" دقیقه":Math.round(m/60*10)/10+" ساعت"}
+  const i=p.ivl;if(i<30)return i+" روز";if(i<365)return Math.round(i/30*10)/10+" ماه";return Math.round(i/365*10)/10+" سال";
+}
+const STN={new:"جدید",learn:"در حال یادگیری",relearn:"یادگیری دوباره",review:"مرور"};
+function stateText(w){const s=st(w);if(s==="review"){const d=(w.due||0)-Date.now();return "مرور بعدی: "+(d<=0?"امروز":dkey(w.due))+" | فاصله "+ivlOf(w)+" روز"}return STN[s]}
+const weak=w=>((w.rc||0)>=2&&(w.ok||0)/(w.rc||1)<0.6)||(+w.lapses||0)>=(+SET.srs.leech||8);
+const undo={v:[],g:[]};
+function rlAdd(k,a,b,c){
+  const d=dkey();
+  const x=((RL[d]=RL[d]||{})[k]=RL[d][k]||[0,0,0]);x[0]+=a;x[1]+=b;x[2]+=c;
+  if(x[0]<0)x[0]=0;if(x[1]<0)x[1]=0;if(x[2]<0)x[2]=0;
+  saveRL();
+}
+function answer(k,id,r){
+  const w=D[k].find(x=>x.id==id);if(!w)return;
+  const before=clone(w),wasNew=st(w)==="new";
+  const p=nextState(w,r);
+  Object.assign(w,p,{rc:(w.rc||0)+1,ok:(w.ok||0)+(r>1?1:0),last:Date.now()});delete w.box;
+  undo[k].push({id,before,wasNew,ok:r>1?1:0});if(undo[k].length>30)undo[k].shift();
+  rlAdd(k,1,r>1?1:0,wasNew?1:0);
+  write(k,w);counts();
+}
+function doUndo(k){
+  const u=undo[k].pop();if(!u){toast("چیزی برای برگرداندن نیست.");return}
+  const w=D[k].find(x=>x.id==u.id);if(!w)return;
+  for(const key of Object.keys(w))delete w[key];Object.assign(w,u.before);
+  rlAdd(k,-1,-u.ok,u.wasNew?-1:0);write(k,w);counts();
+  const s=SES[k];if(s){if(s.cur!=null&&s.cur!=u.id){const c=D[k].find(x=>x.id==s.cur);if(c){if(st(c)==="review")s.rev.unshift(c.id);else if(st(c)==="new")s.nw.unshift(c.id)}}s.cur=u.id;s.shown=false;s.res=null;s.bl=null;s.mode=pickMode(k,w);renderRev(k)}
+  toast("آخرین جواب برگردانده شد.");
+}
+
+/* ================= review session ================= */
+const SES={v:null,g:null};
+function doneToday(k){return (RL[dkey()]||{})[k]||[0,0,0]}
+function startSes(k){
+  const de=dayEnd(),cards=D[k].filter(w=>!w.arch),d=doneToday(k);
+  const revLeft=Math.max(0,(+SET.srs.revDay||0)-(d[0]-d[2])),newLeft=Math.max(0,(+SET.srs.newDay||0)-d[2]);
+  const rev=cards.filter(w=>st(w)==="review"&&(w.due||0)<=de).sort((a,b)=>(a.due||0)-(b.due||0)).slice(0,revLeft).map(w=>w.id);
+  const nw=cards.filter(w=>st(w)==="new"&&(w.due||0)<=de).sort((a,b)=>(a.id||0)-(b.id||0)).slice(0,newLeft).map(w=>w.id);
+  SES[k]={rev,nw,cur:null,shown:false,n:0,res:null,mode:"f",started:true};
+  nextCard(k);
+}
+function learning(k){return D[k].filter(w=>!w.arch&&(st(w)==="learn"||st(w)==="relearn")).sort((a,b)=>(a.due||0)-(b.due||0))}
+function nextCard(k){
+  const s=SES[k],now=Date.now(),L=learning(k);let id=null;
+  const clean=a=>{while(a.length){const w=D[k].find(x=>x.id==a[0]);if(w&&!w.arch&&((a===s.rev&&st(w)==="review")||(a===s.nw&&st(w)==="new")))break;a.shift()}};
+  clean(s.rev);clean(s.nw);
+  const l0=L.find(w=>(w.due||0)<=now);
+  if(l0)id=l0.id;
+  else if(s.rev.length&&(!s.nw.length||s.n%4!==3))id=s.rev.shift();
+  else if(s.nw.length)id=s.nw.shift();
+  else{const l1=L.find(w=>(w.due||0)<=now+20*MIN);if(l1)id=l1.id}
+  s.cur=id;s.shown=false;s.res=null;s.bl=null;s.typed="";s.n++;
+  const w=id!=null&&D[k].find(x=>x.id==id);
+  s.mode=w?pickMode(k,w):"f";
+  renderRev(k);
+  if(w&&k==="v"&&s.mode==="a")speakText(w.word,SET.acc,SET.acc==="us"?w.aus:w.auk);
+  const nx=k==="v"&&(s.rev[0]||s.nw[0]);if(nx){const n=D.v.find(x=>x.id==nx);if(n)prefetchAudio(n.word)}
+}
+function pickMode(k,w){
+  if(k!=="v")return"f";
+  let m=SET.vmode||"f";
+  if(m==="mix"){const ms=["f","r","t","a"];if(blankSrc(w))ms.push("b","b");m=ms[Math.floor(Math.random()*ms.length)]}
+  if(m==="b"&&!blankSrc(w))m="t";
+  return m;
+}
+function counters(k){
+  const s=SES[k],now=Date.now();
+  const l=learning(k).filter(w=>(w.due||0)<=now+20*MIN).length;
+  return '<div class="qc"><span class="n" title="جدید">'+s.nw.length+'</span><span class="l" title="در حال یادگیری">'+l+'</span><span class="r" title="مرور">'+s.rev.length+'</span></div>';
+}
+function rateBtns(k,w,sug){
+  const N=["Again","Hard","Good","Easy"],F=["دوباره","سخت","خوب","آسان"];
+  return '<div class="rate">'+[1,2,3,4].map(r=>'<button class="r'+r+(sug===r?' sug':'')+'" data-a="rate" data-k="'+k+'" data-r="'+r+'"><b>'+F[r-1]+'</b> <span dir="ltr">'+N[r-1]+'</span><small>'+esc(lbl(nextState(w,r)))+'</small></button>').join("")+'</div>';
+}
+function minor(k){return '<div class="minor"><button class="btn alt sm" data-a="undo" data-k="'+k+'">برگرداندن جواب قبلی</button><button class="btn alt sm" data-a="bury" data-k="'+k+'">فردا نشان بده</button><button class="btn alt sm" data-a="redit" data-k="'+k+'">ویرایش این کارت</button><button class="btn alt sm" data-a="rarch" data-k="'+k+'">آرشیو</button></div>'}
+function renderRev(k){
+  const r=$(k+"-rev"),s=SES[k];
+  if(!s)return;
+  if(!D[k].length){r.innerHTML='<div class="empty">'+"اول چند مورد اضافه کن."+'</div>';return}
+  const w=s.cur!=null&&D[k].find(x=>x.id==s.cur);
+  if(!w){
+    const L=learning(k),nx=L[0];
+    r.innerHTML='<div class="box empty">مرور امروز تمام شد. '+(nx?'یک کارت در حال یادگیری '+esc(lbl({st:"learn",due:nx.due}))+' دیگر آماده می‌شود. ':'')+'<br><span class="hint">برای کارت جدید بیشتر، عدد «جدید امروز» را بالا ببر.</span><div class="minor"><button class="btn alt sm" data-a="restart" data-k="'+k+'">دوباره بررسی کن</button>'+(undo[k].length?'<button class="btn alt sm" data-a="undo" data-k="'+k+'">برگرداندن جواب قبلی</button>':'')+'</div></div>';
+    return;
+  }
+  let h='<div class="box card">'+counters(k);
+  if(k==="g"){
+    h+=gHead(w);
+    if(s.shown)h+='<div style="text-align:start;margin-top:14px">'+gDetails(w)+'</div>'+rateBtns(k,w);
+    else h+='<p class="sub">بدون نگاه کردن بگو: فرمول چیست؟ چه موقع استفاده می‌شود؟ یک مثال بساز.</p><button class="btn" data-a="show" data-k="g">نمایش جواب</button>';
+    r.innerHTML=h+minor(k)+'</div>';return;
+  }
+  const m=s.mode;
+  const back=()=>'<div class="w" style="margin-top:10px">'+esc(w.word)+'</div><div class="pos">'+esc(w.pos)+(w.ipa?' &nbsp; '+esc(w.ipa):'')+'</div>'+pron(w.word,w)+'<div style="text-align:start;margin-top:10px">'+vDetails(w)+'</div>';
+  if(m==="f"){
+    h+='<div class="w">'+esc(w.word)+'</div><div class="pos">'+esc(w.pos)+(w.ipa?' &nbsp; '+esc(w.ipa):'')+'</div>'+pron(w.word,w);
+    if(s.shown)h+='<div style="text-align:start;margin-top:14px">'+vDetails(w)+'</div>'+rateBtns(k,w);
+    else h+='<p class="sub">معنی و کاربردش را در ذهنت بگو، بعد جواب را ببین.</p><button class="btn" data-a="show" data-k="v">نمایش جواب</button>';
+  }else if(m==="r"){
+    h+='<div class="hint">انگلیسی‌اش چیست؟</div><div class="fa">'+esc(w.fa)+'</div>'+(w.pos?'<div class="pos">'+esc(w.pos)+'</div>':'');
+    if(s.shown)h+=back()+rateBtns(k,w);
+    else h+='<button class="btn" data-a="show" data-k="v">نمایش جواب</button>';
+  }else if(m==="a"){
+    h+='<div class="hint">گوش کن؛ کلمه و معنی‌اش را بگو.</div><div class="pr"><button class="spk" data-a="say" data-acc="'+esc(SET.acc)+'" data-w="'+esc(w.word)+'"'+(/^https:/.test((SET.acc==="us"?w.aus:w.auk)||"")?' data-au="'+esc(SET.acc==="us"?w.aus:w.auk)+'"':'')+'>🔊 دوباره پخش کن</button><button class="spk" data-a="say" data-acc="uk" data-w="'+esc(w.word)+'"'+(/^https:/.test(w.auk||"")?' data-au="'+esc(w.auk)+'"':'')+'>UK</button><button class="spk" data-a="say" data-acc="us" data-w="'+esc(w.word)+'"'+(/^https:/.test(w.aus||"")?' data-au="'+esc(w.aus)+'"':'')+'>US</button></div>';
+    if(s.shown)h+=back()+rateBtns(k,w);
+    else h+='<button class="btn" data-a="show" data-k="v">نمایش جواب</button>';
+  }else if(m==="t"||m==="b"){
+    if(!s.shown&&!s.bl)s.bl=m==="b"?blank(w):null;
+    if(m==="b")h+='<div class="hint">جای خالی را پر کن</div><div class="f en" style="font-size:18px;text-align:center">'+esc(s.bl.text)+'</div>'+(s.bl.form?'':'<div class="found">(کلمه در جمله پیدا نشد؛ در ویرایش، شکل استفاده‌شده را در «شکل‌های دیگر کلمه» بنویس)</div>')+'<div class="sub">معنی: '+esc(w.fa)+'</div>';
+    else h+='<div class="hint">انگلیسی‌اش را بنویس</div><div class="fa">'+esc(w.fa)+'</div>'+(w.pos?'<div class="pos">'+esc(w.pos)+'</div>':'');
+    if(!s.shown)h+='<input id="v-ba" class="en" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="جواب را بنویس" style="margin-top:12px"><button class="btn" data-a="chk">بررسی</button><button class="btn alt" data-a="show" data-k="v">نمی‌دانم</button>';
+    else{
+      h+='<p style="margin:12px 0 0">'+(s.res==null?'':s.res?'<b class="ok">✓ درست</b>':'<b class="no">✗ غلط</b>'+(s.typed?' | نوشتی: <span dir="ltr">'+esc(s.typed)+'</span>':''))+(s.bl&&s.bl.form&&s.bl.form.toLowerCase()!==String(w.word).toLowerCase()?' <span class="found" dir="ltr">(در جمله: '+esc(s.bl.form)+')</span>':'')+'</p>'+back()+rateBtns(k,w,s.res==null?null:s.res?3:1);
+    }
+  }
+  r.innerHTML=h+minor(k)+'</div>';
+  if(!s.shown&&(m==="t"||m==="b")){const i=$("v-ba");if(i)i.focus({preventScroll:true})}
+}
+function norm(x){x=String(x||"").trim().replace(/\s+/g," ");return SET.bl.cs?x:x.toLowerCase()}
+function chk(){
+  const s=SES.v,w=D.v.find(x=>x.id==s.cur);if(!w)return;
+  const a=norm($("v-ba").value);s.typed=$("v-ba").value.trim();
+  const ok=[norm(w.word)];
+  if(!SET.bl.strict){if(s.bl&&s.bl.form)ok.push(norm(s.bl.form));if(s.mode==="t")String(w.forms||"").split(/[,،;\/\n]+/).forEach(f=>{if(f.trim())ok.push(norm(f))})}
+  s.res=!!a&&ok.includes(a);s.shown=true;renderRev("v");
+}
+function rate(k,r){const s=SES[k];if(!s||s.cur==null)return;answer(k,s.cur,r);s.bl=null;nextCard(k)}
+function bury(k){const s=SES[k],w=s&&D[k].find(x=>x.id==s.cur);if(!w)return;w.due=dayStart()+DAY;write(k,w);s.bl=null;nextCard(k);toast("این کارت فردا دوباره می‌آید.")}
+
+/* ================= stats ================= */
+function stats(k){
+  const el=$(k+"-st"),A=D[k].filter(w=>!w.arch),now=Date.now(),de=dayEnd();
+  const c={new:0,learn:0,young:0,mature:0};
+  A.forEach(w=>{const s=st(w);if(s==="new")c.new++;else if(s!=="review")c.learn++;else if(ivlOf(w)>=21)c.mature++;else c.young++});
+  const t=doneToday(k);
+  let n30=0,o30=0,streak=0;
+  for(let i=0;i<30;i++){const x=(RL[dkey(now-i*DAY)]||{})[k];if(x){n30+=x[0];o30+=x[1]}}
+  for(let i=0;i<3650;i++){const x=(RL[dkey(now-i*DAY)]||{})[k];if(x&&x[0]>0)streak++;else if(i>0)break}
+  const due=A.filter(w=>st(w)!=="new"&&(w.due||0)<=de).length;
+  // forecast 14 days
+  const fc=[];for(let i=0;i<14;i++){const s0=dayStart()+i*DAY,e0=s0+DAY;fc.push(A.filter(w=>st(w)!=="new"&&(i===0?(w.due||0)<e0:(w.due||0)>=s0&&(w.due||0)<e0)).length)}
+  const fm=Math.max(1,...fc);
+  // heatmap 22 weeks
+  const weeks=22,start=dayStart()-((new Date().getDay()+1)%7)*DAY-(weeks-1)*7*DAY;
+  let hm="",mx=1;const vals=[];
+  for(let i=0;i<weeks*7;i++){const t0=start+i*DAY;const x=(RL[dkey(t0+3600e3*3)]||{})[k];const v=x?x[0]:0;vals.push([t0,v]);if(v>mx)mx=v}
+  vals.forEach(([t0,v])=>{const lv=v?Math.min(4,1+Math.floor(v/mx*3.99)):0;hm+='<i class="'+(lv?'l'+lv:'')+'" title="'+dkey(t0+3600e3*3)+': '+v+'"'+(t0>now?' style="visibility:hidden"':'')+'></i>'});
+  const hard=A.filter(w=>(w.lapses||0)>0||((w.rc||0)-(w.ok||0))>0).sort((a,b)=>((b.lapses||0)*2+(b.rc||0)-(b.ok||0))-((a.lapses||0)*2+(a.rc||0)-(a.ok||0))).slice(0,10);
+  const nm=k==="v"?"word":"topic";
+  el.innerHTML='<div class="box"><h3>امروز</h3><div class="kp"><div><b>'+t[0]+'</b><span>مرور انجام‌شده</span></div><div><b>'+(t[0]?Math.round(t[1]/t[0]*100):0)+'٪</b><span>درست</span></div><div><b>'+t[2]+'</b><span>کارت جدید</span></div><div><b>'+due+'</b><span>باقی‌مانده امروز</span></div></div></div>'+
+  '<div class="box"><h3>وضعیت کارت‌ها</h3><div class="kp"><div><b>'+c.new+'</b><span>جدید</span></div><div><b>'+c.learn+'</b><span>در حال یادگیری</span></div><div><b>'+c.young+'</b><span>جوان (زیر ۲۱ روز)</span></div><div><b>'+c.mature+'</b><span>پخته</span></div></div><div class="k"><span>درصد درستی ۳۰ روز اخیر</span><b>'+(n30?Math.round(o30/n30*100)+'٪':'-')+'</b></div><div class="k"><span>روزهای پشت سر هم با مرور</span><b>'+streak+'</b></div></div>'+
+  '<div class="box"><h3>نقشه مرور روزانه (۲۲ هفته)</h3><div class="hm">'+hm+'</div><p class="hint">هر خانه یک روز است؛ پررنگ‌تر یعنی مرور بیشتر.</p></div>'+
+  '<div class="box"><h3>پیش‌بینی مرور ۱۴ روز آینده</h3><div class="fc">'+fc.map((v,i)=>'<div><span>'+v+'</span><i style="height:'+Math.round(v/fm*70)+'px"></i><span>'+(i===0?'امروز':i)+'</span></div>').join("")+'</div></div>'+
+  '<div class="box"><h3>سخت‌ترین‌ها</h3>'+(hard.length?hard.map(w=>'<div class="k"><span dir="auto">'+esc(w[nm])+'</span><span class="cnt">فراموشی: '+(w.lapses||0)+' | غلط: '+((w.rc||0)-(w.ok||0))+'</span></div>').join(""):'<div class="empty">هنوز موردی نیست.</div>')+'</div>';
+}
+
+/* ================= shared ================= */
+const VF=["word","ipa","pos","fa","def","syn","ant","ex","forms","col","fam","mine","note","tag","reg","auk","aus"];
+const GF=["topic","lvl","formula","use","ex","err","diff","ielts","mine","note"];
+const EF=["wrong","right","type","skill","why"];
+const VLB={ipa:"تلفظ",fa:"معنی",def:"تعریف",syn:"مترادف",ant:"متضاد",ex:"مثال",forms:"شکل‌های دیگر",col:"Collocation",fam:"Word family",mine:"جمله من",note:"نکته"};
+const GLB={formula:"فرمول",use:"کاربردها",ex:"مثال‌ها",err:"اشتباه رایج",diff:"تفاوت با ساختار مشابه",ielts:"کاربرد در IELTS",mine:"جمله‌های من",note:"نکته"};
+function grow(e){e.style.height="auto";e.style.height=(e.scrollHeight+4)+"px"}
+function growAll(){document.querySelectorAll("textarea").forEach(e=>{if(e.offsetParent)grow(e)})}
+function newId(k){let id=Date.now();while(D[k].some(x=>x.id==id))id++;return id}
+function counts(){
+  const c=(k,n)=>{const a=D[k].filter(w=>!w.arch).length;return a+" "+n+" فعال، "+(D[k].length-a)+" در آرشیو"};
+  const de=dayEnd(),due=k=>D[k].filter(w=>!w.arch&&st(w)!=="new"&&(w.due||0)<=de).length,nw=k=>D[k].filter(w=>!w.arch&&st(w)==="new").length;
+  $("v-count").textContent=c("v","کلمه")+" | امروز: "+due("v")+" مرور، "+nw("v")+" جدید در صف";
+  $("g-count").textContent=c("g","مبحث")+" | امروز: "+due("g")+" مرور";
+  $("e-count").textContent=c("e","اشتباه");
+}
+const tabs={v:"add",g:"add",e:"add"};
+function setTab(a,t){
+  tabs[a]=t;
+  ["add","list","rev","st"].forEach(x=>{const p=$(a+"-p-"+x);if(!p)return;p.classList.toggle("hide",x!==t);$(a+"-t-"+x).classList.toggle("on",x===t)});
+  if(t==="list")LIST[a]();
+  if(t==="rev"){if(!SES[a]||SES[a].cur==null)startSes(a);else renderRev(a)}
+  if(t==="st")(a==="e"?eStats:stats)(a);
+  if(t==="add")growAll();
+}
+let app="v";
+const HASH={v:"vocab",g:"grammar",e:"errors",s:"study",o:"settings"};
+function setApp(a){
+  app=a;document.body.dataset.app=a;
+  for(const k in HASH)$("app-"+k).classList.toggle("hide",k!==a);
+  document.querySelectorAll("#apps button").forEach(b=>b.classList.toggle("on",b.dataset.v===a));
+  if(location.hash!=="#"+HASH[a])history.replaceState(null,"","#"+HASH[a]);
+  if(a==="s")sRender();else if(a==="o"){setUI();growAll()}else setTab(a,tabs[a]);
+}
+function fromHash(){const h=location.hash.slice(1);for(const k in HASH)if(HASH[k]===h)return k;return"v"}
+function refresh(k){
+  counts();
+  if(k==="v"||k==="g"){if(tabs[k]==="list")LIST[k]();if(tabs[k]==="rev"&&(!SES[k]||SES[k].cur==null))startSes(k);if(tabs[k]==="st")stats(k)}
+  if(k==="e"){if(tabs.e==="list")eList();if(tabs.e==="st")eStats()}
+  if(k==="s")sRender();
+}
+function refreshAll(){for(const k in D)refresh(k)}
+async function saveFile(name,text,type){
+  try{const u=URL.createObjectURL(new Blob([text],{type:type}));const a=document.createElement("a");a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000)}
+  catch(e){try{await navigator.clipboard.writeText(text);toast("دانلود ممکن نشد؛ محتوا در کلیپ‌بورد کپی شد.")}catch(e2){toast("دانلود ممکن نشد.")}}
+}
+function csv(k){
+  const SR=["st","due","ivl","ease","rc","ok","lapses"];
+  const map={v:[VF.concat(SR),"vocab.csv"],g:[GF.concat(SR),"grammar.csv"],e:[EF.concat(["rep","rc","date"]),"errors.csv"],s:[["d","t","s","m","n"],"study.csv"]};
+  const [F,name]=map[k];const rows=[F];
+  D[k].forEach(w=>rows.push(F.map(f=>f==="due"?(w.due?toLocalInput(w.due):""):f==="date"?(w.date||dkey(w.id)):f==="st"?((k==="v"||k==="g")?st(w):""):(w[f]??""))));
+  saveFile(name,"﻿"+rows.map(r=>r.map(c=>'"'+String(c).replace(/"/g,'""')+'"').join(",")).join("\n"),"text/csv");
+}
+
+/* ================= SRS edit fields ================= */
+function srsHTML(p){return '<details class="adv" id="'+p+'-adv"><summary>زمان‌بندی مرور و شمارنده‌ها (قابل ویرایش)</summary>'+
+ '<div class="row3"><div><label for="'+p+'-x-st">وضعیت</label><select id="'+p+'-x-st"><option value="new">جدید</option><option value="learn">در حال یادگیری</option><option value="relearn">یادگیری دوباره</option><option value="review">مرور</option></select></div>'+
+ '<div><label for="'+p+'-x-due">مرور بعدی</label><input id="'+p+'-x-due" type="datetime-local"></div>'+
+ '<div><label for="'+p+'-x-ivl">فاصله فعلی (روز)</label><input id="'+p+'-x-ivl" type="number" min="0" step="1"></div></div>'+
+ '<div class="row4"><div><label for="'+p+'-x-ease">ضریب آسانی</label><input id="'+p+'-x-ease" type="number" min="1.3" step="0.05"></div>'+
+ '<div><label for="'+p+'-x-rc">دفعات مرور</label><input id="'+p+'-x-rc" type="number" min="0"></div>'+
+ '<div><label for="'+p+'-x-ok">دفعات درست</label><input id="'+p+'-x-ok" type="number" min="0"></div>'+
+ '<div><label for="'+p+'-x-lapses">دفعات فراموشی</label><input id="'+p+'-x-lapses" type="number" min="0"></div></div>'+
+ '<button class="btn alt sm" style="margin-top:10px" data-a="resetsrs" data-k="'+p+'">بازنشانی به کارت جدید</button> <button class="btn alt sm" style="margin-top:10px" data-a="duenow" data-k="'+p+'">همین الان مرور شود</button></details>'}
+function srsFill(p,w){
+  w=w||{};$(p+"-x-st").value=st(w);$(p+"-x-due").value=toLocalInput(w.due);$(p+"-x-ivl").value=ivlOf(w);
+  $(p+"-x-ease").value=easeOf(w);$(p+"-x-rc").value=w.rc||0;$(p+"-x-ok").value=w.ok||0;$(p+"-x-lapses").value=w.lapses||0;
+}
+function srsRead(p,w){
+  const n=(id,d)=>{const v=$(p+"-x-"+id).value;return v===""?d:+v};
+  w.st=$(p+"-x-st").value;w.due=fromLocalInput($(p+"-x-due").value);w.ivl=Math.max(0,n("ivl",0));w.ease=Math.max(1.3,n("ease",+SET.srs.ease));
+  w.rc=Math.max(0,n("rc",0));w.ok=Math.max(0,Math.min(w.rc,n("ok",0)));w.lapses=Math.max(0,n("lapses",0));delete w.box;
+}
+
+/* ================= pronunciation ================= */
+let voices=[];
+function loadVoices(){try{voices=speechSynthesis.getVoices()}catch(e){voices=[]}}
+if(window.speechSynthesis){loadVoices();try{speechSynthesis.addEventListener("voiceschanged",loadVoices)}catch(e){}}
+function bestVoice(lang){const L=lang.toLowerCase(),vs=voices.filter(v=>(v.lang||"").replace("_","-").toLowerCase()===L),pref=/natural|neural|premium|enhanced|google|siri/i;return vs.find(v=>pref.test(v.name))||vs.find(v=>!v.localService)||vs[0]||null}
+function synth(text,acc){
+  if(!window.speechSynthesis){toast("صدای ضبط‌شده پیدا نشد و این مرورگر تلفظ صوتی ندارد. از لینک‌های YouGlish یا دیکشنری استفاده کن.");return}
+  loadVoices();speechSynthesis.cancel();
+  const lang=acc==="us"?"en-US":"en-GB",u=new SpeechSynthesisUtterance(text);u.lang=lang;
+  const v=bestVoice(lang);if(v)u.voice=v;u.rate=.85;speechSynthesis.speak(u);
+}
+/* real recordings from the free dictionary, cached per word */
+const AUD={};
+async function fetchJSON(url,ms){const c=new AbortController(),t=setTimeout(()=>c.abort(),ms||12000);try{const r=await fetch(url,{signal:c.signal});if(!r.ok){const e=new Error("http "+r.status);e.status=r.status;throw e}return await r.json()}finally{clearTimeout(t)}}
+function audioFrom(entries){
+  const ph=[];(Array.isArray(entries)?entries:[]).forEach(en=>(en.phonetics||[]).forEach(p=>ph.push(p)));
+  const a=ph.filter(p=>p.audio);
+  const uk=a.find(p=>/-uk\.mp3/i.test(p.audio)),us=a.find(p=>/-us\.mp3/i.test(p.audio))||a.find(p=>/-(au|ca)\.mp3/i.test(p.audio));
+  return{uk:uk?uk.audio:"",us:us?us.audio:"",any:a[0]?a[0].audio:"",ipaUk:uk&&uk.text||"",ipaUs:us&&us.text||"",ipa:(ph.find(p=>p.text)||{}).text||""};
+}
+function prefetchAudio(word){
+  const w=String(word||"").trim().toLowerCase();if(!w||AUD[w]||!navigator.onLine)return AUD[w];
+  AUD[w]=fetchJSON("https://api.dictionaryapi.dev/api/v2/entries/en/"+encodeURIComponent(w),8000).then(audioFrom).catch(()=>({uk:"",us:"",any:""}));
+  return AUD[w];
+}
+function playUrl(url){return new Promise((res,rej)=>{try{const a=new Audio(url);a.onended=res;a.onerror=rej;const p=a.play();if(p&&p.catch)p.catch(rej)}catch(e){rej(e)}})}
+async function speakText(text,acc,au){
+  const w=String(text||"").trim();if(!w)return;
+  let url=au||"";
+  if(!url&&!/\s/.test(w)){const r=await prefetchAudio(w);if(r)url=(acc==="us"?r.us:r.uk)||""}
+  if(url){try{await playUrl(url);return}catch(e){}}
+  synth(w,acc);
+}
+function pron(word,it){
+  const w=String(word||"").trim();if(!w)return"";
+  prefetchAudio(w);
+  const q=encodeURIComponent(w),slug=encodeURIComponent(w.toLowerCase().replace(/\s+/g,"-")),d=esc(w);
+  const uk=it&&/^https:\/\//.test(it.auk||"")?' data-au="'+esc(it.auk)+'"':'',us=it&&/^https:\/\//.test(it.aus||"")?' data-au="'+esc(it.aus)+'"':'';
+  return '<div class="pr"><button class="spk" data-a="say" data-acc="uk" data-w="'+d+'"'+uk+' title="تلفظ بریتانیایی">🔊 UK</button><button class="spk" data-a="say" data-acc="us" data-w="'+d+'"'+us+' title="تلفظ آمریکایی">🔊 US</button>'+
+    '<a class="yg" target="_blank" rel="noopener" href="https://youglish.com/pronounce/'+q+'/english/uk">YouGlish UK</a><a class="yg" target="_blank" rel="noopener" href="https://youglish.com/pronounce/'+q+'/english/us">YouGlish US</a>'+
+    '<a target="_blank" rel="noopener" href="https://dictionary.cambridge.org/dictionary/english/'+slug+'">Cambridge</a><a target="_blank" rel="noopener" href="https://www.oxfordlearnersdictionaries.com/search/english/?q='+q+'">Oxford</a><a target="_blank" rel="noopener" href="https://www.ldoceonline.com/dictionary/'+slug+'">Longman</a></div>';
+}
+function prevPron(){
+  const w=$("v-word").value.trim();
+  $("v-prev").innerHTML=pron(w,{auk:$("v-auk").value,aus:$("v-aus").value});
+  const q=encodeURIComponent(w);
+  $("v-falinks").innerHTML=w?'معنی فارسی در: <a target="_blank" rel="noopener" href="https://abadis.ir/entofa/'+q+'/">آبادیس</a><a target="_blank" rel="noopener" href="https://fastdic.com/word/'+q+'">فست‌دیک</a><a target="_blank" rel="noopener" href="https://translate.google.com/?sl=en&tl=fa&text='+q+'">Google Translate</a>':'';
+}
+
+/* ================= word forms ================= */
+const IRR={};
+("arise arose arisen|awake awoke awoken|be is am are was were been being|bear bore borne born|beat beaten|become became|begin began begun|bend bent|bet|bind bound|bite bit bitten|bleed bled|blow blew blown|break broke broken|breed bred|bring brought|build built|burn burnt burned|burst|buy bought|catch caught|choose chose chosen|cling clung|come came|cost|creep crept|cut|deal dealt|dig dug|do does did done doing|draw drew drawn|dream dreamt dreamed|drink drank drunk|drive drove driven|eat ate eaten|fall fell fallen|feed fed|feel felt|fight fought|find found|flee fled|fly flies flew flown|forbid forbade forbidden|forecast|foresee foresaw foreseen|forget forgot forgotten|forgive forgave forgiven|freeze froze frozen|get got gotten|give gave given|go goes went gone|grind ground|grow grew grown|hang hung|have has had having|hear heard|hide hid hidden|hit|hold held|hurt|keep kept|kneel knelt|know knew known|lay laid|lead led|lean leant|leap leapt|learn learnt|leave left|lend lent|let|lie lay lain lying|light lit|lose lost|make made|mean meant|meet met|mislead misled|mistake mistook mistaken|overcome overcame|overtake overtook overtaken|pay paid|prove proven|put|quit|read|ride rode ridden|ring rang rung|rise rose risen|run ran|say says said|see saw seen|seek sought|sell sold|send sent|set|sew sewn|shake shook shaken|shine shone|shoot shot|show shown|shrink shrank shrunk|shut|sing sang sung|sink sank sunk|sit sat|sleep slept|slide slid|speak spoke spoken|speed sped|spend spent|spill spilt|spin spun|spit spat|split|spoil spoilt|spread|spring sprang sprung|stand stood|steal stole stolen|stick stuck|sting stung|stink stank stunk|strike struck|strive strove striven|swear swore sworn|sweep swept|swell swollen|swim swam swum|swing swung|take took taken|teach taught|tear tore torn|tell told|think thought|throw threw thrown|thrust|tread trod trodden|understand understood|undertake undertook undertaken|upset|wake woke woken|wear wore worn|weave wove woven|weep wept|win won|wind wound|withdraw withdrew withdrawn|withstand withstood|write wrote written|child children|man men|woman women|person people|tooth teeth|foot feet|mouse mice|analysis analyses|crisis crises|hypothesis hypotheses|phenomenon phenomena|criterion criteria|medium media|good better best|bad worse worst|far further farther furthest|little less least|many more most|much more most|well better best").split("|").forEach(s=>{const a=s.split(" ");IRR[a[0]]=a.slice(1)});
+function inflect(b){
+  const out=[b];if(IRR[b])out.push(...IRR[b]);
+  if(!/^[a-z]+$/.test(b))return out;
+  out.push(b+"s",b+"es",b+"ed",b+"d",b+"ing",b+"er",b+"est",b+"ly",b+"ally",b+"ness",b+"ment");
+  if(/e$/.test(b))out.push(b.slice(0,-1)+"ing",b.slice(0,-1)+"y",b.slice(0,-1)+"ion",b.slice(0,-1)+"ation");
+  if(/[^aeiou]y$/.test(b)){const s=b.slice(0,-1);out.push(s+"ies",s+"ied",s+"ier",s+"iest",s+"ily",s+"iness")}
+  if(/ie$/.test(b))out.push(b.slice(0,-2)+"ying");
+  if(/[^aeiou][aeiou][bdgklmnprt]$/.test(b)){const c=b.slice(-1);out.push(b+c+"ed",b+c+"ing",b+c+"er",b+c+"est")}
+  if(/f$/.test(b))out.push(b.slice(0,-1)+"ves");if(/fe$/.test(b))out.push(b.slice(0,-2)+"ves");
+  return out;
+}
+function candidates(w){
+  const base=String(w.word||"").trim().toLowerCase();
+  const user=String(w.forms||"").split(/[,،;\/\n]+/).map(s=>s.trim().toLowerCase()).filter(Boolean);
+  let c=[...user];const parts=base.split(/\s+/);
+  if(parts.length>1){const rest=parts.slice(1).join(" ");inflect(parts[0]).forEach(f=>c.push(f+" "+rest));c.push(base)}else c.push(...inflect(base));
+  return [...new Set(c)].filter(Boolean).sort((a,b)=>b.length-a.length);
+}
+const reEsc=s=>s.replace(/[.*+?^${}()|[\]\\]/g,"\\$&");
+function blankSrc(w){
+  const ex=String(w.ex||"").split("\n").map(s=>s.trim()).filter(Boolean),mi=String(w.mine||"").split("\n").map(s=>s.trim()).filter(Boolean);
+  const src=SET.bl.src==="mine"?(mi.length?mi:ex):SET.bl.src==="both"?ex.concat(mi):ex;
+  return src.length?src:null;
+}
+function blank(w){
+  const lines=blankSrc(w)||[""];const order=lines.slice().sort(()=>Math.random()-.5);
+  for(const line of order){
+    for(const c of candidates(w)){
+      const re=new RegExp("(^|[^A-Za-z])("+reEsc(c).replace(/\s+/g,"\\s+")+")(?![A-Za-z])",SET.bl.all?"gi":"i");
+      const m=line.match(new RegExp(re.source,"i"));
+      if(m)return{text:line.replace(re,"$1_____"),form:m[2]};
+    }
+  }
+  const line=order[0],re=new RegExp(reEsc(String(w.word||"").trim())+"\\w*","i"),m=line.match(re);
+  if(m)return{text:line.replace(re,"_____"),form:m[0]};
+  return{text:line,form:null};
+}
+
+/* ================= edit forms (generic) ================= */
+const EDIT={v:null,g:null,e:null,s:null};
+const FORM={v:VF,g:GF,e:EF};
+const TITLE={v:"ذخیره کلمه",g:"ذخیره مبحث",e:"ذخیره اشتباه",s:"ثبت"};
+function clearF(k){
+  if(k==="s"){EDIT.s=null;$("s-ab").textContent="ثبت";$("s-ttl").textContent="ثبت مطالعه جدید";$("s-cn").classList.add("hide");$("s-m").value="";$("s-n").value="";$("s-d").value=dkey();$("s-t").value="";return}
+  FORM[k].forEach(f=>$(k+"-"+f).value="");
+  if(k==="e"){$("e-rep").value="";$("e-rc").value="";$("e-date").value=""}
+  if(k!=="e")srsFill(k,null);
+  EDIT[k]=null;$(k+"-sv").textContent=TITLE[k];$(k+"-cn").classList.add("hide");$(k+"-del").classList.add("hide");
+  if($(k+"-ai-src"))$(k+"-ai-src").innerHTML="";
+  if(k==="v")prevPron();growAll();
+}
+function saveF(k){
+  if(!ready())return;
+  if(k==="s")return sAdd();
+  const o={};FORM[k].forEach(f=>o[f]=$(k+"-"+f).value.trim());
+  if(k==="v"&&(!o.word||!o.fa)){toast("کلمه و معنی فارسی لازم است.");return}
+  if(k==="g"&&(!o.topic||!o.formula)){toast("عنوان مبحث و فرمول لازم است.");return}
+  if(k==="e"&&(!o.wrong||!o.right)){toast("جمله غلط و جمله درست لازم است.");return}
+  let it=EDIT[k]!=null&&D[k].find(x=>x.id==EDIT[k]);
+  if(it)Object.assign(it,o);else{it=Object.assign(o,{id:newId(k)});if(k==="e"){it.rep=0;it.rc=0;it.date=dkey()}else{it.st="new";it.due=0}D[k].unshift(it)}
+  if(k==="e"){const r=$("e-rep").value,c=$("e-rc").value,d=$("e-date").value;if(r!=="")it.rep=Math.max(0,+r);if(c!=="")it.rc=Math.max(0,+c);if(d)it.date=d}
+  else srsRead(k,it);
+  write(k,it);counts();const wasEdit=EDIT[k]!=null;clearF(k);toast(wasEdit?"به‌روزرسانی شد":"ذخیره شد");
+  $(k==="v"?"v-word":k==="g"?"g-topic":"e-wrong").focus();
+  if(wasEdit&&back.k===k){const b=back;back={};if(b.to==="rev"){setTab(k,"rev");renderRev(k)}}
+}
+let back={};
+function editF(k,id,from){
+  const w=D[k].find(x=>x.id==id);if(!w)return;
+  FORM[k].forEach(f=>$(k+"-"+f).value=w[f]??"");
+  if(k==="e"){$("e-rep").value=w.rep||0;$("e-rc").value=w.rc||0;$("e-date").value=w.date||dkey(w.id)}else srsFill(k,w);
+  EDIT[k]=id;$(k+"-sv").textContent="به‌روزرسانی";$(k+"-cn").classList.remove("hide");$(k+"-del").classList.remove("hide");
+  back=from?{k,to:from}:{};
+  setTab(k,"add");if(k==="v")prevPron();growAll();window.scrollTo(0,0);
+}
+let sureDel=null;
+function delItem(k){
+  const id=EDIT[k];if(id==null)return;
+  if(sureDel!==k+id){sureDel=k+id;$(k+"-del").textContent="مطمئنی؟ دوباره بزن";setTimeout(()=>{if(sureDel===k+id){sureDel=null;$(k+"-del").textContent="حذف کامل"}},4000);return}
+  sureDel=null;$(k+"-del").textContent="حذف کامل";removeItem(k,id);clearF(k);counts();toast("حذف شد");
+}
+
+/* ================= lists ================= */
+const open=new Set();
+function vHead(w){
+  return '<div class="w">'+esc(w.word)+'</div><div class="pos">'+esc(w.pos)+(w.ipa?' &nbsp; '+esc(w.ipa):'')+'</div>'+pron(w.word,w)+
+  '<div class="f">'+(w.tag?'<span class="cnt">'+esc(w.tag)+'</span>':'')+(w.reg?'<span class="cnt">'+esc(w.reg)+'</span>':'')+'<span class="cnt">'+esc(stateText(w))+'</span><span class="cnt">مرور: '+(w.rc||0)+(w.rc?' | درست: '+(w.ok||0):'')+'</span>'+(weak(w)?'<span class="cnt" style="color:var(--dn)">ضعیف</span>':'')+'</div>';
+}
+function vDetails(w,sk){let h="";Object.keys(VLB).forEach(k=>{if(w[k]&&k!==sk){const en=(k!=="fa"&&k!=="note");h+='<div class="f"><b>'+VLB[k]+'</b>'+(en?'<span class="v">'+esc(w[k])+'</span>':'<div>'+esc(w[k])+'</div>')+'</div>'}});return h}
+function gHead(w){return '<div class="w" dir="auto">'+esc(w.topic)+'</div><div class="f">'+(w.lvl?'<span class="cnt">'+esc(w.lvl)+'</span>':'')+'<span class="cnt">'+esc(stateText(w))+'</span><span class="cnt">مرور: '+(w.rc||0)+(w.rc?' | درست: '+(w.ok||0):'')+'</span></div>'}
+function gDetails(w,sk){let h="";Object.keys(GLB).forEach(k=>{if(w[k]&&k!==sk)h+='<div class="f"><b>'+GLB[k]+'</b><div dir="auto">'+esc(w[k])+'</div></div>'});return h}
+function stFilter(w,f){if(!f)return true;const s=st(w);if(f==="new")return s==="new";if(f==="learn")return s==="learn"||s==="relearn";if(f==="due")return s!=="new"&&(w.due||0)<=dayEnd();if(f==="young")return s==="review"&&ivlOf(w)<21;if(f==="mature")return s==="review"&&ivlOf(w)>=21;return true}
+function sortA(a,so,key){
+  if(so==="old")a.sort((x,y)=>(x.id||0)-(y.id||0));
+  if(so==="az")a.sort((x,y)=>(x[key]||"").localeCompare(y[key]||""));
+  if(so==="err")a.sort((x,y)=>(((y.rc||0)-(y.ok||0))+(y.lapses||0))-(((x.rc||0)-(x.ok||0))+(x.lapses||0)));
+  if(so==="due")a.sort((x,y)=>(st(x)==="new")-(st(y)==="new")||(x.due||0)-(y.due||0));
+  return a;
+}
+function itemBox(k,w,head,first,details){
+  return '<div class="box">'+head.replace(/<div class="w"( dir="auto")?>/,'<div class="w"$1 style="cursor:pointer" data-a="tg" data-id="'+k+w.id+'">▾ ')+first+'<div id="d-'+k+w.id+'" class="'+(open.has(k+w.id)?"":"hide")+'">'+details+'<button class="btn alt" data-a="edit" data-k="'+k+'" data-id="'+w.id+'">ویرایش</button><button class="btn red" data-a="arch" data-k="'+k+'" data-id="'+w.id+'">'+(w.arch?"بازگردانی":"آرشیو")+'</button></div></div>';
+}
+function vFillTags(){const e=$("v-ft"),c=e.value,t={};D.v.forEach(w=>{if(w.tag)t[w.tag]=1});e.innerHTML='<option value="">همه موضوع‌ها</option>'+Object.keys(t).sort().map(x=>'<option>'+esc(x)+'</option>').join("");e.value=c}
+let lim={v:100,g:100,e:100};
+function vList(){
+  vFillTags();
+  const s=$("v-q").value.trim().toLowerCase(),sa=$("v-sa").checked,ft=$("v-ft").value,sw=$("v-sw").checked,fs=$("v-fst").value;
+  const a=D.v.filter(w=>(sa?w.arch:!w.arch)&&(!ft||w.tag===ft)&&(!sw||weak(w))&&stFilter(w,fs)&&(!s||(w.word+" "+w.fa+" "+(w.syn||"")+" "+(w.forms||"")+" "+(w.def||"")).toLowerCase().includes(s)));
+  sortA(a,$("v-so").value,"word");
+  if(!a.length){$("v-list").innerHTML='<div class="empty">'+(D.v.length?"موردی پیدا نشد.":"هنوز کلمه‌ای اضافه نکرده‌ای. از تب «افزودن» شروع کن، یا پشتیبان قدیمی را از «تنظیمات» وارد کن.")+'</div>';return}
+  $("v-list").innerHTML='<p class="hint">'+a.length+' مورد</p>'+a.slice(0,lim.v).map(w=>itemBox("v",w,vHead(w),'<div class="f" dir="auto">'+esc(w.fa)+'</div>',vDetails(w,"fa"))).join("")+(a.length>lim.v?'<button class="btn alt" data-a="more" data-k="v">نمایش بیشتر</button>':'');
+}
+function gList(){
+  const s=$("g-q").value.trim().toLowerCase(),sa=$("g-sa").checked,fl=$("g-fl").value,sw=$("g-sw").checked;
+  const a=D.g.filter(w=>(sa?w.arch:!w.arch)&&(!fl||w.lvl===fl)&&(!sw||weak(w))&&(!s||(w.topic+" "+(w.formula||"")+" "+(w.use||"")).toLowerCase().includes(s)));
+  sortA(a,$("g-so").value,"topic");
+  if(!a.length){$("g-list").innerHTML='<div class="empty">'+(D.g.length?"موردی پیدا نشد.":"هنوز مبحثی اضافه نکرده‌ای. از تب «افزودن» شروع کن.")+'</div>';return}
+  $("g-list").innerHTML='<p class="hint">'+a.length+' مورد</p>'+a.slice(0,lim.g).map(w=>itemBox("g",w,gHead(w),'<div class="f" dir="auto">'+esc(w.formula)+'</div>',gDetails(w,"formula"))).join("")+(a.length>lim.g?'<button class="btn alt" data-a="more" data-k="g">نمایش بیشتر</button>':'');
+}
+const LIST={v:vList,g:gList,e:()=>eList()};
+
+/* ================= errors ================= */
+const opts=(a,first)=>(first?'<option value="">'+first+'</option>':'')+a.map(x=>'<option>'+esc(x)+'</option>').join("");
+function listsUI(){
+  $("dl-et").innerHTML=opts(SET.ET);$("dl-es").innerHTML=opts(SET.ES);$("dl-ss").innerHTML=opts(SET.SS);$("v-tags").innerHTML=opts(SET.TG);
+  const ft=$("e-ft").value,fs=$("e-fs").value;
+  const types=[...new Set(SET.ET.concat(D.e.map(w=>w.type).filter(Boolean)))],sk=[...new Set(SET.ES.concat(D.e.map(w=>w.skill).filter(Boolean)))];
+  $("e-ft").innerHTML=opts(types,"همه نوع‌ها");$("e-fs").innerHTML=opts(sk,"همه مهارت‌ها");$("e-ft").value=ft;$("e-fs").value=fs;
+}
+function eList(){
+  listsUI();
+  const s=$("e-q").value.trim().toLowerCase(),sa=$("e-sa").checked,ft=$("e-ft").value,fs=$("e-fs").value;
+  const a=D.e.filter(w=>(sa?w.arch:!w.arch)&&(!ft||w.type===ft)&&(!fs||w.skill===fs)&&(!s||(w.wrong+" "+w.right+" "+(w.why||"")).toLowerCase().includes(s)));
+  if($("e-so").value==="rep")a.sort((x,y)=>(y.rep||0)-(x.rep||0));
+  if(!a.length){$("e-list").innerHTML='<div class="empty">'+(D.e.length?"موردی پیدا نشد.":"هنوز اشتباهی ثبت نکرده‌ای. هر اشتباهی که اصلاح شد را اینجا بنویس.")+'</div>';return}
+  $("e-list").innerHTML='<p class="hint">'+a.length+' مورد</p>'+a.slice(0,lim.e).map(w=>'<div class="box"><div class="ew" dir="auto" data-a="tg" data-id="e'+w.id+'">▾ ✗ '+esc(w.wrong)+'</div><div class="f"><span class="cnt">'+esc(w.type)+'</span><span class="cnt">'+esc(w.skill)+'</span><span class="cnt">تکرار اشتباه: '+(w.rep||0)+'</span><span class="cnt">مرور: '+(w.rc||0)+' بار</span><span class="cnt" dir="ltr">'+esc(w.date||dkey(w.id))+'</span></div><div id="d-e'+w.id+'" class="'+(open.has("e"+w.id)?"":"hide")+'"><div class="f"><b>درست</b><div dir="auto">✓ '+esc(w.right)+'</div></div>'+(w.why?'<div class="f"><b>دلیل یا قانون</b><div dir="auto">'+esc(w.why)+'</div></div>':'')+'<button class="btn" data-a="einc" data-f="rc" data-d="1" data-id="'+w.id+'">مرور شد (+1)</button><button class="btn alt" data-a="einc" data-f="rep" data-d="1" data-id="'+w.id+'">دوباره تکرار کردم (+1)</button><button class="btn alt" data-a="einc" data-f="rep" data-d="-1" data-id="'+w.id+'">تکرار −1</button><button class="btn alt" data-a="edit" data-k="e" data-id="'+w.id+'">ویرایش</button><button class="btn red" data-a="arch" data-k="e" data-id="'+w.id+'">'+(w.arch?"بازگردانی":"آرشیو")+'</button></div></div>').join("")+(a.length>lim.e?'<button class="btn alt" data-a="more" data-k="e">نمایش بیشتر</button>':'');
+}
+function bars(map,title){const k=Object.keys(map).sort((a,b)=>map[b]-map[a]),m=k.length?map[k[0]]:1;
+  return '<div class="box"><b>'+title+'</b>'+(k.length?k.map(x=>'<div class="f"><span dir="ltr">'+esc(x)+'</span> <span class="cnt">'+map[x]+'</span><div class="bar"><i style="width:'+Math.round(map[x]/m*100)+'%"></i></div></div>').join(""):'<div class="empty">داده‌ای نیست.</div>')+'</div>'}
+function eStats(){
+  const t={},s={},act=D.e.filter(w=>!w.arch);
+  act.forEach(w=>{const n=1+(w.rep||0);t[w.type||"?"]=(t[w.type||"?"]||0)+n;s[w.skill||"?"]=(s[w.skill||"?"]||0)+n});
+  const top=act.filter(w=>w.rep>0).sort((a,b)=>b.rep-a.rep).slice(0,5);
+  $("e-st").innerHTML='<p class="sub">وزن هر اشتباه = یک بار ثبت + تعداد تکرارهایش. بزرگ‌ترین نوار یعنی بزرگ‌ترین نقطه ضعف.</p>'+bars(t,"بر اساس نوع اشتباه")+bars(s,"بر اساس مهارت")+'<div class="box"><b>بیشترین تکرار</b>'+(top.length?top.map(w=>'<div class="f" dir="auto">✗ '+esc(w.wrong)+' <span class="cnt">'+w.rep+' بار</span></div>').join(""):'<div class="empty">هنوز تکراری ثبت نشده.</div>')+'</div>';
+}
+
+/* ================= study ================= */
+let sSure=null;
+function wk(){const x=new Date();x.setDate(x.getDate()-((x.getDay()-SET.WS+7)%7));const a=fmt(x);x.setDate(x.getDate()+6);return[a,fmt(x)]}
+const hh=m=>(m/60).toFixed(1);
+function buildT(){const secs=[...new Set(SET.SS.concat(Object.keys(SET.P).filter(x=>+SET.P[x]>0)))];$("s-tgs").innerHTML=secs.map((x,i)=>'<div class="k"><span dir="auto">'+esc(x)+'</span><input type="number" step="0.5" min="0" value="'+(+SET.P[x]||0)+'" data-p="'+esc(x)+'" style="width:90px" aria-label="'+esc(x)+'"></div>').join("");$("s-ws").value=SET.WS}
+function sAdd(){
+  const m=+$("s-m").value,d=$("s-d").value,sec=$("s-s").value.trim();if(!m||m<1||!d||!sec){toast("تاریخ، بخش و مدت (دقیقه) را وارد کن.");return}
+  let it=EDIT.s!=null&&D.s.find(x=>x.id==EDIT.s);
+  const o={d:d,t:$("s-t").value,s:sec,m:m,n:$("s-n").value.trim()};
+  if(it)Object.assign(it,o);else{it=Object.assign({id:newId("s")},o);if(!it.t&&d===dkey())it.t=nowTime();D.s.unshift(it)}
+  write("s",it);const ed=EDIT.s!=null;clearF("s");sRender();toast(ed?"به‌روزرسانی شد":"ثبت شد");
+}
+function sEditStart(id){const x=D.s.find(y=>y.id==id);if(!x)return;$("s-d").value=x.d;$("s-t").value=x.t||"";$("s-s").value=x.s;$("s-m").value=x.m;$("s-n").value=x.n||"";EDIT.s=id;$("s-ab").textContent="به‌روزرسانی";$("s-ttl").textContent="ویرایش ثبت";$("s-cn").classList.remove("hide");$("s-m").scrollIntoView({block:"center"})}
+let sLim=30;
+function sRender(){
+  const secs=[...new Set(SET.SS.concat(Object.keys(SET.P).filter(x=>+SET.P[x]>0)))];
+  const T=secs.reduce((a,x)=>a+(+SET.P[x]||0),0);
+  const DN=["یکشنبه","دوشنبه","سه‌شنبه","چهارشنبه","پنجشنبه","جمعه","شنبه"];$("s-wl").textContent="هفته از "+DN[SET.WS]+" تا "+DN[(SET.WS+6)%7]+" حساب می‌شود.";
+  const w=wk(),cur=D.s.filter(x=>x.d>=w[0]&&x.d<=w[1]);let tot=0;const by={};
+  cur.forEach(x=>{tot+=+x.m;by[x.s]=(by[x.s]||0)+(+x.m)});
+  const pct=T?Math.min(100,Math.round(tot/60/T*100)):0;let all=0;D.s.forEach(x=>all+=+x.m||0);
+  $("s-sum").innerHTML='<div class="sub" style="margin:0">این هفته (<span dir="ltr">'+w[0]+'</span> تا <span dir="ltr">'+w[1]+'</span>)</div><div class="big">'+hh(tot)+' <span style="font-size:16px;font-weight:normal">از '+T+' ساعت</span></div><div class="bar"><i style="width:'+pct+'%"></i></div><div class="k"><span>'+pct+'٪ هدف هفتگی</span><span>جمع کل: '+hh(all)+' ساعت</span></div>';
+  const shown=[...new Set(secs.concat(Object.keys(by)))];
+  $("s-sk").innerHTML='<b>بر اساس بخش (هدف هفتگی)</b>'+shown.map(x=>{const g=+SET.P[x]||0,h=(by[x]||0)/60,p=g?Math.min(100,Math.round(h/g*100)):(h?100:0);return '<div class="k"><span dir="auto">'+esc(x)+'</span><span dir="ltr">'+h.toFixed(1)+(g?' / '+g.toFixed(1):'')+' h</span></div><div class="bar"><i style="width:'+p+'%"></i></div>'}).join("");
+  const f=$("s-flt").value,from=f==="w"?w[0]:f==="m"?dkey(Date.now()-30*DAY):"";
+  const L=D.s.filter(x=>!from||x.d>=from).sort((a,b)=>(b.d||"").localeCompare(a.d||"")||(b.t||"").localeCompare(a.t||"")||byId(a,b));
+  $("s-ls").innerHTML=L.length?L.slice(0,sLim).map(x=>'<div class="it"><div><span class="cnt">'+esc(x.s)+'</span><span class="cnt">'+esc(x.m)+' دقیقه</span><span dir="ltr" style="color:var(--mu);font-size:13px">'+esc(x.d)+(x.t?' '+esc(x.t):'')+'</span>'+(x.n?'<div dir="auto" style="font-size:14px;color:var(--mu)">'+esc(x.n)+'</div>':'')+'</div><span style="white-space:nowrap"><button class="btn red sm" data-a="sedit" data-id="'+x.id+'">ویرایش</button> <button class="btn red sm" data-a="sdel" data-id="'+x.id+'">'+(sSure==x.id?"مطمئنی؟ دوباره بزن":"حذف")+'</button></span></div>').join("")+(L.length>sLim?'<button class="btn alt" data-a="smore">نمایش بیشتر</button>':''):'<p class="sub">'+"در این بازه چیزی ثبت نشده."+'</p>';
+}
+
+/* ================= settings UI ================= */
+const SRSF=[["newDay","کارت جدید در روز","تعداد کارت تازه‌ای که هر روز وارد مرور می‌شود"],["revDay","حداکثر مرور در روز",""],["steps","گام‌های یادگیری (دقیقه)","مثلاً 1 10 یعنی بعد از ۱ و بعد ۱۰ دقیقه دوباره بیاید"],["lsteps","گام‌های یادگیری دوباره (دقیقه)","برای کارتی که فراموش شده"],["grad","فاصله فارغ‌التحصیلی (روز)","فاصله بعد از آخرین گام با «خوب»"],["easy","فاصله آسان (روز)","فاصله کارت جدید با «آسان»"],["ease","ضریب آسانی اولیه","۲٫۵ یعنی هر بار فاصله حدود ۲٫۵ برابر شود"],["bonus","پاداش آسان",""],["hard","ضریب سخت",""],["mod","ضریب کلی فاصله‌ها","کمتر از ۱ یعنی مرور بیشتر"],["max","بیشترین فاصله (روز)",""],["lapse","ضریب فاصله بعد از فراموشی","۰ یعنی از ۱ روز شروع شود"],["leech","کارت ضعیف بعد از چند بار فراموشی",""]];
+function getPath(p){return p.split(".").reduce((o,k)=>o==null?o:o[k],SET)}
+function setPath(p,v){const a=p.split("."),last=a.pop();let o=SET;a.forEach(k=>o=o[k]=o[k]||{});o[last]=v}
+function setUI(){
+  if(!$("o-srs").children.length)$("o-srs").innerHTML=SRSF.map(([k,t,h])=>'<div class="k"><span>'+t+(h?'<br><span class="hint">'+h+'</span>':'')+'</span><input '+(k.includes("steps")?'class="en"':'type="number" step="any" min="0"')+' data-set="srs.'+k+'"'+(k.includes("steps")?'':' data-num="1"')+'></div>').join("")+'<button class="btn alt sm" style="margin-top:10px" data-a="srsdef">بازگرداندن پیش‌فرض‌ها</button>';
+  document.querySelectorAll("[data-set]").forEach(e=>{if(e===document.activeElement)return;const v=getPath(e.dataset.set);if(e.type==="checkbox")e.checked=!!v;else e.value=v??""});
+  document.querySelectorAll("[data-list]").forEach(e=>{if(e!==document.activeElement)e.value=(SET[e.dataset.list]||[]).join("\n")});
+  if(document.activeElement!==$("ai-key"))$("ai-key").value=AI.key||"";if(document.activeElement!==$("ai-model"))$("ai-model").value=AI.model||"";$("ai-vocab").checked=!!AI.vocab;
+  if(document.activeElement!==$("sy-token"))$("sy-token").value=SY.token||"";syncUI();
+  buildT();listsUI();
+}
+
+/* ================= auto fill ================= */
+const AIF={
+  v:{need:"word",fields:["ipa","pos","fa","def","syn","ant","ex","forms","col","fam","tag","reg","note"],
+    prompt:(o,web)=>'You fill one entry of a vocabulary notebook for an Iranian learner preparing for IELTS (target band 7+). Follow learner\'s dictionaries such as Cambridge, Oxford Learner\'s and Longman.\n\nWord or phrase: "'+o.word+'"\n'+
+     ((o.fa||o.pos||o.ex)?'The learner already wrote (use it to pick the right sense): '+JSON.stringify({pos:o.pos,meaning:o.fa,example:o.ex})+'\n':'')+
+     (web?'Look the word up in Cambridge Dictionary or Oxford Learner\'s Dictionaries online and base the IPA, part of speech and definition on what you find.\n':'')+
+     '\nReply with only one JSON object with exactly these string fields (use "" when something does not apply):\n'+
+     '{"ipa":"UK and US IPA, e.g. UK /ɪnˈkriːs/ US /ɪnˈkriːs/","pos":"noun, verb, adjective, adverb, preposition, phrasal verb, idiom or phrase","fa":"Persian meaning, short; most common IELTS sense first; other main senses after ؛","def":"one simple English learner\'s definition","syn":"2-4 synonyms, comma separated","ant":"0-3 antonyms, comma separated","ex":"one natural IELTS-level example sentence that uses the word","forms":"the exact form used in ex if it differs from the base form, then other irregular forms, comma separated","col":"3-5 common collocations, comma separated","fam":"word family with parts of speech, e.g. increase (n/v), increasingly (adv)","tag":"one topic in English: '+SET.TG.join(", ")+' or General","reg":"formal, neutral or informal","note":"one short tip in Persian about a common mistake or usage for Iranian learners"'+(web?',"sources":["URLs of the dictionary pages you used"]':'')+'}'},
+  g:{need:"topic",fields:["lvl","formula","use","ex","err","diff","ielts","note"],
+    prompt:(o,web)=>'You fill one entry of a grammar notebook for an Iranian learner preparing for IELTS (target band 7+). Explanations are in Persian, English examples in English.\n\nGrammar topic: "'+o.topic+'"\n'+(web?'Check a reliable grammar reference online (Cambridge Grammar, British Council LearnEnglish).\n':'')+
+     '\nReply with only one JSON object with exactly these string fields:\n{"lvl":"CEFR level: A1, A2, B1, B2, C1 or C2","formula":"the structure, e.g. have/has + past participle; one line per form (affirmative, negative, question)","use":"when and why it is used, in Persian, as short numbered lines","ex":"3-4 IELTS-level example sentences, one per line","err":"2-3 common mistakes of Iranian learners as lines: ✗ wrong sentence then ✓ right sentence","diff":"the difference from the most confusable structure, in Persian, with a short example","ielts":"how to use it in IELTS Writing and Speaking, in Persian, with one example","note":"one short extra tip in Persian"'+(web?',"sources":["URLs you used"]':'')+'}'},
+  e:{need:"wrong",fields:["right","type","why"],
+    prompt:(o)=>'An Iranian IELTS learner made this English mistake.\nWrong sentence: "'+o.wrong+'"\n'+(o.right?'Their correction: "'+o.right+'"\n':'')+'\nReply with only one JSON object:\n{"right":"the corrected sentence (minimal change, natural English)","type":"the main error type, exactly one of: '+SET.ET.join(", ")+'","why":"a short explanation in Persian of why it is wrong and the rule to remember, with one more correct example"}'}
+};
+const STOP=new Set("the a an of to in on at for and or but is are was were be been it its this that with as by from into than then so such not no".split(" "));
+function parseLoose(t){t=String(t||"").trim();try{return JSON.parse(t)}catch(e){}const m=t.match(/```(?:json)?\s*([\s\S]*?)```/);if(m){try{return JSON.parse(m[1])}catch(e){}}const i=t.indexOf("{"),j=t.lastIndexOf("}");if(i>=0&&j>i){try{return JSON.parse(t.slice(i,j+1))}catch(e){}}return null}
+async function callAI(prompt){
+  const r=await fetch("https://api.anthropic.com/v1/messages",{method:"POST",headers:{"x-api-key":AI.key,"anthropic-version":"2023-06-01","content-type":"application/json","anthropic-dangerous-direct-browser-access":"true"},
+    body:JSON.stringify({model:AI.model||"claude-opus-5-5",max_tokens:4000,output_config:{effort:"low"},messages:[{role:"user",content:prompt}]})});
+  const j=await r.json().catch(()=>null);
+  if(!r.ok){const e=new Error("ai");e.status=r.status;e.msg=j&&j.error&&j.error.message;throw e}
+  if(j.stop_reason==="refusal"){const e=new Error("refusal");e.refusal=true;throw e}
+  const v=parseLoose((j.content||[]).filter(b=>b.type==="text").map(b=>b.text).join(""));
+  if(!v||typeof v!=="object"||Array.isArray(v))throw new Error("json");
+  return v;
+}
+async function freeVocab(o){
+  const w=o.word.trim(),lw=w.toLowerCase(),out={},notes=[];
+  const [dr,tr]=await Promise.allSettled([fetchJSON("https://api.dictionaryapi.dev/api/v2/entries/en/"+encodeURIComponent(lw)),fetchJSON("https://api.mymemory.translated.net/get?q="+encodeURIComponent(w)+"&langpair=en|fa")]);
+  let pos="";
+  if(dr.status==="fulfilled"&&Array.isArray(dr.value)){
+    const en=dr.value,a=audioFrom(en);AUD[lw]=Promise.resolve(a);
+    out.ipa=a.ipaUk&&a.ipaUs&&a.ipaUk!==a.ipaUs?"UK "+a.ipaUk+"  US "+a.ipaUs:(a.ipaUk||a.ipaUs||a.ipa||(en[0]&&en[0].phonetic)||"");
+    out.auk=a.uk;out.aus=a.us||"";if(!a.uk&&!a.us&&a.any)out.auk=a.any;
+    const ms=[];en.forEach(e=>(e.meanings||[]).forEach(m=>ms.push(m)));
+    const want=String(o.pos||"").toLowerCase();
+    const m=ms.find(x=>want&&x.partOfSpeech===want)||ms[0];
+    if(m){
+      pos=m.partOfSpeech||"";out.pos=pos;
+      const ds=m.definitions||[];out.def=ds[0]?ds[0].definition:"";
+      const exd=ds.find(d=>d.example)||ms.flatMap(x=>x.definitions||[]).find(d=>d.example);out.ex=exd?exd.example:"";
+      const syn=new Set(),ant=new Set();(m.synonyms||[]).concat(...ds.map(d=>d.synonyms||[])).forEach(x=>syn.size<5&&syn.add(x));(m.antonyms||[]).concat(...ds.map(d=>d.antonyms||[])).forEach(x=>ant.size<3&&ant.add(x));
+      if(!syn.size)ms.forEach(x=>(x.synonyms||[]).forEach(y=>syn.size<5&&syn.add(y)));
+      out.syn=[...syn].join(", ");out.ant=[...ant].join(", ");
+      const others=[...new Set(ms.map(x=>x.partOfSpeech))].filter(x=>x!==pos);if(others.length)out.fam=lw+" ("+[pos].concat(others).join("/")+")";
+    }
+  }else notes.push(dr.reason&&dr.reason.status===404?"این کلمه در دیکشنری رایگان نبود":"دیکشنری در دسترس نبود");
+  if(tr.status==="fulfilled"&&tr.value){
+    const fa=new Set(),add=x=>{x=String(x||"").trim();if(x&&/[\u0600-\u06FF]/.test(x)&&x.toLowerCase()!==lw&&fa.size<4)fa.add(x)};
+    add(tr.value.responseData&&tr.value.responseData.translatedText);(tr.value.matches||[]).sort((a,b)=>(+b.quality||0)-(+a.quality||0)).forEach(m=>add(m.translation));
+    out.fa=[...fa].join("، ");
+  }
+  // collocations from Datamuse
+  try{
+    const multi=/\s/.test(lw);
+    if(!multi){
+      let url="",fmt2=null;
+      if(/noun/.test(pos)){url="rel_jja="+encodeURIComponent(lw);fmt2=x=>x+" "+lw}
+      else if(/adjective/.test(pos)){url="rel_jjb="+encodeURIComponent(lw);fmt2=x=>lw+" "+x}
+      else if(/verb|adverb/.test(pos)||!pos){url="rel_bga="+encodeURIComponent(lw);fmt2=x=>lw+" "+x}
+      const r=await fetchJSON("https://api.datamuse.com/words?"+url+"&max=20",8000);
+      const c=(r||[]).map(x=>x.word).filter(x=>x&&!STOP.has(x)&&x!==lw).slice(0,5).map(fmt2);
+      if(c.length)out.col=c.join(", ");
+    }
+  }catch(e){}
+  if(IRR[lw])out.forms=IRR[lw].join(", ");
+  if(out.ex){const b=blank({word:w,ex:out.ex,forms:out.forms||""});if(b.form&&b.form.toLowerCase()!==lw){out.forms=[b.form].concat(out.forms?out.forms.split(", "):[]).filter((x,i,a)=>a.indexOf(x)===i).join(", ")}}
+  return{out,notes};
+}
+async function freeError(o){
+  const body=new URLSearchParams({text:o.wrong,language:"en-US"});
+  const r=await fetch("https://api.languagetool.org/v2/check",{method:"POST",body});
+  if(!r.ok)throw new Error("lt");
+  const j=await r.json(),ms=(j.matches||[]).slice().sort((a,b)=>b.offset-a.offset);
+  let t=o.wrong;const why=[];let type="";
+  ms.forEach(m=>{const rep=m.replacements&&m.replacements[0]&&m.replacements[0].value;if(rep!=null)t=t.slice(0,m.offset)+rep+t.slice(m.offset+m.length);why.unshift("• "+m.message+(rep!=null?" → "+rep:""));
+    if(!type){const id=(m.rule&&m.rule.id||"")+" "+(m.rule&&m.rule.category&&m.rule.category.id||"");type=/TYPO|SPELL|MORFOLOGIK/i.test(id)?"Spelling":/PUNCT|COMMA/i.test(id)?"Punctuation":/A_AN|ARTICLE|DT_|THE_/i.test(id)?"Article":/PREP|IN_ON|_AT_|_ON_/i.test(id)?"Preposition":/TENSE|PAST|PERFECT|VB|VERB|AGREEMENT|SVA/i.test(id)?"Tense":/COLLOCATION/i.test(id)?"Collocation":/CONFUSED|WORD_CHOICE/i.test(id)?"Vocabulary choice":/GRAMMAR/i.test(id)?"Sentence structure":"Other"}});
+  return{out:{right:ms.length?t:"",type,why:why.join("\n")},n:ms.length};
+}
+async function fill(k){
+  const cfg=AIF[k],stEl=$(k+"-ai-st"),btn=document.querySelector('[data-a=fill][data-k="'+k+'"]');
+  const o={};FORM[k].forEach(f=>o[f]=$(k+"-"+f).value.trim());
+  if(!o[cfg.need]){toast(k==="v"?"اول کلمه را بنویس.":k==="g"?"اول عنوان مبحث را بنویس.":"اول جمله غلط را بنویس.");return}
+  if(!navigator.onLine){stEl.textContent="برای پر کردن خودکار اینترنت لازم است.";return}
+  const useAI=!!AI.key&&(k!=="v"||AI.vocab);
+  if(k==="g"&&!useAI){stEl.textContent="برای پر کردن خودکار گرامر، در «تنظیمات» کلید هوش مصنوعی را وارد کن. بقیه بخش‌ها بدون کلید هم کار می‌کنند.";return}
+  btn.disabled=true;stEl.textContent="در حال پر کردن…";
+  const put=(f,v)=>{const el=$(k+"-"+f);if(!el||v==null)return 0;const s2=(Array.isArray(v)?v.join(", "):String(v)).trim().slice(0,3000);if(!s2)return 0;if(SET.ai.over||!el.value.trim()||f==="auk"||f==="aus"){el.value=s2;return 1}return 0};
+  try{
+    let n=0,note="";
+    if(useAI){
+      const tasks=[callAI(cfg.prompt(o,false))];if(k==="v")tasks.push(freeVocab(o).catch(()=>null));
+      const [r,fr]=await Promise.all(tasks);
+      cfg.fields.forEach(f=>n+=put(f,r[f]));
+      if(fr&&fr.out){put("auk",fr.out.auk);put("aus",fr.out.aus);if(!$("v-ipa").value.trim())n+=put("ipa",fr.out.ipa)}
+      note="با هوش مصنوعی پر شد";
+    }else if(k==="v"){
+      const r=await freeVocab(o);["ipa","pos","fa","def","syn","ant","ex","forms","col","fam","auk","aus"].forEach(f=>{const c=put(f,r.out[f]);if(f!=="auk"&&f!=="aus")n+=c});
+      note="از دیکشنری رایگان پر شد"+(r.out.fa?"؛ معنی فارسی ترجمه ماشینی است، با لینک‌های آبادیس یا فست‌دیک چک کن":"")+(r.notes.length?" ("+r.notes.join("، ")+")":"");
+    }else{
+      const r=await freeError(o);["right","type","why"].forEach(f=>n+=put(f,r.out[f]));
+      note=r.n?"با LanguageTool بررسی شد (توضیح انگلیسی است)":"LanguageTool اشتباهی پیدا نکرد؛ اصلاح را خودت بنویس";
+    }
+    stEl.textContent=note+(n?" ("+n+" فیلد). همه را بررسی کن و بعد ذخیره کن.":". فیلدی تغییر نکرد؛ برای جایگزینی در تنظیمات گزینه «جایگزین شوند» را روشن کن.");
+    if(k==="v")prevPron();growAll();
+  }catch(e){
+    stEl.textContent=e.status===401?"کلید API نامعتبر است (تنظیمات).":e.status===429?"تعداد درخواست‌ها زیاد شد؛ کمی بعد دوباره امتحان کن.":e.status===400||e.status===404?"خطای هوش مصنوعی: "+(e.msg||"مدل را در تنظیمات بررسی کن"):e.refusal?"هوش مصنوعی به این درخواست جواب نداد.":"پر کردن خودکار انجام نشد؛ اینترنت را بررسی کن و دوباره امتحان کن.";
+  }finally{btn.disabled=false}
+}
+
+/* ================= import / backup ================= */
+function kindOf(arr){const x=arr.find(o=>o&&typeof o==="object")||{};if("word" in x)return"v";if("topic" in x)return"g";if("wrong" in x)return"e";if("m" in x&&"d" in x)return"s";return null}
+async function importFiles(files){
+  if(!ready())return;
+  const msg=$("io-msg");const jobs=[];
+  for(const f of files){
+    try{
+      const d=JSON.parse(await f.text());
+      if(Array.isArray(d)){const k=kindOf(d);if(k)jobs.push([k,d]);else msg.textContent="فایل «"+f.name+"» شناخته نشد."}
+      else if(d&&typeof d==="object"){for(const k in KIND){const arr=d[KIND[k]];if(Array.isArray(arr))jobs.push([k,arr])}if(d.settings){SET=merge(clone(DEF),d.settings);saveSet();setUI()}if(d.revlog&&typeof d.revlog==="object"){for(const dd in d.revlog)if(!RL[dd])RL[dd]=d.revlog[dd];saveRL()}}
+    }catch(e){msg.textContent="فایل «"+f.name+"» معتبر نیست."}
+  }
+  const todo=[];
+  jobs.forEach(([k,arr])=>{const ids=new Set(D[k].map(x=>String(x.id)));arr.forEach(o=>{if(!o||typeof o!=="object")return;const it=Object.assign({},o);if(it.id==null)it.id=newId(k);if(ids.has(String(it.id)))return;ids.add(String(it.id));D[k].push(it);todo.push([k,it])})});
+  for(const k in D)D[k].sort(byId);
+  if(!todo.length){msg.textContent=jobs.length?"همه موارد این فایل‌ها از قبل وجود دارند؛ چیزی اضافه نشد.":(msg.textContent||"چیزی برای وارد کردن پیدا نشد.");return}
+  const n={v:0,g:0,e:0,s:0};todo.forEach(([k])=>n[k]++);
+  todo.forEach(([k,it])=>{if(!it.u)it.u=1});persistAll();dirty();
+  msg.textContent="انتقال تمام شد: "+n.v+" کلمه، "+n.g+" مبحث گرامر، "+n.e+" اشتباه، "+n.s+" ثبت مطالعه."+(lastErr?" بعضی موارد ذخیره نشدند؛ دوباره همان فایل‌ها را انتخاب کن تا باقی‌مانده اضافه شود.":"");
+  refreshAll();
+}
+function backup(){const o={app:"english-notebook",version:3,date:dkey(),settings:SET,revlog:RL};for(const k in KIND)o[KIND[k]]=D[k];saveFile("english-notebook-backup-"+dkey()+".json",JSON.stringify(o,null,1),"application/json")}
+
+/* ================= events ================= */
+document.addEventListener("click",e=>{
+  const b=e.target.closest("[data-a]");if(!b)return;
+  const a=b.dataset.a,id=b.dataset.id,k=b.dataset.k;
+  switch(a){
+    case "app":setApp(b.dataset.v);break;
+    case "tab":setTab(k,b.dataset.v);break;
+    case "save":saveF(k);break;
+    case "clear":clearF(k);break;
+    case "edit":editF(k,id);break;
+    case "delitem":delItem(k);break;
+    case "fill":fill(k);break;
+    case "sedit":sEditStart(id);break;
+    case "sdel":if(sSure==id){sSure=null;removeItem("s",id);sRender()}else{sSure=id;sRender();setTimeout(()=>{if(sSure==id){sSure=null;sRender()}},4000)}break;
+    case "smore":sLim+=50;sRender();break;
+    case "more":lim[k]+=100;LIST[k]();break;
+    case "tg":{const d=$("d-"+id);if(d){d.classList.toggle("hide");d.classList.contains("hide")?open.delete(id):open.add(id)}break}
+    case "tgall":{const ds=$(b.dataset.v).querySelectorAll('[id^="d-"]');let o=false;ds.forEach(x=>{if(x.classList.contains("hide"))o=true});ds.forEach(x=>{x.classList.toggle("hide",!o);const kk=x.id.slice(2);o?open.add(kk):open.delete(kk)});break}
+    case "arch":{const w=D[k].find(x=>x.id==id);if(w){w.arch=w.arch?0:1;write(k,w);counts();LIST[k]()}break}
+    case "einc":{const w=D.e.find(x=>x.id==id);if(w){w[b.dataset.f]=Math.max(0,(w[b.dataset.f]||0)+(+b.dataset.d||1));write("e",w);open.add("e"+id);eList()}break}
+    case "say":speakText(b.dataset.w,b.dataset.acc,b.dataset.au);break;
+    case "show":{const s=SES[k];s.shown=true;s.res=null;renderRev(k);break}
+    case "chk":chk();break;
+    case "rate":rate(k,+b.dataset.r);break;
+    case "undo":doUndo(k);break;
+    case "bury":bury(k);break;
+    case "restart":startSes(k);break;
+    case "redit":{const s=SES[k];if(s&&s.cur!=null)editF(k,s.cur,"rev");break}
+    case "rarch":{const s=SES[k],w=s&&D[k].find(x=>x.id==s.cur);if(w){w.arch=1;write(k,w);counts();nextCard(k);toast("آرشیو شد؛ از لیست ← آرشیو برمی‌گردد.")}break}
+    case "resetsrs":{$(k+"-x-st").value="new";$(k+"-x-due").value="";$(k+"-x-ivl").value=0;$(k+"-x-ease").value=SET.srs.ease;$(k+"-x-lapses").value=0;toast("بعد از «به‌روزرسانی» اعمال می‌شود.");break}
+    case "duenow":{$(k+"-x-due").value=toLocalInput(Date.now());if($(k+"-x-st").value==="new")$(k+"-x-st").value="review";toast("بعد از «به‌روزرسانی» اعمال می‌شود.");break}
+    case "srsdef":SET.srs=clone(DEF.srs);saveSet();setUI();toast("پیش‌فرض‌ها برگشت.");break;
+    case "csv":csv(b.dataset.v);break;
+    case "backup":backup();break;
+    case "syon":{const t=$("sy-token").value.trim();if(!t){toast("اول کلید GitHub را وارد کن.");break}if(t!==SY.token)SY.gist="";SY.token=t;SY.on=true;saveSY();syncErr="";syncNow(true);break}
+    case "synow":if(!SY.token){toast("اول همگام‌سازی را روشن کن.");break}SY.on=true;saveSY();syncNow(true);break;
+    case "syoff":SY.on=false;SY.token="";SY.gist="";saveSY();$("sy-token").value="";syncErr="";syncUI();toast("همگام‌سازی روی این دستگاه خاموش شد؛ داده‌ها روی دستگاه می‌مانند.");break;
+    case "aisave":AI.key=$("ai-key").value.trim();AI.model=$("ai-model").value.trim()||"claude-opus-5-5";AI.vocab=$("ai-vocab").checked;saveAI();$("ai-msg").textContent=AI.key?"ذخیره شد.":"کلید پاک شد؛ از منابع رایگان استفاده می‌شود.";break;
+  }
+});
+document.addEventListener("input",e=>{
+  const t=e.target;
+  if(t.tagName==="TEXTAREA")grow(t);
+  if(t.id==="v-word")prevPron();
+  if(t.dataset.r){lim[t.dataset.r]=100;LIST[t.dataset.r]()}
+});
+document.addEventListener("change",e=>{
+  const t=e.target;
+  if(t.dataset.r)LIST[t.dataset.r]();
+  if(t.dataset.set){
+    let v=t.type==="checkbox"?t.checked:t.value;if(t.dataset.num)v=v===""?getPath(t.dataset.set):Math.max(0,+v);
+    setPath(t.dataset.set,v);saveSet();setUI();
+    if(t.dataset.set==="vmode"&&SES.v&&SES.v.cur!=null){const w=D.v.find(x=>x.id==SES.v.cur);SES.v.mode=w?pickMode("v",w):"f";SES.v.shown=false;SES.v.bl=null;renderRev("v")}
+    if(/^srs\.(newDay|revDay)$/.test(t.dataset.set)){if(tabs.v==="rev"&&app==="v")startSes("v");if(tabs.g==="rev"&&app==="g")startSes("g")}
+    counts();
+  }
+  if(t.dataset.list){SET[t.dataset.list]=[...new Set(t.value.split("\n").map(s=>s.trim()).filter(Boolean))];saveSet();setUI();sRender()}
+  if(t.dataset.p!=null){SET.P[t.dataset.p]=Math.max(0,+t.value||0);saveSet();sRender()}
+  if(t.id==="s-ws"){SET.WS=+t.value;saveSet();sRender()}
+  if(t.id==="s-flt"){sLim=30;sRender()}
+  if(t.id==="ai-vocab"){AI.vocab=t.checked;saveAI()}
+  if(t.id==="io-file"&&t.files.length){importFiles([...t.files]).finally(()=>{t.value=""})}
+});
+document.addEventListener("keydown",e=>{
+  if(e.target.id==="v-ba"&&e.key==="Enter"){e.preventDefault();chk();return}
+  if(!/^(v|g)$/.test(app)||tabs[app]!=="rev")return;
+  const tg=e.target.tagName;if(tg==="INPUT"||tg==="TEXTAREA"||tg==="SELECT")return;
+  const s=SES[app];if(!s||s.cur==null)return;
+  if((e.key===" "||e.key==="Enter")&&!s.shown){e.preventDefault();s.shown=true;renderRev(app)}
+  else if(s.shown&&/^[1-4]$/.test(e.key)){e.preventDefault();rate(app,+e.key)}
+});
+addEventListener("hashchange",()=>{const a=fromHash();if(a!==app)setApp(a)});
+
+/* ================= init ================= */
+$("v-srs").innerHTML=srsHTML("v");$("g-srs").innerHTML=srsHTML("g");
+$("s-d").value=dkey();
+setUI();setApp(fromHash());counts();prevPron();
+localLoad();syncUI();setUI();refreshAll();prevPron();firstEmpty();
+if(SY.on&&SY.token)setTimeout(()=>syncNow(),300);
+document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")syncNow();else if(localDirty)syncNow()});
+addEventListener("online",()=>{syncErr="";syncNow()});
+setInterval(()=>{if(document.visibilityState==="visible")syncNow()},120000);
+try{if(navigator.storage&&navigator.storage.persist)navigator.storage.persist()}catch(e){}
+if("serviceWorker" in navigator&&location.protocol==="https:")navigator.serviceWorker.register("sw.js").catch(()=>{});
+}
+</script>
+</body>
+</html>
