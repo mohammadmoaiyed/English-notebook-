@@ -104,6 +104,16 @@ near|preposition|نزدیک|The bank is near the station.
 next to|preposition|کنارِ|The shop is next to the bank.
 how much|phrase|چقدر (قیمت/مقدار غیرقابل شمارش)|How much is this shirt?
 thank you|phrase|متشکرم|Thank you for your help.
+smile|verb|لبخند زدن|She always smiles when she sees her grandchildren.
+umbrella|noun|چتر|Take an umbrella. It's going to rain.
+wallet|noun|کیف پول|I left my wallet at home.
+tourist|noun|گردشگر، توریست|Many tourists visit Isfahan in spring.
+magazine|noun|مجله|I read a sports magazine every week.
+midnight|noun|نیمه‌شب، ساعت ۱۲ شب|I went to bed after midnight.
+slowly|adverb|آهسته|Please speak slowly.
+bored|adjective|حوصله‌سررفته|I was bored, so I watched a film.
+clever|adjective|باهوش، زرنگ|She is a very clever student.
+nervous|adjective|عصبی، مضطرب|I always feel nervous before an exam.
 `},
 {id:"a2", base:1000000, name:"A2 پایه", desc:"کلمه‌های پرکاربرد روزمره؛ اول این بسته را تمام کن.", w:`
 borrow|verb|قرض گرفتن|Can I borrow your pen for a minute?
@@ -206,6 +216,32 @@ find out|phrasal verb|فهمیدن، پی بردن|I found out the truth yesterd
 turn off|phrasal verb|خاموش کردن|Please turn off the lights.
 take care of|phrasal verb|مراقبت کردن از|She takes care of her little brother.
 make a decision|phrase|تصمیم گرفتن|I need to make a decision soon.
+luggage|noun|چمدان و بار سفر (غیرقابل شمارش)|You can take one piece of luggage on the plane.
+departure|noun|حرکت، عزیمت|The new departure time is 16:40.
+town centre|noun|مرکز شهر|The shops in the town centre close at nine.
+photographer|noun|عکاس|He works as a wildlife photographer.
+instrument|noun|ساز (موسیقی)؛ ابزار|Can you play a musical instrument?
+classical|adjective|کلاسیک (موسیقی)|Joe likes listening to classical music.
+professional|adjective|حرفه‌ای|She wants to be a professional musician.
+scientist|noun|دانشمند|He worked as a scientist in the Antarctic.
+available|adjective|در دسترس، موجود|Tickets are available online.
+freezing|adjective|خیلی سرد، یخ‌زده|It's freezing outside. Wear a coat.
+frightened|adjective|ترسیده|The child was frightened of the dog.
+offer|noun|پیشنهاد؛ تخفیف ویژه|There is a special offer on games this week.
+sale|noun|فروش؛ حراج|The shop is having a sale, so everything is cheaper.
+lonely|adjective|تنها (احساس تنهایی)|She felt lonely in the new city.
+deliver|verb|تحویل دادن، رساندن|They deliver pizza until midnight.
+distance|noun|فاصله|He films sharks from a safe distance.
+yawn|verb|خمیازه کشیدن|You yawn when you are tired or bored.
+nod|verb|سر تکان دادن (به نشانه‌ی بله)|He nodded his head to say yes.
+shake hands|phrase|دست دادن|In business meetings, people usually shake hands.
+transport|noun|حمل‌ونقل، وسیله‌ی رفت‌وآمد|What type of transport do you use to get to work?
+parking|noun|پارکینگ، جای پارک|Parking is cheaper if you book online.
+inform|verb|اطلاع دادن|Please inform us if you cannot come.
+trust|verb|اعتماد کردن|I trust my best friend completely.
+heat|verb|گرم کردن|Most homes are heated with natural gas.
+book a ticket|phrase|بلیت رزرو کردن|It's cheaper to book a ticket online.
+return ticket|noun|بلیت رفت و برگشت|A return ticket to Littlegate costs eight pounds.
 `},
 {id:"b1", base:2000000, name:"B1 متوسط", desc:"پل بین پایه و آیلتس؛ برای Writing و Speaking بند ۵ تا ۶.", w:`
 achieve|verb|به دست آوردن، دست یافتن|She achieved her goal of running a marathon.
@@ -307,6 +343,17 @@ career|noun|حرفه، مسیر شغلی|He wants a career in medicine.
 degree|noun|مدرک دانشگاهی؛ درجه|She has a degree in engineering.
 equipment|noun|تجهیزات (غیرقابل شمارش)|The gym has modern equipment.
 generation|noun|نسل|The younger generation uses technology more.
+boast|verb|لاف زدن، پز دادن|He is always boasting about how many languages he speaks.
+confess|verb|اعتراف کردن|She confessed that she had broken the vase.
+wildlife|noun|حیات وحش|The film shows the wildlife of the Antarctic.
+skilled|adjective|ماهر|You need to be a skilled diver to film under the ice.
+suburb|noun|حومه‌ی شهر|They live in a quiet suburb outside the town centre.
+survey|noun|نظرسنجی، بررسی|A recent survey shows that most people prefer to shop online.
+concentrate|verb|تمرکز کردن|I can't concentrate when the TV is on.
+realise|verb|متوجه شدن، فهمیدن|I realised that I had left my keys at home.
+sharply|adverb|به‌شدت، ناگهانی (افزایش/کاهش)|Prices rose sharply last year.
+bold|adjective|جسور، بی‌باک؛ (رنگ) پررنگ|It was a bold decision to change careers at 40.
+nervously|adverb|با اضطراب|He laughed nervously when the bear came closer.
 `},
 {id:"b2", base:3000000, name:"B2 پیشرفته", desc:"کلمه‌های Writing و Speaking آیلتس برای بند ۶.۵ به بالا.", w:`
 acknowledge|verb|پذیرفتن، تصدیق کردن|He acknowledged that he had made a mistake.
@@ -406,6 +453,11 @@ compulsory|adjective|اجباری|Education is compulsory until the age of 18.
 diverse|adjective|متنوع|London is a diverse city.
 outweigh|verb|بیشتر بودن (اهمیت یا وزن)|The benefits outweigh the drawbacks.
 take into account|phrase|در نظر گرفتن|We must take cost into account.
+impulsive|adjective|دمدمی، بی‌فکر عمل‌کن|She is so impulsive that she buys things without thinking.
+extrovert|noun|برون‌گرا|He's an extrovert who loves meeting new people.
+grumble|verb|غر زدن|He's always grumbling about the weather.
+garrulous|adjective|پرحرف، وراج|The garrulous old man talked for an hour.
+effusive|adjective|پرشور و احساساتی (در ابراز احساسات)|She was effusive in her thanks.
 `},
 {id:"ac", base:4000000, name:"آکادمیک آیلتس", desc:"کلمه‌های آکادمیک Reading و Writing (Task 1 و Task 2).", w:`
 analyse|verb|تحلیل کردن|The study analyses data from 30 countries.
@@ -516,6 +568,13 @@ stand for|phrasal verb|مخفف ... بودن|What does IELTS stand for?
 turn up|phrasal verb|حاضر شدن؛ زیاد کردن (صدا)|Only five people turned up.
 be made up of|phrasal verb|تشکیل شده بودن از|The team is made up of ten people.
 hold on|phrasal verb|صبر کردن (مثلاً پشت تلفن)|Hold on, I'll get a pen.
+hang out|phrasal verb|وقت گذراندن (با دوستان)|We usually hang out at a café after class.
+get off to a good start|phrasal verb|خوب شروع شدن|The day got off to a good start.
+go off|phrasal verb|(زنگ) به صدا درآمدن؛ (غذا) خراب شدن|My alarm went off at six.
+get off|phrasal verb|پیاده شدن (از اتوبوس/قطار)|Get off the bus at the next stop.
+get on|phrasal verb|رابطه‌ی خوب داشتن؛ سوار شدن|It's sad that you two don't get on.
+get by|phrasal verb|با حداقل‌ها گذران کردن|I can get by on a small salary.
+run out|phrasal verb|تمام شدن|Our time has run out.
 `}
 ],
 
