@@ -3,6 +3,108 @@
    Do not reorder or delete lines inside a pack: each word's progress is stored by its position. Add new words at the end. */
 window.ENB_DATA = {
 packs: [
+{id:"a1", base:6000000, name:"A1 مبتدی", desc:"پایه‌ای‌ترین کلمه‌ها؛ اگر بلدی، سریع «بلدم» بزن و برو سراغ A2.", w:`
+be|verb|بودن|I am a student and my sister is a doctor.
+have|verb|داشتن|I have two brothers.
+go|verb|رفتن|We go to the park on Fridays.
+come|verb|آمدن|Can you come to my house tomorrow?
+eat|verb|خوردن|I eat breakfast at seven.
+drink|verb|نوشیدن|She drinks a lot of water.
+sleep|verb|خوابیدن|I sleep eight hours a night.
+work|verb|کار کردن|My father works in a bank.
+study|verb|درس خواندن|I study English every day.
+read|verb|خواندن|I read a book before bed.
+write|verb|نوشتن|Please write your name here.
+speak|verb|صحبت کردن|Do you speak English?
+listen|verb|گوش دادن|I listen to music in the car.
+watch|verb|تماشا کردن|We watch TV in the evening.
+play|verb|بازی کردن؛ نواختن|The children play football after school.
+buy|verb|خریدن|I buy bread every morning.
+cook|verb|آشپزی کردن|My mother cooks dinner.
+live|verb|زندگی کردن|I live in Tehran.
+like|verb|دوست داشتن|I like chocolate.
+want|verb|خواستن|I want a cup of tea.
+need|verb|نیاز داشتن|I need a new phone.
+know|verb|دانستن؛ شناختن|I know her phone number.
+open|verb|باز کردن|Please open the window.
+close|verb|بستن|Close the door, please.
+help|verb|کمک کردن|Can you help me?
+walk|verb|پیاده رفتن|I walk to work.
+run|verb|دویدن|He runs in the park every morning.
+sit|verb|نشستن|Please sit down.
+stand|verb|ایستادن|We stood in the rain for an hour.
+wait|verb|منتظر ماندن|Please wait here.
+family|noun|خانواده|I have a big family.
+mother|noun|مادر|My mother is a teacher.
+father|noun|پدر|My father is fifty years old.
+brother|noun|برادر|My brother is older than me.
+sister|noun|خواهر|My sister lives in Shiraz.
+friend|noun|دوست|Ali is my best friend.
+child|noun|بچه (جمع: children)|They have one child.
+house|noun|خانه (ساختمان)|Their house has a garden.
+room|noun|اتاق|My room is small.
+kitchen|noun|آشپزخانه|We eat in the kitchen.
+school|noun|مدرسه|The school is near my house.
+teacher|noun|معلم|Our teacher is very kind.
+student|noun|دانشجو؛ دانش‌آموز|She is a university student.
+job|noun|شغل|What is your job?
+money|noun|پول|I don't have much money.
+food|noun|غذا|Italian food is delicious.
+water|noun|آب|Can I have some water?
+bread|noun|نان|We buy fresh bread every day.
+breakfast|noun|صبحانه|I have breakfast at seven.
+lunch|noun|ناهار|We have lunch at one o'clock.
+dinner|noun|شام|Dinner is ready.
+day|noun|روز|Have a nice day!
+week|noun|هفته|I go to the gym three times a week.
+year|noun|سال|I was born in 1380.
+morning|noun|صبح|I drink tea in the morning.
+evening|noun|عصر، شب (اول شب)|We go for a walk in the evening.
+time|noun|زمان، وقت|What time is it?
+city|noun|شهر|Tehran is a big city.
+street|noun|خیابان|I live on a quiet street.
+car|noun|ماشین|My car is red.
+bus|noun|اتوبوس|I go to work by bus.
+shop|noun|مغازه|The shop opens at nine.
+book|noun|کتاب|This book is very interesting.
+phone|noun|تلفن، گوشی|My phone is on the table.
+hospital|noun|بیمارستان|My aunt is a nurse in a hospital.
+good|adjective|خوب|This is a good film.
+bad|adjective|بد|The weather is bad today.
+big|adjective|بزرگ|They live in a big house.
+small|adjective|کوچک|I have a small bag.
+new|adjective|جدید، نو|I have a new job.
+old|adjective|پیر؛ قدیمی|My grandfather is very old.
+young|adjective|جوان|My teacher is young.
+happy|adjective|خوشحال|I am happy today.
+sad|adjective|غمگین|She was sad when her cat died.
+hot|adjective|گرم، داغ|It is very hot in summer.
+cold|adjective|سرد|The water is cold.
+easy|adjective|آسان|This exercise is easy.
+difficult|adjective|سخت|English grammar is sometimes difficult.
+beautiful|adjective|زیبا|Isfahan is a beautiful city.
+hungry|adjective|گرسنه|I'm hungry. Let's eat.
+early|adverb|زود|I get up early.
+late|adverb|دیر|Don't be late!
+always|adverb|همیشه|I always drink tea in the morning.
+never|adverb|هرگز|I never eat meat.
+sometimes|adverb|گاهی|I sometimes go to the cinema.
+often|adverb|اغلب|We often visit our grandparents.
+today|adverb|امروز|I am busy today.
+tomorrow|adverb|فردا|See you tomorrow!
+yesterday|adverb|دیروز|I was at home yesterday.
+here|adverb|اینجا|Come here, please.
+there|adverb|آنجا|The bank is over there.
+very|adverb|خیلی|It is very cold.
+and|conjunction|و|I have a brother and a sister.
+but|conjunction|اما|I like tea but I don't like coffee.
+because|conjunction|چون|I stayed at home because I was ill.
+with|preposition|با|I live with my parents.
+near|preposition|نزدیک|The bank is near the station.
+next to|preposition|کنارِ|The shop is next to the bank.
+how much|phrase|چقدر (قیمت/مقدار غیرقابل شمارش)|How much is this shirt?
+thank you|phrase|متشکرم|Thank you for your help.
+`},
 {id:"a2", base:1000000, name:"A2 پایه", desc:"کلمه‌های پرکاربرد روزمره؛ اول این بسته را تمام کن.", w:`
 borrow|verb|قرض گرفتن|Can I borrow your pen for a minute?
 lend|verb|قرض دادن|My brother lent me some money.

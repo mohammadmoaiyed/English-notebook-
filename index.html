@@ -304,13 +304,20 @@ mark{background:color-mix(in srgb,var(--dn) 30%,transparent);color:inherit;borde
 <!-- ============ GRAMMAR ============ -->
 <section id="app-g" class="hide">
 <p class="sub" id="g-count"></p>
-<nav class="tabs">
-<button id="g-t-add" class="on" data-a="tab" data-k="g" data-v="add">افزودن</button>
+<nav class="tabs five">
+<button id="g-t-rd" class="on" data-a="tab" data-k="g" data-v="rd">آماده</button>
+<button id="g-t-add" data-a="tab" data-k="g" data-v="add">افزودن</button>
 <button id="g-t-list" data-a="tab" data-k="g" data-v="list">لیست</button>
 <button id="g-t-rev" data-a="tab" data-k="g" data-v="rev">مرور</button>
 <button id="g-t-st" data-a="tab" data-k="g" data-v="st">آمار</button>
 </nav>
-<div id="g-p-add"><div class="box">
+<div id="g-p-rd">
+<div class="box"><p class="hint" style="margin-top:0">مبحث‌های گرامر از پایه تا B2، به‌علاوه‌ی گرامرهای مخصوص آیلتس. ترتیب مبحث‌ها شبیه کتاب‌های Grammar in Use و Grammar for IELTS است، ولی توضیح‌ها و تمرین‌ها مخصوص همین دفتر نوشته شده‌اند. هر مبحث را باز کن، تمرینش را حل کن و با «+ مرور گرامر من» به مرور فاصله‌دار اضافه‌اش کن.</p>
+<div class="row"><div><label for="gr-f">سطح</label><select id="gr-f"><option value="">همه</option><option>A1</option><option>A2</option><option>B1</option><option>B2</option><option value="ielts">مخصوص آیلتس</option></select></div><div><label for="gr-q">جستجو</label><input id="gr-q" autocomplete="off" placeholder="مثلاً passive"></div></div>
+<button class="btn alt" data-a="graddall">همه‌ی مبحث‌های این فهرست را به مرور من اضافه کن</button></div>
+<div id="gr-list"></div>
+</div>
+<div id="g-p-add" class="hide"><div class="box">
 <div class="row21">
 <div><label for="g-topic">عنوان مبحث</label><textarea id="g-topic" rows="1" dir="auto" placeholder="Present Perfect"></textarea></div>
 <div><label for="g-lvl">سطح</label><input id="g-lvl" list="dl-lvl" autocomplete="off"><datalist id="dl-lvl"><option>A1</option><option>A2</option><option>B1</option><option>B2</option><option>C1</option><option>C2</option></datalist></div>
@@ -358,6 +365,7 @@ mark{background:color-mix(in srgb,var(--dn) 30%,transparent);color:inherit;borde
 <nav class="tabs">
 <button id="e-t-add" class="on" data-a="tab" data-k="e" data-v="add">افزودن</button>
 <button id="e-t-list" data-a="tab" data-k="e" data-v="list">لیست</button>
+<button id="e-t-pr" data-a="tab" data-k="e" data-v="pr">تمرین</button>
 <button id="e-t-st" data-a="tab" data-k="e" data-v="st">آمار</button>
 </nav>
 <div id="e-p-add"><div class="box">
@@ -385,6 +393,7 @@ mark{background:color-mix(in srgb,var(--dn) 30%,transparent);color:inherit;borde
 </div>
 <div id="e-list"></div>
 </div>
+<div id="e-p-pr" class="hide"><div id="ep"></div></div>
 <div id="e-p-st" class="hide"><div id="e-st"></div></div>
 </section>
 
@@ -476,6 +485,7 @@ mark{background:color-mix(in srgb,var(--dn) 30%,transparent);color:inherit;borde
 <div id="toast" class="hide" role="status" aria-live="polite"></div>
 <div id="xlook" class="hide" role="dialog" aria-label="معنی کلمه"></div>
 <script src="packs.js"></script>
+<script src="grammar.js"></script>
 
 <script>
 {
@@ -822,15 +832,17 @@ function counts(){
   $("e-count").textContent=c("e","اشتباه");
   const ps=D.p.filter(w=>!w.arch&&st(w)!=="new").length;$("p-count").textContent=ps+" کلمه از بسته‌ها شروع شده | امروز: "+due("p")+" مرور، "+newN("p")+" تازه";
 }
-const tabs={v:"add",g:"add",e:"add",p:"pk"};
+const tabs={v:"add",g:"rd",e:"add",p:"pk"};
 function setTab(a,t){
   tabs[a]=t;
-  ["add","list","rev","st","pk"].forEach(x=>{const p=$(a+"-p-"+x);if(!p)return;p.classList.toggle("hide",x!==t);$(a+"-t-"+x).classList.toggle("on",x===t)});
+  ["add","list","rev","st","pk","rd","pr"].forEach(x=>{const p=$(a+"-p-"+x);if(!p)return;p.classList.toggle("hide",x!==t);$(a+"-t-"+x).classList.toggle("on",x===t)});
   if(t==="list")LIST[a]();
   if(t==="rev"){if(!SES[a]||SES[a].cur==null)startSes(a);else renderRev(a)}
   if(t==="st")(a==="e"?eStats:stats)(a);
   if(t==="add")growAll();
   if(t==="pk")pkRender();
+  if(t==="rd")grRender();
+  if(t==="pr")epRender();
 }
 let app="t";
 const HASH={t:"today",v:"vocab",p:"packs",g:"grammar",x:"practice",e:"errors",s:"study",o:"settings"};
@@ -846,6 +858,7 @@ function setApp(a){
 function fromHash(){const h=location.hash.slice(1);for(const k in HASH)if(HASH[k]===h)return k;return"t"}
 function refresh(k){
   counts();
+  if(k==="g"&&tabs.g==="rd"&&app==="g")grRender();
   if(k==="p"){if(tabs.p==="pk")pkRender();if(tabs.p==="rev"&&(!SES.p||SES.p.cur==null))startSes("p");if(tabs.p==="st")stats("p")}
   if(k==="w"&&app==="x"){if(xtab==="h")xhRender();if(xtab==="r"&&!LOOK)xrRender()}
   if(app==="t")debounced("trender",tRender,60);
@@ -1855,6 +1868,119 @@ document.addEventListener("change",e=>{
 });
 setInterval(timerTick,1000);
 addEventListener("pagehide",()=>{ttsStop()});
+
+/* ================= ready-made grammar ================= */
+const GRM=(window.ENB_GRAMMAR||[]).map(r=>({rid:r[0],grp:r[1],lvl:r[2],topic:r[3],formula:r[4],use:r[5],ex:r[6],err:r[7],ielts:r[8],q:r[9]||[]}));
+const grOpen=new Set();
+function grMine(r){return D.g.find(x=>x.rid===r.rid)||D.g.find(x=>lw(x.topic)===lw(r.topic))}
+function grFilter(){const f=$("gr-f").value,q=lw($("gr-q").value);return GRM.filter(r=>(!f||(f==="ielts"?r.grp==="ielts":r.grp==="gen"&&r.lvl===f))&&(!q||(r.topic+" "+r.formula+" "+r.use).toLowerCase().includes(q)))}
+function grToMine(r,silent){
+  if(grMine(r)){if(!silent)toast("این مبحث از قبل در مرور گرامر تو هست.");return 0}
+  const it={id:newId("g"),rid:r.rid,topic:r.topic,lvl:r.grp==="ielts"?"IELTS "+r.lvl:r.lvl,formula:r.formula,use:r.use,ex:r.ex,err:r.err,diff:"",ielts:r.ielts,mine:"",note:"",st:"new",due:0};
+  D.g.unshift(it);write("g",it);if(!silent){counts();toast("به مرور گرامر اضافه شد؛ از تب «مرور» می‌آید.")}return 1;
+}
+function grRender(){
+  const el=$("gr-list");if(!el)return;const L=grFilter();
+  el.innerHTML=L.length?L.map(r=>{const m=grMine(r),op=grOpen.has(r.rid);
+    return '<div class="box"><div class="ew" data-a="gropen" data-v="'+r.rid+'">'+(op?"▴":"▾")+' <span dir="ltr">'+esc(r.topic)+'</span></div><div class="f"><span class="cnt">'+(r.grp==="ielts"?"آیلتس "+esc(r.lvl):esc(r.lvl))+'</span>'+(m?'<span class="cnt">در مرور من: '+esc(stateText(m))+'</span>':'')+'</div>'+
+      (op?'<div class="f"><b>ساختار</b><span class="v">'+esc(r.formula)+'</span></div><div class="f"><b>کاربرد</b><div>'+esc(r.use)+'</div></div><div class="f"><b>مثال‌ها</b><span class="v">'+esc(r.ex)+'</span></div><div class="f"><b>اشتباه رایج</b><div dir="auto">'+esc(r.err)+'</div></div>'+(r.ielts?'<div class="f"><b>نکته‌ی آیلتس</b><div>'+esc(r.ielts)+'</div></div>':'')+
+        (r.q.length?'<div class="f"><b>تمرین</b>'+r.q.map((q,i)=>'<div class="en" style="margin-top:8px">'+(i+1)+'. '+esc(q[0])+'</div><div style="display:flex;gap:6px;margin-top:4px"><input id="gq-'+r.rid+'-'+i+'" class="en" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="جواب"><button class="btn alt sm" data-a="grchk" data-v="'+r.rid+'" data-i="'+i+'">بررسی</button></div><div id="gqr-'+r.rid+'-'+i+'"></div>').join("")+'</div>':'')+
+        (m?'':'<button class="btn" data-a="gradd" data-v="'+r.rid+'">+ مرور گرامر من</button>'):'')+'</div>'}).join(""):'<div class="empty">پیدا نشد.</div>';
+}
+const nAns=s=>lw(s).replace(/[’]/g,"'").replace(/[.,!?;:"]+/g,"").replace(/\s+/g," ").replace(/^-$/,"");
+function grChk(rid,i){
+  const r=GRM.find(x=>x.rid===rid);if(!r)return;const q=r.q[i],inp=$("gq-"+rid+"-"+i),out=$("gqr-"+rid+"-"+i);
+  const a=nAns(inp.value),ok=String(q[1]).split("/").map(nAns);
+  const good=ok.includes(a)||(ok.includes("")&&/^(-|—|nothing|no article|هیچ)?$/.test(a));
+  out.innerHTML=good?'<b class="ok">✓ درست</b>':'<b class="no">✗</b> جواب: <span class="en ok">'+esc(String(q[1]).split("/")[0]==="-"?"(هیچ کلمه‌ای)":String(q[1]).split("/").join(" یا "))+'</span>';
+}
+
+/* ================= practice from my own mistakes ================= */
+let EP=null;
+const etoks=s=>String(s||"").trim().split(/\s+/).filter(Boolean);
+const ekey=t=>t.toLowerCase().replace(/[’]/g,"'").replace(/^[^a-z0-9']+|[^a-z0-9']+$/g,"");
+function eBlank(w){
+  const R=etoks(w.right),W=etoks(w.wrong);if(R.length<3)return null;
+  const A=R.map(ekey),B=W.map(ekey),n=A.length,m=B.length,L=Array.from({length:n+1},()=>new Array(m+1).fill(0));
+  for(let i=n-1;i>=0;i--)for(let j=m-1;j>=0;j--)L[i][j]=A[i]===B[j]?L[i+1][j+1]+1:Math.max(L[i+1][j],L[i][j+1]);
+  const un=[];let i=0,j=0;while(i<n&&j<m){if(A[i]===B[j]){i++;j++}else if(L[i+1][j]>=L[i][j+1])un.push(i++);else j++}while(i<n)un.push(i++);
+  if(!un.length)return null;const lo=un[0],hi=un[un.length-1];if(hi-lo>3)return null;
+  return{text:R.slice(0,lo).concat("_____").concat(R.slice(hi+1)).join(" "),ans:R.slice(lo,hi+1).join(" ")};
+}
+const nSent=s=>lw(s).replace(/[’]/g,"'").replace(/[^a-z0-9' ]+/g," ").replace(/\s+/g," ").trim();
+function epStart(){
+  const C=D.e.filter(w=>!w.arch&&String(w.wrong||"").trim()&&String(w.right||"").trim()&&nSent(w.wrong)!==nSent(w.right));
+  if(!C.length){EP={list:[],i:0};epRender();return}
+  const sc=w=>((w.rep||0)+1)*2-(w.rc||0)*0.7+Math.random()*2;
+  const list=C.map(w=>[w,sc(w)]).sort((a,b)=>b[1]-a[1]).slice(0,+($("ep-n")&&$("ep-n").value)||10).map(x=>x[0].id);
+  EP={list,i:0,ok:0,res:null,mode:null};epNext(true);
+}
+function epNext(first){
+  if(!first)EP.i++;EP.res=null;EP.typed="";
+  const w=D.e.find(x=>x.id==EP.list[EP.i]);
+  if(w){const bl=eBlank(w),ms=["choose","fix"];if(bl)ms.push("blank","blank");EP.mode=ms[Math.floor(Math.random()*ms.length)];EP.bl=bl;EP.ord=Math.random()<.5}
+  epRender();
+}
+function epAnswer(ok,typed){
+  const w=D.e.find(x=>x.id==EP.list[EP.i]);if(!w||EP.res!=null)return;
+  EP.res=ok;EP.typed=typed||"";if(ok)EP.ok++;
+  w.rc=(w.rc||0)+1;if(!ok)w.rep=(w.rep||0)+1;write("e",w);rlAdd("e",1,ok?1:0,0);counts();epRender();
+}
+function epCheck(){
+  const w=D.e.find(x=>x.id==EP.list[EP.i]),inp=$("ep-in");if(!w||!inp)return;const v=inp.value;if(!v.trim()){toast("اول جواب را بنویس.");return}
+  if(EP.mode==="blank")epAnswer(nSent(v)===nSent(EP.bl.ans),v);
+  else epAnswer(nSent(v)===nSent(w.right),v);
+}
+function epRender(){
+  const el=$("ep");if(!el)return;
+  if(!EP){el.innerHTML='<div class="box"><p class="hint" style="margin-top:0">از اشتباه‌های خودت سؤال ساخته می‌شود: انتخاب جمله‌ی درست، اصلاح جمله‌ی غلط، یا پر کردن جای خالی. اشتباه‌هایی که بیشتر تکرار کرده‌ای بیشتر می‌آیند. اگر باز اشتباه کنی، یک «تکرار» به آن اضافه می‌شود.</p><div class="k"><span>تعداد سؤال</span><select id="ep-n" style="width:90px"><option>5</option><option selected>10</option><option>20</option><option>50</option></select></div><button class="btn" data-a="epstart">شروع تمرین</button></div>';return}
+  if(!EP.list.length){el.innerHTML='<div class="box empty">برای تمرین، اشتباه‌هایی لازم است که هم جمله‌ی غلط و هم جمله‌ی درست داشته باشند. از تب «افزودن» یا از رایتینگ و اسپیکینگ اشتباه ثبت کن.<div class="minor"><button class="btn alt sm" data-a="epreset">برگشت</button></div></div>';return}
+  const w=D.e.find(x=>x.id==EP.list[EP.i]);
+  if(!w){el.innerHTML='<div class="box card"><div class="big">'+EP.ok+' از '+EP.list.length+'</div><p class="sub">تمرین تمام شد.'+(EP.ok<EP.list.length?' اشتباه‌هایی که دوباره غلط شدند در لیست با تعداد تکرار بیشتر دیده می‌شوند.':' عالی بود!')+'</p><button class="btn" data-a="epstart">یک دور دیگر</button><button class="btn alt" data-a="epreset">تنظیمات تمرین</button></div>';return}
+  let h='<div class="box card"><div class="qc">'+(EP.i+1)+' / '+EP.list.length+'</div><div class="f"><span class="cnt">'+esc(w.type||"Other")+'</span><span class="cnt">'+esc(w.skill||"")+'</span></div>';
+  const done=EP.res!=null;
+  if(EP.mode==="choose"){
+    const A=EP.ord?[w.right,w.wrong]:[w.wrong,w.right];
+    h+='<p class="sub">کدام جمله درست است؟</p>'+A.map(s=>{const right=s===w.right;return '<button class="btn alt" style="display:block;width:100%;text-align:left;direction:ltr'+(done?(right?';border-color:var(--ok);color:var(--ok)':';opacity:.6'):'')+'" data-a="epch" data-v="'+(right?1:0)+'"'+(done?' disabled':'')+'>'+esc(s)+'</button>'}).join("");
+  }else if(EP.mode==="fix"){
+    h+='<p class="sub">این جمله را درست کن:</p><div class="w no" style="text-align:center;font-size:19px;white-space:pre-wrap">✗ '+esc(w.wrong)+'</div>';
+    if(!done)h+='<textarea id="ep-in" rows="2" class="en" autocomplete="off" autocapitalize="off" spellcheck="false" style="margin-top:12px">'+esc(w.wrong)+'</textarea><button class="btn" data-a="epchk">بررسی</button><button class="btn alt" data-a="epskip">نمی‌دانم</button>';
+  }else{
+    h+='<p class="sub">جای خالی را پر کن:</p><div class="w" style="text-align:center;font-size:19px;white-space:pre-wrap">'+esc(EP.bl.text)+'</div><p class="hint">جمله‌ی غلط خودت: <span class="en">'+esc(w.wrong)+'</span></p>';
+    if(!done)h+='<input id="ep-in" class="en" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="کلمه یا کلمه‌های جاافتاده"><button class="btn" data-a="epchk">بررسی</button><button class="btn alt" data-a="epskip">نمی‌دانم</button>';
+  }
+  if(done){
+    h+='<p style="margin:14px 0 6px">'+(EP.res?'<b class="ok">✓ درست</b>':'<b class="no">✗ غلط</b>')+'</p>';
+    if(!EP.res&&EP.typed&&EP.mode!=="choose"){const d=diffWords(EP.mode==="blank"?EP.bl.ans:w.right,EP.typed);h+='<div class="en">'+d.html+'</div>'}
+    h+='<div class="en ok" style="margin-top:6px">✓ '+esc(w.right)+'</div>'+(w.why?'<div class="f" style="text-align:start"><b>چرا</b><div dir="auto">'+esc(w.why)+'</div></div>':'')+
+      '<button class="btn" data-a="epnext">بعدی</button>'+(EP.mode!=="choose"&&!EP.res&&EP.typed?'<button class="btn alt" data-a="epok">جواب من هم درست بود</button>':'');
+  }
+  el.innerHTML=h+'</div>';
+  const i=$("ep-in");if(i&&!done){i.focus({preventScroll:true});if(i.tagName==="TEXTAREA")grow(i)}
+}
+document.addEventListener("click",e=>{
+  const b=e.target.closest("[data-a]");if(!b)return;const a=b.dataset.a,v=b.dataset.v,i=+b.dataset.i;
+  switch(a){
+    case "gropen":grOpen.has(v)?grOpen.delete(v):grOpen.add(v);grRender();break;
+    case "gradd":{const r=GRM.find(x=>x.rid===v);if(r){grToMine(r);grRender()}break}
+    case "graddall":{let n=0;grFilter().forEach(r=>n+=grToMine(r,true));counts();grRender();toast(n?n+" مبحث به مرور گرامر اضافه شد.":"همه‌ی این مبحث‌ها از قبل در مرور تو هستند.");break}
+    case "grchk":grChk(v,i);break;
+    case "epstart":epStart();break;
+    case "epreset":EP=null;epRender();break;
+    case "epch":epAnswer(v==="1");break;
+    case "epchk":epCheck();break;
+    case "epskip":epAnswer(false,"");break;
+    case "epnext":epNext();break;
+    case "epok":{const w=D.e.find(x=>x.id==EP.list[EP.i]);if(w&&!EP.res){EP.res=true;EP.ok++;w.rep=Math.max(0,(w.rep||0)-1);write("e",w);epRender()}break}
+  }
+});
+document.addEventListener("input",e=>{if(e.target.id==="gr-q")grRender()});
+document.addEventListener("change",e=>{if(e.target.id==="gr-f")grRender()});
+document.addEventListener("keydown",e=>{
+  if(e.key!=="Enter")return;const t=e.target;
+  if(t.id==="ep-in"&&t.tagName==="INPUT"){e.preventDefault();epCheck()}
+  if(t.id&&t.id.startsWith("gq-")){e.preventDefault();const m=t.id.match(/^gq-(.+)-(\d+)$/);if(m)grChk(m[1],+m[2])}
+});
 
 /* ================= init ================= */
 $("v-srs").innerHTML=srsHTML("v");$("g-srs").innerHTML=srsHTML("g");
