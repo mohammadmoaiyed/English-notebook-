@@ -18,6 +18,9 @@
 body[data-app=g]{--ac:#1f7a5c;--acs:#e0f3ec;--ac:light-dark(#1f7a5c,#6fd1ab);--acs:light-dark(#e0f3ec,#16332b)}
 body[data-app=e]{--ac:#b4501a;--acs:#fbeadf;--ac:light-dark(#b4501a,#f0a074);--acs:light-dark(#fbeadf,#3a241a)}
 body[data-app=s]{--ac:#5a43b5;--acs:#ebe7fa;--ac:light-dark(#5a43b5,#b4a2f5);--acs:light-dark(#ebe7fa,#2a2447)}
+body[data-app=t]{--ac:#2b4bbd;--acs:#e6ebfb;--ac:light-dark(#2b4bbd,#8fa8ff);--acs:light-dark(#e6ebfb,#222c4d)}
+body[data-app=p]{--ac:#0f6f8a;--acs:#dff1f6;--ac:light-dark(#0f6f8a,#72cbe3);--acs:light-dark(#dff1f6,#163440)}
+body[data-app=x]{--ac:#9a3366;--acs:#f8e4ee;--ac:light-dark(#9a3366,#f08fbf);--acs:light-dark(#f8e4ee,#3a1d2c)}
 body[data-app=o]{--ac:#44505f;--acs:#e8ebef;--ac:light-dark(#44505f,#b8c2cf);--acs:light-dark(#e8ebef,#252b35)}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.7 Tahoma,"Segoe UI",system-ui,sans-serif;overflow-x:clip;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -28,7 +31,7 @@ h3{font-size:16px;margin:4px 0 6px}
 .hint{color:var(--mu);font-size:13px;margin:2px 0 0}
 .sync{font-size:13px;border-radius:10px;padding:8px 12px;margin:6px 0 12px;background:var(--acs);color:var(--tx);border:1px solid var(--bd)}
 .sync.bad{border-color:var(--dn)}
-.apps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin-bottom:12px}
+.apps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-bottom:12px}
 .apps button{padding:10px 2px;border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:12px;font:inherit;font-size:14px;cursor:pointer;min-height:44px}
 .apps button.on{background:var(--ac);color:var(--bg);border-color:var(--ac);font-weight:bold}
 nav.tabs{display:flex;gap:6px;margin-bottom:14px}
@@ -37,7 +40,7 @@ nav.tabs button.on{background:var(--acs);color:var(--ac);border-color:var(--ac);
 .box{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:14px;margin-bottom:12px}
 label{display:block;font-size:13px;color:var(--mu);margin:10px 0 3px}
 input,select,textarea{width:100%;padding:9px 10px;border:1px solid var(--bd);border-radius:8px;background:var(--bg);color:var(--tx);font:inherit;font-size:16px}
-input[type=checkbox]{width:auto;accent-color:var(--ac)}
+input[type=checkbox],input[type=radio]{width:auto;accent-color:var(--ac)}
 input:focus,select:focus,textarea:focus,button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--ac);outline-offset:1px}
 .en{direction:ltr;text-align:left}
 textarea{resize:vertical;overflow:hidden;min-height:44px;line-height:1.6}
@@ -105,24 +108,139 @@ details summary{cursor:pointer;color:var(--ac);font-size:14px;min-height:36px;di
 .set .k input,.set .k select{width:120px;flex:none}
 .set .k{border-top:1px solid var(--bd);padding-top:8px}
 .set .k span{flex:1}
+.apps button{font-size:13px;padding:8px 2px}
+nav.tabs.five button{font-size:14px;padding:8px 2px}
+.rd{font-size:18px;line-height:2.05}
+.wd{cursor:pointer;border-radius:4px}
+.wd:hover,.wd.sel{background:var(--acs);color:var(--ac)}
+.wd.mine{text-decoration:underline dotted var(--ac);text-underline-offset:4px}
+#xlook{position:fixed;inset-inline:8px;bottom:calc(8px + env(safe-area-inset-bottom,0px));max-width:620px;margin:auto;background:var(--card);border:1px solid var(--ac);border-radius:14px;padding:12px 14px;z-index:8;box-shadow:0 6px 24px rgba(0,0,0,.25);max-height:60vh;overflow:auto}
+#xlook .btn{margin-top:10px}
+.sn{padding:8px 10px;border-radius:8px;border:1px solid var(--bd);margin-top:8px;direction:ltr;text-align:left;line-height:1.9}
+.sn.cur{border-color:var(--ac);background:var(--acs)}
+.miss{background:color-mix(in srgb,var(--dn) 25%,transparent);border-radius:3px;padding:0 2px}
+.extra{text-decoration:line-through;color:var(--dn)}
+.tk{display:flex;gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--bd)}
+.tk input{width:22px;height:22px;flex:none}
+.tk .tx{flex:1}
+.lt{border-inline-start:3px solid var(--dn);padding-inline-start:10px;margin-top:12px}
+mark{background:color-mix(in srgb,var(--dn) 30%,transparent);color:inherit;border-radius:3px}
 @media (prefers-reduced-motion:no-preference){.apps button,nav.tabs button{transition:background .15s}}
 </style>
 </head>
-<body data-app="v">
+<body data-app="t">
 <div class="wrap">
 <h1>دفتر زبان انگلیسی</h1>
 <div id="sync" class="sync"></div>
 
 <nav class="apps" id="apps">
-<button data-a="app" data-v="v" class="on">واژگان</button>
+<button data-a="app" data-v="t" class="on">امروز</button>
+<button data-a="app" data-v="v">لغت‌های من</button>
+<button data-a="app" data-v="p">بسته لغت</button>
 <button data-a="app" data-v="g">گرامر</button>
+<button data-a="app" data-v="x">تمرین</button>
 <button data-a="app" data-v="e">اشتباه‌ها</button>
 <button data-a="app" data-v="s">مطالعه</button>
 <button data-a="app" data-v="o">تنظیمات</button>
 </nav>
 
+<!-- ============ TODAY ============ -->
+<section id="app-t">
+<div id="t-main"></div>
+</section>
+
+<!-- ============ WORD PACKS ============ -->
+<section id="app-p" class="hide">
+<p class="sub" id="p-count"></p>
+<nav class="tabs">
+<button id="p-t-pk" class="on" data-a="tab" data-k="p" data-v="pk">بسته‌ها</button>
+<button id="p-t-rev" data-a="tab" data-k="p" data-v="rev">مرور</button>
+<button id="p-t-st" data-a="tab" data-k="p" data-v="st">آمار</button>
+</nav>
+<div id="p-p-pk">
+<div class="box">
+<p class="hint" style="margin-top:0">این‌ها لغت‌های آماده‌اند و جدا از «لغت‌های من» مرور می‌شوند. هر بسته‌ای را که تیک «در مرور روزانه» بزنی، هر روز چند کلمه‌ی تازه از آن وارد مرور می‌شود. کلمه‌ای را که بلدی «بلدم» بزن تا وقتت هدر نرود.</p>
+<div class="k"><span>کلمه‌ی تازه از بسته‌ها در روز</span><input type="number" min="0" style="width:80px" data-set="pk.newDay" data-num="1" aria-label="کلمه تازه از بسته‌ها در روز"></div>
+<div class="k"><span>نوع مرور بسته‌ها</span><select style="width:auto" data-set="pk.mode" aria-label="نوع مرور بسته‌ها"><option value="f">انگلیسی ← فارسی</option><option value="r">فارسی ← انگلیسی</option><option value="t">تایپی</option><option value="a">شنیداری</option><option value="b">جای‌خالی</option><option value="mix">ترکیبی</option></select></div>
+</div>
+<input id="p-q" placeholder="جستجو در همه‌ی بسته‌ها (انگلیسی یا فارسی)..." style="margin-bottom:12px" autocomplete="off">
+<div id="p-pk"></div>
+</div>
+<div id="p-p-rev" class="hide"><div id="p-rev"></div></div>
+<div id="p-p-st" class="hide"><div id="p-st"></div></div>
+</section>
+
+<!-- ============ PRACTICE ============ -->
+<section id="app-x" class="hide">
+<nav class="tabs five">
+<button id="x-t-w" class="on" data-a="xtab" data-v="w">رایتینگ</button>
+<button id="x-t-s" data-a="xtab" data-v="s">اسپیکینگ</button>
+<button id="x-t-r" data-a="xtab" data-v="r">ریدینگ</button>
+<button id="x-t-l" data-a="xtab" data-v="l">لیسنینگ</button>
+<button id="x-t-h" data-a="xtab" data-v="h">سابقه</button>
+</nav>
+
+<div id="x-p-w">
+<div class="box">
+<label for="xw-p">موضوع</label><select id="xw-p"></select>
+<div id="xw-pt" class="f en" style="white-space:pre-wrap"></div>
+<label for="xw-text">متن تو (انگلیسی)</label><textarea id="xw-text" rows="8" class="en" spellcheck="false"></textarea>
+<div class="k"><span id="xw-wc">0 کلمه</span><span><button class="btn alt sm" data-a="xtimer" data-v="w">⏱ زمان‌سنج</button> <b id="xw-tm" dir="ltr"></b></span></div>
+<button class="btn" data-a="xcheck" data-v="w">بررسی گرامر و املا (رایگان)</button><button class="btn alt" data-a="xai" data-v="w">تصحیح آیلتسی با هوش مصنوعی</button><button class="btn alt" data-a="xsave" data-v="w">ذخیره در سابقه</button>
+<p class="hint" id="xw-st">متنت خودکار روی گوشی نگه داشته می‌شود، حتی اگر برنامه را ببندی.</p>
+</div>
+<div id="xw-res"></div>
+</div>
+
+<div id="x-p-s" class="hide">
+<div class="box">
+<div class="row"><div><label for="xs-part">بخش</label><select id="xs-part"><option value="p1">Part 1 (سؤال کوتاه)</option><option value="p2">Part 2 (کارت، ۲ دقیقه)</option><option value="p3">Part 3 (بحث)</option></select></div><div><label>&nbsp;</label><button class="btn alt" style="margin:0;width:100%" data-a="xsq">سؤال دیگر</button></div></div>
+<div id="xs-q" class="f en" style="white-space:pre-wrap;font-size:17px;margin-top:10px"></div>
+<div class="pr"><button class="spk" data-a="xsayq">🔊 شنیدن سؤال</button></div>
+<div class="k"><span id="xs-tl">زمان‌سنج</span><span><button class="btn alt sm" data-a="xtimer" data-v="s">⏱ شروع</button> <b id="xs-tm" dir="ltr"></b></span></div>
+<button class="btn" id="xs-rec" data-a="xrec">🎤 حرف بزن (تبدیل به متن)</button><button class="btn alt" id="xs-aud" data-a="xaud">🎙 ضبط صدای خودم</button>
+<div id="xs-play"></div>
+<label for="xs-text">متن صحبت تو (می‌توانی ویرایش کنی)</label><textarea id="xs-text" rows="5" class="en" spellcheck="false"></textarea>
+<div class="k"><span id="xs-wc"></span></div>
+<button class="btn alt" data-a="xcheck" data-v="s">بررسی گرامر (رایگان)</button><button class="btn alt" data-a="xai" data-v="s">بازخورد آیلتسی با هوش مصنوعی</button><button class="btn alt" data-a="xsave" data-v="s">ذخیره در سابقه</button>
+<p class="hint" id="xs-st">«حرف بزن» صدایت را به متن تبدیل می‌کند (اینترنت لازم دارد). «ضبط صدای خودم» صدایت را ضبط می‌کند تا گوش بدهی؛ این دو را با هم روشن نکن.</p>
+</div>
+<div id="xs-res"></div>
+</div>
+
+<div id="x-p-r" class="hide">
+<div class="box">
+<label for="xr-sel">متن</label><select id="xr-sel"></select>
+<p class="hint">روی هر کلمه بزن تا معنی‌اش بیاید. با یک لمس به «لغت‌های من» اضافه می‌شود و همان جمله‌ی متن، مثالش می‌شود. کلمه‌هایی که در دفترت داری زیرشان خط نقطه‌چین است.</p>
+</div>
+<div class="box"><h3 id="xr-title" class="en"></h3><div id="xr-text" class="en rd"></div></div>
+<div id="xr-q"></div>
+<details class="box"><summary>متن خودت را اضافه کن (مثلاً از کتاب یا سایت)</summary>
+<label for="xr-nt">عنوان</label><input id="xr-nt" class="en" autocomplete="off">
+<label for="xr-nx">متن انگلیسی</label><textarea id="xr-nx" rows="5" class="en"></textarea>
+<button class="btn" data-a="xaddtxt">اضافه کن</button>
+</details>
+</div>
+
+<div id="x-p-l" class="hide">
+<div class="box">
+<label for="xl-sel">متن</label><select id="xl-sel"></select>
+<div class="row3">
+<div><label for="xl-mode">مرحله</label><select id="xl-mode"><option value="1">۱. فقط گوش بده (بدون متن)</option><option value="2">۲. گوش بده و متن را ببین</option><option value="3">۳. Shadowing جمله به جمله</option><option value="d">دیکته</option></select></div>
+<div><label for="xl-rate">سرعت</label><select id="xl-rate"><option value="0.6">آهسته</option><option value="0.75">کمی آهسته</option><option value="0.9" selected>معمولی</option><option value="1.05">سریع</option></select></div>
+<div><label for="xl-acc">لهجه</label><select id="xl-acc"><option value="uk">بریتانیایی</option><option value="us">آمریکایی</option></select></div>
+</div>
+<button class="btn" data-a="xplay">▶ پخش کامل</button><button class="btn alt" data-a="xstop">⏹ توقف</button>
+<p class="hint" id="xl-hint"></p>
+</div>
+<div id="xl-body"></div>
+</div>
+
+<div id="x-p-h" class="hide"><div id="xh"></div></div>
+</section>
+
 <!-- ============ VOCAB ============ -->
-<section id="app-v">
+<section id="app-v" class="hide">
 <p class="sub" id="v-count"></p>
 <nav class="tabs">
 <button id="v-t-add" class="on" data-a="tab" data-k="v" data-v="add">افزودن</button>
@@ -356,14 +474,16 @@ details summary{cursor:pointer;color:var(--ac);font-size:14px;min-height:36px;di
 </section>
 </div>
 <div id="toast" class="hide" role="status" aria-live="polite"></div>
+<div id="xlook" class="hide" role="dialog" aria-label="معنی کلمه"></div>
+<script src="packs.js"></script>
 
 <script>
 {
 const $=i=>document.getElementById(i);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const DAY=864e5,MIN=6e4,OLDINT=[0,1,3,7,14,30];
-const D={v:[],g:[],e:[],s:[]};
-const KIND={v:"vocab",g:"grammar",e:"errors",s:"study"};
+const D={v:[],g:[],e:[],s:[],p:[],w:[]};
+const KIND={v:"vocab",g:"grammar",e:"errors",s:"study",p:"packs",w:"practice"};
 const DEF={
   P:{"واژگان":6,"گرامر":5,"Listening":6,"Reading":4,"Writing":3,"Speaking":3,"مرور":0,"آزمون":0},WS:6,
   SS:["واژگان","گرامر","Listening","Reading","Writing","Speaking","مرور","آزمون"],
@@ -371,6 +491,7 @@ const DEF={
   ES:["Writing","Speaking","Listening","Reading","Exercise"],
   TG:["Environment","Education","Technology","Health","Work","Society","Government","Crime","Media","Travel","Family","Culture","Science"],
   srs:{newDay:20,revDay:200,steps:"1 10",lsteps:"10",grad:1,easy:4,ease:2.5,bonus:1.3,hard:1.2,mod:1,max:365,lapse:0,leech:8},
+  pk:{on:{a2:true},newDay:10,mode:"mix"},plan:{wd:"",fr:"",rt:"18:00"},
   vmode:"f",acc:"uk",bl:{src:"ex",all:true,strict:false,cs:false},ai:{tier:"default",web:false,over:false}
 };
 const clone=o=>JSON.parse(JSON.stringify(o));
@@ -384,7 +505,7 @@ let tt=null;
 function toast(m){const t=$("toast");t.textContent=m;t.classList.remove("hide");clearTimeout(tt);tt=setTimeout(()=>t.classList.add("hide"),3500)}
 
 /* ================= storage (this device + optional GitHub sync) ================= */
-let TS={v:{},g:{},e:{},s:{}};
+let TS={v:{},g:{},e:{},s:{},p:{},w:{}};
 let SY={token:"",gist:"",last:0,on:false},AI={key:"",model:"claude-opus-5-5",vocab:true};
 try{SY=Object.assign(SY,JSON.parse(localStorage.getItem(LK+"sync")||"{}"))}catch(e){}
 try{AI=Object.assign(AI,JSON.parse(localStorage.getItem(LK+"ai")||"{}"))}catch(e){}
@@ -404,7 +525,7 @@ function localLoad(){
   for(const k in D){try{D[k]=JSON.parse(localStorage.getItem(LK+k)||"[]")}catch(e){D[k]=[]}}
   try{const s=JSON.parse(localStorage.getItem(LK+"set")||"null");if(s)SET=merge(clone(DEF),s)}catch(e){}
   try{RL=JSON.parse(localStorage.getItem(LK+"rl")||"{}")||{}}catch(e){RL={}}
-  try{TS=Object.assign({v:{},g:{},e:{},s:{}},JSON.parse(localStorage.getItem(LK+"del")||"{}"))}catch(e){}
+  try{TS=Object.assign({v:{},g:{},e:{},s:{},p:{},w:{}},JSON.parse(localStorage.getItem(LK+"del")||"{}"))}catch(e){}
 }
 function store(key,val){try{localStorage.setItem(LK+key,JSON.stringify(val));if(lastErr){lastErr="";syncUI()}}catch(e){lastErr="حافظه مرورگر پر است یا اجازه ذخیره ندارد. از «تنظیمات» یک پشتیبان بگیر.";syncUI()}}
 const localSave=k=>store(k,D[k]);
@@ -428,7 +549,7 @@ async function gh(path,opt){
   if(!r.ok){const e=new Error("http "+r.status);e.status=r.status;throw e}
   return r.status===204?null:r.json();
 }
-const snap=()=>({app:"english-notebook",version:3,v:D.v,g:D.g,e:D.e,s:D.s,del:TS,set:SET,rl:RL});
+const snap=()=>({app:"english-notebook",version:4,v:D.v,g:D.g,e:D.e,s:D.s,p:D.p,w:D.w,del:TS,set:SET,rl:RL});
 async function findOrCreate(){
   if(SY.gist)return false;
   for(let page=1;page<=5;page++){
@@ -446,8 +567,8 @@ async function pull(){
   try{return JSON.parse(txt)}catch(e){return null}
 }
 function mergeIn(r){
-  for(const k of ["v","g","e","s"]){
-    const rd=(r.del&&r.del[k])||{};for(const id in rd)TS[k][id]=Math.max(TS[k][id]||0,+rd[id]||0);
+  for(const k of Object.keys(D)){
+    TS[k]=TS[k]||{};const rd=(r.del&&r.del[k])||{};for(const id in rd)TS[k][id]=Math.max(TS[k][id]||0,+rd[id]||0);
     const map=new Map(D[k].map(x=>[String(x.id),x]));
     (Array.isArray(r[k])?r[k]:[]).forEach(x=>{if(!x||x.id==null)return;const id=String(x.id),l=map.get(id);if(!l||(x.u||0)>(l.u||0))map.set(id,x)});
     D[k]=[...map.values()].filter(x=>!((TS[k][String(x.id)]||0)>=(x.u||1))).sort(byId);
@@ -532,7 +653,7 @@ function lbl(p){
 const STN={new:"جدید",learn:"در حال یادگیری",relearn:"یادگیری دوباره",review:"مرور"};
 function stateText(w){const s=st(w);if(s==="review"){const d=(w.due||0)-Date.now();return "مرور بعدی: "+(d<=0?"امروز":dkey(w.due))+" | فاصله "+ivlOf(w)+" روز"}return STN[s]}
 const weak=w=>((w.rc||0)>=2&&(w.ok||0)/(w.rc||1)<0.6)||(+w.lapses||0)>=(+SET.srs.leech||8);
-const undo={v:[],g:[]};
+const undo={v:[],g:[],p:[]};
 function rlAdd(k,a,b,c){
   const d=dkey();
   const x=((RL[d]=RL[d]||{})[k]=RL[d][k]||[0,0,0]);x[0]+=a;x[1]+=b;x[2]+=c;
@@ -558,13 +679,14 @@ function doUndo(k){
 }
 
 /* ================= review session ================= */
-const SES={v:null,g:null};
+const SES={v:null,g:null,p:null};
 function doneToday(k){return (RL[dkey()]||{})[k]||[0,0,0]}
 function startSes(k){
+  if(k==="p")pkMaterialize();
   const de=dayEnd(),cards=D[k].filter(w=>!w.arch),d=doneToday(k);
-  const revLeft=Math.max(0,(+SET.srs.revDay||0)-(d[0]-d[2])),newLeft=Math.max(0,(+SET.srs.newDay||0)-d[2]);
+  const revLeft=Math.max(0,(+SET.srs.revDay||0)-(d[0]-d[2])),newLeft=Math.max(0,(k==="p"?+SET.pk.newDay||0:+SET.srs.newDay||0)-d[2]);
   const rev=cards.filter(w=>st(w)==="review"&&(w.due||0)<=de).sort((a,b)=>(a.due||0)-(b.due||0)).slice(0,revLeft).map(w=>w.id);
-  const nw=cards.filter(w=>st(w)==="new"&&(w.due||0)<=de).sort((a,b)=>(a.id||0)-(b.id||0)).slice(0,newLeft).map(w=>w.id);
+  const nw=cards.filter(w=>st(w)==="new"&&(w.due||0)<=de).sort((a,b)=>(b.pri||0)-(a.pri||0)||(a.id||0)-(b.id||0)).slice(0,newLeft).map(w=>w.id);
   SES[k]={rev,nw,cur:null,shown:false,n:0,res:null,mode:"f",started:true};
   nextCard(k);
 }
@@ -582,12 +704,12 @@ function nextCard(k){
   const w=id!=null&&D[k].find(x=>x.id==id);
   s.mode=w?pickMode(k,w):"f";
   renderRev(k);
-  if(w&&k==="v"&&s.mode==="a")speakText(w.word,SET.acc,SET.acc==="us"?w.aus:w.auk);
-  const nx=k==="v"&&(s.rev[0]||s.nw[0]);if(nx){const n=D.v.find(x=>x.id==nx);if(n)prefetchAudio(n.word)}
+  if(w&&isV(k)&&s.mode==="a")speakText(w.word,SET.acc,SET.acc==="us"?w.aus:w.auk);
+  const nx=isV(k)&&(s.rev[0]||s.nw[0]);if(nx){const n=D[k].find(x=>x.id==nx);if(n)prefetchAudio(n.word)}
 }
 function pickMode(k,w){
-  if(k!=="v")return"f";
-  let m=SET.vmode||"f";
+  if(!isV(k))return"f";
+  let m=(k==="p"?SET.pk.mode:SET.vmode)||"f";
   if(m==="mix"){const ms=["f","r","t","a"];if(blankSrc(w))ms.push("b","b");m=ms[Math.floor(Math.random()*ms.length)]}
   if(m==="b"&&!blankSrc(w))m="t";
   return m;
@@ -601,11 +723,11 @@ function rateBtns(k,w,sug){
   const N=["Again","Hard","Good","Easy"],F=["دوباره","سخت","خوب","آسان"];
   return '<div class="rate">'+[1,2,3,4].map(r=>'<button class="r'+r+(sug===r?' sug':'')+'" data-a="rate" data-k="'+k+'" data-r="'+r+'"><b>'+F[r-1]+'</b> <span dir="ltr">'+N[r-1]+'</span><small>'+esc(lbl(nextState(w,r)))+'</small></button>').join("")+'</div>';
 }
-function minor(k){return '<div class="minor"><button class="btn alt sm" data-a="undo" data-k="'+k+'">برگرداندن جواب قبلی</button><button class="btn alt sm" data-a="bury" data-k="'+k+'">فردا نشان بده</button><button class="btn alt sm" data-a="redit" data-k="'+k+'">ویرایش این کارت</button><button class="btn alt sm" data-a="rarch" data-k="'+k+'">آرشیو</button></div>'}
+function minor(k){return '<div class="minor"><button class="btn alt sm" data-a="undo" data-k="'+k+'">برگرداندن جواب قبلی</button><button class="btn alt sm" data-a="bury" data-k="'+k+'">فردا نشان بده</button>'+(k==="p"?'<button class="btn alt sm" data-a="rp2v">+ لغت‌های من</button>':'<button class="btn alt sm" data-a="redit" data-k="'+k+'">ویرایش این کارت</button>')+'<button class="btn alt sm" data-a="rarch" data-k="'+k+'">آرشیو</button></div>'}
 function renderRev(k){
   const r=$(k+"-rev"),s=SES[k];
   if(!s)return;
-  if(!D[k].length){r.innerHTML='<div class="empty">'+"اول چند مورد اضافه کن."+'</div>';return}
+  if(!D[k].length){r.innerHTML='<div class="empty">'+(k==="p"?"از تب «بسته‌ها» یک بسته را برای مرور روزانه روشن کن.":"اول چند مورد اضافه کن.")+'</div>';return}
   const w=s.cur!=null&&D[k].find(x=>x.id==s.cur);
   if(!w){
     const L=learning(k),nx=L[0];
@@ -624,34 +746,34 @@ function renderRev(k){
   if(m==="f"){
     h+='<div class="w">'+esc(w.word)+'</div><div class="pos">'+esc(w.pos)+(w.ipa?' &nbsp; '+esc(w.ipa):'')+'</div>'+pron(w.word,w);
     if(s.shown)h+='<div style="text-align:start;margin-top:14px">'+vDetails(w)+'</div>'+rateBtns(k,w);
-    else h+='<p class="sub">معنی و کاربردش را در ذهنت بگو، بعد جواب را ببین.</p><button class="btn" data-a="show" data-k="v">نمایش جواب</button>';
+    else h+='<p class="sub">معنی و کاربردش را در ذهنت بگو، بعد جواب را ببین.</p><button class="btn" data-a="show" data-k="'+k+'">نمایش جواب</button>';
   }else if(m==="r"){
     h+='<div class="hint">انگلیسی‌اش چیست؟</div><div class="fa">'+esc(w.fa)+'</div>'+(w.pos?'<div class="pos">'+esc(w.pos)+'</div>':'');
     if(s.shown)h+=back()+rateBtns(k,w);
-    else h+='<button class="btn" data-a="show" data-k="v">نمایش جواب</button>';
+    else h+='<button class="btn" data-a="show" data-k="'+k+'">نمایش جواب</button>';
   }else if(m==="a"){
     h+='<div class="hint">گوش کن؛ کلمه و معنی‌اش را بگو.</div><div class="pr"><button class="spk" data-a="say" data-acc="'+esc(SET.acc)+'" data-w="'+esc(w.word)+'"'+(/^https:/.test((SET.acc==="us"?w.aus:w.auk)||"")?' data-au="'+esc(SET.acc==="us"?w.aus:w.auk)+'"':'')+'>🔊 دوباره پخش کن</button><button class="spk" data-a="say" data-acc="uk" data-w="'+esc(w.word)+'"'+(/^https:/.test(w.auk||"")?' data-au="'+esc(w.auk)+'"':'')+'>UK</button><button class="spk" data-a="say" data-acc="us" data-w="'+esc(w.word)+'"'+(/^https:/.test(w.aus||"")?' data-au="'+esc(w.aus)+'"':'')+'>US</button></div>';
     if(s.shown)h+=back()+rateBtns(k,w);
-    else h+='<button class="btn" data-a="show" data-k="v">نمایش جواب</button>';
+    else h+='<button class="btn" data-a="show" data-k="'+k+'">نمایش جواب</button>';
   }else if(m==="t"||m==="b"){
     if(!s.shown&&!s.bl)s.bl=m==="b"?blank(w):null;
     if(m==="b")h+='<div class="hint">جای خالی را پر کن</div><div class="f en" style="font-size:18px;text-align:center">'+esc(s.bl.text)+'</div>'+(s.bl.form?'':'<div class="found">(کلمه در جمله پیدا نشد؛ در ویرایش، شکل استفاده‌شده را در «شکل‌های دیگر کلمه» بنویس)</div>')+'<div class="sub">معنی: '+esc(w.fa)+'</div>';
     else h+='<div class="hint">انگلیسی‌اش را بنویس</div><div class="fa">'+esc(w.fa)+'</div>'+(w.pos?'<div class="pos">'+esc(w.pos)+'</div>':'');
-    if(!s.shown)h+='<input id="v-ba" class="en" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="جواب را بنویس" style="margin-top:12px"><button class="btn" data-a="chk">بررسی</button><button class="btn alt" data-a="show" data-k="v">نمی‌دانم</button>';
+    if(!s.shown)h+='<input id="'+k+'-ba" class="en" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="جواب را بنویس" style="margin-top:12px"><button class="btn" data-a="chk" data-k="'+k+'">بررسی</button><button class="btn alt" data-a="show" data-k="'+k+'">نمی‌دانم</button>';
     else{
       h+='<p style="margin:12px 0 0">'+(s.res==null?'':s.res?'<b class="ok">✓ درست</b>':'<b class="no">✗ غلط</b>'+(s.typed?' | نوشتی: <span dir="ltr">'+esc(s.typed)+'</span>':''))+(s.bl&&s.bl.form&&s.bl.form.toLowerCase()!==String(w.word).toLowerCase()?' <span class="found" dir="ltr">(در جمله: '+esc(s.bl.form)+')</span>':'')+'</p>'+back()+rateBtns(k,w,s.res==null?null:s.res?3:1);
     }
   }
   r.innerHTML=h+minor(k)+'</div>';
-  if(!s.shown&&(m==="t"||m==="b")){const i=$("v-ba");if(i)i.focus({preventScroll:true})}
+  if(!s.shown&&(m==="t"||m==="b")){const i=$(k+"-ba");if(i)i.focus({preventScroll:true})}
 }
 function norm(x){x=String(x||"").trim().replace(/\s+/g," ");return SET.bl.cs?x:x.toLowerCase()}
-function chk(){
-  const s=SES.v,w=D.v.find(x=>x.id==s.cur);if(!w)return;
-  const a=norm($("v-ba").value);s.typed=$("v-ba").value.trim();
+function chk(k){
+  k=k||"v";const s=SES[k],w=s&&D[k].find(x=>x.id==s.cur);if(!w)return;const inp=$(k+"-ba");if(!inp)return;
+  const a=norm(inp.value);s.typed=inp.value.trim();
   const ok=[norm(w.word)];
   if(!SET.bl.strict){if(s.bl&&s.bl.form)ok.push(norm(s.bl.form));if(s.mode==="t")String(w.forms||"").split(/[,،;\/\n]+/).forEach(f=>{if(f.trim())ok.push(norm(f))})}
-  s.res=!!a&&ok.includes(a);s.shown=true;renderRev("v");
+  s.res=!!a&&ok.includes(a);s.shown=true;renderRev(k);
 }
 function rate(k,r){const s=SES[k];if(!s||s.cur==null)return;answer(k,s.cur,r);s.bl=null;nextCard(k)}
 function bury(k){const s=SES[k],w=s&&D[k].find(x=>x.id==s.cur);if(!w)return;w.due=dayStart()+DAY;write(k,w);s.bl=null;nextCard(k);toast("این کارت فردا دوباره می‌آید.")}
@@ -675,7 +797,7 @@ function stats(k){
   for(let i=0;i<weeks*7;i++){const t0=start+i*DAY;const x=(RL[dkey(t0+3600e3*3)]||{})[k];const v=x?x[0]:0;vals.push([t0,v]);if(v>mx)mx=v}
   vals.forEach(([t0,v])=>{const lv=v?Math.min(4,1+Math.floor(v/mx*3.99)):0;hm+='<i class="'+(lv?'l'+lv:'')+'" title="'+dkey(t0+3600e3*3)+': '+v+'"'+(t0>now?' style="visibility:hidden"':'')+'></i>'});
   const hard=A.filter(w=>(w.lapses||0)>0||((w.rc||0)-(w.ok||0))>0).sort((a,b)=>((b.lapses||0)*2+(b.rc||0)-(b.ok||0))-((a.lapses||0)*2+(a.rc||0)-(a.ok||0))).slice(0,10);
-  const nm=k==="v"?"word":"topic";
+  const nm=isV(k)?"word":"topic";
   el.innerHTML='<div class="box"><h3>امروز</h3><div class="kp"><div><b>'+t[0]+'</b><span>مرور انجام‌شده</span></div><div><b>'+(t[0]?Math.round(t[1]/t[0]*100):0)+'٪</b><span>درست</span></div><div><b>'+t[2]+'</b><span>کارت جدید</span></div><div><b>'+due+'</b><span>باقی‌مانده امروز</span></div></div></div>'+
   '<div class="box"><h3>وضعیت کارت‌ها</h3><div class="kp"><div><b>'+c.new+'</b><span>جدید</span></div><div><b>'+c.learn+'</b><span>در حال یادگیری</span></div><div><b>'+c.young+'</b><span>جوان (زیر ۲۱ روز)</span></div><div><b>'+c.mature+'</b><span>پخته</span></div></div><div class="k"><span>درصد درستی ۳۰ روز اخیر</span><b>'+(n30?Math.round(o30/n30*100)+'٪':'-')+'</b></div><div class="k"><span>روزهای پشت سر هم با مرور</span><b>'+streak+'</b></div></div>'+
   '<div class="box"><h3>نقشه مرور روزانه (۲۲ هفته)</h3><div class="hm">'+hm+'</div><p class="hint">هر خانه یک روز است؛ پررنگ‌تر یعنی مرور بیشتر.</p></div>'+
@@ -698,28 +820,35 @@ function counts(){
   $("v-count").textContent=c("v","کلمه")+" | امروز: "+due("v")+" مرور، "+nw("v")+" جدید در صف";
   $("g-count").textContent=c("g","مبحث")+" | امروز: "+due("g")+" مرور";
   $("e-count").textContent=c("e","اشتباه");
+  const ps=D.p.filter(w=>!w.arch&&st(w)!=="new").length;$("p-count").textContent=ps+" کلمه از بسته‌ها شروع شده | امروز: "+due("p")+" مرور، "+newN("p")+" تازه";
 }
-const tabs={v:"add",g:"add",e:"add"};
+const tabs={v:"add",g:"add",e:"add",p:"pk"};
 function setTab(a,t){
   tabs[a]=t;
-  ["add","list","rev","st"].forEach(x=>{const p=$(a+"-p-"+x);if(!p)return;p.classList.toggle("hide",x!==t);$(a+"-t-"+x).classList.toggle("on",x===t)});
+  ["add","list","rev","st","pk"].forEach(x=>{const p=$(a+"-p-"+x);if(!p)return;p.classList.toggle("hide",x!==t);$(a+"-t-"+x).classList.toggle("on",x===t)});
   if(t==="list")LIST[a]();
   if(t==="rev"){if(!SES[a]||SES[a].cur==null)startSes(a);else renderRev(a)}
   if(t==="st")(a==="e"?eStats:stats)(a);
   if(t==="add")growAll();
+  if(t==="pk")pkRender();
 }
-let app="v";
-const HASH={v:"vocab",g:"grammar",e:"errors",s:"study",o:"settings"};
+let app="t";
+const HASH={t:"today",v:"vocab",p:"packs",g:"grammar",x:"practice",e:"errors",s:"study",o:"settings"};
 function setApp(a){
+  if(a!=="x"){try{ttsStop();lookClose()}catch(e){}}
   app=a;document.body.dataset.app=a;
   for(const k in HASH)$("app-"+k).classList.toggle("hide",k!==a);
   document.querySelectorAll("#apps button").forEach(b=>b.classList.toggle("on",b.dataset.v===a));
   if(location.hash!=="#"+HASH[a])history.replaceState(null,"","#"+HASH[a]);
-  if(a==="s")sRender();else if(a==="o"){setUI();growAll()}else setTab(a,tabs[a]);
+  if(a==="t")tRender();else if(a==="x")xTab(xtab);else if(a==="s")sRender();else if(a==="o"){setUI();growAll()}else setTab(a,tabs[a]);
+  window.scrollTo(0,0);
 }
-function fromHash(){const h=location.hash.slice(1);for(const k in HASH)if(HASH[k]===h)return k;return"v"}
+function fromHash(){const h=location.hash.slice(1);for(const k in HASH)if(HASH[k]===h)return k;return"t"}
 function refresh(k){
   counts();
+  if(k==="p"){if(tabs.p==="pk")pkRender();if(tabs.p==="rev"&&(!SES.p||SES.p.cur==null))startSes("p");if(tabs.p==="st")stats("p")}
+  if(k==="w"&&app==="x"){if(xtab==="h")xhRender();if(xtab==="r"&&!LOOK)xrRender()}
+  if(app==="t")debounced("trender",tRender,60);
   if(k==="v"||k==="g"){if(tabs[k]==="list")LIST[k]();if(tabs[k]==="rev"&&(!SES[k]||SES[k].cur==null))startSes(k);if(tabs[k]==="st")stats(k)}
   if(k==="e"){if(tabs.e==="list")eList();if(tabs.e==="st")eStats()}
   if(k==="s")sRender();
@@ -1123,7 +1252,7 @@ async function importFiles(files){
   jobs.forEach(([k,arr])=>{const ids=new Set(D[k].map(x=>String(x.id)));arr.forEach(o=>{if(!o||typeof o!=="object")return;const it=Object.assign({},o);if(it.id==null)it.id=newId(k);if(ids.has(String(it.id)))return;ids.add(String(it.id));D[k].push(it);todo.push([k,it])})});
   for(const k in D)D[k].sort(byId);
   if(!todo.length){msg.textContent=jobs.length?"همه موارد این فایل‌ها از قبل وجود دارند؛ چیزی اضافه نشد.":(msg.textContent||"چیزی برای وارد کردن پیدا نشد.");return}
-  const n={v:0,g:0,e:0,s:0};todo.forEach(([k])=>n[k]++);
+  const n={v:0,g:0,e:0,s:0,p:0,w:0};todo.forEach(([k])=>n[k]++);
   todo.forEach(([k,it])=>{if(!it.u)it.u=1});persistAll();dirty();
   msg.textContent="انتقال تمام شد: "+n.v+" کلمه، "+n.g+" مبحث گرامر، "+n.e+" اشتباه، "+n.s+" ثبت مطالعه."+(lastErr?" بعضی موارد ذخیره نشدند؛ دوباره همان فایل‌ها را انتخاب کن تا باقی‌مانده اضافه شود.":"");
   refreshAll();
@@ -1152,7 +1281,7 @@ document.addEventListener("click",e=>{
     case "einc":{const w=D.e.find(x=>x.id==id);if(w){w[b.dataset.f]=Math.max(0,(w[b.dataset.f]||0)+(+b.dataset.d||1));write("e",w);open.add("e"+id);eList()}break}
     case "say":speakText(b.dataset.w,b.dataset.acc,b.dataset.au);break;
     case "show":{const s=SES[k];s.shown=true;s.res=null;renderRev(k);break}
-    case "chk":chk();break;
+    case "chk":chk(k);break;
     case "rate":rate(k,+b.dataset.r);break;
     case "undo":doUndo(k);break;
     case "bury":bury(k);break;
@@ -1194,14 +1323,538 @@ document.addEventListener("change",e=>{
   if(t.id==="io-file"&&t.files.length){importFiles([...t.files]).finally(()=>{t.value=""})}
 });
 document.addEventListener("keydown",e=>{
-  if(e.target.id==="v-ba"&&e.key==="Enter"){e.preventDefault();chk();return}
-  if(!/^(v|g)$/.test(app)||tabs[app]!=="rev")return;
+  if(/^(v|p)-ba$/.test(e.target.id)&&e.key==="Enter"){e.preventDefault();chk(e.target.id[0]);return}
+  if(e.key==="Escape"&&LOOK){lookClose();return}
+  if(!/^(v|g|p)$/.test(app)||tabs[app]!=="rev")return;
   const tg=e.target.tagName;if(tg==="INPUT"||tg==="TEXTAREA"||tg==="SELECT")return;
   const s=SES[app];if(!s||s.cur==null)return;
   if((e.key===" "||e.key==="Enter")&&!s.shown){e.preventDefault();s.shown=true;renderRev(app)}
   else if(s.shown&&/^[1-4]$/.test(e.key)){e.preventDefault();rate(app,+e.key)}
 });
 addEventListener("hashchange",()=>{const a=fromHash();if(a!==app)setApp(a)});
+
+/* ================= ready-made word packs ================= */
+const ED=window.ENB_DATA||{packs:[],read:[],wprompts:[],speak:{p1:[],p2:[],p3:[]}};
+const PACKS=(ED.packs||[]).map(p=>({id:p.id,name:p.name,desc:p.desc,items:p.w.trim().split("\n").map((l,i)=>{const a=l.split("|");return{id:p.base+i,pk:p.id,word:(a[0]||"").trim(),pos:(a[1]||"").trim(),fa:(a[2]||"").trim(),ex:(a[3]||"").trim()}})}));
+const PITEM=new Map(),PIDX=new Map();
+PACKS.forEach(p=>p.items.forEach(x=>{PITEM.set(x.id,x);PIDX.set(x.word.toLowerCase(),x)}));
+const lw=s=>String(s||"").trim().toLowerCase();
+const isV=k=>k==="v"||k==="p";
+const pkOn=id=>!!((SET.pk||{}).on||{})[id];
+function pkMake(it){const w={id:it.id,pk:it.pk,word:it.word,pos:it.pos,fa:it.fa,ex:it.ex,st:"new",due:0};D.p.push(w);return w}
+function pkMaterialize(){
+  const de=dayEnd(),d=doneToday("p"),newLeft=Math.max(0,(+SET.pk.newDay||0)-d[2]);
+  let have=D.p.filter(w=>!w.arch&&st(w)==="new"&&(w.due||0)<=de).length,added=0;
+  const ids=new Set(D.p.map(w=>w.id));
+  for(const p of PACKS){
+    if(have>=newLeft)break;if(!pkOn(p.id))continue;
+    for(const it of p.items){if(have>=newLeft)break;if(ids.has(it.id))continue;const w=pkMake(it);w.u=Date.now();have++;added++}
+  }
+  if(added){D.p.sort(byId);localSave("p");dirty()}
+}
+function pkSet(id,act){
+  const it=PITEM.get(+id);if(!it)return;
+  let w=D.p.find(x=>x.id==it.id);
+  if(act==="known"){if(!w)w=pkMake(it);Object.assign(w,{st:"review",step:0,ivl:60,ease:+SET.srs.ease||2.5,due:dayStart()+60*DAY,arch:0});toast("«بلدم» ثبت شد؛ ۶۰ روز دیگر یک بار مرور می‌شود.")}
+  else if(act==="learn"){if(!w)w=pkMake(it);w.arch=0;w.pri=1;w.due=0;toast("به اول صف یادگیری امروز رفت.")}
+  else if(act==="reset"){if(!w)return;for(const k of Object.keys(w))if(!["id","pk","word","pos","fa","ex"].includes(k))delete w[k];w.st="new";w.due=0;toast("این کلمه از اول یاد گرفته می‌شود.")}
+  D.p.sort(byId);write("p",w);SES.p=null;counts();pkRender();
+}
+function toMine(o,silent){
+  const key=lw(o.word);if(!key)return null;
+  let w=D.v.find(x=>lw(x.word)===key);
+  if(w){if(!silent)toast("این کلمه از قبل در «لغت‌های من» هست.");return w}
+  w={id:newId("v"),st:"new",due:0};VF.forEach(f=>w[f]=String(o[f]||"").trim());
+  D.v.unshift(w);write("v",w);counts();
+  if(!silent)toast(w.fa?"به «لغت‌های من» اضافه شد.":"اضافه شد؛ معنی فارسی را بعداً در «لغت‌های من» بنویس.");
+  return w;
+}
+const pkOpen=new Set();
+function pkRow(it,w){
+  const s=w?(w.arch?"آرشیو":st(w)==="new"?"در صف یادگیری":stateText(w)):"شروع نشده";
+  const mine=D.v.some(x=>lw(x.word)===lw(it.word));
+  return '<div class="it"><div style="flex:1;min-width:190px"><b dir="ltr" class="en" style="display:block">'+esc(it.word)+' <span class="pos" style="display:inline;font-weight:normal">'+esc(it.pos)+'</span></b><div>'+esc(it.fa)+'</div><div class="hint en">'+esc(it.ex)+'</div><span class="cnt">'+esc(s)+'</span></div>'+
+    '<span style="display:flex;gap:4px;flex-wrap:wrap;align-items:center"><button class="spk" data-a="say" data-acc="'+esc(SET.acc)+'" data-w="'+esc(it.word)+'" aria-label="تلفظ">🔊</button>'+
+    (!w||st(w)==="new"?'<button class="btn alt sm" data-a="pkset" data-v="known" data-id="'+it.id+'">بلدم</button>':'')+
+    (!w||(st(w)==="new"&&!w.pri)?'<button class="btn alt sm" data-a="pkset" data-v="learn" data-id="'+it.id+'">امروز یاد بگیرم</button>':'')+
+    (w&&st(w)!=="new"?'<button class="btn alt sm" data-a="pkset" data-v="reset" data-id="'+it.id+'">از اول</button>':'')+
+    (mine?'<span class="cnt">در لغت‌های من</span>':'<button class="btn alt sm" data-a="pk2v" data-id="'+it.id+'">+ لغت‌های من</button>')+'</span></div>';
+}
+function pkRender(){
+  const el=$("p-pk");if(!el)return;
+  const q=lw($("p-q").value),cards=new Map(D.p.map(w=>[w.id,w]));
+  if(q){
+    const hits=[];PACKS.forEach(p=>p.items.forEach(it=>{if((it.word+" "+it.fa).toLowerCase().includes(q))hits.push(it)}));
+    el.innerHTML=hits.length?'<div class="box"><p class="hint" style="margin:0">'+hits.length+' مورد</p>'+hits.slice(0,80).map(it=>pkRow(it,cards.get(it.id))).join("")+'</div>':'<div class="empty">پیدا نشد.</div>';return;
+  }
+  el.innerHTML=PACKS.map(p=>{
+    const n=p.items.length;let seen=0,mature=0;
+    p.items.forEach(it=>{const w=cards.get(it.id);if(w&&st(w)!=="new"){seen++;if(st(w)==="review"&&ivlOf(w)>=21)mature++}});
+    const op=pkOpen.has(p.id);
+    return '<div class="box"><div class="k" style="margin:0;align-items:flex-start"><span><b>'+esc(p.name)+'</b> <span class="cnt">'+n+' کلمه</span><br><span class="hint">'+esc(p.desc)+'</span></span><label class="chk" style="white-space:nowrap"><input type="checkbox" data-pkon="'+p.id+'"'+(pkOn(p.id)?' checked':'')+'> در مرور روزانه</label></div>'+
+      '<div class="k"><span>شروع‌شده: '+seen+' از '+n+'</span><span>پخته: '+mature+'</span></div><div class="bar"><i style="width:'+Math.round(seen/n*100)+'%"></i></div>'+
+      '<button class="btn alt sm" style="margin-top:10px" data-a="pkopen" data-v="'+p.id+'">'+(op?'بستن لیست':'دیدن کلمه‌ها')+'</button>'+
+      (op?'<div style="margin-top:6px">'+p.items.map(it=>pkRow(it,cards.get(it.id))).join("")+'</div>':'')+'</div>';
+  }).join("");
+}
+
+/* ================= today: daily IELTS plan ================= */
+const PNUM=new Intl.DateTimeFormat("en-US-u-ca-persian",{year:"numeric",month:"numeric",day:"numeric"});
+const PFMT=new Intl.DateTimeFormat("fa-IR-u-ca-persian",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
+function pdate(t){const o={};PNUM.formatToParts(new Date(t||Date.now())).forEach(p=>{if(p.type!=="literal")o[p.type]=parseInt(p.value,10)});return o}
+const PHASE={"1405-9":"d","1405-10":"d","1405-11":"b","1405-12":"e","1406-1":"f","1406-2":"o","1406-3":"k","1406-4":"t","1406-5":"m"};
+const PHS={
+  d:{name:"دی ۱۴۰۵",h:110,res:"Essential Grammar in Use یونیت ۱ تا ۶۰، Oxford Word Skills Elementary، 6 Minute English، داستان Stage 1 و 2",focus:"پایه‌ی گرامر و واژگان (هنوز تکنیک آیلتس نه)",test:"آزمون پایان ماه",bl:"base"},
+  b:{name:"بهمن ۱۴۰۵",h:115,res:"Essential Grammar in Use یونیت ۶۱ تا آخر، پایان Word Skills Elementary، Mindset Foundation (اگر خریدی)، داستان Stage 2 و 3، Write & Improve",focus:"بستن پایه و نوشتن اولین پاراگراف‌های منسجم",test:"تصمیم ۱ در پایان ماه: آزمون B1 + Listening و Reading Passage 1 از Cambridge IELTS 11 Test 1. هدف: B1",bl:"base"},
+  e:{name:"اسفند ۱۴۰۵",h:100,res:"Mindset 1 نیمه‌ی اول، English Grammar in Use (آبی) گزینشی، Word Skills Intermediate، E2 IELTS و IELTS Liz",focus:"آشنایی با انواع سؤال آیلتس",test:"تمرین بخش‌به‌بخش Cambridge 11",bl:"mid"},
+  f:{name:"فروردین ۱۴۰۶",h:90,res:"پایان Mindset 1، شروع Cambridge Grammar for IELTS و Cambridge Vocabulary for IELTS",focus:"Speaking Part 1 و Writing Task 1 ساده (نوروز سبک‌تر)",test:"تصمیم ۲: اولین ماک کامل (Cambridge 11 Test 2). هدف: 5.0 تا 5.5",bl:"mid"},
+  o:{name:"اردیبهشت ۱۴۰۶",h:120,res:"Mindset 2 نیمه‌ی اول، Grammar و Vocabulary for IELTS",focus:"Writing: ۲ تسک در هفته با تصحیح",test:"ماک Listening و Reading هر دو هفته",bl:"mid"},
+  k:{name:"خرداد ۱۴۰۶",h:120,res:"پایان Mindset 2، Cambridge 11 Test 3 و 4",focus:"Writing: ۳ تسک در هفته، Speaking Part 2 و 3",test:"تصمیم ۳: ماک کامل. 6.0 یا بالاتر: ثبت‌نام مرداد؛ زیر 6.0: انتقال آزمون به مهر",bl:"late"},
+  t:{name:"تیر ۱۴۰۶",h:125,res:"Mindset 3 گزینشی (Reading و Writing)، Cambridge 15 تا 18، Cambridge 19 Test 1 و 2",focus:"ماک کامل هفتگی و تحلیل خطا",test:"هدف: 6.5 تا 7.0",bl:"late"},
+  m:{name:"مرداد ۱۴۰۶",h:70,res:"Cambridge 19 Test 3 و 4، ماک Speaking",focus:"هر ۳ روز یک ماک؛ ۳ روز آخر سبک",test:"آزمون اصلی. هدف: 7.0 تا 7.5",bl:"late"}
+};
+const BLK={
+  base:"مرور|30|مرور|مرورهای امروز + ۱۵ تا ۲۰ کلمه‌ی تازه|rv\nگرامر|60|گرامر|۲ تا ۳ یونیت Essential Grammar in Use + ۵ جمله‌ی شخصی برای هر یونیت|g\nواژگان|45|واژگان|۱ تا ۲ یونیت Oxford Word Skills؛ کلمه‌ها به دفتر|v\nListening|45|Listening|یک قسمت 6 Minute English با روش سه‌مرحله‌ای + ۱۰ دقیقه shadowing|l\nReading|30|Reading|کتاب داستان سطح‌بندی‌شده یا یک متن از «تمرین»|r\nتولید|30|Writing|یک پاراگراف ۵۰ تا ۸۰ کلمه با گرامر امروز + ۲ دقیقه ضبط صدا|w",
+  mid:"مرور|30|مرور|مرورهای امروز (لغت‌های من، بسته‌ها، گرامر)|rv\nواژگان و گرامر|30|گرامر|یونیت‌های گرامر و واژگان کتاب این ماه|g\nReading|50|Reading|یک Passage آیلتس یا یونیت Mindset، بعد تحلیل جمله‌های سخت|r\nListening|50|Listening|یک Section آیلتس یا 6 Minute English + shadowing|l\nWriting|60|Writing|یک تسک یا دو پاراگراف، بعد بررسی و ثبت اشتباه‌ها|w\nSpeaking|20|Speaking|۲ تا ۳ سؤال Part 1 یا یک کارت Part 2 با ضبط صدا|s",
+  late:"مرور|30|مرور|مرورهای امروز|rv\nنقطه‌ضعف‌ها|25|گرامر|مرور دفترچه‌ی اشتباه‌ها و گرامرهای ضعیف|e\nReading|45|Reading|یک Passage زمان‌دار (۲۰ دقیقه) + تحلیل|r\nListening|45|Listening|یک Section زمان‌دار + بررسی جواب‌ها|l\nWriting|70|Writing|یک Task 2 کامل در ۴۰ دقیقه + بررسی|w\nSpeaking|25|Speaking|Part 2 و 3 با ضبط صدا|s",
+  fri:"آزمون هفتگی|45|آزمون|تمرین‌های یونیت‌های گرامر این هفته را بدون نگاه به توضیح دوباره حل کن|g\nدفترچه‌ی اشتباه‌ها|30|مرور|اشتباه‌های این هفته را مرور کن|e\nویدیو|45|Listening|یک ویدیوی English with Lucy یا Rachel's English|"
+};
+const WK0=new Date(2026,11,20).getTime();
+const WKS=[["۲۹ آذر تا ۵ دی","یونیت‌های ۱ تا ۱۵","Word Skills: ۸ تا ۱۰ یونیت، ۱۰۰ کارت","۶ پاراگراف ساده درباره‌ی خودم و زندگی روزمره"],["۶ تا ۱۲ دی","یونیت‌های ۱۶ تا ۳۰","۸ تا ۱۰ یونیت، ۱۰۰ کارت","۶ پاراگراف درباره‌ی گذشته (سفر، روز گذشته)"],["۱۳ تا ۱۹ دی","یونیت‌های ۳۱ تا ۴۵","۸ تا ۱۰ یونیت، ۱۰۰ کارت","۶ پاراگراف + اولین ضبط ۲ دقیقه‌ای"],["۲۰ تا ۲۶ دی","یونیت‌های ۴۶ تا ۶۰ + مرور","۸ تا ۱۰ یونیت، ۱۰۰ کارت","آزمون پایان ماه"]];
+const CPS=[[new Date(2027,1,19),"تصمیم ۱: آیا به B1 رسیدی؟ (پایان بهمن)"],[new Date(2027,3,20),"تصمیم ۲: اولین ماک کامل (پایان فروردین)"],[new Date(2027,5,21),"تصمیم ۳: ثبت‌نام آزمون یا انتقال به مهر (پایان خرداد)"],[new Date(2027,7,6),"آزمون اصلی (حدود نیمه‌ی مرداد)"]];
+const PLAN_URL="https://claude.ai/artifact/W3KMKiuAHcnKwVk2c9yV95";
+function parseBlocks(txt){return String(txt||"").split("\n").map(l=>l.split("|").map(s=>s.trim())).filter(a=>a[0]&&+a[1]>0).map(a=>({n:a[0],m:+a[1],s:a[2]||"مرور",d:a[3]||"",go:a[4]||""}))}
+const isFri=()=>new Date().getDay()===5;
+function planBlocks(ph){const fri=isFri(),own=(SET.plan||{})[fri?"fr":"wd"];const b=parseBlocks(own);return b.length?b:parseBlocks(BLK[fri?"fri":(ph?ph.bl:"late")])}
+let TBL=[];
+const TM_K=LK+"timer";
+let TMR=null;try{TMR=JSON.parse(localStorage.getItem(TM_K)||"null")}catch(e){}
+const mmss=s=>{s=Math.max(0,Math.round(s));const h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60;return(h?h+":"+pad(m):m)+":"+pad(x)};
+function studyDays(){const s=new Set(D.s.map(x=>x.d));for(const d in RL){const r=RL[d];for(const k in r)if(r[k]&&r[k][0]>0){s.add(d);break}}return s}
+function dueN(k){const de=dayEnd();return D[k].filter(w=>!w.arch&&st(w)!=="new"&&(w.due||0)<=de).length}
+function newN(k){const d=doneToday(k),lim=k==="p"?+SET.pk.newDay||0:+SET.srs.newDay||0,left=Math.max(0,lim-d[2]);
+  let avail=D[k].filter(w=>!w.arch&&st(w)==="new").length;
+  if(k==="p"){const ids=new Set(D.p.map(w=>w.id));PACKS.forEach(p=>{if(pkOn(p.id))p.items.forEach(it=>{if(!ids.has(it.id))avail++})})}
+  return Math.min(left,avail)}
+function hashStr(s){let h=0;for(let i=0;i<s.length;i++)h=(h*31+s.charCodeAt(i))|0;return Math.abs(h)}
+function tRender(){
+  const el=$("t-main");if(!el||app!=="t")return;
+  const now=Date.now(),pd=pdate(now),ph=PHS[PHASE[pd.year+"-"+pd.month]],today=dkey();
+  TBL=planBlocks(ph);
+  const done=new Map(D.s.filter(x=>x.d===today&&x.pl).map(x=>[x.pl,x]));
+  const mins=D.s.filter(x=>x.d===today).reduce((a,x)=>a+(+x.m||0),0),goal=TBL.reduce((a,b)=>a+b.m,0);
+  const days=studyDays();let streak=0;for(let i=0;i<3650;i++){const d=dkey(now-i*DAY);if(days.has(d))streak++;else if(i>0)break}
+  const wi=Math.floor((dayStart()-WK0)/(7*DAY));
+  let h='<div class="box"><div class="sub" style="margin:0">'+esc(PFMT.format(new Date()))+'</div>';
+  if(ph){h+='<h3 style="margin-top:6px">برنامه‌ی '+esc(ph.name)+' <span class="cnt">حدود '+ph.h+' ساعت در ماه</span></h3><div class="f"><b>تمرکز این ماه</b><div>'+esc(ph.focus)+'</div></div><div class="f"><b>منابع اصلی</b><div>'+esc(ph.res)+'</div></div><div class="f"><b>آزمون و هدف</b><div>'+esc(ph.test)+'</div></div>'}
+  else h+='<h3 style="margin-top:6px">برنامه‌ی روزانه</h3><p class="hint">تاریخ امروز بیرون از بازه‌ی برنامه‌ی آیلتس (آذر ۱۴۰۵ تا مرداد ۱۴۰۶) است؛ برنامه‌ی پیش‌فرض نشان داده می‌شود.</p>';
+  if(wi>=0&&wi<4){const w=WKS[wi];h+='<div class="f" style="margin-top:10px;background:var(--acs);border-radius:10px;padding:8px 10px"><b>هدف هفته‌ی '+(wi+1)+' ('+esc(w[0])+')</b><div>گرامر: '+esc(w[1])+'<br>واژگان: '+esc(w[2])+'<br>خروجی هفته: '+esc(w[3])+'</div></div>'}
+  h+='<p class="hint"><a href="'+PLAN_URL+'" target="_blank" rel="noopener">برنامه‌ی کامل آیلتس</a></p></div>';
+  // today's blocks
+  const pct=goal?Math.min(100,Math.round(mins/goal*100)):0;
+  h+='<div class="box"><h3>کارهای امروز'+(isFri()?' (جمعه، سبک)':'')+'</h3><div class="k" style="margin-top:0"><span>'+mins+' از '+goal+' دقیقه</span><span>'+pct+'٪</span></div><div class="bar"><i style="width:'+pct+'%"></i></div>'+
+    TBL.map((b,i)=>{const key=today+"|"+b.n,on=done.has(key);return '<div class="tk"><input type="checkbox" id="tk'+i+'" data-tk="'+i+'"'+(on?' checked':'')+'><label for="tk'+i+'" class="tx" style="margin:0;color:var(--tx);font-size:15px"><b>'+esc(b.n)+'</b> <span class="cnt">'+b.m+' دقیقه</span><br><span class="hint">'+esc(b.d)+'</span></label>'+(b.go?'<button class="btn alt sm" data-a="tgo" data-v="'+esc(b.go)+'">برو</button>':'')+'</div>'}).join("")+
+    '<p class="hint">تیک هر کار، همان دقیقه‌ها را در «مطالعه» ثبت می‌کند؛ برداشتن تیک پاکش می‌کند. اگر کمتر یا بیشتر خواندی، در «مطالعه» عددش را عوض کن.</p></div>';
+  // reviews
+  const R=[["v","لغت‌های من"],["p","بسته‌های لغت"],["g","گرامر"]].map(([k,n])=>{const due=dueN(k),nw=newN(k);return '<div class="k"><span>'+n+': <b>'+due+'</b> مرور'+(nw?' + <b>'+nw+'</b> تازه':'')+'</span><button class="btn alt sm" data-a="tgo" data-v="rv'+k+'"'+(due+nw?'':' disabled')+'>مرور</button></div>'}).join("");
+  h+='<div class="box"><h3>مرورهای امروز</h3>'+R+'<div class="k"><span>روزهای پشت سر هم با مطالعه یا مرور</span><b>'+streak+' روز</b></div></div>';
+  // timer
+  const secs=[...new Set(SET.SS)];
+  h+='<div class="box"><h3>زمان‌سنج مطالعه</h3><p class="hint" style="margin-top:0">وقتی شروع به خواندن کردی بزن؛ وقتی تمام شد، زمانش خودکار در «مطالعه» ثبت می‌شود.</p><div class="row21"><div><label for="t-sec">بخش</label><select id="t-sec">'+secs.map(x=>'<option'+(TMR&&TMR.s===x?' selected':'')+'>'+esc(x)+'</option>').join("")+'</select></div><div style="text-align:center"><label>&nbsp;</label><div class="big" id="t-tm" dir="ltr" style="font-size:26px">'+(TMR?mmss((now-TMR.start)/1000):"0:00")+'</div></div></div>'+
+    (TMR?'<button class="btn" data-a="tstop">⏹ توقف و ثبت</button><button class="btn red" data-a="tcancel">لغو بدون ثبت</button>':'<button class="btn" data-a="tstart">▶ شروع</button>')+'</div>';
+  // word of the day
+  const all=PACKS.flatMap(p=>p.items);
+  if(all.length){const it=all[hashStr(today)%all.length],w=D.p.find(x=>x.id==it.id);
+    h+='<div class="box"><h3>کلمه‌ی امروز</h3><div class="w">'+esc(it.word)+' <span class="pos" style="display:inline;font-weight:normal">'+esc(it.pos)+'</span></div>'+pron(it.word)+'<div class="f">'+esc(it.fa)+'</div><div class="f en">'+esc(it.ex)+'</div>'+(!w?'<button class="btn alt sm" style="margin-top:10px" data-a="pkset" data-v="learn" data-id="'+it.id+'">امروز یاد بگیرم</button>':'<span class="cnt" style="margin-top:8px">'+esc(st(w)==="new"?"در صف یادگیری":stateText(w))+'</span>')+'</div>'}
+  // checkpoints
+  const cps=CPS.filter(c=>c[0].getTime()>=dayStart());
+  if(cps.length)h+='<div class="box"><h3>نقطه‌های تصمیم</h3>'+cps.map(c=>'<div class="k"><span>'+esc(c[1])+'</span><span class="cnt">'+Math.round((c[0].getTime()-dayStart())/DAY)+' روز مانده</span></div>').join("")+'</div>';
+  // reminder
+  h+='<div class="box"><h3>یادآوری روزانه</h3><p class="hint" style="margin-top:0">یک یادآوری تکرارشونده در تقویم گوشی می‌سازد که هر روز سر همین ساعت خبرت کند.</p><div class="row21"><div><label for="t-rt">ساعت</label><input id="t-rt" type="time" value="'+esc((SET.plan&&SET.plan.rt)||"18:00")+'"></div><div></div></div><button class="btn" data-a="tremg">افزودن به Google Calendar</button><button class="btn alt" data-a="tremi">دانلود فایل تقویم</button></div>';
+  // edit plan
+  h+='<details class="box"><summary>تغییر کارهای روزانه (برنامه‌ی خودم)</summary><p class="hint">هر کار در یک خط: نام | دقیقه | بخش مطالعه | توضیح. اگر خالی بگذاری، برنامه‌ی آیلتسِ همین ماه استفاده می‌شود.</p><label for="t-wd">شنبه تا پنجشنبه</label><textarea id="t-wd" rows="4" dir="auto" placeholder="'+esc(BLK[ph?ph.bl:"late"].replace(/\|[a-z]*$/gm,""))+'">'+esc((SET.plan&&SET.plan.wd)||"")+'</textarea><label for="t-fr">جمعه</label><textarea id="t-fr" rows="3" dir="auto" placeholder="'+esc(BLK.fri.replace(/\|[a-z]*$/gm,""))+'">'+esc((SET.plan&&SET.plan.fr)||"")+'</textarea><button class="btn" data-a="tplan">ذخیره</button><button class="btn alt" data-a="tplan0">برگشت به برنامه‌ی آیلتس</button></details>';
+  el.innerHTML=h;
+}
+function tToggle(i,on){
+  const b=TBL[i];if(!b)return;const today=dkey(),key=today+"|"+b.n;
+  const ex=D.s.find(x=>x.pl===key);
+  if(on&&!ex){const it={id:newId("s"),d:today,t:nowTime(),s:b.s,m:b.m,n:"برنامه‌ی امروز: "+b.n,pl:key};D.s.unshift(it);write("s",it);toast(b.m+" دقیقه "+b.s+" ثبت شد.")}
+  else if(!on&&ex)removeItem("s",ex.id);
+  tRender();
+}
+function tGo(v){
+  if(v.startsWith("rv")){let k=v.slice(2);if(!k)k=dueN("v")+newN("v")?"v":dueN("p")+newN("p")?"p":"g";setApp(k);setTab(k,"rev");return}
+  if(["v","g","e"].includes(v)){setApp(v);if(v==="v")setTab("v","add");return}
+  if(["w","s","r","l"].includes(v)){setApp("x");xTab(v)}
+}
+function timerTick(){if(!TMR)return;const e=$("t-tm");if(e)e.textContent=mmss((Date.now()-TMR.start)/1000)}
+function tStart(){TMR={start:Date.now(),s:$("t-sec").value};localStorage.setItem(TM_K,JSON.stringify(TMR));tRender()}
+function tStop(save){
+  if(!TMR)return;const m=Math.round((Date.now()-TMR.start)/MIN),s=($("t-sec")&&$("t-sec").value)||TMR.s;
+  if(save&&m>=1){const st0=new Date(TMR.start);const it={id:newId("s"),d:fmt(st0),t:pad(st0.getHours())+":"+pad(st0.getMinutes()),s,m,n:"زمان‌سنج"};D.s.unshift(it);write("s",it);toast(m+" دقیقه "+s+" ثبت شد.")}
+  else if(save)toast("کمتر از یک دقیقه بود؛ ثبت نشد.");
+  TMR=null;localStorage.removeItem(TM_K);tRender();
+}
+function remParts(){const t=($("t-rt").value||"18:00").split(":");const x=new Date();x.setDate(x.getDate()+1);x.setHours(+t[0]||18,+t[1]||0,0,0);const y=new Date(x.getTime()+30*MIN);const f=d=>d.getFullYear()+pad(d.getMonth()+1)+pad(d.getDate())+"T"+pad(d.getHours())+pad(d.getMinutes())+"00";SET.plan=SET.plan||{};if(SET.plan.rt!==$("t-rt").value){SET.plan.rt=$("t-rt").value;saveSet()}return{a:f(x),b:f(y)}}
+const REM_T="زمان زبان انگلیسی ✍️",REM_D=()=>"دفتر زبان: "+location.href.split("#")[0]+"#today";
+function remGoogle(){const p=remParts();let tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||""}catch(e){}
+  const u="https://calendar.google.com/calendar/render?action=TEMPLATE&text="+encodeURIComponent(REM_T)+"&details="+encodeURIComponent(REM_D())+"&dates="+p.a+"/"+p.b+(tz?"&ctz="+encodeURIComponent(tz):"")+"&recur="+encodeURIComponent("RRULE:FREQ=DAILY");
+  window.open(u,"_blank","noopener")}
+function remIcs(){const p=remParts(),stamp=new Date().toISOString().replace(/[-:]/g,"").replace(/\.\d+/,"");
+  const ics=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//english-notebook//fa","BEGIN:VEVENT","UID:english-notebook-"+Date.now()+"@local","DTSTAMP:"+stamp,"DTSTART:"+p.a,"DTEND:"+p.b,"RRULE:FREQ=DAILY","SUMMARY:"+REM_T,"DESCRIPTION:"+REM_D(),"BEGIN:VALARM","TRIGGER:PT0M","ACTION:DISPLAY","DESCRIPTION:"+REM_T,"END:VALARM","END:VEVENT","END:VCALENDAR"].join("\r\n");
+  saveFile("english-reminder.ics",ics,"text/calendar")}
+
+/* ================= practice: shared ================= */
+let xtab="w";
+const XTABS=["w","s","r","l","h"];
+function xTab(t){
+  xtab=t;XTABS.forEach(x=>{$("x-p-"+x).classList.toggle("hide",x!==t);$("x-t-"+x).classList.toggle("on",x===t)});
+  if(t!=="l")ttsStop();lookClose();
+  if(t==="w")xwInit();if(t==="s")xsInit();if(t==="r")xrRender();if(t==="l")xlRender();if(t==="h")xhRender();
+  growAll();
+}
+const wc=t=>(String(t||"").match(/[A-Za-z0-9]+(?:['’-][A-Za-z0-9]+)*/g)||[]).length;
+function draft(k,v){const key=LK+"draft_"+k;if(v===undefined){try{return JSON.parse(localStorage.getItem(key)||"{}")||{}}catch(e){return{}}}try{localStorage.setItem(key,JSON.stringify(v))}catch(e){}}
+function sentenceAt(text,off,len){
+  let a=0;for(let i=off-1;i>=0;i--){if(/[.!?\n]/.test(text[i])){a=i+1;break}}
+  let b=text.length;for(let i=off+(len||0);i<text.length;i++){if(/[.!?\n]/.test(text[i])){b=text[i]==="\n"?i:i+1;break}}
+  while(a<b&&/\s/.test(text[a]))a++;
+  return{a,b,t:text.slice(a,b).trim()};
+}
+async function ltCheck(text){
+  const r=await fetch("https://api.languagetool.org/v2/check",{method:"POST",body:new URLSearchParams({text,language:"en-GB"})});
+  if(!r.ok)throw new Error("lt");const j=await r.json();return j.matches||[];
+}
+function ltType(m){const id=(m.rule&&m.rule.id||"")+" "+(m.rule&&m.rule.category&&m.rule.category.id||"");return /TYPO|SPELL|MORFOLOGIK/i.test(id)?"Spelling":/PUNCT|COMMA/i.test(id)?"Punctuation":/A_AN|ARTICLE|DT_|THE_/i.test(id)?"Article":/PREP|IN_ON|_AT_|_ON_/i.test(id)?"Preposition":/TENSE|PAST|PERFECT|VB|VERB|AGREEMENT|SVA/i.test(id)?"Tense":/COLLOCATION/i.test(id)?"Collocation":/CONFUSED|WORD_CHOICE/i.test(id)?"Vocabulary choice":/GRAMMAR/i.test(id)?"Sentence structure":"Other"}
+const XLT={},XAI={};
+const XTA={w:"xw-text",s:"xs-text"},XRES={w:"xw-res",s:"xs-res"},XST={w:"xw-st",s:"xs-st"};
+const SKN={w:"Writing",s:"Speaking"};
+async function xCheck(k){
+  const text=$(XTA[k]).value;if(!text.trim()){toast("اول چیزی بنویس.");return}
+  if(!navigator.onLine){$(XST[k]).textContent="برای بررسی اینترنت لازم است.";return}
+  $(XST[k]).textContent="در حال بررسی…";
+  try{const ms=await ltCheck(text);XLT[k]={text,ms};ltRender(k);$(XST[k]).textContent="بررسی شد. این بررسی ساده است و همه‌ی اشتباه‌ها را نمی‌گیرد؛ برای نمره و بازخورد کامل از هوش مصنوعی استفاده کن."}
+  catch(e){$(XST[k]).textContent="بررسی انجام نشد؛ اینترنت را چک کن و دوباره امتحان کن."}
+}
+function ltRender(k){
+  const o=XLT[k],el=$(XRES[k]);if(!o){el.innerHTML="";return}
+  const {text,ms}=o;
+  if(!ms.length){el.innerHTML='<div class="box"><b class="ok">اشتباهی پیدا نشد 👌</b></div>';return}
+  el.innerHTML='<div class="box"><h3>'+ms.length+' مورد پیدا شد</h3>'+ms.map((m,i)=>{
+    const s=sentenceAt(text,m.offset,m.length),rep=(m.replacements||[])[0];
+    const ctx=esc(text.slice(s.a,m.offset))+'<mark>'+esc(text.substr(m.offset,m.length))+'</mark>'+esc(text.slice(m.offset+m.length,s.b));
+    return '<div class="lt"><div class="en">'+ctx+'</div><div class="hint en">'+esc(m.message)+'</div>'+(rep?'<div>پیشنهاد: <b class="ok" dir="ltr">'+esc(rep.value||"(حذف)")+'</b></div>':'')+
+      '<div class="minor" style="justify-content:flex-start">'+(rep?'<button class="btn alt sm" data-a="ltfix" data-v="'+k+'" data-i="'+i+'">اعمال اصلاح</button>':'')+'<button class="btn alt sm" data-a="lterr" data-v="'+k+'" data-i="'+i+'">+ دفتر اشتباه‌ها</button></div></div>';
+  }).join("")+'</div>';
+}
+function ltFix(k,i){
+  const o=XLT[k],ta=$(XTA[k]);if(!o)return;
+  if(ta.value!==o.text){toast("متن عوض شده؛ دوباره «بررسی» را بزن.");return}
+  const m=o.ms[i],rep=(m.replacements||[])[0];if(!rep)return;
+  ta.value=o.text.slice(0,m.offset)+rep.value+o.text.slice(m.offset+m.length);grow(ta);
+  const d=rep.value.length-m.length;o.text=ta.value;o.ms=o.ms.filter((_,j)=>j!==i).map(x=>x.offset>m.offset?Object.assign({},x,{offset:x.offset+d}):x);
+  ltRender(k);xDraft(k);xCount(k);
+}
+function addErr(o){
+  const key=lw(o.wrong);if(!key)return;
+  const ex=D.e.find(x=>lw(x.wrong)===key);
+  if(ex){ex.rep=(ex.rep||0)+1;write("e",ex);counts();toast("این اشتباه قبلاً ثبت شده بود؛ یک «تکرار» به آن اضافه شد.");return}
+  const it={id:newId("e"),wrong:o.wrong.trim(),right:String(o.right||"").trim(),type:o.type||"Other",skill:o.skill||"Writing",why:String(o.why||"").trim(),rep:0,rc:0,date:dkey()};
+  D.e.unshift(it);write("e",it);counts();toast("به دفتر اشتباه‌ها اضافه شد.");
+}
+function ltErr(k,i){
+  const o=XLT[k];if(!o)return;const m=o.ms[i],rep=(m.replacements||[])[0],s=sentenceAt(o.text,m.offset,m.length);
+  const right=rep?(o.text.slice(s.a,m.offset)+rep.value+o.text.slice(m.offset+m.length,s.b)).trim():"";
+  addErr({wrong:s.t,right,type:ltType(m),skill:SKN[k],why:m.message+(rep?" → "+rep.value:"")});
+}
+function xTask(k){if(k==="w"){const p=WP[+$("xw-p").value];return p?p.t:"Free writing (the learner chose the topic)"}return $("xs-q").textContent}
+async function xAI(k){
+  const text=$(XTA[k]).value.trim();if(!text){toast("اول چیزی بنویس.");return}
+  if(!AI.key){$(XST[k]).innerHTML="برای نمره و بازخورد آیلتسی، در «تنظیمات» کلید هوش مصنوعی را وارد کن (هر بار حدود یک یا دو سنت). بدون کلید، «بررسی رایگان» را بزن.";return}
+  if(!navigator.onLine){$(XST[k]).textContent="اینترنت لازم است.";return}
+  const sp=k==="s",task=xTask(k);
+  const prompt='You are an experienced IELTS examiner and English teacher helping an Iranian learner (current level about A2 to B1, target band 7.5). Assess this '+(sp?'IELTS Speaking answer. It is a speech-to-text transcript, so ignore punctuation and capital letters; pronunciation cannot be judged from text':'IELTS Writing response')+'.\n\nTask: "'+task+'"\n\nResponse:\n"""\n'+text+'\n"""\n\nReply with only one JSON object:\n{"band":"overall band estimate, e.g. 5.5","c1":"band for '+(sp?'Fluency and Coherence':'Task Achievement / Task Response')+'","c2":"band for '+(sp?'Lexical Resource':'Coherence and Cohesion')+'","c3":"band for '+(sp?'Grammatical Range and Accuracy':'Lexical Resource')+'","c4":"'+(sp?'':'band for Grammatical Range and Accuracy')+'","fb":"feedback in simple Persian: 3 to 6 short lines on the most important things to improve next, with concrete examples from the response","better":"an improved version of the whole response at about one band higher, keeping the learner\'s ideas","mistakes":[{"wrong":"the learner\'s exact sentence or phrase","right":"corrected version","type":"exactly one of: '+SET.ET.join(", ")+'","why":"short Persian explanation of the rule"}]}\nList at most 8 mistakes, the most important first.';
+  const btn=document.querySelector('[data-a=xai][data-v="'+k+'"]');btn.disabled=true;$(XST[k]).textContent="هوش مصنوعی در حال تصحیح است (چند ثانیه)…";
+  try{
+    const r=await callAI(prompt);XAI[k]=Object.assign({text},r);xaiRender(k);$(XST[k]).textContent="تصحیح شد. می‌توانی اشتباه‌ها را با یک لمس به دفتر اشتباه‌ها ببری و «ذخیره در سابقه» را بزنی.";
+  }catch(e){$(XST[k]).textContent=e.status===401?"کلید API نامعتبر است (تنظیمات).":e.status===429?"تعداد درخواست‌ها زیاد شد؛ کمی بعد امتحان کن.":e.refusal?"هوش مصنوعی به این درخواست جواب نداد.":"تصحیح انجام نشد؛ اینترنت و کلید را بررسی کن."}
+  finally{btn.disabled=false}
+}
+function xaiRender(k){
+  const r=XAI[k];if(!r)return;const sp=k==="s";
+  const C=sp?[["c1","روانی و انسجام"],["c2","واژگان"],["c3","گرامر"]]:[["c1","پاسخ به سؤال"],["c2","انسجام"],["c3","واژگان"],["c4","گرامر"]];
+  const ms=Array.isArray(r.mistakes)?r.mistakes:[];
+  const box='<div class="box"><h3>نمره‌ی تخمینی: '+esc(r.band||"-")+'</h3><div class="kp">'+C.map(([f,n])=>'<div><b>'+esc(r[f]||"-")+'</b><span>'+n+'</span></div>').join("")+'</div>'+
+    (r.fb?'<div class="f"><b>مهم‌ترین نکته‌ها</b><div>'+esc(r.fb)+'</div></div>':'')+
+    (ms.length?'<div class="f"><b>اشتباه‌ها</b></div>'+ms.map((m,i)=>'<div class="lt"><div class="en no">✗ '+esc(m.wrong)+'</div><div class="en ok">✓ '+esc(m.right)+'</div><div class="hint">'+esc(m.why)+'</div><button class="btn alt sm" style="margin-top:6px" data-a="aierr" data-v="'+k+'" data-i="'+i+'">+ دفتر اشتباه‌ها</button></div>').join(""):'')+
+    (r.better?'<div class="f"><b>نسخه‌ی بهتر</b><span class="v">'+esc(r.better)+'</span></div>':'')+'<p class="hint">نمره تخمینی است و ممکن است با آزمون واقعی فرق کند.</p></div>';
+  $(XRES[k]).innerHTML=box+(XLT[k]?'':'');
+}
+function aiErr(k,i){const m=((XAI[k]||{}).mistakes||[])[i];if(!m)return;addErr({wrong:m.wrong,right:m.right,type:SET.ET.includes(m.type)?m.type:"Other",skill:SKN[k],why:m.why})}
+function xSave(k){
+  const text=$(XTA[k]).value.trim();if(!text){toast("چیزی برای ذخیره نیست.");return}
+  const ai=XAI[k]&&XAI[k].text===text?XAI[k]:null;
+  const it={id:newId("w"),t:k,d:dkey(),task:xTask(k),text,wc:wc(text)};
+  if(ai){it.band=String(ai.band||"");it.fb=String(ai.fb||"");it.better=String(ai.better||"")}
+  if(k==="s"&&xsDur>0)it.sec=Math.round(xsDur/1000);
+  D.w.unshift(it);write("w",it);toast("در «سابقه» ذخیره شد.");
+}
+/* timers for writing and speaking */
+const XT={w:null,s:null};
+function xTimer(k){
+  if(XT[k]){clearInterval(XT[k].iv);XT[k]=null;$(k==="w"?"xw-tm":"xs-tm").textContent="";return}
+  let plan;
+  if(k==="w"){const p=WP[+$("xw-p").value];plan=[[p&&p.lvl==="Task 2"?40*60:p&&p.lvl==="Task 1"?20*60:15*60,"وقت نوشتن"]]}
+  else plan=xsq.part==="p2"?[[60,"آماده شدن"],[120,"صحبت"]]:[[xsq.part==="p1"?45:90,"صحبت"]];
+  const T={plan,i:0,end:Date.now()+plan[0][0]*1000};
+  const el=$(k==="w"?"xw-tm":"xs-tm"),tl=k==="s"?$("xs-tl"):null;
+  const tick=()=>{const left=(T.end-Date.now())/1000;el.textContent=mmss(left);if(tl)tl.textContent=T.plan[T.i][1];
+    if(left<=0){try{navigator.vibrate&&navigator.vibrate([200,100,200])}catch(e){}
+      if(T.i+1<T.plan.length){T.i++;T.end=Date.now()+T.plan[T.i][0]*1000;toast("حالا شروع کن به صحبت!")}
+      else{clearInterval(T.iv);XT[k]=null;el.textContent="0:00";if(tl)tl.textContent="زمان‌سنج";toast("وقت تمام شد.")}}};
+  T.iv=setInterval(tick,500);XT[k]=T;tick();
+}
+function xCount(k){if(k==="w")xwCount();else xsCount()}
+function xDraft(k){if(k==="w")draft("w",{p:$("xw-p").value,text:$("xw-text").value});else draft("s",{part:xsq.part,i:xsq.i,text:$("xs-text").value})}
+
+/* ================= writing ================= */
+const WP=ED.wprompts||[];
+function xwInit(){
+  const s=$("xw-p");
+  if(!s.options.length){
+    s.innerHTML='<option value="-1">موضوع آزاد (خودم انتخاب می‌کنم)</option>'+WP.map((p,i)=>'<option value="'+i+'">'+esc(p.lvl)+' | '+esc(p.t.length>55?p.t.slice(0,55)+"…":p.t)+'</option>').join("");
+    const dr=draft("w");
+    if(dr.p!=null&&s.querySelector('option[value="'+dr.p+'"]'))s.value=dr.p;
+    else{const pd=pdate(),bl=(PHS[PHASE[pd.year+"-"+pd.month]]||{}).bl||"late",lv=bl==="base"?"A2":bl==="mid"?"B1":"Task 2",i=WP.findIndex(p=>p.lvl===lv);s.value=i>=0?i:-1}
+    $("xw-text").value=dr.text||"";
+  }
+  xwShow();
+}
+function xwShow(){const p=WP[+$("xw-p").value];$("xw-pt").textContent=p?p.t:"";xwCount()}
+function xwCount(){const n=wc($("xw-text").value),p=WP[+$("xw-p").value];$("xw-wc").textContent=n+" کلمه"+(p?" (حداقل "+p.min+")":"");$("xw-wc").className=p&&n>=p.min?"ok":""}
+
+/* ================= speaking ================= */
+const SQ=ED.speak||{p1:[],p2:[],p3:[]};
+let xsq={part:"p1",i:0},xsDur=0,recOn=false,REC=null,recT0=0,MR=null;
+function xsInit(){
+  if(!xsInit.done){xsInit.done=1;const dr=draft("s");if(dr.part&&SQ[dr.part]){xsq.part=dr.part;xsq.i=Math.min(+dr.i||0,SQ[dr.part].length-1)}else xsq.i=Math.floor(Math.random()*SQ.p1.length);$("xs-part").value=xsq.part;$("xs-text").value=dr.text||""}
+  xsShow();xsRecUI();xsAudUI();
+}
+function xsShow(){$("xs-q").textContent=(SQ[xsq.part]||[])[xsq.i]||"";xsCount()}
+function xsNew(){const a=SQ[xsq.part]||[];if(a.length>1){let j;do{j=Math.floor(Math.random()*a.length)}while(j===xsq.i);xsq.i=j}else xsq.i=0;xsShow();$("xs-text").value="";xsDur=0;XLT.s=null;XAI.s=null;$("xs-res").innerHTML="";$("xs-play").innerHTML="";xsCount();xDraft("s")}
+function xsCount(){const n=wc($("xs-text").value),sec=(xsDur+(recOn?Date.now()-recT0:0))/1000;$("xs-wc").textContent=n?n+" کلمه"+(sec>15?" | سرعت: "+Math.round(n/(sec/60))+" کلمه در دقیقه (برای بند ۶ به بالا حدود ۱۰۰ تا ۱۵۰ خوب است)":""):""}
+function xsRecUI(){const b=$("xs-rec");if(b)b.textContent=recOn?"⏹ توقف تبدیل به متن":"🎤 حرف بزن (تبدیل به متن)"}
+function xsAudUI(){const b=$("xs-aud");if(b)b.textContent=MR&&MR.state==="recording"?"⏹ توقف ضبط":"🎙 ضبط صدای خودم"}
+function xRec(){
+  const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+  if(!SR){toast("این مرورگر تبدیل گفتار به متن ندارد. با Chrome باز کن، یا روی کیبورد گوشی دکمه‌ی میکروفن را بزن و انگلیسی حرف بزن.");return}
+  if(recOn){recOn=false;xsDur+=Date.now()-recT0;try{REC.stop()}catch(e){}xsRecUI();xsCount();return}
+  if(MR&&MR.state==="recording"){toast("اول ضبط صدا را متوقف کن؛ هر دو میکروفن را لازم دارند.");return}
+  const ta=$("xs-text");let base=ta.value.trim(),fin="";
+  REC=new SR();REC.lang=SET.acc==="us"?"en-US":"en-GB";REC.continuous=true;REC.interimResults=true;
+  REC.onresult=e=>{let interim="";for(let i=e.resultIndex;i<e.results.length;i++){const r=e.results[i];if(r.isFinal)fin+=r[0].transcript.trim()+" ";else interim+=r[0].transcript}ta.value=((base?base+" ":"")+fin+interim).replace(/\s+/g," ");grow(ta);xsCount();xDraft("s")};
+  REC.onerror=e=>{if(/not-allowed|service-not-allowed/.test(e.error)){if(recOn)xsDur+=Date.now()-recT0;recOn=false;toast("اجازه‌ی میکروفن داده نشد؛ در تنظیمات مرورگر برای این سایت اجازه بده.")}else if(e.error==="network"){if(recOn)xsDur+=Date.now()-recT0;recOn=false;toast("تبدیل گفتار به متن اینترنت لازم دارد.")}};
+  REC.onend=()=>{if(recOn){base=ta.value.trim();fin="";try{REC.start();return}catch(e){xsDur+=Date.now()-recT0;recOn=false}}xsRecUI();xsCount()};
+  try{REC.start();recOn=true;recT0=Date.now()}catch(e){recOn=false;toast("شروع نشد؛ دوباره امتحان کن.")}
+  xsRecUI();
+}
+async function xAud(){
+  if(MR&&MR.state==="recording"){MR.stop();return}
+  if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia||!window.MediaRecorder){toast("ضبط صدا در این مرورگر پشتیبانی نمی‌شود.");return}
+  if(recOn){toast("اول «توقف تبدیل به متن» را بزن؛ هر دو میکروفن را لازم دارند.");return}
+  try{
+    const s=await navigator.mediaDevices.getUserMedia({audio:true}),ch=[];
+    MR=new MediaRecorder(s);MR.ondataavailable=e=>{if(e.data&&e.data.size)ch.push(e.data)};
+    const t0=Date.now();
+    MR.onstop=()=>{s.getTracks().forEach(t=>t.stop());const type=MR.mimeType||"audio/webm",b=new Blob(ch,{type}),u=URL.createObjectURL(b),ext=/mp4|aac/.test(type)?"m4a":/ogg/.test(type)?"ogg":"webm";
+      $("xs-play").innerHTML='<audio controls src="'+u+'" style="width:100%;margin-top:10px"></audio><div class="hint">'+mmss((Date.now()-t0)/1000)+' ضبط شد. گوش بده: کجا مکث کردی؟ کدام کلمه را مطمئن نبودی؟ <a href="'+u+'" download="speaking-'+dkey()+'.'+ext+'">دانلود صدا</a></div>';xsAudUI()};
+    MR.start();xsAudUI();
+  }catch(e){toast("اجازه‌ی میکروفن داده نشد.")}
+}
+
+/* ================= reading + tap to look up ================= */
+let xsel="r1";const TOKSRC=[];
+function texts(){return(ED.read||[]).concat(D.w.filter(x=>x.t==="txt").sort(byId).map(x=>({id:"u"+x.id,uid:x.id,lvl:"متن من",title:x.title||"My text",text:x.text||"",q:[]})))}
+function curText(){const T=texts();return T.find(t=>t.id===xsel)||T[0]||{id:"",title:"",text:"",q:[]}}
+function fillSel(id){const s=$(id),T=texts();s.innerHTML=T.map(t=>'<option value="'+esc(t.id)+'">'+esc(t.lvl)+' | '+esc(t.title)+'</option>').join("");if(!T.some(t=>t.id===xsel)&&T[0])xsel=T[0].id;s.value=xsel}
+function tokHTML(text){
+  const mine=new Set(D.v.map(w=>lw(w.word))),src=TOKSRC.push(text)-1;let off=0;
+  const out=String(text).split(/([A-Za-z]+(?:['’-][A-Za-z]+)*)/).map((p,i)=>{const o=off;off+=p.length;if(i%2===0)return esc(p).replace(/\n/g,"<br>");const l=p.toLowerCase();return '<span class="wd'+(mine.has(l)?' mine':'')+'" data-a="rw" data-o="'+o+'">'+esc(p)+'</span>'}).join("");
+  return '<span data-src="'+src+'">'+out+'</span>';
+}
+function xrRender(){
+  fillSel("xr-sel");TOKSRC.length=0;const t=curText();
+  $("xr-title").textContent=t.title;$("xr-text").innerHTML=tokHTML(t.text);
+  $("xr-q").innerHTML=(t.q&&t.q.length?'<div class="box"><h3>سؤال‌ها</h3>'+t.q.map((q,i)=>'<div class="f" style="margin-top:12px"><div class="en">'+(i+1)+'. '+esc(q.q)+'</div>'+q.o.map((o,j)=>'<label class="chk en" style="margin-top:6px"><input type="radio" name="xq'+i+'" value="'+j+'"> '+esc(o)+'</label>').join("")+'<div id="xqa'+i+'"></div></div>').join("")+'<button class="btn" data-a="xqchk">بررسی جواب‌ها</button></div>':'')+
+    (t.uid?'<button class="btn red sm" data-a="xdeltxt" data-id="'+t.uid+'">حذف این متن</button>':'');
+}
+function xqChk(){const t=curText();let ok=0;(t.q||[]).forEach((q,i)=>{const c=document.querySelector('input[name="xq'+i+'"]:checked'),r=c&&+c.value===q.a;if(r)ok++;$("xqa"+i).innerHTML=r?'<b class="ok">✓ درست</b>':'<b class="no">✗</b> جواب درست: <span class="en">'+esc(q.o[q.a])+'</span>'});toast(ok+" از "+(t.q||[]).length+" درست")}
+function lemmas(w){
+  const l=lw(w).replace(/’/g,"'").replace(/'s$/,""),c=[l];
+  for(const b in IRR)if(IRR[b].includes(l))c.push(b);
+  const add=(re,f)=>{if(re.test(l))c.push(...[].concat(f()))};
+  add(/ies$/,()=>l.slice(0,-3)+"y");add(/ied$/,()=>l.slice(0,-3)+"y");add(/es$/,()=>l.slice(0,-2));add(/s$/,()=>l.slice(0,-1));
+  add(/ed$/,()=>[l.slice(0,-2),l.slice(0,-1),/(.)\1ed$/.test(l)?l.slice(0,-3):""]);add(/ing$/,()=>[l.slice(0,-3),l.slice(0,-3)+"e",/(.)\1ing$/.test(l)?l.slice(0,-4):""]);
+  add(/ier$/,()=>l.slice(0,-3)+"y");add(/iest$/,()=>l.slice(0,-4)+"y");add(/er$/,()=>[l.slice(0,-2),l.slice(0,-1)]);add(/est$/,()=>[l.slice(0,-3),l.slice(0,-2)]);
+  add(/ily$/,()=>l.slice(0,-3)+"y");add(/ly$/,()=>l.slice(0,-2));
+  return[...new Set(c)].filter(x=>x&&x.length>1);
+}
+let LOOK=null;
+function lookClose(){LOOK=null;const e=$("xlook");if(e){e.classList.add("hide");e.innerHTML=""}document.querySelectorAll(".wd.sel").forEach(x=>x.classList.remove("sel"))}
+function lookShow(){
+  const L=LOOK,e=$("xlook");if(!L){lookClose();return}
+  const mine=D.v.find(x=>L.cands.includes(lw(x.word)));
+  const d=L.data||{};
+  e.innerHTML='<div class="k" style="margin:0"><span class="w">'+esc(d.word||L.word)+'</span><button class="btn alt sm" data-a="lookx" aria-label="بستن">✕</button></div>'+
+    ((d.pos||d.ipa)?'<div class="pos">'+esc(d.pos||"")+(d.ipa?' &nbsp; '+esc(d.ipa):'')+'</div>':'')+pron(d.word||L.word,d)+
+    '<div class="f" style="font-size:17px">'+(mine?esc(mine.fa)+' <span class="cnt">در لغت‌های من</span>':L.busy?'<span class="hint">در حال پیدا کردن معنی…</span>':d.fa?esc(d.fa)+(d.src?' <span class="hint">('+esc(d.src)+')</span>':''):'<span class="hint">'+esc(L.err||"معنی پیدا نشد.")+'</span>')+'</div>'+
+    (d.def?'<div class="hint en">'+esc(d.def)+'</div>':'')+
+    '<div class="hint en" style="margin-top:6px">«'+esc(L.sent)+'»</div>'+
+    (mine?'':'<button class="btn" data-a="lookadd"'+(L.busy?' disabled':'')+'>+ لغت‌های من</button>')+'<a class="btn alt" style="display:inline-flex;align-items:center;text-decoration:none" target="_blank" rel="noopener" href="https://abadis.ir/entofa/'+encodeURIComponent(d.word||L.word)+'/">آبادیس</a>';
+  e.classList.remove("hide");
+}
+async function lookup(word,sent){
+  const cands=lemmas(word);LOOK={word,sent,cands,busy:false,data:null};
+  const p=cands.map(c=>PIDX.get(c)).find(Boolean);
+  if(p){LOOK.data={word:p.word,pos:p.pos,fa:p.fa,ex:p.ex,src:"بسته‌ی "+((PACKS.find(x=>x.id===p.pk)||{}).name||"")};lookShow();return}
+  if(D.v.find(x=>cands.includes(lw(x.word)))){lookShow();return}
+  if(!navigator.onLine){LOOK.err="برای معنی این کلمه اینترنت لازم است؛ می‌توانی همین حالا اضافه‌اش کنی و بعداً معنی بنویسی.";lookShow();return}
+  LOOK.busy=true;lookShow();const me=LOOK;
+  try{
+    let got=null;
+    for(const c of cands.slice(0,4)){const r=await freeVocab({word:c});if(r&&r.out&&(r.out.def||r.out.ipa)){got=Object.assign({word:c},r.out);break}if(!got&&r&&r.out&&r.out.fa&&c===cands[0])got=Object.assign({word:c},r.out)}
+    if(LOOK!==me)return;
+    me.data=got;me.src="";if(got&&got.fa)got.src="ترجمه‌ی ماشینی";if(!got)me.err="معنی پیدا نشد؛ از آبادیس ببین.";
+  }catch(e){if(LOOK!==me)return;me.err="معنی پیدا نشد (اینترنت؟).";}
+  me.busy=false;if(LOOK===me)lookShow();
+}
+function lookAdd(){
+  const L=LOOK;if(!L)return;const d=L.data||{};
+  const ex=[L.sent].concat(d.ex&&d.ex!==L.sent?[d.ex]:[]).join("\n");
+  const o=Object.assign({},d,{word:d.word||L.cands[0]||L.word,ex});
+  const w=toMine(o);if(w){document.querySelectorAll('.wd').forEach(s=>{if(L.cands.includes(lw(s.textContent)))s.classList.add("mine")});lookShow()}
+}
+function rwTap(span){
+  const box=span.closest("[data-src]");if(!box)return;const src=TOKSRC[+box.dataset.src]||"",o=+span.dataset.o;
+  document.querySelectorAll(".wd.sel").forEach(x=>x.classList.remove("sel"));span.classList.add("sel");
+  lookup(span.textContent,sentenceAt(src,o,span.textContent.length).t);
+}
+
+/* ================= listening ================= */
+function sents(text){return(String(text).replace(/\s*\n+\s*/g," ").match(/[^.!?]+[.!?]+["')\]]*|[^.!?]+$/g)||[]).map(s=>s.trim()).filter(Boolean)}
+let ttsGen=0,ttsOn=false;
+function ttsStop(){ttsGen++;ttsOn=false;try{if(window.speechSynthesis)speechSynthesis.cancel()}catch(e){}document.querySelectorAll(".sn.cur").forEach(e=>e.classList.remove("cur"))}
+function ttsSay(list){
+  if(!window.speechSynthesis){toast("این مرورگر خواندن متن ندارد.");return}
+  ttsStop();const g=ttsGen;ttsOn=true;loadVoices();
+  const acc=$("xl-acc").value,lang=acc==="us"?"en-US":"en-GB",v=bestVoice(lang),rate=+$("xl-rate").value||0.9;let k=0;
+  const next=()=>{if(g!==ttsGen)return;document.querySelectorAll(".sn.cur").forEach(e=>e.classList.remove("cur"));if(k>=list.length){ttsOn=false;return}
+    const it=list[k++],el=$("xl-s"+it.i);if(el){el.classList.add("cur");if(el.scrollIntoView)el.scrollIntoView({block:"nearest"})}
+    const u=new SpeechSynthesisUtterance(it.t);u.lang=lang;if(v)u.voice=v;u.rate=rate;u.onend=()=>setTimeout(next,it.gap||250);u.onerror=()=>{if(g===ttsGen)setTimeout(next,100)};speechSynthesis.speak(u)};
+  setTimeout(next,80);
+}
+const XLH={"1":"قدم ۱: بدون متن گوش بده و فقط سعی کن ایده‌ی اصلی را بفهمی. بعد برو قدم ۲.","2":"قدم ۲: با متن گوش بده. کلمه‌هایی را که بلد بودی ولی نشنیدی پیدا کن؛ مشکلشان تلفظ است، نه لغت. روی هر کلمه بزنی معنی‌اش می‌آید.","3":"قدم ۳ (Shadowing): هر جمله را پخش کن و همزمان یا بلافاصله بعدش بلند تکرار کن. «پخش کامل» بین جمله‌ها مکث می‌کند تا تکرار کنی.","d":"دیکته: هر جمله را پخش کن، هر چه شنیدی بنویس و «بررسی» را بزن. کلمه‌های جاافتاده قرمز و کلمه‌های اضافه خط‌خورده نشان داده می‌شوند."};
+function xlRender(){
+  fillSel("xl-sel");TOKSRC.length=0;ttsStop();
+  const t=curText(),m=$("xl-mode").value,S=sents(t.text);$("xl-hint").textContent=XLH[m]||"";
+  let h="";
+  if(m==="1")h='<div class="box empty">🎧 متن مخفی است. «پخش کامل» را بزن.<br><span class="hint">'+S.length+' جمله | '+wc(t.text)+' کلمه</span></div>';
+  else if(m==="2"||m==="3")h='<div class="box"><h3 class="en">'+esc(t.title)+'</h3>'+S.map((s,i)=>'<div class="sn" id="xl-s'+i+'">'+(m==="3"?'<button class="spk" data-a="xls" data-i="'+i+'" style="margin-inline-end:6px">▶</button>':'')+tokHTML(s)+'</div>').join("")+'</div>';
+  else h='<div class="box">'+S.map((s,i)=>'<div class="sn" id="xl-s'+i+'" style="direction:rtl;text-align:start"><div style="display:flex;gap:6px;align-items:center"><button class="spk" data-a="xls" data-i="'+i+'">▶ جمله‌ی '+(i+1)+'</button><input id="xl-in'+i+'" class="en" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="هر چه شنیدی بنویس"></div><div style="display:flex;gap:6px;margin-top:6px"><button class="btn alt sm" data-a="xld" data-i="'+i+'">بررسی</button><button class="btn alt sm" data-a="xldshow" data-i="'+i+'">نشان دادن جمله</button></div><div id="xl-r'+i+'" class="en" style="margin-top:6px"></div></div>').join("")+'</div>';
+  $("xl-body").innerHTML=h;
+}
+function xlPlay(i){const t=curText(),S=sents(t.text),m=$("xl-mode").value;if(i!=null){ttsSay([{t:S[i],i}]);return}ttsSay(S.map((s,j)=>({t:s,i:j,gap:m==="3"?Math.min(6000,1200+s.split(/\s+/).length*450):250})))}
+function wtoks(s){return String(s).toLowerCase().replace(/’/g,"'").match(/[a-z0-9']+/g)||[]}
+function diffWords(exp,got){
+  const A=wtoks(exp),B=wtoks(got),n=A.length,m=B.length,L=Array.from({length:n+1},()=>new Array(m+1).fill(0));
+  for(let i=n-1;i>=0;i--)for(let j=m-1;j>=0;j--)L[i][j]=A[i]===B[j]?L[i+1][j+1]+1:Math.max(L[i+1][j],L[i][j+1]);
+  let i=0,j=0;const out=[];
+  while(i<n&&j<m){if(A[i]===B[j]){out.push(esc(A[i]));i++;j++}else if(L[i+1][j]>=L[i][j+1])out.push('<span class="miss">'+esc(A[i++])+'</span>');else out.push('<span class="extra">'+esc(B[j++])+'</span>')}
+  while(i<n)out.push('<span class="miss">'+esc(A[i++])+'</span>');while(j<m)out.push('<span class="extra">'+esc(B[j++])+'</span>');
+  return{html:out.join(" "),score:n?Math.round(L[0][0]/n*100):0};
+}
+function xlDict(i,show){const S=sents(curText().text),r=$("xl-r"+i);if(!r)return;if(show){r.innerHTML=esc(S[i]);return}const got=$("xl-in"+i).value;if(!got.trim()){toast("اول چیزی بنویس.");return}const d=diffWords(S[i],got);r.innerHTML='<b class="'+(d.score>=80?"ok":"no")+'">'+d.score+'٪</b> '+d.html+'<div class="hint">'+esc(S[i])+'</div>'}
+
+/* ================= practice history ================= */
+let xhSure=null;
+function xhRender(){
+  const L=D.w.filter(x=>x.t==="w"||x.t==="s").sort(byId),wk0=wk()[0],nw=L.filter(x=>x.d>=wk0);
+  $("xh").innerHTML='<div class="box"><div class="kp"><div><b>'+nw.filter(x=>x.t==="w").length+'</b><span>رایتینگ این هفته</span></div><div><b>'+nw.filter(x=>x.t==="s").length+'</b><span>اسپیکینگ این هفته</span></div><div><b>'+L.length+'</b><span>همه</span></div><div><b>'+(L.find(x=>x.band)||{}).band+'</b><span>آخرین نمره</span></div></div></div>'.replace("<b>undefined</b>","<b>-</b>")+
+    (L.length?L.slice(0,100).map(x=>'<div class="box"><div class="ew" data-a="tg" data-id="w'+x.id+'">▾ '+(x.t==="w"?"✍️ رایتینگ":"🎤 اسپیکینگ")+' <span class="cnt" dir="ltr">'+esc(x.d)+'</span><span class="cnt">'+(x.wc||0)+' کلمه</span>'+(x.band?'<span class="cnt">بند '+esc(x.band)+'</span>':'')+'</div><div class="hint en">'+esc(String(x.task||"").slice(0,140))+'</div>'+
+      '<div id="d-w'+x.id+'" class="'+(open.has("w"+x.id)?"":"hide")+'"><div class="f"><span class="v">'+esc(x.text)+'</span></div>'+(x.fb?'<div class="f"><b>بازخورد</b><div>'+esc(x.fb)+'</div></div>':'')+(x.better?'<div class="f"><b>نسخه‌ی بهتر</b><span class="v">'+esc(x.better)+'</span></div>':'')+
+      '<button class="btn alt sm" style="margin-top:8px" data-a="xhload" data-id="'+x.id+'">باز کردن برای ادامه</button> <button class="btn red sm" style="margin-top:8px" data-a="xhdel" data-id="'+x.id+'">'+(xhSure==x.id?"مطمئنی؟ دوباره بزن":"حذف")+'</button></div></div>').join(""):'<div class="empty">هنوز چیزی ذخیره نکرده‌ای. در رایتینگ یا اسپیکینگ «ذخیره در سابقه» را بزن.</div>');
+}
+function xhLoad(id){const x=D.w.find(y=>y.id==id);if(!x)return;
+  if(x.t==="w"){xTab("w");const i=WP.findIndex(p=>p.t===x.task);$("xw-p").value=i>=0?i:-1;$("xw-text").value=x.text;xwShow();xDraft("w")}
+  else{xTab("s");$("xs-q").textContent=x.task;$("xs-text").value=x.text;xsCount()}
+  growAll();window.scrollTo(0,0);
+}
+
+/* ================= events for the new parts ================= */
+document.addEventListener("click",e=>{
+  const b=e.target.closest("[data-a]");if(!b)return;
+  const a=b.dataset.a,id=b.dataset.id,v=b.dataset.v,i=+b.dataset.i;
+  switch(a){
+    case "pkset":pkSet(id,v);if(app==="t")tRender();break;
+    case "pk2v":{const it=PITEM.get(+id);if(it){toMine(it);pkRender()}break}
+    case "rp2v":{const s=SES.p,w=s&&D.p.find(x=>x.id==s.cur);if(w)toMine(w);break}
+    case "pkopen":pkOpen.has(v)?pkOpen.delete(v):pkOpen.add(v);pkRender();break;
+    case "tgo":tGo(v);break;
+    case "tstart":tStart();break;
+    case "tstop":tStop(true);break;
+    case "tcancel":tStop(false);break;
+    case "tremg":remGoogle();break;
+    case "tremi":remIcs();break;
+    case "tplan":SET.plan=Object.assign(SET.plan||{},{wd:$("t-wd").value.trim(),fr:$("t-fr").value.trim()});saveSet();tRender();toast("برنامه ذخیره شد.");break;
+    case "tplan0":SET.plan=Object.assign(SET.plan||{},{wd:"",fr:""});saveSet();tRender();toast("برنامه‌ی آیلتس برگشت.");break;
+    case "xtab":xTab(v);break;
+    case "xcheck":xCheck(v);break;
+    case "xai":xAI(v);break;
+    case "xsave":xSave(v);break;
+    case "xtimer":xTimer(v);break;
+    case "ltfix":ltFix(v,i);break;
+    case "lterr":ltErr(v,i);break;
+    case "aierr":aiErr(v,i);break;
+    case "xsq":xsNew();break;
+    case "xsayq":speakText($("xs-q").textContent.split("\n")[0],SET.acc);break;
+    case "xrec":xRec();break;
+    case "xaud":xAud();break;
+    case "rw":rwTap(b);break;
+    case "lookx":lookClose();break;
+    case "lookadd":lookAdd();break;
+    case "xqchk":xqChk();break;
+    case "xaddtxt":{const t=$("xr-nt").value.trim(),x=$("xr-nx").value.trim();if(!x){toast("متن را بچسبان.");break}const it={id:newId("w"),t:"txt",title:t||"My text",text:x,d:dkey()};D.w.unshift(it);write("w",it);xsel="u"+it.id;$("xr-nt").value="";$("xr-nx").value="";b.closest("details").open=false;xrRender();toast("متن اضافه شد؛ در لیسنینگ هم هست.");break}
+    case "xdeltxt":{if(xhSure!=="t"+id){xhSure="t"+id;b.textContent="مطمئنی؟ دوباره بزن";setTimeout(()=>{if(xhSure==="t"+id){xhSure=null;b.textContent="حذف این متن"}},4000);break}xhSure=null;removeItem("w",id);xsel="r1";xrRender();break}
+    case "xplay":xlPlay();break;
+    case "xstop":ttsStop();break;
+    case "xls":xlPlay(i);break;
+    case "xld":xlDict(i);break;
+    case "xldshow":xlDict(i,true);break;
+    case "xhload":xhLoad(id);break;
+    case "xhdel":if(xhSure==id){xhSure=null;removeItem("w",id);xhRender()}else{xhSure=id;xhRender();setTimeout(()=>{if(xhSure==id){xhSure=null;xhRender()}},4000)}break;
+  }
+});
+document.addEventListener("input",e=>{
+  const t=e.target;
+  if(t.id==="p-q")pkRender();
+  if(t.id==="xw-text"){xwCount();debounced("dw",()=>xDraft("w"),400)}
+  if(t.id==="xs-text"){xsCount();debounced("ds",()=>xDraft("s"),400)}
+});
+document.addEventListener("change",e=>{
+  const t=e.target;
+  if(t.dataset.pkon){SET.pk.on=SET.pk.on||{};SET.pk.on[t.dataset.pkon]=t.checked;saveSet();SES.p=null;pkRender();counts()}
+  if(t.dataset.set==="pk.mode"&&SES.p&&SES.p.cur!=null){const w=D.p.find(x=>x.id==SES.p.cur);SES.p.mode=w?pickMode("p",w):"f";SES.p.shown=false;SES.p.bl=null;renderRev("p")}
+  if(t.dataset.set==="pk.newDay"){SES.p=null;counts()}
+  if(t.dataset.tk!=null)tToggle(+t.dataset.tk,t.checked);
+  if(t.id==="t-sec"&&TMR){TMR.s=t.value;localStorage.setItem(TM_K,JSON.stringify(TMR))}
+  if(t.id==="xw-p"){xwShow();xDraft("w")}
+  if(t.id==="xs-part"){xsq.part=t.value;xsNew()}
+  if(t.id==="xr-sel"){xsel=t.value;lookClose();xrRender()}
+  if(t.id==="xl-sel"){xsel=t.value;xlRender()}
+  if(t.id==="xl-mode")xlRender();
+});
+setInterval(timerTick,1000);
+addEventListener("pagehide",()=>{ttsStop()});
 
 /* ================= init ================= */
 $("v-srs").innerHTML=srsHTML("v");$("g-srs").innerHTML=srsHTML("g");

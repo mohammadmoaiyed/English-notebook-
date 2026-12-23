@@ -1,0 +1,485 @@
+/* Ready-made content for the English notebook: word packs, reading/listening passages, writing and speaking prompts.
+   Format of a pack line: word|part of speech|Persian meaning|example sentence
+   Do not reorder or delete lines inside a pack: each word's progress is stored by its position. Add new words at the end. */
+window.ENB_DATA = {
+packs: [
+{id:"a2", base:1000000, name:"A2 پایه", desc:"کلمه‌های پرکاربرد روزمره؛ اول این بسته را تمام کن.", w:`
+borrow|verb|قرض گرفتن|Can I borrow your pen for a minute?
+lend|verb|قرض دادن|My brother lent me some money.
+arrive|verb|رسیدن|We arrived at the station at six.
+decide|verb|تصمیم گرفتن|She decided to study abroad.
+forget|verb|فراموش کردن|Don't forget to call your mother.
+remember|verb|به یاد آوردن، یادم بودن|I remember my first day at school.
+explain|verb|توضیح دادن|Can you explain this word to me?
+improve|verb|بهتر کردن، پیشرفت کردن|I want to improve my English.
+prefer|verb|ترجیح دادن|I prefer tea to coffee.
+describe|verb|توصیف کردن|Can you describe your best friend?
+agree|verb|موافق بودن|I agree with you.
+invite|verb|دعوت کردن|They invited us to dinner.
+hope|verb|امیدوار بودن|I hope you feel better soon.
+believe|verb|باور کردن|I can't believe it's already December.
+choose|verb|انتخاب کردن|You can choose any book you like.
+carry|verb|حمل کردن، با خود بردن|She always carries a bottle of water.
+grow|verb|رشد کردن؛ کاشتن|My father grows tomatoes in the garden.
+spend|verb|خرج کردن؛ گذراندن (وقت)|I spend two hours a day on English.
+save|verb|پس‌انداز کردن؛ نجات دادن|He is saving money for a new phone.
+win|verb|بردن، برنده شدن|Our team won the match.
+lose|verb|گم کردن؛ باختن|I lost my keys yesterday.
+change|verb|عوض کردن، تغییر دادن|You need to change trains in Tehran.
+check|verb|بررسی کردن، چک کردن|Please check your answers.
+fix|verb|تعمیر کردن|Can you fix my bike?
+order|verb|سفارش دادن|We ordered pizza for lunch.
+travel|verb|سفر کردن|I'd like to travel around the world.
+visit|verb|دیدن کردن، بازدید کردن|We visited my grandparents last weekend.
+return|verb|برگشتن؛ پس دادن|Please return the book next week.
+finish|verb|تمام کردن|I finished my homework at nine.
+continue|verb|ادامه دادن|Let's continue after the break.
+appointment|noun|قرار ملاقات (دکتر، اداری)|I have a doctor's appointment at four.
+journey|noun|سفر (مسیر رفتن)|The journey takes about three hours.
+weather|noun|هوا، آب‌وهوا|The weather is cold today.
+neighbour|noun|همسایه|Our neighbours are very friendly.
+price|noun|قیمت|The price of fruit has gone up.
+ticket|noun|بلیت|I bought two tickets for the concert.
+advice|noun|نصیحت، توصیه (غیرقابل شمارش)|Can you give me some advice?
+information|noun|اطلاعات (غیرقابل شمارش)|I need more information about the course.
+problem|noun|مشکل|There is a problem with my computer.
+reason|noun|دلیل|What is the reason for your decision?
+habit|noun|عادت|Reading before bed is a good habit.
+health|noun|سلامتی|Exercise is good for your health.
+skill|noun|مهارت|Listening is an important skill.
+subject|noun|درس؛ موضوع|Maths was my favourite subject.
+department|noun|بخش، دپارتمان|She works in the sales department.
+traffic|noun|ترافیک|There was a lot of traffic this morning.
+village|noun|روستا|My grandmother lives in a small village.
+century|noun|قرن|This building is from the 19th century.
+environment|noun|محیط زیست؛ محیط|We must protect the environment.
+experience|noun|تجربه|Travelling is a great experience.
+future|noun|آینده|What are your plans for the future?
+member|noun|عضو|He is a member of the football club.
+opinion|noun|نظر، عقیده|In my opinion, the film was boring.
+place|noun|مکان، جا|This is a nice place to live.
+rule|noun|قانون، قاعده|You must follow the rules.
+noise|noun|سروصدا|The noise from the street kept me awake.
+mistake|noun|اشتباه|Everyone makes mistakes.
+knowledge|noun|دانش|Her knowledge of history is amazing.
+salary|noun|حقوق ماهانه|He gets a good salary.
+customer|noun|مشتری|The shop has many customers on Fridays.
+busy|adjective|سرشلوغ، مشغول|I'm very busy this week.
+cheap|adjective|ارزان|This phone is cheap but good.
+expensive|adjective|گران|Living in a big city is expensive.
+dangerous|adjective|خطرناک|It's dangerous to drive fast.
+healthy|adjective|سالم|Fruit and vegetables are healthy.
+famous|adjective|مشهور|Isfahan is famous for its bridges.
+important|adjective|مهم|It's important to sleep well.
+necessary|adjective|ضروری، لازم|Is it necessary to book a table?
+popular|adjective|محبوب، پرطرفدار|Football is very popular in Iran.
+quiet|adjective|ساکت، آرام|The library is a quiet place.
+tired|adjective|خسته|I was tired after work.
+worried|adjective|نگران|She is worried about her exam.
+different|adjective|متفاوت|My sister and I are very different.
+similar|adjective|مشابه|Our houses are similar.
+polite|adjective|مؤدب|It's polite to say thank you.
+comfortable|adjective|راحت|This chair is very comfortable.
+crowded|adjective|شلوغ (پر از آدم)|The bus was crowded.
+modern|adjective|مدرن، امروزی|They live in a modern apartment.
+traditional|adjective|سنتی|Nowruz is a traditional festival.
+possible|adjective|ممکن|Is it possible to change my ticket?
+already|adverb|قبلاً، تا حالا|I have already eaten.
+still|adverb|هنوز|He still lives with his parents.
+almost|adverb|تقریباً|It's almost ten o'clock.
+especially|adverb|مخصوصاً|I love fruit, especially apples.
+probably|adverb|احتمالاً|It will probably rain tomorrow.
+suddenly|adverb|ناگهان|Suddenly the lights went out.
+usually|adverb|معمولاً|I usually get up at seven.
+recently|adverb|اخیراً|I have recently started a new job.
+together|adverb|با هم|We study together every evening.
+abroad|adverb|خارج از کشور|She wants to study abroad.
+although|conjunction|اگرچه|Although it was cold, we went out.
+because of|preposition|به خاطر، به دلیل|The flight was late because of the snow.
+during|preposition|در طول|I fell asleep during the film.
+instead of|preposition|به جای|I drank water instead of cola.
+look for|phrasal verb|دنبال چیزی گشتن|I'm looking for my glasses.
+get up|phrasal verb|بیدار شدن و بلند شدن|I get up early on weekdays.
+find out|phrasal verb|فهمیدن، پی بردن|I found out the truth yesterday.
+turn off|phrasal verb|خاموش کردن|Please turn off the lights.
+take care of|phrasal verb|مراقبت کردن از|She takes care of her little brother.
+make a decision|phrase|تصمیم گرفتن|I need to make a decision soon.
+`},
+{id:"b1", base:2000000, name:"B1 متوسط", desc:"پل بین پایه و آیلتس؛ برای Writing و Speaking بند ۵ تا ۶.", w:`
+achieve|verb|به دست آوردن، دست یافتن|She achieved her goal of running a marathon.
+afford|verb|از عهده هزینه برآمدن|We can't afford a new car this year.
+avoid|verb|اجتناب کردن، دوری کردن|Try to avoid eating too much sugar.
+complain|verb|شکایت کردن، گله کردن|He complained about the noise.
+consider|verb|در نظر گرفتن، فکر کردن به|I'm considering a change of job.
+encourage|verb|تشویق کردن|My teacher encouraged me to read more.
+expect|verb|انتظار داشتن|I expect the results next week.
+manage|verb|از پس کاری برآمدن؛ مدیریت کردن|I managed to finish the report on time.
+mention|verb|اشاره کردن، ذکر کردن|She didn't mention the problem.
+persuade|verb|متقاعد کردن|I persuaded my friend to join the class.
+recommend|verb|توصیه کردن|Can you recommend a good dictionary?
+reduce|verb|کاهش دادن|We need to reduce our energy use.
+refuse|verb|نپذیرفتن، امتناع کردن|He refused to answer the question.
+require|verb|نیاز داشتن، لازم داشتن|This job requires good English.
+suggest|verb|پیشنهاد کردن|I suggest we take a taxi.
+support|verb|حمایت کردن|My family supports my decision.
+develop|verb|توسعه دادن، رشد کردن|The city has developed quickly.
+increase|verb|افزایش یافتن، افزایش دادن|The number of students has increased.
+protect|verb|محافظت کردن|Sunscreen protects your skin.
+solve|verb|حل کردن|We solved the problem together.
+compare|verb|مقایسه کردن|Compare your answers with your partner.
+deal with|phrasal verb|رسیدگی کردن به، کنار آمدن با|She deals with customer complaints.
+give up|phrasal verb|ترک کردن، دست کشیدن|He gave up smoking last year.
+put off|phrasal verb|به تعویق انداختن|Don't put off your homework until tomorrow.
+come up with|phrasal verb|(ایده) به ذهن رسیدن، ارائه دادن|She came up with a great idea.
+run out of|phrasal verb|تمام کردن (چیزی)|We've run out of milk.
+attitude|noun|نگرش، طرز فکر|He has a positive attitude to life.
+benefit|noun|فایده، مزیت|Regular exercise has many benefits.
+challenge|noun|چالش|Learning a language is a challenge.
+community|noun|جامعه، اجتماع محلی|The library is important for the local community.
+competition|noun|رقابت؛ مسابقه|There is strong competition for jobs.
+confidence|noun|اعتماد به نفس|Practice gives you confidence.
+effect|noun|اثر، تأثیر|Stress has a bad effect on health.
+evidence|noun|شواهد، مدرک (غیرقابل شمارش)|There is no evidence that he was there.
+facility|noun|امکانات، تسهیلات|The school has excellent sports facilities.
+government|noun|دولت، حکومت|The government plans to build new roads.
+opportunity|noun|فرصت|This job is a great opportunity.
+pollution|noun|آلودگی|Air pollution is a big problem in Tehran.
+purpose|noun|هدف، منظور|What is the purpose of your visit?
+quality|noun|کیفیت|The quality of the food was excellent.
+resource|noun|منبع|Water is a valuable natural resource.
+responsibility|noun|مسئولیت|Parents have a responsibility to their children.
+solution|noun|راه‌حل|We need to find a solution quickly.
+technology|noun|فناوری|Technology has changed the way we work.
+advantage|noun|مزیت|One advantage of city life is good transport.
+disadvantage|noun|عیب، نقطه ضعف|The main disadvantage is the cost.
+crime|noun|جرم، جنایت|Crime has fallen in the area.
+income|noun|درآمد|Many families have a low income.
+employee|noun|کارمند|The company has 200 employees.
+research|noun|تحقیق، پژوهش (غیرقابل شمارش)|Research shows that sleep helps memory.
+access|noun|دسترسی|Everyone should have access to clean water.
+behaviour|noun|رفتار|The children's behaviour was excellent.
+audience|noun|مخاطبان، تماشاگران|The audience loved the show.
+average|adjective|متوسط، میانگین|The average age of students is 20.
+common|adjective|رایج، معمول|It's a common mistake.
+efficient|adjective|کارآمد|Trains are an efficient way to travel.
+essential|adjective|ضروری، حیاتی|Water is essential for life.
+familiar|adjective|آشنا|This song sounds familiar.
+financial|adjective|مالی|They are having financial problems.
+local|adjective|محلی|We buy bread from the local bakery.
+obvious|adjective|آشکار، واضح|The answer is obvious.
+patient|adjective|صبور|You need to be patient with beginners.
+reliable|adjective|قابل اعتماد|My car is old but reliable.
+serious|adjective|جدی|Pollution is a serious problem.
+suitable|adjective|مناسب|This film is not suitable for children.
+valuable|adjective|ارزشمند|Thank you for your valuable advice.
+anxious|adjective|مضطرب، نگران|I always feel anxious before exams.
+independent|adjective|مستقل|She is very independent.
+generous|adjective|سخاوتمند|He is generous with his time.
+rapid|adjective|سریع|There has been a rapid increase in prices.
+actually|adverb|در واقع|Actually, I don't like coffee.
+gradually|adverb|به تدریج|My English is gradually improving.
+however|adverb|با این حال|The plan is good. However, it is expensive.
+therefore|adverb|بنابراین|He was ill; therefore, he stayed at home.
+eventually|adverb|سرانجام، در نهایت|We eventually found the hotel.
+unless|conjunction|مگر اینکه|You will fail unless you study.
+whereas|conjunction|در حالی که (برای تضاد)|I like tea, whereas my wife prefers coffee.
+despite|preposition|با وجود|Despite the rain, we enjoyed the trip.
+in addition|phrase|علاوه بر این|In addition, the hotel has a pool.
+on the other hand|phrase|از طرف دیگر|On the other hand, cities are noisy.
+take part in|phrase|شرکت کردن در|Over 100 students took part in the competition.
+pay attention to|phrase|توجه کردن به|Pay attention to the teacher.
+make progress|phrase|پیشرفت کردن|You are making good progress.
+have an impact on|phrase|تأثیر داشتن بر|Screens have an impact on how well children sleep.
+influence|verb|تأثیر گذاشتن بر|My parents influenced my choice of career.
+prevent|verb|جلوگیری کردن|Washing your hands can prevent illness.
+provide|verb|فراهم کردن، ارائه دادن|The hotel provides free breakfast.
+replace|verb|جایگزین کردن|Robots may replace some workers.
+attract|verb|جذب کردن|The city attracts millions of tourists.
+recognise|verb|شناختن، تشخیص دادن|I didn't recognise you with short hair.
+affect|verb|تأثیر گذاشتن بر|Bad weather affected our plans.
+waste|verb|هدر دادن|Don't waste your time.
+earn|verb|(پول) درآوردن|She earns a good salary.
+apply for|phrasal verb|درخواست دادن برای|I applied for a job at a bank.
+public transport|noun|حمل‌ونقل عمومی|Public transport in this city is cheap.
+career|noun|حرفه، مسیر شغلی|He wants a career in medicine.
+degree|noun|مدرک دانشگاهی؛ درجه|She has a degree in engineering.
+equipment|noun|تجهیزات (غیرقابل شمارش)|The gym has modern equipment.
+generation|noun|نسل|The younger generation uses technology more.
+`},
+{id:"b2", base:3000000, name:"B2 پیشرفته", desc:"کلمه‌های Writing و Speaking آیلتس برای بند ۶.۵ به بالا.", w:`
+acknowledge|verb|پذیرفتن، تصدیق کردن|He acknowledged that he had made a mistake.
+adapt|verb|سازگار شدن، تطبیق دادن|Children adapt quickly to new environments.
+anticipate|verb|پیش‌بینی کردن، انتظار داشتن|We anticipate a rise in demand.
+assess|verb|ارزیابی کردن|Teachers assess students' progress regularly.
+contribute|verb|سهم داشتن، کمک کردن|Cars contribute to air pollution.
+deteriorate|verb|بدتر شدن|His health deteriorated quickly.
+emphasise|verb|تأکید کردن|The report emphasises the need for change.
+enhance|verb|بهبود بخشیدن (کیفیت)|Good lighting can enhance a room.
+ensure|verb|اطمینان حاصل کردن|Please ensure that all doors are locked.
+exaggerate|verb|اغراق کردن|He tends to exaggerate his problems.
+implement|verb|اجرا کردن (طرح، قانون)|The government implemented a new tax.
+justify|verb|توجیه کردن|How can you justify such high prices?
+maintain|verb|حفظ کردن، نگه داشتن|It's important to maintain a healthy weight.
+overcome|verb|غلبه کردن بر|She overcame her fear of flying.
+participate|verb|شرکت کردن|All students must participate in the discussion.
+pursue|verb|دنبال کردن (هدف، شغل)|He decided to pursue a career in law.
+restrict|verb|محدود کردن|The new law restricts the use of plastic bags.
+undermine|verb|تضعیف کردن|Constant criticism can undermine confidence.
+tackle|verb|مقابله کردن با، رسیدگی کردن به|We must tackle climate change now.
+cope with|phrasal verb|کنار آمدن با|Many students struggle to cope with stress.
+account for|phrasal verb|(درصدی را) تشکیل دادن؛ توضیح دادن|Women account for 60% of the workforce.
+bring about|phrasal verb|باعث شدن، به وجود آوردن|The internet brought about huge changes.
+abundance|noun|فراوانی|The region has an abundance of fresh water.
+burden|noun|بار، فشار (مسئولیت)|Rising costs are a burden on families.
+consequence|noun|پیامد، نتیجه|Climate change has serious consequences.
+controversy|noun|جنجال، بحث‌برانگیزی|The decision caused a lot of controversy.
+criticism|noun|انتقاد|The plan received strong criticism.
+demand|noun|تقاضا|There is a high demand for nurses.
+drawback|noun|عیب، ایراد|The main drawback is the high cost.
+expenditure|noun|هزینه، مخارج|Government expenditure on health has risen.
+incentive|noun|انگیزه، مشوق|Tax cuts are an incentive for businesses.
+infrastructure|noun|زیرساخت|The country needs better infrastructure.
+obstacle|noun|مانع|Lack of money is the main obstacle.
+outcome|noun|نتیجه، پیامد|The outcome of the election was surprising.
+perspective|noun|دیدگاه|Travel gives you a new perspective on life.
+priority|noun|اولویت|Education should be a top priority.
+shortage|noun|کمبود|There is a shortage of teachers.
+trend|noun|روند، گرایش|There is a growing trend towards online shopping.
+welfare|noun|رفاه|The government is responsible for public welfare.
+workforce|noun|نیروی کار|Women make up half of the workforce.
+lifestyle|noun|سبک زندگی|An inactive lifestyle can cause health problems.
+inequality|noun|نابرابری|Income inequality is increasing in many countries.
+awareness|noun|آگاهی|We need to raise awareness of the issue.
+alternative|noun|جایگزین، گزینه دیگر|Cycling is a healthy alternative to driving.
+phenomenon|noun|پدیده|Globalisation is a modern phenomenon.
+adequate|adjective|کافی، مناسب|Many people lack adequate housing.
+beneficial|adjective|سودمند، مفید|Exercise is beneficial to mental health.
+considerable|adjective|قابل توجه|The project cost a considerable amount of money.
+crucial|adjective|حیاتی، بسیار مهم|Sleep is crucial for learning.
+detrimental|adjective|زیان‌آور|Smoking is detrimental to health.
+inevitable|adjective|اجتناب‌ناپذیر|Change is inevitable.
+reluctant|adjective|بی‌میل، اکراه‌دار|He was reluctant to admit his mistake.
+sustainable|adjective|پایدار|We need sustainable sources of energy.
+widespread|adjective|گسترده، رایج|There is widespread support for the plan.
+vulnerable|adjective|آسیب‌پذیر|Elderly people are vulnerable to the cold.
+substantial|adjective|قابل توجه، زیاد|There was a substantial increase in sales.
+urban|adjective|شهری|Urban areas are becoming more crowded.
+rural|adjective|روستایی|Many young people leave rural areas.
+affordable|adjective|مقرون‌به‌صرفه|The city needs more affordable housing.
+harmful|adjective|مضر|Plastic is harmful to sea life.
+excessive|adjective|بیش از حد|Excessive screen time can harm children's eyes.
+fundamental|adjective|اساسی، بنیادی|Education is a fundamental right.
+consequently|adverb|در نتیجه|He didn't study; consequently, he failed.
+furthermore|adverb|علاوه بر این|Furthermore, the plan is too expensive.
+nevertheless|adverb|با این وجود|It was raining. Nevertheless, we went out.
+significantly|adverb|به‌طور قابل توجهی|Prices have risen significantly.
+increasingly|adverb|به‌طور فزاینده|English is increasingly important for jobs.
+predominantly|adverb|عمدتاً|The audience was predominantly young.
+arguably|adverb|می‌توان گفت (احتمالاً)|It is arguably the best film of the year.
+whereby|conjunction|که به‌وسیله آن (رسمی)|They introduced a system whereby workers can choose their hours.
+in terms of|phrase|از نظر|In terms of cost, the bus is the best option.
+as a result of|phrase|در نتیجه‌ی|As a result of the storm, many flights were cancelled.
+to a large extent|phrase|تا حد زیادی|I agree with this view to a large extent.
+play a key role in|phrase|نقش کلیدی داشتن در|Parents play a key role in a child's education.
+raise awareness|phrase|آگاهی را بالا بردن|The campaign aims to raise awareness of recycling.
+pose a threat to|phrase|تهدیدی برای ... بودن|Plastic pollution poses a threat to marine life.
+allocate|verb|اختصاص دادن|The government allocated more money to schools.
+discourage|verb|دلسرد کردن، منصرف کردن|High prices discourage people from buying.
+eliminate|verb|حذف کردن، از بین بردن|We cannot eliminate risk completely.
+foster|verb|پرورش دادن، تقویت کردن|Team sports foster cooperation.
+generate|verb|تولید کردن، ایجاد کردن|Tourism generates a lot of income.
+neglect|verb|غفلت کردن، نادیده گرفتن|Some parents neglect their children's emotional needs.
+promote|verb|ترویج کردن؛ ارتقا دادن|The campaign promotes healthy eating.
+regulate|verb|تنظیم و کنترل کردن (با قانون)|The government should regulate social media.
+cooperation|noun|همکاری|International cooperation is needed to protect the oceans.
+commitment|noun|تعهد|Learning a language requires commitment.
+emission|noun|انتشار (گاز)|Carbon emissions must be reduced.
+authority|noun|مقام مسئول؛ اختیار|Local authorities should improve public transport.
+productivity|noun|بهره‌وری|Working from home can increase productivity.
+sedentary|adjective|کم‌تحرک|Office workers often have a sedentary lifestyle.
+prosperous|adjective|مرفه، پررونق|The city became prosperous through trade.
+inadequate|adjective|ناکافی|The hospital has inadequate equipment.
+ambitious|adjective|بلندپرواز|She is very ambitious and wants to be a manager.
+compulsory|adjective|اجباری|Education is compulsory until the age of 18.
+diverse|adjective|متنوع|London is a diverse city.
+outweigh|verb|بیشتر بودن (اهمیت یا وزن)|The benefits outweigh the drawbacks.
+take into account|phrase|در نظر گرفتن|We must take cost into account.
+`},
+{id:"ac", base:4000000, name:"آکادمیک آیلتس", desc:"کلمه‌های آکادمیک Reading و Writing (Task 1 و Task 2).", w:`
+analyse|verb|تحلیل کردن|The study analyses data from 30 countries.
+approach|noun|رویکرد، روش|We need a new approach to the problem.
+assume|verb|فرض کردن|Many people assume that technology is always good.
+concept|noun|مفهوم|The concept of time differs between cultures.
+constitute|verb|تشکیل دادن|Women constitute half of the population.
+context|noun|زمینه، بافت|You can guess the meaning from the context.
+derive|verb|سرچشمه گرفتن؛ به دست آوردن|Many English words derive from Latin.
+distribute|verb|توزیع کردن|Food was distributed to the villagers.
+establish|verb|تأسیس کردن؛ برقرار کردن|The university was established in 1934.
+estimate|verb|تخمین زدن|Experts estimate that the population will double.
+factor|noun|عامل|Cost is an important factor.
+function|noun|کارکرد، نقش|The main function of the heart is to pump blood.
+identify|verb|شناسایی کردن|The study identified three main causes.
+indicate|verb|نشان دادن|The figures indicate a rise in unemployment.
+interpret|verb|تفسیر کردن|The data can be interpreted in different ways.
+issue|noun|موضوع، مسئله|Climate change is a global issue.
+method|noun|روش|This method is cheap and effective.
+occur|verb|رخ دادن|The accident occurred at night.
+percent|noun|درصد|Twenty percent of students live on campus.
+period|noun|دوره، مدت|Over the same period, sales doubled.
+policy|noun|سیاست، خط‌مشی|The government's housing policy has failed.
+principle|noun|اصل|Equality is an important principle.
+proportion|noun|نسبت، سهم|A large proportion of the budget goes on health.
+range|noun|محدوده، طیف|The shop sells a wide range of products.
+region|noun|منطقه|The northern region gets more rain.
+significant|adjective|قابل توجه، مهم|There was a significant drop in sales.
+source|noun|منبع|The sun is a source of energy.
+specific|adjective|مشخص، خاص|Can you give a specific example?
+structure|noun|ساختار|The structure of the essay is clear.
+theory|noun|نظریه|Darwin's theory of evolution changed science.
+vary|verb|متفاوت بودن، تغییر کردن|Prices vary from shop to shop.
+aspect|noun|جنبه|Money affects every aspect of life.
+category|noun|دسته، طبقه|The products fall into three categories.
+decline|verb|کاهش یافتن|The number of smokers has declined.
+fluctuate|verb|نوسان داشتن|Oil prices fluctuated throughout the year.
+peak|verb|به اوج رسیدن|Sales peaked in July at 500 units.
+remain stable|phrase|ثابت ماندن|The figure remained stable at around 20%.
+a sharp rise|phrase|افزایش شدید|There was a sharp rise in house prices.
+a slight decrease|phrase|کاهش جزئی|The chart shows a slight decrease in 2010.
+respectively|adverb|به ترتیب|The figures for 2000 and 2010 were 10% and 15% respectively.
+approximately|adverb|تقریباً|Approximately 60% of people own a car.
+illustrate|verb|نشان دادن، به تصویر کشیدن|The graph illustrates changes in population.
+the majority of|phrase|اکثریت|The majority of people prefer to live in cities.
+a minority of|phrase|اقلیتی از|Only a minority of students walk to school.
+contrast|noun|تضاد، تفاوت|In contrast, sales in Asia increased.
+emerge|verb|پدیدار شدن، معلوم شدن|New problems emerged during the project.
+evaluate|verb|ارزیابی کردن|We need to evaluate the results carefully.
+hypothesis|noun|فرضیه|The results support the hypothesis.
+implication|noun|پیامد، دلالت|The findings have important implications for teachers.
+justification|noun|توجیه|There is no justification for violence.
+mechanism|noun|سازوکار|The body has a natural defence mechanism.
+objective|noun|هدف|The main objective is to reduce costs.
+perceive|verb|درک کردن، تلقی کردن|Many people perceive science as difficult.
+prior to|preposition|قبل از (رسمی)|Prior to 1990, few people had computers.
+rely on|phrasal verb|متکی بودن به|Many farmers rely on rain for their crops.
+sufficient|adjective|کافی|There is not sufficient evidence.
+transform|verb|متحول کردن، دگرگون کردن|The internet has transformed education.
+ultimately|adverb|در نهایت|Ultimately, the decision is yours.
+underlying|adjective|اساسی، زیربنایی|We must deal with the underlying causes of crime.
+undergo|verb|دستخوش ... شدن، متحمل شدن|The city has undergone major changes.
+virtually|adverb|تقریباً، عملاً|Virtually everyone has a mobile phone.
+legislation|noun|قوانین، قانون‌گذاری|New legislation protects workers' rights.
+it is widely believed that|phrase|به‌طور گسترده باور دارند که|It is widely believed that exercise reduces stress.
+there is no doubt that|phrase|شکی نیست که|There is no doubt that technology has changed our lives.
+from my perspective|phrase|از دیدگاه من|From my perspective, the benefits are greater.
+to sum up|phrase|به‌طور خلاصه، در پایان|To sum up, both views have some merit.
+`},
+{id:"pv", base:5000000, name:"Phrasal verbs پرکاربرد", desc:"فعل‌های دوکلمه‌ای که در Speaking و Listening زیاد می‌آیند.", w:`
+look after|phrasal verb|مراقبت کردن از|She looks after her grandmother.
+look forward to|phrasal verb|مشتاقانه منتظر بودن|I'm looking forward to the holidays.
+look up|phrasal verb|(در دیکشنری) جستجو کردن|Look up new words in a dictionary.
+carry on|phrasal verb|ادامه دادن|Carry on with your work.
+get on with|phrasal verb|رابطه خوب داشتن با|I get on well with my colleagues.
+get over|phrasal verb|بهبود یافتن از، کنار آمدن با|It took him weeks to get over the flu.
+figure out|phrasal verb|فهمیدن، سر درآوردن|I can't figure out this problem.
+set up|phrasal verb|راه‌اندازی کردن|She set up her own business.
+take up|phrasal verb|(سرگرمی) را شروع کردن|I've taken up swimming.
+turn down|phrasal verb|رد کردن (پیشنهاد)؛ کم کردن (صدا)|He turned down the job offer.
+show up|phrasal verb|حاضر شدن، پیدا شدن|He showed up late for the meeting.
+point out|phrasal verb|اشاره کردن، خاطرنشان کردن|She pointed out a mistake in my essay.
+break down|phrasal verb|خراب شدن (ماشین)|Our car broke down on the motorway.
+bring up|phrasal verb|بزرگ کردن (بچه)؛ مطرح کردن|She was brought up by her grandparents.
+call off|phrasal verb|لغو کردن|The match was called off because of rain.
+catch up with|phrasal verb|عقب‌افتادگی را جبران کردن؛ رسیدن به|I need to catch up with my homework.
+cut down on|phrasal verb|مصرف چیزی را کم کردن|I'm trying to cut down on sugar.
+drop out|phrasal verb|ترک تحصیل کردن، کنار کشیدن|He dropped out of university.
+fill in|phrasal verb|پر کردن (فرم)|Please fill in this form.
+go on|phrasal verb|ادامه داشتن؛ اتفاق افتادن|What's going on here?
+hand in|phrasal verb|تحویل دادن|Hand in your essays on Monday.
+keep up with|phrasal verb|هم‌پای ... ماندن|It's hard to keep up with new technology.
+make up|phrasal verb|تشکیل دادن؛ از خود ساختن؛ آشتی کردن|Women make up 40% of the staff.
+pick up|phrasal verb|برداشتن؛ کم‌کم یاد گرفتن؛ دنبال کسی رفتن|I picked up some Spanish on holiday.
+put up with|phrasal verb|تحمل کردن|I can't put up with this noise.
+run into|phrasal verb|تصادفی کسی را دیدن|I ran into an old friend yesterday.
+sort out|phrasal verb|حل‌وفصل کردن، مرتب کردن|Let's sort out this problem.
+take after|phrasal verb|شبیه (یکی از والدین) بودن|She takes after her mother.
+take off|phrasal verb|بلند شدن (هواپیما)؛ درآوردن (لباس)|The plane took off on time.
+work out|phrasal verb|ورزش کردن؛ حل کردن|I work out three times a week.
+go up|phrasal verb|بالا رفتن، افزایش یافتن|Prices have gone up again.
+go down|phrasal verb|پایین آمدن، کاهش یافتن|Unemployment has gone down.
+come across|phrasal verb|به‌طور اتفاقی پیدا کردن|I came across an interesting article.
+end up|phrasal verb|در نهایت ... شدن، سر درآوردن|We ended up staying at home.
+grow up|phrasal verb|بزرگ شدن|I grew up in Shiraz.
+look into|phrasal verb|بررسی کردن|The police are looking into the case.
+stand for|phrasal verb|مخفف ... بودن|What does IELTS stand for?
+turn up|phrasal verb|حاضر شدن؛ زیاد کردن (صدا)|Only five people turned up.
+be made up of|phrasal verb|تشکیل شده بودن از|The team is made up of ten people.
+hold on|phrasal verb|صبر کردن (مثلاً پشت تلفن)|Hold on, I'll get a pen.
+`}
+],
+
+/* Reading and listening passages, written for this notebook. q: questions, o: options, a: index of the right option. */
+read: [
+{id:"r1", lvl:"A2", title:"My Morning Routine", text:`I usually get up at half past six. First, I drink a glass of water and open the window. Then I have a quick shower and get dressed. For breakfast, I eat bread, cheese and a boiled egg, and I drink a cup of tea. I don't like coffee in the morning.
+At seven fifteen, I leave home and walk to the bus stop. The bus is often crowded, so I listen to an English podcast on my phone. The journey takes about forty minutes. I arrive at work at eight. On Fridays I don't work, so I get up late and have a big breakfast with my family.`,
+q:[{q:"He drinks coffee every morning.",o:["True","False","Not given"],a:1},{q:"The bus journey takes about forty minutes.",o:["True","False","Not given"],a:0},{q:"His wife cooks breakfast on Fridays.",o:["True","False","Not given"],a:2}]},
+{id:"r2", lvl:"A2", title:"A Weekend in Isfahan", text:`Last month, my friend Reza and I travelled to Isfahan by train. The journey was long, but it was comfortable and cheap. We stayed in a small traditional hotel near the main square.
+On the first day, we visited Naqsh-e Jahan Square. It is one of the biggest squares in the world, and it is very beautiful at night. We walked around the old bazaar and bought some gifts for our families. In the evening, we went to Si-o-se Pol, a famous bridge. Many people were sitting by the river and talking.
+On the second day, it rained, so we visited a museum. We returned to Tehran on Saturday evening. I was tired, but I want to go back again soon.`,
+q:[{q:"They travelled to Isfahan by bus.",o:["True","False","Not given"],a:1},{q:"What did they do in the bazaar?",o:["They ate lunch","They bought gifts","They met Reza's family"],a:1},{q:"Why did they visit a museum?",o:["Because it was raining","Because it was free","Because Reza wanted to"],a:0}]},
+{id:"r3", lvl:"B1", title:"Why Sleep Matters", text:`Many people believe that sleeping less gives them more time to work or study. However, research shows that this is usually a mistake. While we sleep, the brain organises the information we learned during the day and stores it in long-term memory. Students who sleep well before an exam often remember more than students who stay up late revising.
+Lack of sleep also affects our mood and health. People who regularly sleep less than six hours are more likely to feel anxious and to catch colds. They also find it harder to concentrate.
+Experts recommend that adults sleep between seven and nine hours a night. Some simple habits can help: going to bed at the same time every day, avoiding screens for an hour before bed, and not drinking coffee in the evening.`,
+q:[{q:"According to the text, sleep helps the brain to store information.",o:["True","False","Not given"],a:0},{q:"How many hours do experts recommend for adults?",o:["Six to seven","Seven to nine","Nine to ten"],a:1},{q:"The text says that reading before bed improves sleep.",o:["True","False","Not given"],a:2}]},
+{id:"r4", lvl:"B1", title:"Working from Home", text:`In the past few years, a growing number of people have started to work from home. For many employees, the biggest advantage is that they do not have to travel to the office. This saves both time and money, and it reduces traffic and air pollution in big cities.
+However, working from home also has some disadvantages. Some people find it difficult to separate their work from their family life, so they end up working longer hours. Others feel lonely because they miss talking to their colleagues.
+Many companies now offer a mix of the two: employees work at home for two or three days a week and spend the rest of the week in the office. Supporters of this model say that it gives workers flexibility while keeping the team spirit alive.`,
+q:[{q:"Working from home can reduce air pollution.",o:["True","False","Not given"],a:0},{q:"What problem do some home workers have?",o:["They earn less money","They feel lonely","They lose their jobs"],a:1},{q:"Most companies have stopped home working.",o:["True","False","Not given"],a:1}]},
+{id:"r5", lvl:"B2", title:"Green Spaces in Cities", text:`As cities expand, parks and other green spaces are often the first areas to be sacrificed for new housing and roads. Yet a substantial body of research suggests that urban greenery is far from a luxury. Trees lower street temperatures during heatwaves, absorb rainwater that would otherwise flood drains, and filter some of the pollutants produced by traffic.
+The benefits are not only environmental. Studies in several countries have found that people who live within a short walk of a park tend to exercise more and report lower levels of stress. Green spaces also provide places where neighbours meet, which can strengthen a sense of community.
+Critics argue that land in city centres is too valuable to leave undeveloped, particularly when there is a shortage of affordable housing. Many planners, however, believe the two goals are not incompatible: rooftop gardens, tree-lined streets and small 'pocket parks' can add greenery without taking up large plots of land.`,
+q:[{q:"Trees can help to reduce flooding.",o:["True","False","Not given"],a:0},{q:"What do critics of green spaces say?",o:["Parks are dangerous at night","City land is too valuable","Trees cause pollution"],a:1},{q:"Pocket parks are more popular than large parks.",o:["True","False","Not given"],a:2}]},
+{id:"r6", lvl:"B2", title:"The Rise of Online Learning", text:`Online courses were once seen as a poor substitute for classroom teaching. Over the last decade, however, they have become a mainstream part of education. Universities now offer entire degrees online, and millions of adults take short courses to update their professional skills.
+The most obvious advantage is flexibility. Learners can study at their own pace, from any location, and often at a lower cost than traditional programmes. This has opened up opportunities for people who live far from universities or who work full-time.
+Nevertheless, online learning has drawbacks. Completion rates for free online courses are notoriously low, partly because learners lack the motivation that comes from regular contact with teachers and classmates. Practical subjects, such as medicine or engineering, are also difficult to teach entirely online.
+Many educators now favour 'blended' learning, which combines online materials with face-to-face sessions. In their view, technology works best when it supports good teaching rather than replacing it.`,
+q:[{q:"Online courses have always been considered as good as classroom teaching.",o:["True","False","Not given"],a:1},{q:"Why do many learners not finish free online courses?",o:["The courses are too expensive","They lack motivation","The internet is too slow"],a:1},{q:"What is 'blended' learning?",o:["Learning two subjects at once","Online and face-to-face learning together","Learning only with videos"],a:1}]},
+{id:"r7", lvl:"B2", title:"Plastic in the Oceans", text:`Every year, millions of tonnes of plastic waste end up in the world's oceans. Much of it comes from land, carried by rivers or blown from badly managed rubbish sites. Because plastic does not biodegrade, it can remain in the water for hundreds of years, slowly breaking into tiny pieces known as microplastics.
+These particles pose a serious threat to marine life. Sea birds, turtles and fish often mistake plastic for food, which can block their digestive systems. Microplastics have also been found in seafood and even in drinking water, although scientists are still investigating the effects on human health.
+Governments have responded in different ways. Some have banned single-use plastic bags and straws, while others have introduced deposit schemes that pay people to return bottles. Environmental groups argue that such measures are a step in the right direction but insist that the most effective solution is to reduce plastic production in the first place.`,
+q:[{q:"Most ocean plastic comes from ships.",o:["True","False","Not given"],a:1},{q:"Scientists know exactly how microplastics affect human health.",o:["True","False","Not given"],a:1},{q:"What do environmental groups consider the best solution?",o:["Deposit schemes","Banning straws","Producing less plastic"],a:2}]}
+],
+
+/* Writing prompts. lvl decides the target word count. */
+wprompts: [
+{lvl:"A2", min:50, t:"Write about your daily routine. What do you do in the morning, afternoon and evening?"},
+{lvl:"A2", min:50, t:"Describe your family. How many people are there? What do they do?"},
+{lvl:"A2", min:50, t:"What did you do last weekend? Use the past simple."},
+{lvl:"A2", min:50, t:"Describe your favourite place in your city and say why you like it."},
+{lvl:"A2", min:50, t:"Write about your plans for next summer. Use 'going to' and 'will'."},
+{lvl:"B1", min:120, t:"Write an email to an English friend. Invite them to visit your city and suggest things you can do together."},
+{lvl:"B1", min:120, t:"Some people prefer to live in a big city, while others prefer a small town. Which do you prefer and why?"},
+{lvl:"B1", min:120, t:"Describe a person who has influenced your life. Explain how they influenced you."},
+{lvl:"Task 1", min:150, t:"The table shows the percentage of households with internet access in three countries. Country A: 2005: 40%, 2015: 75%, 2025: 95%. Country B: 2005: 10%, 2015: 45%, 2025: 80%. Country C: 2005: 55%, 2015: 70%, 2025: 72%. Summarise the information by selecting and reporting the main features, and make comparisons where relevant."},
+{lvl:"Task 1", min:150, t:"A line graph shows the average monthly temperature in two cities over a year. City X rises from 2°C in January to 30°C in July, then falls to 4°C in December. City Y stays between 18°C and 24°C all year. Summarise the main features and make comparisons."},
+{lvl:"Task 2", min:250, t:"Some people think that the best way to reduce traffic in cities is to make public transport free. To what extent do you agree or disagree?"},
+{lvl:"Task 2", min:250, t:"Nowadays many people work from home. Do the advantages of this outweigh the disadvantages?"},
+{lvl:"Task 2", min:250, t:"Some people believe that children should start learning a foreign language at primary school, while others think they should wait until secondary school. Discuss both views and give your own opinion."},
+{lvl:"Task 2", min:250, t:"In many countries, young people are spending more and more time on social media. What problems does this cause, and what can be done to solve them?"},
+{lvl:"Task 2", min:250, t:"Governments should spend more money on protecting the environment than on building new roads and airports. To what extent do you agree or disagree?"},
+{lvl:"Task 2", min:250, t:"Some people say that university education should be free for everyone. Others think students should pay for it. Discuss both views and give your opinion."}
+],
+
+/* Speaking questions in the IELTS format. */
+speak: {
+p1:["Do you work or are you a student?","What do you like about the area where you live?","What do you usually do at the weekend?","How often do you use your mobile phone?","What kind of food do you like?","Do you prefer hot or cold weather? Why?","What did you enjoy doing when you were a child?","Do you like reading? What kind of books?","How do you usually travel to work or university?","What are your plans for the next few years?","Do you like music? What kind?","Is it easy to make friends where you live?"],
+p2:[
+"Describe a person you admire.\n- who this person is\n- how you know them\n- what they have done\nand explain why you admire them.",
+"Describe a place you visited that you really enjoyed.\n- where it was\n- when you went there\n- what you did there\nand explain why you enjoyed it.",
+"Describe a skill you would like to learn.\n- what the skill is\n- why you want to learn it\n- how you would learn it\nand explain how it would help you.",
+"Describe a book or film that made you think.\n- what it was\n- when you read or watched it\n- what it was about\nand explain why it made you think.",
+"Describe an important decision you made.\n- what the decision was\n- when you made it\n- who helped you\nand explain why it was important.",
+"Describe a piece of technology you use every day.\n- what it is\n- when you started using it\n- what you use it for\nand explain how your life would be different without it."
+],
+p3:["Why do some young people admire famous people more than their parents?","How has tourism changed your country?","Is it better to learn a skill from a teacher or from the internet?","Do you think people read less than in the past? Why?","Should governments make all important decisions for citizens?","How will technology change the way people work in the future?","What are the advantages and disadvantages of living in a big city?","Why is learning English so important for young people today?"]
+}
+};
