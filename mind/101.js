@@ -1525,6 +1525,1034 @@ fa:`یک دقیقه آماده شو و دو دقیقه درباره‌ی یک م
 ans:`Self-check: ✔ notes for all four points ✔ an introduction and a conclusion ✔ past tenses ✔ at least 5 different adjectives ✔ close to 2 minutes.`}
 ]}
 ]});
+U.push({n:5,t:"Consumerism",fa:"مصرف‌گرایی و خرید",skills:[
+{k:"R",p:87,aims:["identify topic sentences","identify main and supporting ideas","match headings with paragraphs","use will and going to"],
+en:`**Matching headings** is one of the hardest Reading tasks for many students, because it tests whether you understand the **main idea** of a whole paragraph, not just a detail.
+
+The key concept is the **topic sentence**: the one sentence that sums up the paragraph. Everything else in the paragraph is **supporting ideas** (examples, evidence, reasons). The topic sentence is *often* the first sentence – but not always; sometimes it's the second, or the last.
+
+The heading is a **paraphrase** of the topic sentence: synonyms (*change → adapt*), antonyms (*survive → die*), or a short creative phrase (*Adapt or die*). There are always **more headings than paragraphs**.
+
+Grammar: **will** (predictions, beliefs) vs **going to** (plans, or a change that has already started).`,
+fa:`**تطبیق عنوان‌ها (Matching headings)** برای خیلی‌ها یکی از سخت‌ترین تمرین‌های ریدینگ است، چون می‌سنجد **ایده‌ی اصلی** کل پاراگراف را می‌فهمی یا نه، نه فقط یک جزئیات.
+
+مفهوم کلیدی **جمله‌ی موضوع (topic sentence)** است: جمله‌ای که کل پاراگراف را خلاصه می‌کند. بقیه‌ی پاراگراف **ایده‌های پشتیبان** هستند (مثال، شاهد، دلیل). جمله‌ی موضوع *اغلب* جمله‌ی اول است ولی نه همیشه؛ گاهی دومی یا آخری.
+
+عنوان، **بازنویسی** جمله‌ی موضوع است: مترادف (*change ← adapt*)، متضاد (*survive ← die*) یا یک عبارت کوتاه خلاقانه (*Adapt or die* = تغییر کن یا بمیر). همیشه **عنوان‌ها از پاراگراف‌ها بیشترند**.
+
+گرامر: **will** (پیش‌بینی، باور) در برابر **going to** (برنامه، یا تغییری که از الان شروع شده).`,
+steps:[
+{ex:"01",p:87,t:"Lead-in: what can you do at a mall?",
+en:`Decide which activities can be done at a mall (in the text, all of them!) and which you see in the pictures. New collocations: *rent an apartment, have a beauty treatment, a health check, an expensive meal*.`,
+fa:`تشخیص بده کدام فعالیت‌ها در مرکز خرید انجام می‌شود (طبق متن، همه‌شان!) و کدام در تصویرهاست. هم‌آیی‌های جدید: *rent an apartment (اجاره‌ی آپارتمان)، have a beauty treatment (خدمات زیبایی)، a health check (چکاپ)، an expensive meal*.`,
+ans:`According to the text, all these activities can be done at a mall. The pictures show a climbing wall, a beauty treatment, skiing, a health check and an expensive meal.`},
+{ex:"02",p:88,t:"Skim in one minute, answer from memory",
+en:`Read the text in one minute, then answer three questions **without looking**. Question 3 (past, present or future?) is about **time focus** – noticing *will, going to, in the future* tells you the text is about the future.`,
+fa:`متن را یک دقیقه بخوان و بعد **بدون نگاه کردن** به سه سؤال جواب بده. سؤال ۳ (گذشته، حال یا آینده؟) درباره‌ی **تمرکز زمانی** است؛ دیدن *will، going to، in the future* نشان می‌دهد متن درباره‌ی آینده است.`,
+ans:`1 All of the activities are mentioned · 2 the US, China, the Middle East, East Asia, Bangkok, Singapore, Madrid, London · 3 the present and the future.`},
+{ex:"03",p:89,t:"Topic sentence and supporting evidence (paragraph B)",
+en:`Read the box: paragraph A's topic sentence is *Malls need to change to survive* – the other sentences are evidence for it.
+Now find two pieces of evidence for paragraph B's topic sentence (*Malls are becoming bigger and better all over the world*). Evidence = facts that prove the claim (numbers, places, examples).`,
+fa:`کادر را بخوان: جمله‌ی موضوع پاراگراف A این است: *Malls need to change to survive* (مراکز خرید باید برای زنده ماندن تغییر کنند)؛ بقیه‌ی جمله‌ها شاهد آن هستند.
+حالا برای جمله‌ی موضوع پاراگراف B (*مراکز خرید در همه‌جای دنیا بزرگ‌تر و بهتر می‌شوند*) دو شاهد پیدا کن. شاهد = واقعیت‌هایی که ادعا را ثابت می‌کنند (عدد، مکان، مثال).`,
+ans:`(1) Asia, not the US, is now the 'mall capital' of the world and is home to the five largest malls · (2) China is home to the two largest.`},
+{ex:"04",p:89,t:"Find the topic sentences in C, D and E",
+en:`Find the topic sentence of three paragraphs. Test each candidate: *Do all the other sentences in the paragraph support this one?* If yes, it's the topic sentence. Check the first sentence first, then the last.`,
+fa:`جمله‌ی موضوع سه پاراگراف را پیدا کن. هر گزینه را آزمایش کن: *آیا بقیه‌ی جمله‌های پاراگراف از این جمله پشتیبانی می‌کنند؟* اگر بله، همان جمله‌ی موضوع است. اول جمله‌ی اول را چک کن، بعد آخری را.`,
+ans:`C: Malls are becoming 'the new downtown', with cinemas, bowling alleys and even concert halls. · D: Mall owners are going to need to think of new ideas to remain in business. · E: Malls will need to consider the environment too.`},
+{ex:"05",p:89,t:"Add a supporting idea (in your own words)",
+en:`Add one more supporting idea for C, D and E – **in your own words**. Paraphrasing what you read is excellent practice for both Reading and Writing.`,
+fa:`برای C، D و E یک ایده‌ی پشتیبان دیگر اضافه کن – **با کلمه‌های خودت**. بازنویسی چیزی که خوانده‌ای تمرین عالی برای ریدینگ و رایتینگ است.`,
+ans:`Possible: C – there will be fine dining / spas, gyms and galleries / more apartments and offices · D – pop-up shops and stalls at different times of the year · E – reachable by public transport / natural heat and light / more plants, trees and water features.`},
+{ex:"06",p:90,t:"Read the list of headings",
+en:`Read five headings for paragraphs B–E (one is extra). Before matching, **translate each heading into a simple idea**: *Innovate and stay alive* = new ideas to survive; *Expanding and improving* = bigger and better; *A new city centre* = malls replacing downtown.`,
+fa:`پنج عنوان برای پاراگراف‌های B تا E را بخوان (یکی اضافه است). قبل از تطبیق، **هر عنوان را به یک ایده‌ی ساده ترجمه کن**: *Innovate and stay alive* = ایده‌ی نو برای زنده ماندن؛ *Expanding and improving* = بزرگ‌تر و بهتر شدن؛ *A new city centre* = مرکز خرید جای مرکز شهر.`},
+{ex:"07",p:90,t:"Match heading words to topic-sentence words",
+en:`Match words in the headings to words in the topic sentences. This shows you exactly how a heading paraphrases a paragraph: *innovate = think of new ideas*, *stay alive = remain in business*, *city centre = downtown*.`,
+fa:`کلمه‌های عنوان‌ها را به کلمه‌های جمله‌های موضوع وصل کن. این دقیقاً نشان می‌دهد عنوان چطور پاراگراف را بازنویسی می‌کند: *innovate = think of new ideas*، *stay alive = remain in business*، *city centre = downtown*.`,
+ans:`1c · 2e · 3a · 4f · 5b · 6d.`},
+{ex:"08",p:90,t:"Choose a heading for B–E",
+en:`Now match. One heading (*Fast food paradise*) is a distractor – food courts are mentioned, but they're not the main idea of any paragraph. That's the classic trap: a heading that matches a **detail** instead of the **main idea**.`,
+fa:`حالا تطبیق بده. یک عنوان (*Fast food paradise*) انحرافی است؛ فودکورت گفته شده ولی ایده‌ی اصلی هیچ پاراگرافی نیست. دام معروف همین است: عنوانی که با یک **جزئیات** جور است نه با **ایده‌ی اصلی**.`,
+ans:`B iii · C v · D i · E iv.`},
+{ex:"09",p:90,t:"Grammar: will and going to",
+en:`Find examples of both future forms. The box explains the difference:
+- **going to** – there is a **link to the present**: a plan, or a change already happening (*Mall owners **are going to need** new ideas* – they've already started).
+- **will** – a **prediction or belief** (*the mall **will go** from strength to strength*).
+In Writing Task 2, *will* is the natural choice for predictions: *This **will** lead to…*.`,
+fa:`از هر دو شکل آینده مثال پیدا کن. کادر فرقشان را می‌گوید:
+- **going to** – **ارتباط با حال** دارد: برنامه، یا تغییری که از الان شروع شده (*Mall owners **are going to need** new ideas* – از قبل شروع کرده‌اند).
+- **will** – **پیش‌بینی یا باور** (*the mall **will go** from strength to strength*).
+در رایتینگ تسک ۲، برای پیش‌بینی *will* انتخاب طبیعی است: *This **will** lead to…*.`,
+ans:`will: "So what will the mall of the future look like?", "There will be more open-air malls", "the mall will go from strength to strength"… · going to: "Mall owners are going to need to think of new ideas", "there are also going to be more apartments".`},
+{ex:"10",p:90,t:"Complete with will or going to",
+en:`Choose the future form. Signals for **going to**: evidence you can see now (*Look at these plans!*), something reported as decided (*the article says they're going to spend…*). Signals for **will**: *I think, I expect, I'm afraid* (personal predictions).`,
+fa:`شکل آینده را انتخاب کن. نشانه‌های **going to**: شاهدی که الان می‌بینی (*Look at these plans!*)، چیزی که تصمیمش گرفته شده (*مقاله می‌گوید قرار است … خرج کنند*). نشانه‌های **will**: *I think، I expect، I'm afraid* (پیش‌بینی شخصی).`,
+ans:`1 is going to · 2 are going to · 3 will · 4 will / are going to · 5 are going to · 6 will.`},
+{ex:"11",p:91,t:"Exam skills: which paragraph contains…? (Markets)",
+en:`Matching information: find the paragraph for five pieces of information. Paraphrase map: *at a particular time of year* ↔ *Christmas, seasonal*; *anyone can sell anything* ↔ *flea market, second-hand, sold by anyone*; *things to eat* ↔ *food*; *dress differently* ↔ *clothes, your own style*; *outside Europe* ↔ *Mexico, Korea, Middle East, India*.`,
+fa:`تطبیق اطلاعات: برای پنج اطلاعات پاراگرافش را پیدا کن. نقشه‌ی هم‌معنی‌ها: *زمان خاصی از سال* ↔ *کریسمس، فصلی*؛ *هر کسی هر چیزی بفروشد* ↔ *بازار دست‌دوم، هر کسی می‌تواند بفروشد*؛ *چیزهای خوردنی* ↔ *غذا*؛ *متفاوت لباس پوشیدن* ↔ *لباس، سبک خودت*؛ *خارج از اروپا* ↔ *مکزیک، کره، خاورمیانه، هند*.`,
+ans:`1 F · 2 D · 3 B · 4 C · 5 E.`},
+{ex:"12",p:91,t:"Exam skills: matching headings (Markets)",
+en:`Choose headings for paragraphs B–F from seven (two extra). Method:
+1. Read paragraph B, find its topic sentence, say the main idea in 3–4 words.
+2. Find the heading with the same idea (not just the same word!).
+3. Cross it out and move on. Leave hard ones to the end – fewer headings will remain.
+Distractor alert: *London has the best markets* – London is mentioned, but no paragraph is about that.`,
+fa:`از هفت عنوان (دو تا اضافه) برای پاراگراف‌های B تا F انتخاب کن. روش:
+۱. پاراگراف B را بخوان، جمله‌ی موضوعش را پیدا کن، ایده‌ی اصلی را در ۳–۴ کلمه بگو.
+۲. عنوانی را که همان ایده را دارد پیدا کن (نه فقط همان کلمه!).
+۳. خطش بزن و برو بعدی. سخت‌ها را برای آخر بگذار؛ عنوان کمتری می‌ماند.
+هشدار انحرافی: *London has the best markets* – لندن گفته شده ولی هیچ پاراگرافی درباره‌ی این نیست.`,
+ans:`1 B – ii · 2 C – iv · 3 D – vii · 4 E – i · 5 F – vi.`}
+]},
+{k:"W",p:93,aims:["organise a Part 2 essay","write an introduction","write about points for and against, and give opinions","give examples and evidence to support your views"],
+en:`Now **Writing Task 2** (the book calls it Part 2): an essay of **at least 250 words** in about 40 minutes. It is worth **twice as much** as Task 1.
+
+Three common question types:
+1. **Agree/disagree** – give your opinion (clearly!) and support it.
+2. **Advantages outweigh disadvantages?** – weigh both sides and decide which is bigger.
+3. **Discuss two views + your opinion** – present both views fairly, then say what you think.
+
+A strong essay has four paragraphs: **introduction** (background + plan, sometimes your opinion) → **body 1** → **body 2** → **conclusion**. Each body paragraph = a **main point + supporting evidence/examples**. Don't be neutral – choose a side.`,
+fa:`حالا **رایتینگ تسک ۲** (کتاب به آن Part 2 می‌گوید): انشایی با **حداقل ۲۵۰ کلمه** در حدود ۴۰ دقیقه. **دو برابر** تسک ۱ نمره دارد.
+
+سه نوع سؤال رایج:
+۱. **موافق/مخالف** – نظرت را (واضح!) بده و پشتیبانی کن.
+۲. **فایده‌ها بیشتر از ضررهاست؟** – دو طرف را بسنج و بگو کدام بزرگ‌تر است.
+۳. **بحث دو دیدگاه + نظر خودت** – هر دو دیدگاه را منصفانه بگو، بعد نظرت را.
+
+یک انشای قوی چهار پاراگراف دارد: **مقدمه** (زمینه + برنامه، گاهی نظرت) ← **بدنه ۱** ← **بدنه ۲** ← **نتیجه**. هر پاراگراف بدنه = **یک ایده‌ی اصلی + شاهد/مثال**. بی‌طرف نمان؛ یک طرف را انتخاب کن.`,
+steps:[
+{ex:"01",p:93,t:"Lead-in: good points, bad points, opinion",
+en:`Sort nine expressions into three columns. These are the building blocks of Task 2: *advantages / benefits / positive aspects* – *disadvantages / drawbacks / negative aspects* – *in my view / personally / all things considered*. Use different ones in each essay.`,
+fa:`نه عبارت را در سه ستون بچین. این‌ها آجرهای تسک ۲ هستند: *advantages / benefits / positive aspects* (فایده‌ها) – *disadvantages / drawbacks / negative aspects* (ضررها) – *in my view / personally / all things considered* (نظر). در هر انشا از مدل‌های متفاوت استفاده کن.`,
+ans:`Good points: advantages, benefits, positive aspects · Bad points: disadvantages, drawbacks, negative aspects · Opinion: all things considered, in my view, personally.`},
+{ex:"02",p:94,t:"Good point, bad point or opinion?",
+en:`Classify nine sentences about online shopping as G, B or O. Opinions contain *I prefer, I think, it is better, it isn't a good idea* – facts don't.`,
+fa:`نه جمله درباره‌ی خرید اینترنتی را G (فایده)، B (ضرر) یا O (نظر) کن. نظرها *I prefer، I think، it is better، it isn't a good idea* دارند؛ واقعیت‌ها ندارند.`,
+ans:`1 G · 2 B · 3 O · 4 G · 5 G · 6 B · 7 O · 8 B · 9 O.`},
+{ex:"03",p:94,t:"Three Part 2 question types",
+en:`Match the question types to what you must do. Read every Task 2 question twice and **name its type** before planning – a wrong type = a lower Task Response score, however good your English.`,
+fa:`نوع سؤال‌ها را به کاری که باید بکنی وصل کن. هر سؤال تسک ۲ را دو بار بخوان و قبل از برنامه‌ریزی **نوعش را مشخص کن**؛ نوع اشتباه = نمره‌ی پایین‌تر Task Response، هر چقدر هم انگلیسی‌ات خوب باشد.`,
+ans:`1c (agree/disagree – give your opinion) · 2a (advantages outweigh? – say if there are more good than bad points) · 3b (discuss two views – both sides + your view).`},
+{ex:"04",p:94,t:"Decide your opinion",
+en:`Choose your position on "supermarkets are a threat to small shops". The tip: **avoid being totally neutral** – choose the side you can find the **most points** for, even if it isn't your real opinion. A clear position makes the essay easier to organise.`,
+fa:`موضعت را درباره‌ی «سوپرمارکت‌ها تهدیدی برای مغازه‌های کوچک هستند» انتخاب کن. نکته: **کاملاً بی‌طرف نباش** – طرفی را انتخاب کن که **بیشترین دلیل** را برایش پیدا می‌کنی، حتی اگر نظر واقعی‌ات نباشد. موضع روشن، سازمان‌دهی انشا را آسان می‌کند.`},
+{ex:"05",p:95,t:"Advantages or disadvantages of supermarkets?",
+en:`Sort eight points. Note that the same topic can be asked as an *advantages vs disadvantages* question – your ideas are reusable; only the organisation changes.`,
+fa:`هشت نکته را دسته‌بندی کن. دقت کن همان موضوع می‌تواند به شکل سؤال *فایده در برابر ضرر* پرسیده شود؛ ایده‌هایت دوباره قابل استفاده‌اند، فقط ساختار عوض می‌شود.`,
+ans:`Advantages: 1, 2, 5, 7 · Disadvantages: 3, 4, 6, 8.`},
+{ex:"06",p:95,t:"Which introduction is better?",
+en:`Study the box: an introduction **should** have background + a brief plan (and may have your opinion); it should **not** have your main points or examples.
+Introduction A lists the arguments and gives the opinion too early for an advantages/disadvantages essay. Introduction B gives background and a plan.`,
+fa:`کادر را بخوان: مقدمه **باید** زمینه + یک برنامه‌ی کوتاه داشته باشد (و می‌تواند نظرت را هم داشته باشد)؛ **نباید** ایده‌های اصلی یا مثال‌هایت را داشته باشد.
+مقدمه‌ی A دلیل‌ها را ردیف می‌کند و برای انشای فایده/ضرر نظر را زود می‌دهد. مقدمه‌ی B زمینه و برنامه می‌دهد.`,
+ans:`B is better: background + plan; A gives the main points (cheap prices, choice…) which belong in the body, and states the opinion before considering both sides.`},
+{ex:"07",p:95,t:"Evaluate a student's introduction",
+en:`Find the good and bad points of a student's introduction. Typical problems: copying the question's words (paraphrase instead!), starting to give reasons (save them for the body).`,
+fa:`نقاط قوت و ضعف مقدمه‌ی یک دانش‌آموز را پیدا کن. مشکل‌های رایج: کپی کردن کلمه‌های سؤال (بازنویسی کن!)، شروع کردن به دلیل آوردن (برای بدنه نگه دار).`,
+ans:`✓ background / current situation · ✗ almost the same words as the question · ✓ a brief plan, but it starts giving reasons that belong in the body.`},
+{ex:"08",p:96,t:"Read the teacher's comments",
+en:`Look at the ticks and crosses on the student's introduction. Use them as your **checklist** for every introduction: background ✓, own words ✓, plan ✓, no main points ✓.`,
+fa:`تیک‌ها و ضربدرهای مقدمه‌ی دانش‌آموز را ببین. از آن‌ها به‌عنوان **چک‌لیست** هر مقدمه استفاده کن: زمینه ✓، کلمه‌ی خودت ✓، برنامه ✓، بدون ایده‌های اصلی ✓.`},
+{ex:"09",p:96,t:"Write a three-sentence introduction (cashless society)",
+en:`Write three sentences: (1) background – what is happening now; (2) the issue – a cashless society may come; (3) plan – *There are both advantages and disadvantages to this, as I will outline in this essay.* Paraphrase "cashless society" where you can (*a world without cash, card and phone payments*).`,
+fa:`سه جمله بنویس: (۱) زمینه – الان چه اتفاقی می‌افتد؛ (۲) موضوع – ممکن است جامعه‌ی بدون پول نقد بیاید؛ (۳) برنامه – *There are both advantages and disadvantages to this, as I will outline in this essay.* هر جا شد «cashless society» را بازنویسی کن (*a world without cash, card and phone payments*).`,
+ans:`Sample (in the Answer key): more people pay by card and phone → we might become a cashless society → there are advantages and disadvantages, as this essay will outline.`},
+{ex:"10",p:96,t:"Match main points to evidence",
+en:`Match four main points to their supporting evidence. A **main point** is general; the **evidence** is specific (a fact, a personal example, a real situation). Every body paragraph needs both.`,
+fa:`چهار ایده‌ی اصلی را به شاهدشان وصل کن. **ایده‌ی اصلی** کلی است؛ **شاهد** مشخص (یک واقعیت، یک مثال شخصی، یک موقعیت واقعی). هر پاراگراف بدنه به هر دو نیاز دارد.`,
+ans:`1c · 2d · 3a · 4b.`},
+{ex:"11",p:96,t:"Think of your own examples",
+en:`Write an example for three main points. Good examples are **specific**: a place, a number, a personal experience. *Supermarkets provide jobs* → *In my town, the new hypermarket employed about 200 local people.*`,
+fa:`برای سه ایده‌ی اصلی یک مثال بنویس. مثال خوب **مشخص** است: یک مکان، یک عدد، یک تجربه‌ی شخصی. *سوپرمارکت‌ها شغل ایجاد می‌کنند* ← *در شهر ما هایپرمارکت جدید حدود ۲۰۰ نفر از مردم محلی را استخدام کرد.*`,
+ans:`Sample ideas: 1 in my town the shops are an important source of jobs · 2 expensive, mid-price and cheap versions of many products · 3 you collect points that save you money.`},
+{ex:"12",p:97,t:"Before the model: your own opinion",
+en:`Read the question (*Small, independent shops will have no place in the future – to what extent do you agree?*). Decide agree/disagree and note a few points **before** reading the model, so you can compare your thinking with it.`,
+fa:`سؤال را بخوان (*مغازه‌های کوچک مستقل در آینده جایی نخواهند داشت – تا چه حد موافقی؟*). **قبل از** خواندن نمونه، موافق/مخالف بودنت را مشخص کن و چند نکته بنویس تا فکرت را با آن مقایسه کنی.`},
+{ex:"13",p:97,t:"Read the model essay",
+en:`Read the essay and check if your points were there. Notice its structure: intro with a clear opinion (*my view is that there will always be a place…*) → disadvantages of the alternatives → advantages of small shops → conclusion restating the opinion.`,
+fa:`انشا را بخوان و ببین نکته‌های تو در آن بود یا نه. به ساختارش دقت کن: مقدمه با نظر روشن (*my view is that there will always be a place…*) ← ضررهای گزینه‌های دیگر ← فایده‌های مغازه‌ی کوچک ← نتیجه با تکرار نظر.`},
+{ex:"14",p:98,t:"Complete the essay plan",
+en:`Fill the missing parts of the plan. This is what you should write in your 5 minutes of planning in the exam: paragraph → main idea → evidence.`,
+fa:`قسمت‌های جاافتاده‌ی برنامه را پر کن. این همان چیزی است که باید در ۵ دقیقه برنامه‌ریزی در آزمون بنویسی: پاراگراف ← ایده‌ی اصلی ← شاهد.`,
+ans:`a goods are all the same (everyone has the same coat) · b they have unique items, e.g. antiques · c music shops have knowledgeable staff · d small shops give character to a town.`},
+{ex:"15",p:98,t:"Find useful language in the essay",
+en:`Find: opinion expressions (*my view is, I strongly believe*), example introducers (*for example, for instance*), a last-point marker (*Finally*), two future forms (*is going to happen, will always be*), linkers (*too, however*). Add them to your Task 2 phrase list.`,
+fa:`پیدا کن: عبارت نظر (*my view is، I strongly believe*)، معرفی مثال (*for example، for instance*)، نشانه‌ی نکته‌ی آخر (*Finally*)، دو شکل آینده (*is going to happen، will always be*)، ربط‌دهنده‌ها (*too، however*). به لیست عبارت‌های تسک ۲ اضافه کن.`,
+ans:`1 my view is, I strongly believe · 2 for example, for instance · 3 Finally · 4 is going to happen…; there will always be… · 5 too, however.`},
+{ex:"16",p:98,t:"Exam skills: malls for entertainment, not shopping?",
+en:`Write 250+ words: agree or disagree? Plan (5 min):
+- **Intro**: background (online shopping is growing) + **your opinion** (agree/disagree questions need it in paragraph 1).
+- **Body 1**: why people won't go to malls just to shop (online is cheaper, faster…) + example.
+- **Body 2**: what malls offer instead / or why shopping will still matter (trying on clothes, advice) + example.
+- **Conclusion**: restate your view.
+Use the ideas in the box, linkers, and **will / going to** for predictions. Compare with the sample answer in the Answer key.`,
+fa:`۲۵۰+ کلمه بنویس: موافقی یا مخالف؟ برنامه (۵ دقیقه):
+- **مقدمه:** زمینه (خرید اینترنتی رو به رشد است) + **نظرت** (سؤال موافق/مخالف آن را در پاراگراف اول لازم دارد).
+- **بدنه ۱:** چرا مردم فقط برای خرید به مرکز خرید نمی‌روند (اینترنتی ارزان‌تر و سریع‌تر است…) + مثال.
+- **بدنه ۲:** مرکز خرید به جایش چه می‌دهد / یا چرا خرید هنوز مهم است (پرو لباس، مشاوره) + مثال.
+- **نتیجه:** تکرار نظرت.
+از ایده‌های کادر، ربط‌دهنده‌ها و **will / going to** برای پیش‌بینی استفاده کن. با نمونه‌ی Answer key مقایسه کن.`,
+ans:`Checklist: ✔ opinion in the introduction and conclusion ✔ four paragraphs ✔ both sides considered ✔ a specific example in each body paragraph ✔ future forms ✔ 250+ words.`}
+]},
+{k:"L",p:99,aims:["understand Section 2 of the Listening test","identify distractors","recognise paraphrase and synonyms","answer multiple-choice questions"],
+en:`**Section 2** is a little harder than Section 1: usually **one speaker** giving information (a tour guide, a radio presenter, someone describing a place). There's no second speaker asking questions to guide you, so you must follow the structure yourself.
+
+The main skill here: **identifying distractors** – words you hear that seem to answer the question but are **wrong** (a place mentioned and then changed, a time that was the old time, a product that *used to be* popular). Listen to the **whole meaning** of the sentence, not just the words.`,
+fa:`**بخش ۲** کمی سخت‌تر از بخش ۱ است: معمولاً **یک گوینده** که اطلاعات می‌دهد (راهنمای تور، مجری رادیو، کسی که یک مکان را توصیف می‌کند). گوینده‌ی دومی نیست که با سؤال‌هایش راهنمایی‌ات کند، پس خودت باید ساختار را دنبال کنی.
+
+مهارت اصلی: **تشخیص گزینه‌های انحرافی (distractor)** – کلمه‌هایی که می‌شنوی و به نظر جواب سؤال‌اند ولی **غلط‌اند** (مکانی که گفته و بعد عوض می‌شود، ساعتی که ساعت قبلی بوده، جنسی که *قبلاً* پرفروش بوده). به **معنی کامل** جمله گوش بده، نه فقط کلمه‌ها.`,
+steps:[
+{ex:"01",p:99,t:"Places to shop",
+en:`Match five places to the pictures: supermarket, shopping centre, outdoor market, department store, coffee shop. *Department store* = one big shop with many departments (clothes, home…); *shopping centre / mall* = a building with many different shops.`,
+fa:`پنج مکان را به تصویرها وصل کن: سوپرمارکت، مرکز خرید، بازار روباز، فروشگاه بزرگ زنجیره‌ای، کافی‌شاپ. *Department store* = یک فروشگاه بزرگ با بخش‌های مختلف (لباس، لوازم خانه…)؛ *shopping centre / mall* = ساختمانی با مغازه‌های مختلف.`,
+ans:`A supermarket · B shopping centre · C outdoor market · D department store · E coffee shop.`},
+{ex:"02",p:99,t:"Which place is each speaker talking about?",
+en:`Listen to three recordings and identify the place. The place name isn't said – identify it from **clues** (*floors, departments* → department store; *stalls, fresh, open air* → market).`,
+fa:`به سه فایل گوش بده و مکان را تشخیص بده. اسم مکان گفته نمی‌شود؛ از **سرنخ‌ها** بفهم (*طبقه‌ها، بخش‌ها* ← فروشگاه بزرگ؛ *غرفه، تازه، فضای باز* ← بازار).`,
+ans:`1 D department store · 2 C outdoor market · 3 B shopping centre.`},
+{ex:"03",p:100,t:"Four recordings: one word and/or a number",
+en:`Listen (track 41) and answer four questions. In each recording, **two or three possible answers are mentioned** – only one is correct. Listen for words that change information: *actually, no, not any more, it used to be, but now*.`,
+fa:`گوش بده (ترک ۴۱) و به چهار سؤال جواب بده. در هر فایل **دو یا سه جواب احتمالی گفته می‌شود** و فقط یکی درست است. دنبال کلمه‌هایی باش که اطلاعات را عوض می‌کنند: *actually، no، not any more، it used to be، but now*.`,
+ans:`1 east · 2 tea · 3 11 · 4 trousers.`},
+{ex:"04",p:100,t:"Write down the distractors",
+en:`Listen again and write the **wrong** answers you heard (the distractors). Doing this trains you to notice them. Then ask: *What exact words told me the correct answer?*`,
+fa:`دوباره گوش بده و جواب‌های **غلطی** را که شنیدی (انحرافی‌ها) بنویس. این کار تو را تمرین می‌دهد که متوجه‌شان بشوی. بعد بپرس: *دقیقاً چه کلمه‌هایی جواب درست را به من گفت؟*`,
+ans:`1 south, north · 2 souvenirs, cameras · 3 9, 6, 5 · 4 shirts, jackets.`},
+{ex:"05",p:100,t:"Synonyms and paraphrases",
+en:`Match six phrases: *a good selection = a wide choice*, *at the weekend = on Saturday and Sunday*, *shoes = footwear*, *under one roof = in one building*, *walk = go on foot*, *picture = photograph*.`,
+fa:`شش عبارت را وصل کن: *a good selection = a wide choice*، *at the weekend = on Saturday and Sunday*، *shoes = footwear* (کفش)، *under one roof = in one building* (زیر یک سقف)، *walk = go on foot*، *picture = photograph*.`,
+ans:`1e · 2c · 3d · 4a · 5f · 6b.`},
+{ex:"06",p:101,t:"Multiple choice 1: paraphrase the options",
+en:`Before listening, match the options to paraphrases (*plain = nothing on them*, *words = writing on them*, *a picture = a photograph*). Then listen and choose. Preparing paraphrases means you'll **recognise** the answer when it's said differently.`,
+fa:`قبل از گوش دادن، گزینه‌ها را به هم‌معنی‌هایشان وصل کن (*plain = چیزی رویشان نیست*، *words = نوشته رویشان*، *a picture = عکس*). بعد گوش بده و انتخاب کن. آماده کردن هم‌معنی‌ها یعنی وقتی جواب با کلمه‌ی دیگر گفته شود **تشخیصش می‌دهی**.`,
+ans:`A–3 · B–2 · C–1. Answer: C (plain T-shirts).`},
+{ex:"07",p:101,t:"Multiple choice 2: times",
+en:`Key words: *writer, arrive*. Prepare how each time might be said: *12.00 = noon/midday*, *2.15 = quarter past two*, *3.30 = half past three*. Several times will be mentioned (other events, a delay) – choose the one for **arriving**.`,
+fa:`کلمه‌های کلیدی: *writer، arrive*. آماده کن هر ساعت چطور ممکن است گفته شود: *12.00 = noon/midday*، *2.15 = quarter past two*، *3.30 = half past three*. چند ساعت گفته می‌شود (برنامه‌های دیگر، تأخیر)؛ ساعت **رسیدن** را انتخاب کن.`,
+ans:`A noon · B quarter past two · C half past three. Answer: B (2.15 pm).`},
+{ex:"08",p:101,t:"Multiple choice 3: which synonym is wrong?",
+en:`One "synonym" is incorrect: *staff* ≠ *customers* (staff are the people who **serve** customers). Then listen: what does the woman complain about? Afterwards, explain why the other two options are wrong.`,
+fa:`یکی از «مترادف‌ها» غلط است: *staff* ≠ *customers* (کارکنان کسانی هستند که به مشتری‌ها **خدمت** می‌کنند). بعد گوش بده: زن از چه شکایت می‌کند؟ بعد توضیح بده چرا دو گزینه‌ی دیگر غلط‌اند.`,
+ans:`Paraphrase A is wrong. Answer: B (the litter/rubbish).`},
+{ex:"09",p:102,t:"Exam skills: a shopping tour (Section 2)",
+en:`Six multiple-choice questions. Follow the advice: key words first; **questions follow the recording order but the options may not**; listen for synonyms; beware of distractors – think about the **whole meaning**, don't choose an option just because you heard its words.
+Example of a trap type: *Nowadays the theatre is popular because of…* – the speaker may mention the architecture and famous actors **in the past**, and the reason **nowadays** is different.`,
+fa:`شش سؤال چندگزینه‌ای. توصیه‌ها را دنبال کن: اول کلمه‌های کلیدی؛ **سؤال‌ها به ترتیب فایل‌اند ولی گزینه‌ها ممکن است نباشند**؛ دنبال مترادف باش؛ مراقب انحرافی‌ها باش – به **معنی کامل** فکر کن و گزینه‌ای را فقط چون کلمه‌هایش را شنیدی انتخاب نکن.
+نمونه‌ی دام: *این روزها تئاتر به خاطر … محبوب است* – گوینده ممکن است معماری و بازیگرهای مشهور را **در گذشته** بگوید و دلیل **امروز** چیز دیگری باشد.`,
+ans:`1 A · 2 C · 3 B · 4 A · 5 A · 6 B.`}
+]},
+{k:"S",p:103,aims:["talk about shopping","use opposites and precise adjectives","develop ideas and make useful notes for Part 2","use intonation to show feeling"],
+en:`This lesson is about **developing ideas** – the difference between a 1-minute Part 2 talk and a full 2-minute one.
+- Collect **vocabulary with opposites** (*convenient ↔ out-of-the-way, reasonable ↔ expensive*), so you can describe and compare.
+- Find a **note-taking style** that works for you in the one-minute preparation: a **mind map** or **bullet points**, key words only, never full sentences.
+- Use **intonation**: your voice going up and with energy for positive feelings, flatter and lower for negative ones. It's part of Pronunciation and makes you sound natural.`,
+fa:`این درس درباره‌ی **پروراندن ایده‌ها** است؛ فرق یک صحبت یک‌دقیقه‌ای پارت ۲ با یک صحبت کامل دو‌دقیقه‌ای.
+- **لغت همراه متضادش** جمع کن (*convenient ↔ out-of-the-way (دورافتاده)، reasonable ↔ expensive*) تا بتوانی توصیف و مقایسه کنی.
+- برای یک دقیقه‌ی آمادگی **سبک یادداشت‌برداری** مناسب خودت را پیدا کن: **نقشه‌ی ذهنی** یا **بولت‌پوینت**، فقط کلمه‌ی کلیدی، هیچ‌وقت جمله‌ی کامل.
+- از **آهنگ صدا (intonation)** استفاده کن: برای حس مثبت صدا بالاتر و پرانرژی، برای منفی صاف‌تر و پایین‌تر. جزء نمره‌ی تلفظ است و طبیعی‌ات می‌کند.`,
+steps:[
+{ex:"01",p:103,t:"Discuss your shopping habits",
+en:`Answer three questions: where, what, how often. Add a reason each time: *I usually shop at the bazaar **because** it's cheaper and more lively.*`,
+fa:`به سه سؤال جواب بده: کجا، چه چیزی، چند وقت یک بار. هر بار یک دلیل اضافه کن: *I usually shop at the bazaar **because** it's cheaper and more lively.*`},
+{ex:"02",p:103,t:"Complete Daniel's script",
+en:`Fill 12 gaps in Daniel's talk with the words in the box, then listen (track 46) to check. Notice the collocations: *an amazing selection*, *a great atmosphere*, *keen on fashion*, *can't afford*, *reasonable prices*, *original gifts*.`,
+fa:`۱۲ جای خالی صحبت Daniel را با کلمه‌های کادر پر کن، بعد گوش بده (ترک ۴۶) و چک کن. به هم‌آیی‌ها دقت کن: *an amazing selection*، *a great atmosphere*، *keen on fashion*، *can't afford* (پولش را ندارم)، *reasonable prices*، *original gifts*.`,
+ans:`1 convenient · 2 traditional · 3 all sorts of · 4 selection · 5 atmosphere · 6 out-of-the-way · 7 keen on · 8 trying on · 9 afford · 10 reasonable · 11 original · 12 place.`},
+{ex:"03",p:104,t:"Opposites",
+en:`Match six expressions to their opposites. Learning words in pairs doubles your vocabulary and lets you **contrast**: *The mall is convenient, but the old bazaar is a bit out-of-the-way.*`,
+fa:`شش عبارت را به متضادشان وصل کن. یاد گرفتن کلمه‌ها به‌صورت جفت لغتت را دو برابر می‌کند و امکان **مقایسه** می‌دهد: *The mall is convenient, but the old bazaar is a bit out-of-the-way.*`,
+ans:`1d · 2c · 3e · 4f · 5b · 6a.`},
+{ex:"04",p:104,t:"Discuss again, with reasons",
+en:`Answer "Where do you like to go shopping?" again, now using the new words and opposites. Compare your first and second answers – the second should be richer.`,
+fa:`دوباره به «کجا دوست داری خرید کنی؟» جواب بده، این بار با کلمه‌های جدید و متضادها. جواب اول و دومت را مقایسه کن؛ دومی باید غنی‌تر باشد.`},
+{ex:"05",p:104,t:"Two note styles: mind map or bullet points",
+en:`Compare the mind map and the bullet list about Daniel's talk. Choose the one you like and adapt it to your own shopping place. Notice: **no full sentences** – there's no time in one minute.`,
+fa:`نقشه‌ی ذهنی و لیست بولتی درباره‌ی صحبت Daniel را مقایسه کن. یکی را که دوست داری انتخاب کن و برای مکان خرید خودت تغییرش بده. دقت کن: **جمله‌ی کامل نه**؛ در یک دقیقه وقتش نیست.`},
+{ex:"06",p:104,t:"Speak using someone else's notes",
+en:`Try to speak from another person's notes. If you can talk for two minutes from notes alone, the notes are good. (Alone: use the book's notes about Daniel.)`,
+fa:`سعی کن با یادداشت یک نفر دیگر حرف بزنی. اگر فقط با یادداشت بتوانی دو دقیقه حرف بزنی، یادداشت خوب است. (اگر تنهایی: با یادداشت کتاب درباره‌ی Daniel تمرین کن.)`},
+{ex:"07",p:105,t:"Make notes on Yunmi's talk",
+en:`Listen to Yunmi (track 47) and take notes in your chosen style. Good notes catch **the main point for each part of the card + one detail**.`,
+fa:`به Yunmi گوش بده (ترک ۴۷) و با سبک انتخابی‌ات یادداشت بنویس. یادداشت خوب **نکته‌ی اصلی هر قسمت کارت + یک جزئیات** را می‌گیرد.`,
+ans:`Sample notes: department store – 100 years old, famous, 4 floors · centre of town, near car park and station · jewellery department · traditional atmosphere, friendly helpful assistants.`},
+{ex:"08",p:105,t:"Recreate the talk + checklist",
+en:`Give Yunmi's talk from your notes, then read her script (page 184) and complete the checklist: Could I talk for 2 minutes? Did the notes cover all points? Did I need full sentences? If you need to change your note style, change it now – before the exam.`,
+fa:`با یادداشت‌هایت صحبت Yunmi را دوباره بساز، بعد متنش را (صفحه‌ی ۱۸۴) بخوان و چک‌لیست را پر کن: توانستم ۲ دقیقه حرف بزنم؟ یادداشت همه‌ی نکته‌ها را داشت؟ به جمله‌ی کامل نیاز داشتم؟ اگر باید سبک یادداشتت را عوض کنی، الان عوض کن – قبل از آزمون.`},
+{ex:"09",p:105,t:"One-minute answers with question words",
+en:`Prepare two questions in one minute (30 seconds each) using *when? where? why? how much? what?*, then speak for one minute on each. The question words are a quick way to **generate ideas** for any topic.`,
+fa:`دو سؤال را در یک دقیقه آماده کن (هر کدام ۳۰ ثانیه) با *when? where? why? how much? what?*، بعد برای هر کدام یک دقیقه حرف بزن. کلمه‌های پرسشی راه سریعی برای **ساختن ایده** درباره‌ی هر موضوعی‌اند.`},
+{ex:"10",p:105,t:"Intonation: positive or negative?",
+en:`Listen (track 48) and decide if each sentence sounds positive or negative, then copy the speaker. Positive: wider pitch range, stress on *love, amazing, excited*. Negative: flatter, falling tone on *wish, pity*.`,
+fa:`گوش بده (ترک ۴۸) و تشخیص بده هر جمله مثبت است یا منفی، بعد از گوینده تقلید کن. مثبت: دامنه‌ی صدای بازتر، تأکید روی *love, amazing, excited*. منفی: صاف‌تر، آهنگ پایین‌رونده روی *wish, pity*.`,
+ans:`1 positive · 2 negative · 3 negative · 4 positive.`},
+{ex:"11",p:106,t:"Say your reasons with feeling",
+en:`Write three reasons you like shopping and three you don't, then say each twice: first neutral, then with the right intonation. Record both – you'll hear how much more natural the second is.`,
+fa:`سه دلیل برای دوست داشتن خرید و سه دلیل برای دوست نداشتنش بنویس، بعد هر کدام را دو بار بگو: اول خنثی، بعد با آهنگ درست. هر دو را ضبط کن؛ می‌شنوی دومی چقدر طبیعی‌تر است.`},
+{ex:"12",p:106,t:"Exam skills: describe a shop you enjoy",
+en:`60 seconds of notes (timer!), then speak for 2 minutes: where, what it sells, how often, why you enjoy it. Use opposites to compare it with other shops, and let your voice show you like it.`,
+fa:`۶۰ ثانیه یادداشت (تایمر!) و بعد ۲ دقیقه صحبت: کجاست، چه می‌فروشد، چند وقت یک بار می‌روی، چرا دوستش داری. با متضادها آن را با مغازه‌های دیگر مقایسه کن و بگذار صدایت نشان بدهد دوستش داری.`,
+ans:`Self-check: ✔ notes for all four points ✔ 2 minutes ✔ 3+ precise adjectives/opposites ✔ positive intonation ✔ a reason for each opinion.`}
+]}
+]});
+U.push({n:6,t:"Leisure time",fa:"اوقات فراغت و ورزش",skills:[
+{k:"R",p:107,aims:["scan a text to find information quickly","answer True / False / Not Given questions","complete a summary of a text"],
+en:`Two of the most common IELTS Reading tasks are in this lesson.
+
+**True / False / Not Given (TFNG)** – you check if a statement matches the text:
+- **True** = the text says the same thing (usually in other words).
+- **False** = the text says the **opposite** or something different.
+- **Not Given** = the text **says nothing** about it – you can't know.
+Answer only from the text, **never from your own knowledge**. Questions follow the order of the text.
+
+The big difference students miss: **False** means the text *contradicts* the statement; **Not Given** means the text is *silent*. If you're searching hard for a contradiction and can't find one → Not Given.
+
+**Summary completion** – fill gaps in a summary, often from a box of words. Decide the **word type** first (noun, verb, adjective…), then the meaning.`,
+fa:`دو تا از رایج‌ترین تمرین‌های ریدینگ آیلتس در این درس است.
+
+**True / False / Not Given** – بررسی می‌کنی جمله با متن جور است یا نه:
+- **True** = متن همین را می‌گوید (معمولاً با کلمه‌های دیگر).
+- **False** = متن **برعکسش** یا چیز دیگری می‌گوید.
+- **Not Given** = متن **درباره‌اش هیچ نمی‌گوید** – نمی‌شود فهمید.
+فقط از روی متن جواب بده، **هرگز از اطلاعات خودت**. سؤال‌ها به ترتیب متن هستند.
+
+فرق مهمی که خیلی‌ها نمی‌بینند: **False** یعنی متن جمله را *رد می‌کند*؛ **Not Given** یعنی متن *ساکت است*. اگر خیلی دنبال تناقض گشتی و پیدا نکردی ← Not Given.
+
+**کامل کردن خلاصه (Summary completion)** – جاهای خالی یک خلاصه را پر می‌کنی، اغلب از یک کادر کلمه. اول **نوع کلمه** (اسم، فعل، صفت…) را مشخص کن، بعد معنی.`,
+steps:[
+{ex:"01",p:107,t:"Lead-in: name the sports",
+en:`Name the sports in the pictures. Learn the general words too: *a team sport, a martial art, a racket sport*.`,
+fa:`اسم ورزش‌های تصویرها را بگو. کلمه‌های کلی را هم یاد بگیر: *a team sport (ورزش تیمی)، a martial art (هنر رزمی)، a racket sport (ورزش راکتی)*.`,
+ans:`A baseball · B martial arts (Wu Shu) · C hockey · D table tennis · E rugby.`},
+{ex:"02",p:107,t:"Match sports with descriptions",
+en:`Each sport matches several descriptions. Useful collocations: *score goals, hit the ball over a net, play singles or doubles, tackle other players, earn coloured belts, use a racket / a bat*.`,
+fa:`هر ورزش با چند توصیف جور است. هم‌آیی‌های مفید: *score goals (گل زدن)، hit the ball over a net، play singles or doubles (یک‌نفره/دونفره)، tackle other players (توپ‌گیری از بازیکن)، earn coloured belts (گرفتن کمربند رنگی)، use a racket / a bat*.`,
+ans:`hockey a,b,c,i,j,l · tennis e,g,i,k · volleyball a,e,h,i · football a,b,c,i,j,l · rugby a,i,j,l · baseball a,f,i · table tennis e,f,g,i · martial arts d · basketball a,b,i.`},
+{ex:"03–04",p:108,t:"Read the text in one minute and retell it",
+en:`First read the TFNG box. Then read *Unusual sports* in ONE minute and say what you remember, using vague expressions: *There was something about…*, *I don't remember the details, but it involved…*, *There's a game which is a bit like…*. This skim gives you a **map**: which paragraph is about which sport.`,
+fa:`اول کادر TFNG را بخوان. بعد متن *Unusual sports* را در یک دقیقه بخوان و هر چه یادت مانده بگو، با عبارت‌های کلی: *There was something about…*، *I don't remember the details, but it involved…*، *There's a game which is a bit like…*. این خواندن سریع یک **نقشه** به تو می‌دهد: کدام پاراگراف درباره‌ی کدام ورزش است.`},
+{ex:"05",p:109,t:"Scan: which paragraph?",
+en:`Scan for five descriptions. **Scanning** = moving your eyes fast looking for a specific thing (a name, a number, a key idea), not reading every word. Capital letters (*Olympic*, *Afghanistan*) and numbers are easy to scan for.`,
+fa:`برای پنج توصیف اسکن کن. **اسکن کردن** = چشم را سریع حرکت دادن برای پیدا کردن یک چیز مشخص (اسم، عدد، ایده‌ی کلیدی)، نه خواندن تک‌تک کلمه‌ها. حروف بزرگ (*Olympic*، *Afghanistan*) و عددها راحت اسکن می‌شوند.`,
+ans:`1 B · 2 E · 3 A · 4 C · 5 D.`},
+{ex:"06",p:109,t:"True or False (sections you found)",
+en:`Decide True or False for five statements. Watch **limiting words**: *only, all, never, always*. "Players only need to be good at one activity" – the text says you need **both** brains and fitness → False.`,
+fa:`برای پنج جمله True یا False را مشخص کن. مراقب **کلمه‌های محدودکننده** باش: *only, all, never, always*. «بازیکن‌ها فقط باید در یک فعالیت خوب باشند» – متن می‌گوید هم فکر لازم است هم آمادگی بدنی ← False.`,
+ans:`1 False · 2 True · 3 True · 4 False · 5 False.`},
+{ex:"07",p:109,t:"Not Given: 'Kabaddi is only played by men'",
+en:`Read only paragraph C. The paragraph uses *he* for the raider, but it never says women can't play – so you **can't know**. Don't infer from one pronoun. → Not Given.`,
+fa:`فقط پاراگراف C را بخوان. پاراگراف برای raider از *he* استفاده می‌کند ولی هیچ‌جا نمی‌گوید زن‌ها نمی‌توانند بازی کنند؛ پس **نمی‌شود فهمید**. از یک ضمیر نتیجه نگیر. ← Not Given.`,
+ans:`Not Given.`},
+{ex:"08",p:109,t:"True or Not Given",
+en:`Five statements: True or Not Given. For each one ask: *Is there a sentence that says this?* If yes → True. If the topic is there but this exact fact isn't (*only in Brazil? which countries? world champion from where?*) → Not Given.`,
+fa:`پنج جمله: True یا Not Given. برای هر کدام بپرس: *جمله‌ای هست که همین را بگوید؟* اگر بله ← True. اگر موضوع هست ولی این واقعیت دقیق نیست (*فقط در برزیل؟ کدام کشورها؟ قهرمان جهان از کجا؟*) ← Not Given.`,
+ans:`1 NG · 2 NG · 3 T · 4 T · 5 NG.`},
+{ex:"09",p:109,t:"True, False or Not Given (all three)",
+en:`Now all three options. Method for each statement:
+1. Underline key words (*soft surface, Olympic, schools, invented, Germany, serious*).
+2. Find the place in the text (they're in order).
+3. Compare **meaning**: same → T; opposite → F; missing → NG.
+Example of False: the text calls roshambo a fun game → "people consider it serious" = opposite.`,
+fa:`حالا هر سه گزینه. روش برای هر جمله:
+۱. کلمه‌های کلیدی را خط بکش (*soft surface، Olympic، schools، invented، Germany، serious*).
+۲. جایش را در متن پیدا کن (به ترتیب‌اند).
+۳. **معنی** را مقایسه کن: یکی ← T؛ برعکس ← F؛ نیست ← NG.`,
+ans:`1 True · 2 False · 3 Not Given · 4 Not Given · 5 False · 6 True.`},
+{ex:"10",p:110,t:"Summary completion from a box",
+en:`Follow the example for gap 1: the gap is before *new sports* → you need an adjective; *boring* or *strange*? → logically *strange*. For each gap: (1) word type from grammar, (2) the matching part of the text, (3) the word with the same meaning. Not all words are used.`,
+fa:`از مثال جای خالی ۱ پیروی کن: جای خالی قبل از *new sports* است ← صفت لازم است؛ *boring* یا *strange*؟ ← منطقاً *strange*. برای هر جای خالی: (۱) نوع کلمه از روی گرامر، (۲) قسمت مربوط در متن، (۳) کلمه‌ی هم‌معنی. همه‌ی کلمه‌ها استفاده نمی‌شوند.`,
+ans:`1 K strange · 2 G mixed · 3 D feature · 4 E horses · 5 B change · 6 C clever.`},
+{ex:"11",p:110,t:"Grammar: comparatives",
+en:`Give your opinions with comparatives:
+- short adjectives: **-er than** (*fast → faster, hard → harder*; *big → bigger*; *easy → easier*)
+- long adjectives: **more … than** (*more dangerous, more exciting*)
+- irregular: *good → better, bad → worse*
+- **not as … as** = less (*Chess boxing is not as unusual as bossaball*).
+Never double them: ~~more faster~~.`,
+fa:`با صفت تفضیلی نظرت را بگو:
+- صفت کوتاه: **-er than** (*fast ← faster*؛ *big ← bigger*؛ *easy ← easier*)
+- صفت بلند: **more … than** (*more dangerous، more exciting*)
+- بی‌قاعده: *good ← better، bad ← worse*
+- **not as … as** = کمتر (*Chess boxing is not as unusual as bossaball*).
+هرگز دوتایی نکن: ~~more faster~~.`,
+ans:`Students' own answers, e.g. Kabaddi is faster than roshambo; Buzkashi is more dangerous than bossaball.`},
+{ex:"12",p:111,t:"Exam skills: Parkour (TFNG + summary)",
+en:`Questions 1–8 TFNG, 9–15 summary from a box. Tip from the book: words like *some, often, occasionally* change the meaning – *some* is not *many*.
+For the summary: read the whole summary first, decide the word type for each gap, predict, then check the box.
+Typical trap (Q6 type): the text mentions gyms in general, but not *how many in France* → NG.`,
+fa:`سؤال ۱ تا ۸ TFNG و ۹ تا ۱۵ خلاصه از کادر. نکته‌ی کتاب: کلمه‌هایی مثل *some، often، occasionally* معنی را عوض می‌کنند؛ *some* یعنی «بعضی»، نه «خیلی».
+برای خلاصه: اول کل خلاصه را بخوان، نوع کلمه‌ی هر جای خالی را مشخص کن، حدس بزن، بعد کادر را ببین.
+دام معمول (مثل سؤال ۶): متن از باشگاه‌ها به‌طور کلی می‌گوید ولی نه *چند تا در فرانسه* ← NG.`,
+ans:`1 False · 2 Not Given · 3 True · 4 True · 5 False · 6 Not Given · 7 False · 8 True · 9 H moving · 10 M traceurs · 11 C competition · 12 E creativity · 13 B barriers · 14 D conflicts · 15 I personal.`}
+]},
+{k:"W",p:113,aims:["organise and write a Part 2 essay","compare two different time periods","link and signpost your ideas"],
+en:`This lesson builds a full **agree/disagree** essay and teaches two key tools:
+
+1. **Comparing past and present** – a very common Task 2 theme (*People are less active than in the past*). You need time expressions (*nowadays, these days, in the past, several years ago*), **used to** for past habits, and comparatives.
+2. **Linking and signposting** – words that guide the reader: *Firstly, In addition, On the other hand, However, The main reason is, To sum up*. Linking is a big part of the **Coherence and Cohesion** score – but don't overuse them; one per sentence is too many.
+
+You'll also learn to **correct your own mistakes** – in the exam, keep 3–5 minutes at the end for this.`,
+fa:`این درس یک انشای کامل **موافق/مخالف** می‌سازد و دو ابزار کلیدی یاد می‌دهد:
+
+۱. **مقایسه‌ی گذشته و حال** – موضوع خیلی رایج تسک ۲ (*مردم کم‌تحرک‌تر از گذشته‌اند*). به عبارت‌های زمانی (*nowadays، these days، in the past، several years ago*)، **used to** برای عادت گذشته و صفت تفضیلی نیاز داری.
+۲. **ربط‌دهی و نشانه‌گذاری** – کلمه‌هایی که خواننده را راهنمایی می‌کنند: *Firstly، In addition، On the other hand، However، The main reason is، To sum up*. ربط‌دهی بخش بزرگی از نمره‌ی **انسجام (Coherence and Cohesion)** است؛ ولی زیاده‌روی نکن؛ در هر جمله یکی زیاد است.
+
+یاد می‌گیری **غلط‌های خودت را اصلاح کنی**؛ در آزمون ۳ تا ۵ دقیقه‌ی آخر را برای این نگه دار.`,
+steps:[
+{ex:"01",p:113,t:"Lead-in: collocations for free-time activities",
+en:`Choose the correct options (one or two are correct). These are classic collocation errors for Persian speakers: *go running / go for a run* (not ~~go for running~~), *go to the cinema*, *watch/see a film*, *visit friends* (no *to*), *play sport(s)*, *join a club* (no *to*), *go to the gym*.`,
+fa:`گزینه‌های درست را انتخاب کن (یک یا دو تا درست است). این‌ها غلط‌های رایج هم‌آیی برای فارسی‌زبان‌هاست: *go running / go for a run* (نه ~~go for running~~)، *go to the cinema*، *watch/see a film*، *visit friends* (بدون *to*)، *play sport(s)*، *join a club* (بدون *to* – «عضو شدن در»)، *go to the gym*.`,
+ans:`1 go running / go for a run · 2 go to the cinema · 3 see a film / watch a film · 4 visit friends / visit some friends · 5 play sport / play sports · 6 join a club · 7 go walking / go for a walk · 8 go to the gym.`},
+{ex:"02",p:114,t:"Look at the essay's organisation",
+en:`Look at the essay (*People nowadays spend their free time less actively than in the past*) – at its shape, before reading every word. Count the paragraphs: introduction, two body paragraphs, conclusion. Clear organisation is visible at a glance.`,
+fa:`به انشا (*مردم این روزها اوقات فراغتشان را کم‌تحرک‌تر از گذشته می‌گذرانند*) نگاه کن – به شکلش، قبل از خواندن تک‌تک کلمه‌ها. پاراگراف‌ها را بشمار: مقدمه، دو بدنه، نتیجه. سازمان‌دهی خوب با یک نگاه دیده می‌شود.`,
+ans:`Well organised: introduction, two main paragraphs and a conclusion; clear and easy to follow.`},
+{ex:"03",p:114,t:"Evaluate the essay",
+en:`Answer seven questions about the essay: paragraphs, clarity, linking, opinion, both sides, tenses, grammar. These seven questions are an excellent **self-check list** for your own essays.`,
+fa:`به هفت سؤال درباره‌ی انشا جواب بده: پاراگراف، وضوح، ربط‌دهنده، نظر، دو طرف، زمان فعل، گرامر. این هفت سؤال یک **چک‌لیست خودارزیابی** عالی برای انشاهای خودت است.`,
+ans:`1 Yes · 2 Yes · 3 Yes · 4 Yes · 5 Yes · 6 Not always · 7 Yes.`},
+{ex:"04",p:114,t:"Correct the highlighted errors",
+en:`Correct the student's errors. Most are **tense errors** in past/present comparisons:
+- past habits → **past simple** or **used to** (*we went / we used to go*), not present
+- general present facts → **present simple** (*we play, people don't go*), not continuous
+- changes happening now → **present continuous** (*are becoming*)
+- *agree* is a verb: **I agree** (never ~~I am agree~~ – a very common Persian-speaker error!).`,
+fa:`غلط‌های دانش‌آموز را اصلاح کن. بیشترشان **غلط زمان فعل** در مقایسه‌ی گذشته/حال هستند:
+- عادت گذشته ← **گذشته‌ی ساده** یا **used to** (*we went / we used to go*)، نه حال
+- واقعیت کلی امروز ← **حال ساده** (*we play، people don't go*)، نه استمراری
+- تغییری که الان در جریان است ← **حال استمراری** (*are becoming*)
+- *agree* فعل است: **I agree** (هرگز ~~I am agree~~ – غلط خیلی رایج فارسی‌زبان‌ها، چون در فارسی «موافق هستم» می‌گوییم!).`,
+ans:`are saying → say · explained → will explain · people less active → people are less active · go → went / used to go · we playing → we play · were walking → walked / used to walk · do → did / used to do · are become → are becoming · are not going → don't go · took → takes · I am agree → I agree.`},
+{ex:"05",p:115,t:"Grammar: past and present time expressions",
+en:`Sort the time expressions into **present** (*now, nowadays, in today's world, these days*) and **past** (*before, in the past, several years ago, there used to be*). Then each time you use one, check the verb tense matches it.`,
+fa:`عبارت‌های زمانی را به **حال** (*now، nowadays، in today's world، these days*) و **گذشته** (*before، in the past، several years ago، there used to be*) تقسیم کن. بعد هر بار یکی را به کار بردی، چک کن زمان فعل با آن جور باشد.`,
+ans:`Present: now, nowadays, in today's world, these days · Past: before, in the past, several years ago, there used to be.`},
+{ex:"06",p:115,t:"Comparatives: past vs present",
+en:`Choose the correct comparative. Useful pattern for Task 2: **… than it used to be** / **… than (they did) before**: *Joining a gym is more expensive than it used to be.*`,
+fa:`صفت تفضیلی درست را انتخاب کن. الگوی مفید برای تسک ۲: **… than it used to be** / **… than (they did) before**: *Joining a gym is more expensive than it used to be.* (عضویت باشگاه گران‌تر از قبل شده.)`,
+ans:`1 more expensive · 2 harder · 3 healthier · 4 more dangerous · 5 faster.`},
+{ex:"07",p:115,t:"Find the linking expressions",
+en:`Find in the essay: opinion (*I agree with, in my opinion, in my view*), the opposite view (*on the other hand, however*), two sides (*there are points for and against this idea*), conclusion (*To sum up*), the most important point (*the main reason*).`,
+fa:`در انشا پیدا کن: نظر (*I agree with، in my opinion، in my view*)، دیدگاه مخالف (*on the other hand، however*)، دو طرف (*there are points for and against this idea*)، نتیجه (*To sum up*)، مهم‌ترین نکته (*the main reason*).`,
+ans:`1 I agree with, in my opinion, in my view, I agree that · 2 on the other hand, however · 3 There are points for and against this idea · 4 To sum up · 5 the main reason.`},
+{ex:"08",p:115,t:"Think: children's clubs and planned activities",
+en:`Before reading, list advantages (skills, talent, friends, safety) and disadvantages (stress, no free play, cost). Brainstorming **before** reading a model makes the model teach you more.`,
+fa:`قبل از خواندن، فایده‌ها (مهارت، استعداد، دوست، امنیت) و ضررها (استرس، نبود بازی آزاد، هزینه) را لیست کن. ایده‌پردازی **قبل از** خواندن نمونه باعث می‌شود نمونه بیشتر یادت بدهد.`},
+{ex:"09",p:116,t:"Complete the essay with linkers",
+en:`Fill eight gaps with linking expressions. Look at the job of each gap: first point → *Firstly*; third point → *Thirdly*; turning to the negative side → *Unfortunately*; giving a reason → *One reason is that*; adding → *In addition / also*; final opinion → *My own view is*.`,
+fa:`هشت جای خالی را با ربط‌دهنده پر کن. به کار هر جای خالی نگاه کن: نکته‌ی اول ← *Firstly*؛ سوم ← *Thirdly*؛ رفتن به طرف منفی ← *Unfortunately*؛ دلیل آوردن ← *One reason is that*؛ اضافه کردن ← *In addition / also*؛ نظر نهایی ← *My own view is*.`,
+ans:`1 my own opinion · 2 Firstly · 3 Thirdly · 4 Unfortunately · 5 One reason is that · 6 In addition · 7 also · 8 My own view is.`},
+{ex:"10",p:117,t:"Agree or disagree? Sort the points",
+en:`Question: *Children are less active, so sports lessons must be compulsory – agree or disagree?* Mark each point A (supports agreeing) or D (supports disagreeing). Health costs, mental well-being, discipline/teamwork → A; wasted study time, cost of facilities, some don't enjoy sport → D.`,
+fa:`سؤال: *بچه‌ها کم‌تحرک‌ترند، پس کلاس ورزش باید اجباری باشد – موافقی یا مخالف؟* هر نکته را A (پشتیبان موافقت) یا D (پشتیبان مخالفت) کن. هزینه‌ی درمان، سلامت روان، نظم/کار گروهی ← A؛ هدر رفتن وقت درس، هزینه‌ی امکانات، بعضی ورزش دوست ندارند ← D.`,
+ans:`1 A · 2 A · 3 D · 4 D · 5 A · 6 D.`},
+{ex:"11",p:117,t:"Exam skills: write the essay with the plan",
+en:`Follow the four-paragraph plan:
+- **P1** paraphrase the question + *I agree/disagree* + *In this essay I will…*
+- **P2** the opposite view (*Some people believe…*) and why you disagree with it
+- **P3** your view: at least two more points with evidence
+- **P4** restate your view + brief summary
+Present and future tenses mostly. 250+ words. Compare with the sample in the Answer key.`,
+fa:`از برنامه‌ی چهارپاراگرافی پیروی کن:
+- **P1** بازنویسی سؤال + *I agree/disagree* + *In this essay I will…*
+- **P2** دیدگاه مخالف (*Some people believe…*) و اینکه چرا با آن مخالفی
+- **P3** دیدگاه خودت: حداقل دو نکته‌ی دیگر با شاهد
+- **P4** تکرار نظر + خلاصه‌ی کوتاه
+بیشتر حال و آینده. ۲۵۰+ کلمه. با نمونه‌ی Answer key مقایسه کن.`},
+{ex:"12",p:117,t:"Check your essay with the checklist",
+en:`Check: paragraphs clearly shown, linking words, opinion phrases, correct tenses, spelling/grammar/punctuation. Make this checklist automatic – in the exam you'll run it in your head in the last 3 minutes.`,
+fa:`چک کن: پاراگراف‌ها مشخص، ربط‌دهنده‌ها، عبارت‌های نظر، زمان فعل درست، املا/گرامر/نقطه‌گذاری. این چک‌لیست را عادت کن؛ در آزمون ۳ دقیقه‌ی آخر آن را در ذهنت اجرا می‌کنی.`}
+]},
+{k:"L",p:118,aims:["learn words for giving directions","understand and label a map","recognise distractors"],
+en:`**Map labelling** is a common task (often in Section 2). There are three types:
+1. listen and choose the **letter** of a place on the map,
+2. choose a **label** from a list (more labels than places),
+3. **write** the name (up to three words).
+
+Success depends on two things:
+- **Before listening**: study the map – find the starting point ("You are here"), the compass (north), main roads and landmarks.
+- **Direction language**: *turn left/right, go straight on, go past, opposite, next to, behind, in front of, on the corner of, at the end of*.
+Questions are in the order you hear them, so follow the route with your pencil.`,
+fa:`**برچسب‌گذاری نقشه (Map labelling)** تمرین رایجی است (اغلب در بخش ۲). سه نوع دارد:
+۱. گوش بده و **حرف** یک مکان روی نقشه را انتخاب کن،
+۲. یک **برچسب** از لیست انتخاب کن (برچسب‌ها بیشتر از مکان‌ها)،
+۳. اسم را **بنویس** (تا سه کلمه).
+
+موفقیت به دو چیز بستگی دارد:
+- **قبل از گوش دادن:** نقشه را بررسی کن – نقطه‌ی شروع («You are here»)، جهت شمال، خیابان‌های اصلی و نشانه‌ها.
+- **زبان آدرس دادن:** *turn left/right، go straight on، go past (رد شدن از کنار)، opposite (روبه‌رو)، next to، behind، in front of، on the corner of، at the end of*.
+سؤال‌ها به ترتیب شنیدن هستند؛ پس مسیر را با مدادت دنبال کن.`,
+steps:[
+{ex:"01",p:118,t:"Direction words and pictures",
+en:`Match the pictures with direction verbs and prepositions. Then add more: *go over/across the bridge, drive along, come to / reach, on the other side of*.`,
+fa:`تصویرها را به فعل‌ها و حرف‌اضافه‌های آدرس وصل کن. بعد بیشتر اضافه کن: *go over/across the bridge (از پل رد شو)، drive along (در امتداد … برو)، come to / reach (رسیدن به)، on the other side of (آن طرفِ)*.`,
+ans:`1 turn right · 2 go straight ahead / straight on · 3 turn left · 4 go past · 5 next to · 6 opposite · 7 in front of · 8 behind.`},
+{ex:"02",p:118,t:"Describe a route you often take",
+en:`Describe your route to a local place, aloud, using sequencers: *First… then… after that… until you get to…*. Example: *I turn left outside my house, go past the bakery, then turn right at the traffic lights. The shop is opposite the park.*`,
+fa:`مسیر خودت تا یک جای محلی را بلند توصیف کن، با کلمه‌های ترتیب: *First… then… after that… until you get to…*. مثال: *I turn left outside my house, go past the bakery, then turn right at the traffic lights. The shop is opposite the park.*`},
+{ex:"03",p:119,t:"Understand the map: places in a town",
+en:`What does the map show? Match the places: *roundabout* (میدان), *traffic lights*, *pond* (برکه), *zebra crossing* (خط عابر پیاده), *crossroads* (چهارراه), *river, bridge, park*. Then add: *railway station, bus stop, statue, fountain*.`,
+fa:`نقشه چه نشان می‌دهد؟ مکان‌ها را وصل کن: *roundabout* (میدان)، *traffic lights* (چراغ راهنمایی)، *pond* (برکه)، *zebra crossing* (خط عابر پیاده)، *crossroads* (چهارراه)، *river، bridge، park*. بعد اضافه کن: *railway station، bus stop، statue (مجسمه)، fountain (فواره)*.`,
+ans:`The map shows streets and places in a small town. 1 roundabout · 2 park · 3 traffic lights · 4 pond · 5 zebra crossing · 6 crossroads · 7 river · 8 bridge.`},
+{ex:"04",p:119,t:"Label the map: Melissa's directions",
+en:`Find Tanya's house (the start). Listen (track 49) and follow the route with your finger: every *turn left / go past / opposite* moves you on the map. Label Main Street, Silver Street and Melissa's house.`,
+fa:`خانه‌ی Tanya (نقطه‌ی شروع) را پیدا کن. گوش بده (ترک ۴۹) و مسیر را با انگشت دنبال کن: هر *turn left / go past / opposite* تو را روی نقشه جلو می‌برد. Main Street، Silver Street و خانه‌ی Melissa را برچسب بزن.`,
+ans:`1 G · 2 D · 3 C.`},
+{ex:"05",p:120,t:"Second message: picking up Sarah",
+en:`Listen (track 50) and label New Road, Sarah's house and Oak Avenue. Remember: you may need to turn the map in your head when the route changes direction – *your* left may not be the map's left!`,
+fa:`گوش بده (ترک ۵۰) و New Road، خانه‌ی Sarah و Oak Avenue را برچسب بزن. یادت باشد: وقتی مسیر جهت عوض می‌کند، شاید لازم باشد نقشه را در ذهنت بچرخانی؛ چپِ *تو* ممکن است چپِ نقشه نباشد!`,
+ans:`4 K · 5 I · 6 B.`},
+{ex:"06",p:120,t:"Recognising distractors",
+en:`Underline words in the extracts that could distract you: alternative routes (*You can also go straight on here*), cancelled options (*Instead of turning left here*), things on the other side (*there are shops on the left*). The speaker mentions them, but they're not the answer.`,
+fa:`در متن‌ها کلمه‌هایی را که ممکن است گمراهت کنند خط بکش: مسیرهای دیگر (*You can also go straight on here*)، گزینه‌ی کنسل‌شده (*Instead of turning left here* = به جای چپ پیچیدن)، چیزهایی در طرف دیگر (*there are shops on the left*). گوینده آن‌ها را می‌گوید ولی جواب نیستند.`,
+ans:`Q1 "You can also go straight on here" · Q4 "Instead of turning left here" · Q5 "there are shops on the left".`},
+{ex:"07",p:120,t:"Map of a building",
+en:`Listen (track 51) and label four places in a building (art gallery, cinema, restaurants, Arena…). Building language: *on the ground/first floor, at the end of the corridor, through the main entrance, on your left as you come in*.`,
+fa:`گوش بده (ترک ۵۱) و چهار جا در یک ساختمان را برچسب بزن (گالری، سینما، رستوران‌ها، Arena…). زبان ساختمان: *on the ground/first floor (طبقه‌ی همکف/اول)، at the end of the corridor (ته راهرو)، through the main entrance، on your left as you come in*.`,
+ans:`1 F · 2 A · 3 H · 4 G.`},
+{ex:"08–09",p:121,t:"Map of a park: an activity camp",
+en:`Discuss what you can see on the camp map. Then listen (track 52) and write the activity for each place (no more than TWO WORDS). Predict first: water → swimming/diving; courts → badminton/basketball; field → football.`,
+fa:`درباره‌ی چیزهایی که روی نقشه‌ی کمپ می‌بینی حرف بزن. بعد گوش بده (ترک ۵۲) و فعالیت هر جا را بنویس (حداکثر دو کلمه). اول حدس بزن: آب ← شنا/شیرجه؛ زمین‌ها ← بدمینتون/بسکتبال؛ چمن ← فوتبال.`,
+ans:`1 diving · 2 badminton · 3 basketball · 4 swimming · 5 cycling · 6 football · 7 table tennis.`},
+{ex:"10",p:121,t:"Exam skills: Pine Woods Centre",
+en:`Label 8 places with letters A–M. Before the audio: find the entrance and car park (the speaker usually starts there), read the 8 labels, and predict where things like a playground or animals might be. During: follow the speaker's route, and don't panic if you miss one – move on.`,
+fa:`۸ جا را با حروف A تا M برچسب بزن. قبل از فایل: ورودی و پارکینگ را پیدا کن (گوینده معمولاً از آن‌جا شروع می‌کند)، ۸ برچسب را بخوان و حدس بزن جاهایی مثل زمین بازی یا حیوانات کجا هستند. حین گوش دادن: مسیر گوینده را دنبال کن و اگر یکی را از دست دادی نترس، برو بعدی.`,
+ans:`1 J · 2 L · 3 M · 4 I · 5 B · 6 F · 7 G · 8 E.`}
+]},
+{k:"S",p:122,aims:["talk about free time and hobbies (Part 1)","use positive and negative adjectives","extend your Part 2 talk with linking words","use weak forms and sentence stress"],
+en:`In Part 1 you'll often be asked about **free time**. Two useful tools:
+- **play / do / go**: *play* + ball games (*play football*), *do* + individual activities and martial arts (*do yoga, do karate*), *go* + -ing activities (*go swimming, go hiking*).
+- **feeling adjectives**: positive (*relaxing, enjoyable, brilliant*) and negative (*exhausting, stressful, frightening*).
+
+In Part 2, **linking words** (*and, but, also, so, because, for example, in fact*) make your talk flow and help you add details – and that's how you reach 2 minutes.
+
+Pronunciation: native speakers stress **content words** (nouns, verbs, adjectives) and say grammar words weakly: *to* /tə/, *and* /ən/, *a* /ə/, *of* /əv/, *for* /fə/. Weak forms make you sound fluent.`,
+fa:`در پارت ۱ زیاد درباره‌ی **اوقات فراغت** می‌پرسند. دو ابزار مفید:
+- **play / do / go**: *play* + بازی‌های توپی (*play football*)، *do* + فعالیت‌های فردی و رزمی (*do yoga، do karate*)، *go* + فعالیت‌های ing‌دار (*go swimming، go hiking*).
+- **صفت‌های احساس**: مثبت (*relaxing، enjoyable، brilliant*) و منفی (*exhausting (خسته‌کننده‌ی شدید)، stressful، frightening (ترسناک)*).
+
+در پارت ۲، **ربط‌دهنده‌ها** (*and، but، also، so، because، for example، in fact*) صحبتت را روان می‌کنند و کمک می‌کنند جزئیات اضافه کنی؛ این‌طوری به ۲ دقیقه می‌رسی.
+
+تلفظ: انگلیسی‌زبان‌ها روی **کلمه‌های محتوایی** (اسم، فعل، صفت) تأکید می‌کنند و کلمه‌های دستوری را ضعیف می‌گویند: *to* /tə/، *and* /ən/، *a* /ə/، *of* /əv/، *for* /fə/. شکل‌های ضعیف روانت می‌کنند.`,
+steps:[
+{ex:"01",p:122,t:"Part 1: free-time questions",
+en:`Answer three questions about the activities in the pictures. Use **play, do, go** correctly: *I play badminton, I do yoga, I go cycling*. Rule: ball game → **play**; -ing activity → **go**; exercise or martial art → **do** (*do judo, do exercise*). Never ~~do soccer~~.`,
+fa:`به سه سؤال درباره‌ی فعالیت‌های تصویرها جواب بده. **play، do، go** را درست به کار ببر: *I play badminton، I do yoga، I go cycling*. قانون: بازی توپی ← **play**؛ فعالیت ing‌دار ← **go**؛ ورزش یا هنر رزمی ← **do** (*do judo، do exercise*). هرگز ~~do soccer~~ نگو.`},
+{ex:"02",p:123,t:"Positive adjectives",
+en:`Use positive adjectives to talk about activities: *Yoga is a very peaceful and relaxing activity.* Make your own sentence for each word. Note: *I'm excellent **at** taekwondo* (good/excellent + **at**).`,
+fa:`با صفت‌های مثبت درباره‌ی فعالیت‌ها حرف بزن: *Yoga is a very peaceful and relaxing activity.* برای هر کلمه یک جمله‌ی خودت بساز. دقت کن: *I'm excellent **at** taekwondo* (good/excellent + **at**).`},
+{ex:"03",p:123,t:"Negative adjectives",
+en:`Now negative adjectives: *I feel miserable when I play football in the rain. Boxing can be exhausting.* Mixing positive and negative gives a **balanced** answer, which sounds more mature: *It's exhausting, but really healthy.*`,
+fa:`حالا صفت‌های منفی: *I feel miserable when I play football in the rain. Boxing can be exhausting.* ترکیب مثبت و منفی جوابی **متعادل** می‌دهد که پخته‌تر به نظر می‌رسد: *It's exhausting, but really healthy.*`},
+{ex:"04–05",p:124,t:"Serena's talk: match the linked ideas",
+en:`Listen (track 54) to Serena and match the two halves joined by a linker. See what each linker does: *because* = reason, *and/also* = add, *for example* = example, *or* = alternative, *but* = contrast, *in fact* = emphasise/add a stronger point.`,
+fa:`به Serena گوش بده (ترک ۵۴) و دو نیمه‌ای را که با ربط‌دهنده وصل شده‌اند جور کن. کار هر ربط‌دهنده را ببین: *because* = دلیل، *and/also* = اضافه، *for example* = مثال، *or* = گزینه‌ی دیگر، *but* = تضاد، *in fact* = تأکید/نکته‌ی قوی‌تر.`,
+ans:`1 F · 2 D · 3 B · 4 C · 5 E · 6 G · 7 A.`},
+{ex:"06",p:124,t:"Complete sentences with your own ideas",
+en:`Extend each sentence with a linker: *I like hiking **because** it's peaceful, **and** I **also** love taking photos of nature. **In fact**, I go almost every weekend.* One idea + linker + one more idea = a longer, richer answer.`,
+fa:`هر جمله را با یک ربط‌دهنده ادامه بده: *I like hiking **because** it's peaceful, **and** I **also** love taking photos of nature. **In fact**, I go almost every weekend.* یک ایده + ربط‌دهنده + یک ایده‌ی دیگر = جواب بلندتر و غنی‌تر.`},
+{ex:"07",p:125,t:"Marco's talk: choose the linker",
+en:`Choose the correct linker in 13 places, then listen (track 55) to check. Ask for each gap: *Is the next part a reason, an addition, a contrast, a result or an example?*`,
+fa:`در ۱۳ جا ربط‌دهنده‌ی درست را انتخاب کن، بعد گوش بده (ترک ۵۵) و چک کن. برای هر جای خالی بپرس: *قسمت بعدی دلیل است، اضافه، تضاد، نتیجه یا مثال؟*`,
+ans:`1 because · 2 and · 3 also · 4 and · 5 because · 6 but · 7 also · 8 For example · 9 or · 10 because · 11 and · 12 so · 13 In fact.`},
+{ex:"08",p:125,t:"Follow-up questions after Part 2",
+en:`Listen (track 56) to students answering two follow-up questions, then answer them yourself. Rule: **two or three sentences** – the examiner wants a short answer, not another long talk.`,
+fa:`به جواب دانش‌آموزان به دو سؤال پیگیری گوش بده (ترک ۵۶)، بعد خودت جواب بده. قانون: **دو یا سه جمله** – ممتحن جواب کوتاه می‌خواهد، نه یک صحبت طولانی دیگر.`},
+{ex:"09",p:125,t:"Weak forms",
+en:`Listen (track 57) to small words said stressed and weak: *to* /tuː/→/tə/, *and* /ænd/→/ən/, *a* /eɪ/→/ə/, *of* /ɒv/→/əv/, *some* /sʌm/→/səm/, *for* /fɔː/→/fə/, *from* /frɒm/→/frəm/. The weak sound is almost always the **schwa /ə/**.`,
+fa:`گوش بده (ترک ۵۷) به کلمه‌های کوچک با تأکید و ضعیف: *to* /tuː/←/tə/، *and* /ænd/←/ən/، *a* /eɪ/←/ə/، *of* /ɒv/←/əv/، *some* /sʌm/←/səm/، *for* /fɔː/←/fə/، *from* /frɒm/←/frəm/. صدای ضعیف تقریباً همیشه **شوا /ə/** است (یک «اِ»ی خیلی کوتاه و شل).`},
+{ex:"10",p:126,t:"Which words are NOT stressed?",
+en:`Underline the unstressed words, then listen (track 58) and copy. Unstressed are the grammar words: *to, a, and, of, for, the, some*. Say the sentence like a rhythm: strong–weak–strong: *I WANT to LEARN to PLAY the GUItar.*`,
+fa:`کلمه‌های بدون تأکید را خط بکش، بعد گوش بده (ترک ۵۸) و تقلید کن. بدون تأکیدها کلمه‌های دستوری‌اند: *to، a، and، of، for، the، some*. جمله را مثل ریتم بگو: قوی–ضعیف–قوی: *I WANT to LEARN to PLAY the GUItar.*`,
+ans:`Unstressed: 1 to, to, the · 2 and · 3 a · 4 to, to · 5 some · 6 a, for, a · 7 to, the, of, to, the.`},
+{ex:"11",p:126,t:"Exam skills: a new sport or hobby you'd like to take up",
+en:`Make notes for the card (what it is / how you'd start / why you haven't started yet / what help you'd need), then speak for 2 minutes. Use: *I'd like to take up…*, *I'd probably start by…*, *The reason I haven't started yet is that…*, *I'd need help with…*. Record yourself and check: 2 minutes? all four points? good linking?`,
+fa:`برای کارت یادداشت بنویس (چیست / چطور شروع می‌کنی / چرا هنوز شروع نکرده‌ای / چه کمکی لازم داری)، بعد ۲ دقیقه حرف بزن. از این‌ها استفاده کن: *I'd like to take up…* (دوست دارم شروع کنم)، *I'd probably start by…*، *The reason I haven't started yet is that…*، *I'd need help with…*. صدایت را ضبط کن و چک کن: ۲ دقیقه شد؟ هر چهار نکته؟ ربط‌دهی خوب؟`}
+]}
+]});
+U.push({n:7,t:"Fame and the media",fa:"شهرت و رسانه",skills:[
+{k:"R",p:127,aims:["match features of the passage","identify the writer's views (Yes / No / Not Given)","write first conditional sentences"],
+en:`Two new Reading tasks:
+
+**Matching features** – you get a list of people/places/things (A, B, C…) and statements; match each statement to one option. Important: **the statements are NOT in text order**, but the options usually are. So you scan for each option, read everything about it, and then decide which statements fit. An option can be used more than once.
+
+**Yes / No / Not Given** – like TFNG, but about the **writer's opinions or claims**, not facts. The writer's view is often **not stated directly** – you find it in evaluative words: *waste their time* (negative), *possibly the best way* (positive), *too friendly* (a positive word made negative by *too*).
+
+Grammar: the **first conditional** – *If + present, will/won't + verb* – for real future possibilities.`,
+fa:`دو تمرین جدید ریدینگ:
+
+**تطبیق ویژگی‌ها (Matching features)** – لیستی از افراد/مکان‌ها/چیزها (A، B، C…) و چند جمله داری؛ هر جمله را به یک گزینه وصل کن. مهم: **جمله‌ها به ترتیب متن نیستند**، ولی گزینه‌ها معمولاً هستند. پس هر گزینه را اسکن می‌کنی، هر چه درباره‌اش آمده می‌خوانی و بعد تصمیم می‌گیری کدام جمله‌ها جورند. یک گزینه می‌تواند چند بار استفاده شود.
+
+**Yes / No / Not Given** – مثل TFNG، ولی درباره‌ی **نظرها یا ادعاهای نویسنده**، نه واقعیت‌ها. نظر نویسنده اغلب **مستقیم گفته نمی‌شود** – در کلمه‌های ارزشی پیدایش می‌کنی: *waste their time* (منفی)، *possibly the best way* (مثبت)، *too friendly* (کلمه‌ی مثبتی که *too* منفی‌اش کرده).
+
+گرامر: **شرطی نوع اول** – *If + حال ساده، will/won't + فعل* – برای احتمال‌های واقعی آینده.`,
+steps:[
+{ex:"01–02",p:127,t:"Lead-in: the internet",
+en:`Name search engines, news sites, social media and an online encyclopedia, then say what **you** use the internet for. Useful words: *search engine, post, upload, followers, go viral, content*.`,
+fa:`موتورهای جستجو، سایت‌های خبری، شبکه‌های اجتماعی و یک دانشنامه‌ی آنلاین نام ببر، بعد بگو **خودت** از اینترنت برای چه استفاده می‌کنی. کلمه‌های مفید: *search engine، post، upload، followers، go viral (همه‌گیر شدن)، content (محتوا)*.`,
+ans:`Sample: search engines – Google, Bing · news – BBC, CNN · social media – Facebook, Instagram, Weibo (China) · encyclopedia – Wikipedia, Britannica.com.`},
+{ex:"03",p:127,t:"Skim: what is the purpose of the passage?",
+en:`Skim *Become rich and famous through the internet* in one minute and choose its purpose. The **purpose** comes from the title, the first paragraph and the general pattern of the text (here: advice, step by step – *First of all, Then, If you want…, you should…*).`,
+fa:`متن *Become rich and famous through the internet* را یک دقیقه‌ای مرور کن و هدفش را انتخاب کن. **هدف** از عنوان، پاراگراف اول و الگوی کلی متن معلوم می‌شود (این‌جا: نصیحت قدم به قدم – *First of all، Then، If you want…، you should…*).`,
+ans:`B.`},
+{ex:"04",p:128,t:"Matching features: which website?",
+en:`Follow the steps: (1) scan and underline each website name; (2) underline key words in statements 1–6; (3) read **everything** about YouTube and decide which statements match; (4) repeat for B–E. Only use what the text says, even if you think it's wrong in real life.
+Paraphrase examples: *rich* ↔ *make money*; *take photographs as a career* ↔ *become a professional photographer*.`,
+fa:`مراحل را دنبال کن: (۱) اسم هر سایت را اسکن کن و خط بکش؛ (۲) کلمه‌های کلیدی جمله‌های ۱ تا ۶ را خط بکش؛ (۳) **هر چه** درباره‌ی YouTube آمده بخوان و ببین کدام جمله‌ها جورند؛ (۴) برای B تا E تکرار کن. فقط از گفته‌ی متن استفاده کن، حتی اگر فکر کنی در واقعیت غلط است.
+نمونه‌ی هم‌معنی: *rich* ↔ *make money*؛ *take photographs as a career* ↔ *عکاس حرفه‌ای شدن*.`,
+ans:`1 E · 2 D · 3 C · 4 B · 5 A · 6 A.`},
+{ex:"05",p:129,t:"Which statement shows the writer's view?",
+en:`Three statements about social media – only one contains the writer's opinion. A and B are **facts with numbers**. C uses *waste their time* – an evaluation that shows the writer doesn't think much of Facebook. Opinion hides in **loaded words**, not in *I think*.`,
+fa:`سه جمله درباره‌ی شبکه‌های اجتماعی – فقط یکی نظر نویسنده را دارد. A و B **واقعیت با عدد** هستند. C از *waste their time* (وقت تلف کردن) استفاده می‌کند – یک ارزش‌گذاری که نشان می‌دهد نویسنده نظر خوبی به فیسبوک ندارد. نظر در **کلمه‌های بار‌دار** پنهان است، نه در *I think*.`,
+ans:`C – the opinion isn't stated directly, but "waste their time" shows the writer doesn't like Facebook.`},
+{ex:"06",p:129,t:"Yes / No / Not Given: being a little bit famous",
+en:`Read the short text about being "a little bit famous" and decide Y / N / NG for four statements. Look for the writer's feelings: *not at all enjoyable*, *I feel I should be polite*, *I don't think life would be very easy*.`,
+fa:`متن کوتاه درباره‌ی «کمی مشهور بودن» را بخوان و برای چهار جمله Y / N / NG را مشخص کن. دنبال احساس نویسنده بگرد: *not at all enjoyable* (اصلاً لذت‌بخش نیست)، *I feel I should be polite*، *I don't think life would be very easy*.`,
+ans:`1 No · 2 Yes · 3 Not Given · 4 No.`},
+{ex:"07–08",p:130,t:"Y / N / NG on the main passage (1–3) + explanations",
+en:`Do statements 1–3, then read the explanations in the book. Key lessons:
+- Q1: *Before the internet you didn't need special skills* – the text says you needed a **talent** (= special skill) → **No**.
+- Q2: specialist subjects are listed, but the writer doesn't say they're *more likely* to work → **Not Given**. A **comparison** in the statement that the text doesn't make → NG.
+- Q3: *possibly the best way* ≈ *an excellent way* → **Yes**.`,
+fa:`جمله‌های ۱ تا ۳ را انجام بده، بعد توضیحات کتاب را بخوان. درس‌های کلیدی:
+- سؤال ۱: *قبل از اینترنت مهارت خاصی لازم نبود* – متن می‌گوید **استعداد** (= مهارت خاص) لازم بود ← **No**.
+- سؤال ۲: موضوع‌های تخصصی نام برده شده‌اند، ولی نویسنده نمی‌گوید *احتمال موفقیتشان بیشتر* است ← **Not Given**. **مقایسه‌ای** در جمله که متن انجام نداده ← NG.
+- سؤال ۳: *possibly the best way* ≈ *an excellent way* ← **Yes**.`,
+ans:`1 No · 2 Not Given · 3 Yes (see the notes in the book).`},
+{ex:"09",p:130,t:"Statements 4–6",
+en:`Apply the same steps. Watch the attitude words around Facebook, Twitter and vines: *easily*, *not worth the effort*, *could help you*.`,
+fa:`همان مراحل را اجرا کن. مراقب کلمه‌های نگرشی درباره‌ی Facebook، Twitter و vine باش: *easily*، *not worth the effort* (ارزش زحمتش را ندارد)، *could help you*.`,
+ans:`4 No · 5 Not Given · 6 Yes.`},
+{ex:"10",p:130,t:"Grammar: first conditional",
+en:`Find three more *If* sentences in the passage and mark the **If clause** and the **result clause**.
+- Form: **If + present simple, will / won't + verb** (*If you allow adverts, you **will** make money*).
+- The result can also use **should / can / might**: *If you want to become famous on YouTube, you **should** make lots of videos* (advice).
+- The clauses can swap: *You'll make money **if** you allow adverts* (no comma).
+Never put *will* in the if-clause: ~~If you will post~~.`,
+fa:`سه جمله‌ی *If* دیگر در متن پیدا کن و **بند If** و **بند نتیجه** را مشخص کن.
+- ساختار: **If + حال ساده، will / won't + فعل** (*If you allow adverts, you **will** make money*).
+- نتیجه می‌تواند **should / can / might** هم داشته باشد: *If you want to become famous on YouTube, you **should** make lots of videos* (نصیحت).
+- جای بندها عوض می‌شود: *You'll make money **if** you allow adverts* (بدون ویرگول).
+هرگز *will* را در بند if نگذار: ~~If you will post~~.`,
+ans:`If you want to become famous on YouTube, / you should make lots of videos… · If you allow advertisements in your videos, / you will make money… · If you achieve fame on Facebook, / it probably won't last. (should replaces will in one result clause)`},
+{ex:"11",p:131,t:"Exam skills: Famous animals (matching features + Y/N/NG)",
+en:`Q1–7: which animal (A Hachiko, B Knut, C Elsa)? Read the paragraph about each animal, then match statements in any order. Paraphrases to expect: *never forgot their human friend* = loyalty, waited for years; *not wanted by their parent* = rejected by his mother; *formally remembered at regular times* = an annual ceremony; *souvenirs* = toys, products.
+Q8–16: Y/N/NG on the writer's claims. Last paragraph = the writer's conclusion – the key for Q16.`,
+fa:`سؤال ۱ تا ۷: کدام حیوان (A Hachiko، B Knut، C Elsa)؟ پاراگراف هر حیوان را بخوان، بعد جمله‌ها را به هر ترتیبی جور کن. هم‌معنی‌های قابل انتظار: *never forgot their human friend* = وفاداری، سال‌ها منتظر ماند؛ *not wanted by their parent* = مادرش او را نپذیرفت؛ *formally remembered at regular times* = مراسم سالانه؛ *souvenirs* = اسباب‌بازی، محصولات.
+سؤال ۸ تا ۱۶: Y/N/NG درباره‌ی ادعاهای نویسنده. پاراگراف آخر = نتیجه‌گیری نویسنده؛ کلید سؤال ۱۶.`,
+ans:`1 A · 2 C · 3 B · 4 B · 5 C · 6 A · 7 B · 8 No · 9 Yes · 10 No · 11 Yes · 12 Not Given · 13 No · 14 Not Given · 15 Yes · 16 No.`}
+]},
+{k:"W",p:133,aims:["avoid repeating words in your Part 2 essay","develop a paragraph","provide specific support for your main points"],
+en:`This lesson is about the **quality of each paragraph**:
+
+1. **Avoid repetition** – examiners notice when *famous… famous… advantage… advantage* repeats. Use **synonyms** (*well-known, fame, someone everyone knows*; *benefit, positive aspect, drawback*) and **pronouns** (*he, they, the main one, this*). This improves both **Lexical Resource** and **Cohesion**.
+2. **Develop a paragraph** – each paragraph: topic sentence → point 1 + evidence → point 2 + evidence…
+3. **Specific support** – general evidence is OK, but a **specific example** (a real person, a fact from your country, a personal experience) gets more marks.
+
+Note: "To what extent do you agree?" = *how strongly*. Answer with degree: *I strongly agree / I tend to agree / I tend to disagree / I strongly disagree*.`,
+fa:`این درس درباره‌ی **کیفیت هر پاراگراف** است:
+
+۱. **پرهیز از تکرار** – ممتحن متوجه می‌شود وقتی *famous… famous… advantage… advantage* تکرار می‌شود. از **مترادف** (*well-known، fame، someone everyone knows*؛ *benefit، positive aspect، drawback*) و **ضمیر** (*he، they، the main one، this*) استفاده کن. این هم **دامنه‌ی لغت** را بالا می‌برد هم **انسجام** را.
+۲. **پروراندن پاراگراف** – هر پاراگراف: جمله‌ی موضوع ← نکته‌ی ۱ + شاهد ← نکته‌ی ۲ + شاهد…
+۳. **پشتیبانی مشخص** – شاهد کلی قبول است، ولی یک **مثال مشخص** (یک شخص واقعی، یک واقعیت از کشورت، یک تجربه‌ی شخصی) نمره‌ی بیشتری می‌گیرد.
+
+نکته: «To what extent do you agree?» = *چقدر شدید*. با درجه جواب بده: *I strongly agree / I tend to agree / I tend to disagree / I strongly disagree*.`,
+steps:[
+{ex:"01",p:133,t:"Lead-in: fame vocabulary in three columns",
+en:`Sort the words: nouns for things (*media, newspaper, fortune, website*), nouns for people (*reporter, celebrity, fan, paparazzi, blogger…*), adjectives (*wealthy, popular, talented, famous, well-known*). Note: *paparazzi* is plural (singular: *paparazzo*).`,
+fa:`کلمه‌ها را دسته‌بندی کن: اسم برای چیزها (*media، newspaper، fortune (ثروت هنگفت)، website*)، اسم برای افراد (*reporter، celebrity، fan، paparazzi، blogger…*)، صفت (*wealthy، popular، talented، famous، well-known*). نکته: *paparazzi* جمع است (مفرد: *paparazzo*) = عکاس‌های مزاحمِ دنبال سلبریتی.`,
+ans:`Things: media, newspaper, fortune, website · People: reporter, photographer, celebrity, fan, model, paparazzi, blogger, star · Adjectives: wealthy, popular, talented, famous, well-known.`},
+{ex:"02",p:134,t:"Good and bad points of a body paragraph",
+en:`Read a student's paragraph on the advantages of fame. Good: organised, clear points, evidence for each. Bad: *famous* and *advantage* repeated again and again.`,
+fa:`پاراگراف یک دانش‌آموز درباره‌ی فایده‌های شهرت را بخوان. خوب: منظم، نکته‌های روشن، شاهد برای هر کدام. بد: *famous* و *advantage* بارها و بارها تکرار شده.`,
+ans:`Good: well organised, main points clear, supporting evidence given · Bad: repetition of key words.`},
+{ex:"03",p:134,t:"Point and evidence table",
+en:`Complete the table: for each of the four points, write its evidence. This is the **skeleton** of a good paragraph – make one like it in every essay plan.`,
+fa:`جدول را کامل کن: برای هر چهار نکته، شاهدش را بنویس. این **اسکلت** یک پاراگراف خوب است؛ در برنامه‌ی هر انشا یکی شبیهش بساز.`,
+ans:`2 you have fans – they take photos of you, send you letters · 3 you don't have to wait in queues – you can go to the front · 4 you can help good causes – others might also give to charity.`},
+{ex:"04",p:134,t:"Rewrite without repetition",
+en:`Rewrite the paragraph using *well-known, fame, someone that everyone knows* and *benefit, good point, positive aspect*. Rule: don't use the same key word twice in a row of sentences; vary **and** use pronouns.`,
+fa:`پاراگراف را با *well-known، fame، someone that everyone knows* و *benefit، good point، positive aspect* بازنویسی کن. قانون: یک کلمه‌ی کلیدی را در جمله‌های پشت سر هم دو بار نیاور؛ تنوع بده **و** از ضمیر استفاده کن.`,
+ans:`Model in the Answer key: "Fame has many advantages. If you are well-known… Another benefit is… One more good point is if you are someone that everyone knows… The last positive aspect of being famous…"`},
+{ex:"05",p:134,t:"Analyse the next paragraph (disadvantages)",
+en:`See how the next paragraph avoids repetition (*the main one, drawback, negative aspect, problem*; *well-known, fame*), then list its four points and their evidence.`,
+fa:`ببین پاراگراف بعدی چطور از تکرار پرهیز می‌کند (*the main one، drawback، negative aspect، problem*؛ *well-known، fame*)، بعد چهار نکته و شاهدشان را لیست کن.`,
+ans:`Points: no private life · people say bad things about you · your family may suffer · it is stressful · Evidence: reporters follow you everywhere · they even tell lies · your children may have paparazzi following them · some are badly affected by the pressure.`},
+{ex:"06",p:135,t:"Where would you add these specific examples?",
+en:`Place three specific examples in the paragraph. Each must go right after the **point it proves** – e.g. a famous person criticised despite giving to charity goes after "people say bad things about you".`,
+fa:`سه مثال مشخص را در پاراگراف جا بده. هر کدام باید درست بعد از **نکته‌ای که ثابتش می‌کند** بیاید – مثلاً شخص مشهوری که با وجود کمک به خیریه انتقاد می‌شود، بعد از «مردم درباره‌ات بد می‌گویند» می‌آید.`,
+ans:`1 after "They even tell lies about you." · 2 at the end, after "badly affected by the pressure." · 3 after "Even your children may have paparazzi following them."`},
+{ex:"07",p:135,t:"Add specific support to three points",
+en:`Add specific support to three points (rich, fans, helping others). Use people or situations from **your own country** – examiners don't check facts, but your example must clearly **prove the point**. If you're unsure of an exact number, use a safe phrase: *reportedly, it is said that, around*.`,
+fa:`به سه نکته (ثروت، طرفدار، کمک به دیگران) پشتیبانی مشخص اضافه کن. از افراد یا موقعیت‌های **کشور خودت** استفاده کن – ممتحن واقعیت‌ها را چک نمی‌کند، ولی مثالت باید آشکارا **نکته را ثابت کند**. اگر از عدد دقیق مطمئن نیستی، عبارت امن بیاور: *reportedly، it is said that، around*.`},
+{ex:"08",p:135,t:"Grammar: pronouns to avoid repetition",
+en:`Replace repeated words with pronouns: *he/she/they/it*, *one / the first one*, *ours, theirs*, or a relative clause (*…an actress **who** starred in…*). Make sure every pronoun clearly refers to **one** noun – unclear pronouns confuse the reader.`,
+fa:`کلمه‌های تکراری را با ضمیر جایگزین کن: *he/she/they/it*، *one / the first one*، *ours، theirs*، یا یک بند موصولی (*…an actress **who** starred in…*). مطمئن شو هر ضمیر روشن به **یک** اسم برمی‌گردد – ضمیر مبهم خواننده را گیج می‌کند.`,
+ans:`1 … She starred in … (or: a popular Chinese actress who starred in…) · 2 … I met him when … · 3 … Some countries' laws are not as strict as ours. · 4 … The first one is …`},
+{ex:"09",p:136,t:"How strongly do you agree? (photos of under-18s)",
+en:`Choose a–d to match your opinion on banning photos of under-18 celebrities. Learn the four degrees: *strongly agree, tend to agree, tend to disagree, strongly disagree*.`,
+fa:`از a تا d گزینه‌ای را که با نظرت درباره‌ی ممنوعیت عکس گرفتن از سلبریتی‌های زیر ۱۸ سال جور است انتخاب کن. چهار درجه را یاد بگیر: *strongly agree، tend to agree (کمابیش موافقم)، tend to disagree، strongly disagree*.`},
+{ex:"10",p:136,t:"Analyse the model essay",
+en:`Answer four questions: the writer's opinion; three pieces of specific support; whether the opposite view is considered (yes – and then rejected: *It is true that… However…*); which plan was used. The *It is true that… However…* pattern is a powerful way to **concede and rebut**.`,
+fa:`به چهار سؤال جواب بده: نظر نویسنده؛ سه پشتیبانی مشخص؛ آیا دیدگاه مخالف بررسی شده (بله – و بعد رد شده: *It is true that… However…*)؛ کدام برنامه استفاده شده. الگوی *It is true that… However…* (درست است که… ولی…) راه قوی برای **پذیرفتن و رد کردن** است.`,
+ans:`1 The writer agrees that taking photos of under-18s should be banned · 2 three specific examples (a celebrity family's children, a royal family example, a website mocking celebrities' children) · 3 Yes – acknowledges that people are interested, but rejects "fame has a price" · 4 Plan 1.`},
+{ex:"11",p:137,t:"Exam skills: celebrities are paid far too much?",
+en:`Write 250+ words. Follow the box: brief plan → clear opinion → evidence for each main point → briefly consider the opposite view → check.
+Suggested plan (agree):
+- **Intro**: background (lists of top-earning stars) + opinion.
+- **Body 1**: *Some people argue that…* (talent, hard work) → *However, …* (nurses, teachers work hard too).
+- **Body 2**: more reasons (high ticket prices, wrong values for children) + a specific example.
+- **Conclusion**.`,
+fa:`۲۵۰+ کلمه بنویس. از کادر پیروی کن: برنامه‌ی کوتاه ← نظر روشن ← شاهد برای هر نکته ← نگاه کوتاه به دیدگاه مخالف ← بازبینی.
+برنامه‌ی پیشنهادی (موافق):
+- **مقدمه:** زمینه (لیست پردرآمدترین ستاره‌ها) + نظر.
+- **بدنه ۱:** *Some people argue that…* (استعداد، سخت‌کوشی) ← *However, …* (پرستار و معلم هم سخت کار می‌کنند).
+- **بدنه ۲:** دلیل‌های بیشتر (قیمت بالای بلیت، ارزش‌های غلط برای بچه‌ها) + یک مثال مشخص.
+- **نتیجه.**`,
+ans:`Compare with the sample essay in the Answer key (261 words): clear opinion, concession + rebuttal, specific support, conclusion.`}
+]},
+{k:"L",p:138,aims:["complete a flow-chart","predict the type of word you need","deal with technical vocabulary"],
+en:`**Flow-chart completion** – a chart of stages (with arrows ↓) that shows a process or a story in order. You either choose from a list or write words from the recording (check the word limit!). Answers come in recording order.
+
+The key skill is **prediction**: before listening, look at the words before and after each gap and decide the **word type** (noun? verb? adjective?). You rarely guess the exact word, but knowing the type helps you **catch** it.
+
+For **technical/scientific** charts: don't panic about unknown words. Underline what you understand, decide the word type, and follow the overall meaning of each stage.`,
+fa:`**کامل کردن فلوچارت** – نموداری از مرحله‌ها (با فلش ↓) که یک فرایند یا یک داستان را به ترتیب نشان می‌دهد. یا از لیست انتخاب می‌کنی یا کلمه را از فایل می‌نویسی (محدودیت کلمه را چک کن!). جواب‌ها به ترتیب فایل‌اند.
+
+مهارت کلیدی **پیش‌بینی** است: قبل از گوش دادن، کلمه‌های قبل و بعد از هر جای خالی را ببین و **نوع کلمه** را مشخص کن (اسم؟ فعل؟ صفت؟). به‌ندرت کلمه‌ی دقیق را حدس می‌زنی، ولی دانستن نوعش کمک می‌کند **بگیری‌اش**.
+
+برای فلوچارت‌های **فنی/علمی**: از کلمه‌های ناآشنا نترس. چیزی را که می‌فهمی خط بکش، نوع کلمه را مشخص کن و معنی کلی هر مرحله را دنبال کن.`,
+steps:[
+{ex:"01",p:138,t:"Lead-in: who is this famous person?",
+en:`Say what you know about the person in the photo and how he became famous. (You'll check in the recording.)`,
+fa:`هر چه درباره‌ی فرد توی عکس و چگونگی مشهور شدنش می‌دانی بگو. (در فایل چک می‌کنی.)`,
+ans:`A famous singer and songwriter (named in the Answer key); how he became famous is in the recording for exercise 2.`},
+{ex:"02",p:138,t:"Flow-chart: how the singer became famous",
+en:`Listen (track 59) and complete the story chart (NO MORE THAN TWO WORDS). Before listening, predict: gap 1 – an instrument (noun); gap 2 – after *talent* → *shows/competitions*; gap 4 – after *a* → a person (noun); gap 5 – after *a recording* → *contract/deal*.`,
+fa:`گوش بده (ترک ۵۹) و نمودار داستان را کامل کن (حداکثر دو کلمه). قبل از گوش دادن حدس بزن: جای ۱ – یک ساز (اسم)؛ جای ۲ – بعد از *talent* ← *shows/competitions*؛ جای ۴ – بعد از *a* ← یک شخص (اسم)؛ جای ۵ – بعد از *a recording* ← *contract/deal* (قرارداد).`,
+ans:`1 piano · 2 competitions · 3 fans · 4 music executive · 5 contract · 6 (global) superstar.`},
+{ex:"03",p:139,t:"Reflect: same words? extra information?",
+en:`Answer: Were the recording's words the same as the chart's? (No – paraphrased.) Was there extra information that could mislead you? (Yes.) Lesson: expect **synonyms** and **distractors** in every completion task.`,
+fa:`جواب بده: کلمه‌های فایل همان کلمه‌های نمودار بودند؟ (نه – بازنویسی شده بودند.) اطلاعات اضافه‌ای بود که گمراهت کند؟ (بله.) درس: در هر تمرین کامل کردن، منتظر **مترادف** و **انحرافی** باش.`,
+ans:`1 No · 2 Yes.`},
+{ex:"04",p:139,t:"Predict word types in two opinions",
+en:`For eight gaps: underline key words, look at the words before and after, and write the possible word type. E.g. *I would hate people to ___ me* → after *to*, before an object → a **verb**. *followed by ___* → a **noun** (people). *is perhaps ___* → an **adjective**.`,
+fa:`برای هشت جای خالی: کلمه‌های کلیدی را خط بکش، کلمه‌های قبل و بعد را ببین و نوع کلمه‌ی احتمالی را بنویس. مثلاً *I would hate people to ___ me* ← بعد از *to* و قبل از مفعول ← **فعل**. *followed by ___* ← **اسم** (افراد). *is perhaps ___* ← **صفت**.`,
+ans:`1 verb · 2 noun · 3 adjective · 4 noun · 5 verb · 6 adjective · 7 adjective · 8 verb.`},
+{ex:"05",p:139,t:"Listen and fill the opinions",
+en:`Listen (track 60) and fill the eight gaps. Check that each answer is the **type you predicted** and is spelled correctly.`,
+fa:`گوش بده (ترک ۶۰) و هشت جای خالی را پر کن. چک کن هر جواب همان **نوعی است که پیش‌بینی کردی** و املایش درست است.`,
+ans:`1 recognise · 2 journalists · 3 acceptable · 4 attention · 5 queue · 6 interesting · 7 private · 8 visit.`},
+{ex:"06",p:140,t:"Predict: 'How to become famous' flow-chart",
+en:`Predict the word type for four gaps. Gap 1 after *and* → a verb (parallel with *Find*); gap 2 after *Study* → a noun (or adverb); gap 3 after *Create* → a noun; gap 4 after *sometimes you* → a verb.`,
+fa:`نوع کلمه را برای چهار جای خالی پیش‌بینی کن. جای ۱ بعد از *and* ← فعل (هم‌ردیف *Find*)؛ جای ۲ بعد از *Study* ← اسم (یا قید)؛ جای ۳ بعد از *Create* ← اسم؛ جای ۴ بعد از *sometimes you* ← فعل.`,
+ans:`1 verb · 2 noun or adverb · 3 noun · 4 verb.`},
+{ex:"07",p:140,t:"Listen and complete",
+en:`Listen (track 61) and complete. Words in brackets in the key (*hard, the*) are optional – they don't break the word limit either way.`,
+fa:`گوش بده (ترک ۶۱) و کامل کن. کلمه‌های داخل پرانتز در کلید (*hard، the*) اختیاری‌اند؛ چه بنویسی چه ننویسی از محدودیت کلمه بیرون نمی‌زند.`,
+ans:`1 work (hard) · 2 (the) experts · 3 opportunities · 4 fail.`},
+{ex:"08",p:141,t:"A technical flow-chart: camcorders",
+en:`Follow the advice: underline the words you understand, decide the word type for each gap, and understand each stage's general meaning. You don't need to know what an *iris* is to see that gap 4 is a noun (*the amount of ___ coming through the lens*).`,
+fa:`از توصیه‌ها پیروی کن: کلمه‌هایی را که می‌فهمی خط بکش، نوع هر جای خالی را مشخص کن و معنی کلی هر مرحله را بفهم. لازم نیست بدانی *iris* چیست تا ببینی جای ۴ اسم است (*the amount of ___ coming through the lens*).`,
+ans:`1 adjective · 2 adjective · 3 adjective · 4 noun · 5 adjective · 6 adjective · 7 adjective.`},
+{ex:"09",p:141,t:"Which options are possible for each gap?",
+en:`Discuss which options from the box could fit each gap – by grammar and logic. E.g. gap 3 (*whether the object is ___ or further away*) needs a comparative opposite of *further* → *closer*.`,
+fa:`درباره‌ی اینکه کدام گزینه‌های کادر برای هر جای خالی ممکن است فکر کن – از نظر گرامر و منطق. مثلاً جای ۳ (*whether the object is ___ or further away*) یک تفضیلی مخالف *further* می‌خواهد ← *closer*.`},
+{ex:"10",p:141,t:"Listen and choose seven answers",
+en:`Listen (track 62) and choose. Three options are left over – they are possible in grammar but wrong in meaning.`,
+fa:`گوش بده (ترک ۶۲) و انتخاب کن. سه گزینه اضافه می‌مانند – از نظر گرامر ممکن‌اند ولی از نظر معنی غلط.`,
+ans:`1 G manual · 2 J useful · 3 C closer · 4 E light · 5 B brighter · 6 H popular · 7 F long.`},
+{ex:"11",p:142,t:"Exam skills: making a short film",
+en:`Complete the 7-stage chart (NO MORE THAN TWO WORDS). Predict all seven gaps before you listen (track 63). Note gap 5: *This is a bit like a ___* – a comparison, so expect a familiar thing (a noun phrase).`,
+fa:`نمودار ۷ مرحله‌ای را کامل کن (حداکثر دو کلمه). قبل از گوش دادن (ترک ۶۳) هر هفت جای خالی را پیش‌بینی کن. به جای ۵ دقت کن: *This is a bit like a ___* – یک مقایسه است، پس منتظر یک چیز آشنا باش (عبارت اسمی).`,
+ans:`1 talents · 2 simple · 3 notebook · 4 camera movements · 5 comic book · 6 creative · 7 advertise.`}
+]},
+{k:"S",p:143,aims:["describe people with precise adjectives","give a connected Part 2 talk about a famous person","understand what Part 3 questions ask you to do"],
+en:`This lesson covers **Parts 2 and 3**.
+
+**Part 2** – *Describe a famous person you admire.* Use precise adjectives (*generous, talented, experienced, charming*) and **connecting words**, including relative pronouns: *a footballer **who** played for…*, *a singer **whose** songs…*, *the reason **why** I admire her*. They join short ideas into long, fluent sentences.
+
+**Part 3** – deeper, more general discussion. Each question asks you to do something different: **give an opinion, make a suggestion, compare, predict, explain**. Listen to the question type and use the right language:
+- compare → *used to…, but nowadays…*
+- predict → *I think we'll see…, it's likely that…*
+- suggest → *It would be great if…, they could…*`,
+fa:`این درس **پارت ۲ و ۳** را پوشش می‌دهد.
+
+**پارت ۲** – *یک شخص مشهور که تحسینش می‌کنی را توصیف کن.* از صفت‌های دقیق (*generous (سخاوتمند)، talented، experienced، charming (جذاب و دلنشین)*) و **کلمه‌های ربط**، از جمله ضمیرهای موصولی استفاده کن: *a footballer **who** played for…*، *a singer **whose** songs…*، *the reason **why** I admire her*. این‌ها ایده‌های کوتاه را به جمله‌های بلند و روان وصل می‌کنند.
+
+**پارت ۳** – بحث عمیق‌تر و کلی‌تر. هر سؤال از تو کار متفاوتی می‌خواهد: **نظر دادن، پیشنهاد دادن، مقایسه، پیش‌بینی، توضیح**. به نوع سؤال گوش بده و زبان مناسب را به کار ببر:
+- مقایسه ← *used to…, but nowadays…*
+- پیش‌بینی ← *I think we'll see…, it's likely that…*
+- پیشنهاد ← *It would be great if…, they could…*`,
+steps:[
+{ex:"01",p:143,t:"Adjectives to describe famous people",
+en:`Say what the people in the photos are famous for and match adjectives (*active, brave, brilliant, charming, professional, talented, generous, experienced, honest, powerful…*). If you don't know them, use a famous person from your country.`,
+fa:`بگو آدم‌های عکس‌ها برای چه مشهورند و صفت‌ها را به آن‌ها وصل کن (*active، brave (شجاع)، brilliant، charming، professional، talented، generous، experienced، honest، powerful…*). اگر نمی‌شناسی‌شان، یک آدم مشهور از کشور خودت را انتخاب کن.`,
+ans:`Sample answers are in the Answer key (an actor known for humanitarian work; a singer-songwriter from a famous band; a tech-company founder).`},
+{ex:"02",p:144,t:"Listen to a model Part 2 talk",
+en:`Listen (track 64) and answer: who, what they do, where and when the candidate saw them, and three reasons for liking them. Notice how the talk follows the card **in order** – easy for the examiner to follow.`,
+fa:`گوش بده (ترک ۶۴) و جواب بده: چه کسی، چه کاره است، داوطلب کجا و کی او را دیده و سه دلیل برای دوست داشتنش. ببین صحبت **به ترتیب** کارت پیش می‌رود – دنبال کردنش برای ممتحن راحت است.`,
+ans:`1 Bill Gates · 2 computer programmer, creator of Microsoft · 3 on television · 4 2001, when Windows XP came out · 5 brought computers into family homes; was (as the candidate says) the world's youngest self-made billionaire; gives a lot of money to charity.`},
+{ex:"03",p:144,t:"Complete the second talk with connecting words",
+en:`Listen (track 65) and fill gaps with *and, because, but, in spite of, so, when, who, whose, why*. Note: **in spite of** + noun/-ing (*in spite of his fame*), not + a full clause; **whose** = possession (*a man whose wife…*).`,
+fa:`گوش بده (ترک ۶۵) و جاهای خالی را با *and، because، but، in spite of، so، when، who، whose، why* پر کن. نکته: **in spite of** + اسم/ing (*in spite of his fame* = با وجود شهرتش)، نه یک جمله‌ی کامل؛ **whose** = مالکیت (*a man whose wife…* = مردی که همسرش…).`,
+ans:`1 who · 2 and · 3 when · 4 so · 5 because · 6 But · 7 because · 8 why · 9 in spite of · 10 whose.`},
+{ex:"04–05",p:145,t:"Your turn: notes in 60 seconds, then talk",
+en:`Fill the note grid (Who? Why famous? Where? When? 3 reasons) in 60 seconds, then speak for two minutes. If you haven't seen the person in real life, say where you saw them on screen: *I first saw her in an interview on TV…*`,
+fa:`جدول یادداشت (چه کسی؟ چرا مشهور؟ کجا؟ کی؟ ۳ دلیل) را در ۶۰ ثانیه پر کن، بعد دو دقیقه حرف بزن. اگر آن شخص را از نزدیک ندیده‌ای، بگو کجا روی صفحه دیدی‌اش: *I first saw her in an interview on TV…*`},
+{ex:"06",p:146,t:"Part 3: what is each question asking you to do?",
+en:`Match five Part 3 questions to their function: opinion, suggestion, explanation, comparison, prediction. Clues: *Do you think…* → opinion; *How can people…* → suggestion; *differences between now and the past* → compare; *in the next few years* → predict; *advantages and disadvantages* → explain details.`,
+fa:`پنج سؤال پارت ۳ را به کارکردشان وصل کن: نظر، پیشنهاد، توضیح، مقایسه، پیش‌بینی. سرنخ‌ها: *Do you think…* ← نظر؛ *How can people…* ← پیشنهاد؛ *differences between now and the past* ← مقایسه؛ *in the next few years* ← پیش‌بینی؛ *advantages and disadvantages* ← توضیح جزئیات.`,
+ans:`1 e · 2 a · 3 c · 4 d · 5 b.`},
+{ex:"07",p:146,t:"Match questions with answers",
+en:`Match the five answers. Notice the **tenses** each one uses: comparison → *used to*; prediction → *will see*; suggestion → *could, it would be great if*; opinion → *I think… might be true*.`,
+fa:`پنج جواب را جور کن. به **زمان فعل** هر کدام دقت کن: مقایسه ← *used to*؛ پیش‌بینی ← *will see*؛ پیشنهاد ← *could، it would be great if*؛ نظر ← *I think… might be true*.`,
+ans:`1 E · 2 B · 3 A · 4 C · 5 D.`},
+{ex:"08",p:146,t:"Exam skills: answer the Part 3 questions yourself",
+en:`Answer the five questions, recording yourself. Then listen: Did you use the right tense for each function? Did you give a reason and an example? A good Part 3 answer = **answer + reason + example/detail** (3–4 sentences). Then answer once more, better.`,
+fa:`به پنج سؤال جواب بده و صدایت را ضبط کن. بعد گوش بده: برای هر کارکرد زمان فعل درست را به کار بردی؟ دلیل و مثال آوردی؟ جواب خوب پارت ۳ = **جواب + دلیل + مثال/جزئیات** (۳ تا ۴ جمله). بعد یک بار دیگر، بهتر جواب بده.`}
+]}
+]});
+U.push({n:8,t:"Natural world",fa:"دنیای طبیعت و حیوانات",skills:[
+{k:"R",p:147,aims:["complete notes with words from the text","match sentence endings with their beginnings","use modals of possibility and ability"],
+en:`Two more task types:
+
+**Notes completion** – short notes (often without full grammar) about **one part** of the text. Rules: check the word limit; the words must come **from the passage** (spelled exactly); think of synonyms for the key words; use grammar clues (*in* → a year or a place; *a/an* → a singular noun).
+
+**Matching sentence endings** – choose the right ending for each sentence beginning; there are extra endings. The trap: **endings that contain words from the text are not necessarily correct**. Complete the sentence in your own words first, then find the ending with the same meaning, and check it's grammatical.
+
+Grammar: **may / might / could** = possible but not certain (very common in academic texts – the writer's way to be careful); **can / could** = ability (present / past).`,
+fa:`دو نوع تمرین دیگر:
+
+**کامل کردن یادداشت (Notes completion)** – یادداشت‌های کوتاه (اغلب بدون گرامر کامل) درباره‌ی **یک قسمت** از متن. قانون‌ها: محدودیت کلمه را چک کن؛ کلمه‌ها باید **از متن** باشند (با املای دقیق)؛ برای کلمه‌های کلیدی مترادف فکر کن؛ از سرنخ گرامری استفاده کن (*in* ← سال یا مکان؛ *a/an* ← اسم مفرد).
+
+**تطبیق پایان جمله‌ها** – برای هر شروع جمله پایان درست را انتخاب کن؛ پایان‌های اضافه هست. دام: **پایان‌هایی که کلمه‌های متن را دارند لزوماً درست نیستند**. اول جمله را با کلمه‌های خودت کامل کن، بعد پایانی را که همان معنی را دارد پیدا کن و چک کن از نظر گرامر درست باشد.
+
+گرامر: **may / might / could** = ممکن ولی نه قطعی (در متن‌های علمی خیلی رایج – روش نویسنده برای محتاط بودن)؛ **can / could** = توانایی (حال / گذشته).`,
+steps:[
+{ex:"01",p:147,t:"Lead-in: similar or opposite meaning?",
+en:`Decide if the two underlined words are similar or opposite. New words: *predator ↔ prey* (شکارچی ↔ شکار), *pod = group* (of dolphins), *conservation = protection*, *survived ↔ died*, *automatic = instinctive* (غریزی).`,
+fa:`تشخیص بده دو کلمه‌ی زیرخط‌دار هم‌معنی‌اند یا متضاد. کلمه‌های جدید: *predator ↔ prey* (شکارچی ↔ شکار)، *pod = group* (گروه دلفین)، *conservation = protection* (حفاظت)، *survived ↔ died*، *automatic = instinctive* (غریزی).`,
+ans:`1 opposite · 2 similar · 3 similar · 4 opposite · 5 similar.`},
+{ex:"02",p:147,t:"Skim in one minute",
+en:`Skim the text about dolphins and whales helping humans in one minute and check exercise 1. Note in the margin one word per paragraph (sharks, whales, diver, beached whales…) – your map for the tasks.`,
+fa:`متن درباره‌ی کمک دلفین‌ها و نهنگ‌ها به انسان را یک دقیقه‌ای مرور کن و تمرین ۱ را چک کن. کنار هر پاراگراف یک کلمه بنویس (کوسه، نهنگ، غواص، نهنگ‌های به گل نشسته…) – نقشه‌ی تو برای تمرین‌ها.`},
+{ex:"03",p:149,t:"Notes completion: the method + example",
+en:`Read the advice box and the example: *Stories of whales and dolphins assisting people were first heard of in ___* → *assisting = helping humans*, *first heard of = date back to*, *in* → a year or place → **Ancient Greece**. The notes usually relate to **one part** of the text.`,
+fa:`کادر توصیه و مثال را بخوان: *Stories of whales and dolphins assisting people were first heard of in ___* ← *assisting = helping humans*، *first heard of = date back to* (برمی‌گردد به)، *in* ← سال یا مکان ← **Ancient Greece**. یادداشت‌ها معمولاً به **یک قسمت** از متن مربوط‌اند.`},
+{ex:"04",p:149,t:"Match words from paragraph B with synonyms",
+en:`Match five words/phrases with their synonyms. This is exactly the paraphrase you'll meet in the notes: *filming = videoing*, *came to his rescue = saved the life of*, *well-known = famous*, *against the killing of = for the protection of*, *pod = group*.`,
+fa:`پنج کلمه/عبارت را به مترادفشان وصل کن. این دقیقاً همان بازنویسی است که در یادداشت‌ها می‌بینی: *filming = videoing*، *came to his rescue = saved the life of*، *well-known = famous*، *against the killing of = for the protection of*، *pod = group*.`,
+ans:`1 c · 2 a · 3 b · 4 e · 5 d.`},
+{ex:"05",p:149,t:"Complete the notes (paragraph B)",
+en:`Two gaps, NO MORE THAN TWO WORDS from the passage. Then answer: which paragraph did you need? Did you need the whole paragraph? (No – only the part about the filmmaker.) Efficient reading = reading **only** the part you need.`,
+fa:`دو جای خالی، حداکثر دو کلمه از متن. بعد جواب بده: کدام پاراگراف لازم بود؟ کل پاراگراف لازم بود؟ (نه – فقط قسمت مربوط به فیلم‌ساز.) خواندن کارآمد = خواندن **فقط** قسمتی که لازم داری.`,
+ans:`1 Hardy Jones · 2 campaigner · (paragraph B; no, not the whole paragraph).`},
+{ex:"06",p:149,t:"Complete the notes (paragraph E)",
+en:`Five gaps, NO MORE THAN THREE WORDS. Paraphrases: *travelling from one place to another = migrating*; *lasted more than = over a period of at least*; *couldn't get to the surface / unable to ___* → a verb phrase.`,
+fa:`پنج جای خالی، حداکثر سه کلمه. هم‌معنی‌ها: *travelling from one place to another = migrating* (مهاجرت)؛ *lasted more than = over a period of at least*؛ *unable to ___* ← یک عبارت فعلی.`,
+ans:`1 grey whales · 2 humpback whales · 3 seven / 7 hours · 4 move her legs · 5 leg (paragraph E).`},
+{ex:"07",p:150,t:"Matching endings: which paragraph?",
+en:`Read the endings advice. For *Moko 'spoke' to the beached whales…* – which paragraph do you need? (the one about Moko). Write your **own** ending before looking at options.`,
+fa:`توصیه‌های تطبیق پایان را بخوان. برای *Moko 'spoke' to the beached whales…* – کدام پاراگراف لازم است؟ (پاراگراف Moko). قبل از دیدن گزینه‌ها پایان **خودت** را بنویس.`,
+ans:`Paragraph D.`},
+{ex:"08–09",p:150,t:"Choose the ending + read the explanations",
+en:`Choose A, B or C, then read why. A uses words from the text (*attempts, failed*), but they were the **people's** attempts, not Moko's. C is true (she led them to safety) but it's **not the reason** she spoke to them. B paraphrases *led them to a channel back to the ocean*. ✔ Lesson: true ≠ correct; the ending must answer **this** beginning.`,
+fa:`A، B یا C را انتخاب کن، بعد دلیلش را بخوان. A کلمه‌های متن را دارد (*attempts، failed*)، ولی تلاش‌ها مال **مردم** بود، نه Moko. C درست است (او آن‌ها را به امنیت رساند) ولی **دلیل** صحبت کردنش با آن‌ها نیست. B بازنویسی *led them to a channel back to the ocean* است. ✔ درس: درست بودن ≠ جواب بودن؛ پایان باید جواب **همین** شروع باشد.`,
+ans:`B.`},
+{ex:"10",p:150,t:"Complete five sentences with endings a–h",
+en:`Match five beginnings to endings (three are extra). For each beginning ask *why?* or *what for?* and find the reason in the text, then the ending that paraphrases it.`,
+fa:`پنج شروع را به پایان‌ها وصل کن (سه تا اضافه است). برای هر شروع بپرس *چرا؟* یا *برای چه؟* و دلیل را در متن پیدا کن، بعد پایانی که آن را بازنویسی کرده.`,
+ans:`1 d · 2 g · 3 f · 4 b · 5 a.`},
+{ex:"11",p:150,t:"Grammar: modals of possibility",
+en:`Find two more examples of *may / might / could* for possibility (paragraphs A and F). These **hedge** a claim – the writer isn't 100% sure: *Experts think dolphins **may** understand…*. In Writing Task 2 hedging is a sign of an academic style: *This **might** lead to…*, *Technology **could** help…*.`,
+fa:`دو مثال دیگر از *may / might / could* برای احتمال پیدا کن (پاراگراف A و F). این‌ها ادعا را **محتاطانه** می‌کنند – نویسنده ۱۰۰٪ مطمئن نیست: *Experts think dolphins **may** understand…*. در رایتینگ تسک ۲ احتیاط در ادعا نشانه‌ی سبک آکادمیک است: *This **might** lead to…*، *Technology **could** help…*.`,
+ans:`(A) Dolphins' protection of humans might not be just automatic or instinctive: they may actively decide to help… · (F) Although we may never be sure why they help us…`},
+{ex:"12",p:150,t:"Grammar: modals of ability",
+en:`Find more examples of *can / could* for ability in paragraph B. **can** = present ability (*Dolphins can tell when…*); **could / couldn't** = past ability (*she couldn't move her legs*). For one specific past success, use *managed to / was able to*: *She **managed to** reach the surface* (not ~~could~~).`,
+fa:`در پاراگراف B مثال‌های بیشتری از *can / could* برای توانایی پیدا کن. **can** = توانایی حال (*Dolphins can tell when…*)؛ **could / couldn't** = توانایی گذشته (*she couldn't move her legs*). برای یک موفقیت مشخص در گذشته از *managed to / was able to* استفاده کن: *She **managed to** reach the surface* (نه ~~could~~).`,
+ans:`they could tell (he was a person who cared…) · he couldn't get away.`},
+{ex:"13",p:151,t:"Exam skills: Zoos (notes + sentence endings)",
+en:`Q1–6 notes (NO MORE THAN TWO WORDS from the passage), Q7–11 sentence endings A–H. Paraphrases to look for: *existed mainly for* ↔ *main purpose was*; *focus on protecting* ↔ *put conservation first*; *return them to their ___* ↔ *reintroduce into their natural habitats*; *view from their homes* ↔ webcams. For endings, find each zoo/organisation name in the text (easy to scan – capital letters).`,
+fa:`سؤال ۱ تا ۶ یادداشت (حداکثر دو کلمه از متن)، سؤال ۷ تا ۱۱ پایان جمله A تا H. هم‌معنی‌هایی که باید دنبالشان باشی: *existed mainly for* ↔ *main purpose was*؛ *focus on protecting* ↔ *put conservation first*؛ *return them to their ___* ↔ *reintroduce into their natural habitats*؛ *view from their homes* ↔ وب‌کم. برای پایان‌ها، اسم هر باغ‌وحش/سازمان را در متن پیدا کن (اسکنش آسان است – حروف بزرگ).`,
+ans:`1 entertainment · 2 Gerald Durrell · 3 natural habitats · 4 wild · 5 enrichment · 6 Webcams · 7 H · 8 G · 9 D · 10 E · 11 A.`}
+]},
+{k:"W",p:153,aims:["deal with two-part questions","link different parts of the essay","write a conclusion"],
+en:`**Two-part questions** (*Why has this happened? What can governments do?*) are very common. You must answer **both parts**, in a **balanced** way – one body paragraph for each part. Answering only one part limits your Task Response score.
+
+**The conclusion** is the last thing the examiner reads. A good one has: a concluding phrase (*To conclude, In conclusion*), your **answer/opinion**, a **summary of your main ideas**, and optionally a prediction, hope or recommendation. It must **not** include new ideas or detailed evidence.
+
+Grammar: the **present perfect** links past actions to present results – perfect for introductions: *Many species **have become** endangered.*`,
+fa:`**سؤال‌های دوقسمتی** (*چرا این اتفاق افتاده؟ دولت‌ها چه کار می‌توانند بکنند؟*) خیلی رایج‌اند. باید به **هر دو قسمت** جواب بدهی، به‌صورت **متعادل** – برای هر قسمت یک پاراگراف بدنه. جواب دادن فقط به یک قسمت، نمره‌ی Task Response را محدود می‌کند.
+
+**نتیجه‌گیری** آخرین چیزی است که ممتحن می‌خواند. یک نتیجه‌ی خوب دارد: عبارت پایانی (*To conclude، In conclusion*)، **جواب/نظرت**، **خلاصه‌ی ایده‌های اصلی** و اختیاری یک پیش‌بینی، امید یا پیشنهاد. **نباید** ایده‌ی جدید یا شاهد مفصل داشته باشد.
+
+گرامر: **حال کامل** کارهای گذشته را به نتیجه‌ی امروز وصل می‌کند – عالی برای مقدمه: *Many species **have become** endangered.*`,
+steps:[
+{ex:"01",p:153,t:"Lead-in: environment word pairs",
+en:`Match words into common pairs: *endangered species, air pollution, renewable energy, natural habitats, global warming, fossil fuels*. These collocations are essential for any environment essay – learn them as **one unit**.`,
+fa:`کلمه‌ها را به جفت‌های رایج وصل کن: *endangered species (گونه‌های در خطر انقراض)، air pollution، renewable energy (انرژی تجدیدپذیر)، natural habitats (زیستگاه طبیعی)، global warming (گرمایش زمین)، fossil fuels (سوخت فسیلی)*. این هم‌آیی‌ها برای هر انشای محیط‌زیستی ضروری‌اند – به‌صورت **یک واحد** یادشان بگیر.`,
+ans:`1 d · 2 c · 3 f · 4 e · 5 b · 6 a.`},
+{ex:"02",p:153,t:"Use the pairs in conclusion sentences",
+en:`Fill six conclusion sentences with the pairs. Notice the opening phrases: *In conclusion, In my opinion, To sum up, If we don't take action now, I suggest…, Finally, I believe…*.`,
+fa:`شش جمله‌ی نتیجه‌گیری را با این جفت‌ها پر کن. به عبارت‌های شروع دقت کن: *In conclusion، In my opinion، To sum up، If we don't take action now، I suggest…، Finally, I believe…*.`,
+ans:`1 global warming · 2 natural habitats · 3 air pollution · 4 endangered species · 5 fossil fuels; renewable energy · 6 renewable energy.`},
+{ex:"03",p:154,t:"What belongs in a conclusion?",
+en:`From the list a–k, decide what **may** be included and what **should** be included.
+- **Should**: concluding phrase, your opinion, summary of main ideas, your answer to the question.
+- **May**: a prediction, a hope/fear, recommendations.
+- **Never**: supporting evidence, new ideas, lots of detail.`,
+fa:`از لیست a تا k مشخص کن چه چیزهایی **می‌تواند** باشد و چه چیزهایی **باید** باشد.
+- **باید:** عبارت پایانی، نظرت، خلاصه‌ی ایده‌های اصلی، جوابت به سؤال.
+- **می‌تواند:** پیش‌بینی، امید/نگرانی، پیشنهاد.
+- **هرگز:** شاهد پشتیبان، ایده‌ی جدید، جزئیات زیاد.`,
+ans:`May be included: a, b, d, g, h, i, j · Should ideally be included: a, d, g, j.`},
+{ex:"04",p:154,t:"Match examples to features",
+en:`Match six sentences to features: summary (*In short…*), concluding phrase (*So, in conclusion…*), opinion (*Personally, I feel…*), prediction (*there will be…*), hope (*I hope…*), recommendation (*Governments should…*).`,
+fa:`شش جمله را به ویژگی‌ها وصل کن: خلاصه (*In short…*)، عبارت پایانی (*So, in conclusion…*)، نظر (*Personally, I feel…*)، پیش‌بینی (*there will be…*)، امید (*I hope…*)، پیشنهاد (*Governments should…*).`,
+ans:`1 g · 2 a · 3 d · 4 b · 5 h · 6 i.`},
+{ex:"05",p:154,t:"Which conclusion is better, A or B?",
+en:`A has: concluding phrase + opinion + summary + a final hope. B starts *Another issue is…* – a **new point** with evidence; that's a body paragraph, not a conclusion.`,
+fa:`A دارد: عبارت پایانی + نظر + خلاصه + یک امید پایانی. B با *Another issue is…* شروع می‌شود – یک **نکته‌ی جدید** با شاهد؛ این پاراگراف بدنه است، نه نتیجه.`,
+ans:`A – it includes the features from exercise 3. B adds new information and supporting evidence, which don't belong in a conclusion (though it does give an opinion).`},
+{ex:"06",p:155,t:"Linking phrases and their jobs",
+en:`Match seven phrases to their uses: plan (*In this essay I will*), opinion (*In my view*), similar point (*Another reason for*), opposite view (*On the other hand*), example (*For instance*), main point (*It is clear that*), final paragraph (*To conclude*).`,
+fa:`هفت عبارت را به کاربردشان وصل کن: برنامه (*In this essay I will*)، نظر (*In my view*)، نکته‌ی مشابه (*Another reason for*)، دیدگاه مخالف (*On the other hand*)، مثال (*For instance*)، نکته‌ی اصلی (*It is clear that*)، پاراگراف آخر (*To conclude*).`,
+ans:`1 f · 2 d · 3 g · 4 a · 5 e · 6 b · 7 c.`},
+{ex:"07",p:155,t:"Two minutes of ideas: endangered animals",
+en:`Question: *Why have many wild animals become endangered? What can governments do?* Two minutes: list **causes** (hunting, habitat loss, pollution) and **government actions** (laws, education, clean energy). Two parts = two lists = two body paragraphs.`,
+fa:`سؤال: *چرا خیلی از حیوانات وحشی در خطر انقراض قرار گرفته‌اند؟ دولت‌ها چه کار می‌توانند بکنند؟* دو دقیقه: **علت‌ها** (شکار، نابودی زیستگاه، آلودگی) و **کارهای دولت** (قانون، آموزش، انرژی پاک) را لیست کن. دو قسمت = دو لیست = دو پاراگراف بدنه.`},
+{ex:"08",p:155,t:"Analyse the model essay",
+en:`Read the essay and answer: What causes and government actions does it give? Are they all in the conclusion? (Yes – summarised.) How does it end? (A recommendation.) Notice how each body paragraph answers **one** part of the question.`,
+fa:`انشا را بخوان و جواب بده: چه علت‌ها و کارهای دولتی را می‌گوید؟ همه در نتیجه آمده‌اند؟ (بله – خلاصه.) چطور تمام می‌شود؟ (با یک پیشنهاد.) ببین هر پاراگراف بدنه به **یک** قسمت سؤال جواب می‌دهد.`,
+ans:`Causes: hunting, habitats destroyed, pollution · Government actions: laws/punishments, education programmes, invest in clean energy · All are mentioned in the conclusion · It ends with a recommendation.`},
+{ex:"09",p:156,t:"Grammar: present perfect vs past simple",
+en:`Complete the list of past human actions with present results, in the present perfect: *People **have hunted** animals…, Humans **have destroyed** their habitats…, Pollution **has created** problems…*.
+- **Present perfect** = past action + result now, **no specific time** (*have destroyed*).
+- **Past simple** = finished action at a **specific past time** (*in the 1960s, there were…*).`,
+fa:`لیست کارهای گذشته‌ی انسان که نتیجه‌شان امروز هست را با حال کامل کامل کن: *People **have hunted** animals…، Humans **have destroyed** their habitats…، Pollution **has created** problems…*.
+- **حال کامل** = کار گذشته + نتیجه‌ی امروز، **بدون زمان مشخص** (*have destroyed*).
+- **گذشته‌ی ساده** = کار تمام‌شده در **زمان مشخص گذشته** (*in the 1960s, there were…*).`,
+ans:`2 Humans have destroyed their natural habitats. · 3 Pollution has created problems for many sea creatures.`},
+{ex:"10",p:156,t:"Find the present perfect in the introduction",
+en:`Find the present perfect sentence in the introduction. Using one or two present perfect sentences to show how the past has led to today is an excellent way to **open** a Task 2 essay.`,
+fa:`جمله‌ی حال کامل را در مقدمه پیدا کن. استفاده از یکی دو جمله‌ی حال کامل برای نشان دادن اینکه گذشته چطور به امروز رسیده، راه عالی برای **شروع** انشای تسک ۲ است.`,
+ans:`"…the number of black rhinos has declined from over 65,000 in the 1960s to just 2,500 today."`},
+{ex:"11",p:156,t:"Global warming: organise and compare with a student's plan",
+en:`Question: *What causes global warming? What solutions are there?* Decide how you'd organise it, then compare with the student's plan: intro (definition + plan) → causes (trees, fossil fuels, electricity) → solutions (renewables, rainforests, individuals) → conclusion. Tip: keep the two parts **balanced** in length.`,
+fa:`سؤال: *علت‌های گرمایش زمین چیست؟ چه راه‌حل‌هایی هست؟* تصمیم بگیر چطور سازمانش می‌دهی، بعد با برنامه‌ی دانش‌آموز مقایسه کن: مقدمه (تعریف + برنامه) ← علت‌ها (درخت، سوخت فسیلی، برق) ← راه‌حل‌ها (انرژی تجدیدپذیر، جنگل‌های بارانی، افراد) ← نتیجه. نکته: دو قسمت از نظر طول **متعادل** باشند.`},
+{ex:"12",p:156,t:"Exam skills: write the global warming essay",
+en:`Write 250+ words using the plan. Include: one present perfect sentence in the intro, a balanced body for each part, *may/might/could* for possible effects, and a conclusion with summary + recommendation. Compare with the sample in the Answer key (267 words).`,
+fa:`با برنامه ۲۵۰+ کلمه بنویس. شامل: یک جمله‌ی حال کامل در مقدمه، یک بدنه‌ی متعادل برای هر قسمت، *may/might/could* برای اثرهای احتمالی و نتیجه‌ای با خلاصه + پیشنهاد. با نمونه‌ی Answer key (۲۶۷ کلمه) مقایسه کن.`,
+ans:`Checklist: ✔ both parts answered ✔ balanced paragraphs ✔ environment collocations ✔ present perfect in intro ✔ conclusion = phrase + answer + summary + recommendation ✔ 250+ words.`}
+]},
+{k:"L",p:157,aims:["complete notes with words from the recording","use headings to follow a talk","recognise signposting words"],
+en:`**Note completion** in Listening – up to three words and/or a number, **words you hear** (spelled correctly!). Usually in Section 4 (a lecture) but can be anywhere.
+
+Two helpers:
+1. **Headings** (*Habitat, Diet, Dangers…*) – they tell you what each part is about and help you not get lost.
+2. **Signposting words** – speakers use them to show structure: *Now I'm going to talk about… (new topic)*, *Let's look at two reasons… (list coming)*, *Firstly… Secondly…*, *I'd like to conclude by… (last topic)*, *In other words… (rephrasing)*.
+
+Before listening, turn each gap into a **question** (*How much does it weigh?*) – then you know exactly what you're listening for.`,
+fa:`**کامل کردن یادداشت** در لیسنینگ – تا سه کلمه و/یا یک عدد، **کلمه‌هایی که می‌شنوی** (با املای درست!). معمولاً در بخش ۴ (سخنرانی) ولی هر جایی ممکن است.
+
+دو کمک:
+۱. **تیترها** (*Habitat، Diet، Dangers…*) – می‌گویند هر قسمت درباره‌ی چیست و کمک می‌کنند گم نشوی.
+۲. **کلمه‌های راهنما (signposting)** – گوینده با آن‌ها ساختار را نشان می‌دهد: *Now I'm going to talk about… (موضوع جدید)*، *Let's look at two reasons… (لیست در راه است)*، *Firstly… Secondly…*، *I'd like to conclude by… (موضوع آخر)*، *In other words… (بازگویی)*.
+
+قبل از گوش دادن، هر جای خالی را به یک **سؤال** تبدیل کن (*چقدر وزن دارد؟*) – آن‌وقت دقیقاً می‌دانی دنبال چه هستی.`,
+steps:[
+{ex:"01",p:157,t:"Match photos with animal names",
+en:`Match four photos with: Arabian leopard, blue ring octopus, mountain gorilla, Père David's deer.`,
+fa:`چهار عکس را به این‌ها وصل کن: پلنگ عربی، هشت‌پای حلقه‌آبی، گوریل کوهی، گوزن Père David.`,
+ans:`A mountain gorilla · B blue ring octopus · C Père David's deer · D Arabian leopard.`},
+{ex:"02",p:157,t:"Which animal is each speaker describing?",
+en:`Listen (track 66) to four extracts and identify each animal from **description clues** (*eight arms → octopus; antlers → deer; spots, mountains of the Arabian peninsula → leopard*).`,
+fa:`به چهار تکه گوش بده (ترک ۶۶) و هر حیوان را از **سرنخ‌های توصیف** تشخیص بده (*هشت بازو ← هشت‌پا؛ شاخ ← گوزن؛ خال، کوه‌های شبه‌جزیره‌ی عربستان ← پلنگ*).`,
+ans:`1 mountain gorilla · 2 blue ring octopus · 3 Arabian leopard · 4 Père David's deer.`},
+{ex:"03",p:158,t:"Headings and the questions they answer",
+en:`Match note headings with questions: *Country of origin* = Where does it come from? *Dangers* = What threats does it face? *Diet* = What does it eat? *Habitat* = Where does it live? *Physical description* = What does it look like?`,
+fa:`تیترهای یادداشت را به سؤال‌ها وصل کن: *Country of origin* = از کجا آمده؟ *Dangers* = با چه تهدیدهایی روبه‌روست؟ *Diet* = چه می‌خورد؟ *Habitat* = کجا زندگی می‌کند؟ *Physical description* = چه شکلی است؟`,
+ans:`1 b · 2 e · 3 a · 4 c · 5 d.`},
+{ex:"04",p:158,t:"Match notes with headings",
+en:`Match five notes to headings. Notice that notes **drop grammar words** (*Lives on wet lands* = It lives on wet lands) – don't let the short style confuse you.`,
+fa:`پنج یادداشت را به تیترها وصل کن. دقت کن یادداشت‌ها **کلمه‌های دستوری را حذف می‌کنند** (*Lives on wet lands* = It lives on wet lands) – نگذار سبک کوتاه گیجت کند.`,
+ans:`a 2 (Dangers) · b 3 (Diet) · c 5 (Physical description) · d 4 (Habitat) · e 1 (Country of origin).`},
+{ex:"05",p:158,t:"Signposting phrases and their meanings",
+en:`Match six signposting phrases to their meanings: new topic, list of reasons, last topic, sequence, rephrasing. When you hear a new-topic signpost, **move your eyes to the next heading** in the notes.`,
+fa:`شش عبارت راهنما را به معنی‌شان وصل کن: موضوع جدید، لیست دلیل‌ها، موضوع آخر، ترتیب، بازگویی. وقتی راهنمای موضوع جدید را شنیدی، **چشمت را به تیتر بعدی** یادداشت ببر.`,
+ans:`1 b · 2 d · 3 b · 4 e · 5 a · 6 c.`},
+{ex:"06–07",p:159,t:"Gorilla notes: what kind of word for each gap?",
+en:`Read the notes about the mountain gorilla, then match gaps 1–5 with the type of information: a place name, a colour, a name (for younger males), something to eat or drink, something bad for gorillas.`,
+fa:`یادداشت‌های گوریل کوهی را بخوان، بعد جاهای خالی ۱ تا ۵ را به نوع اطلاعات وصل کن: اسم مکان، رنگ، یک اسم (برای نرهای جوان‌تر)، چیزی برای خوردن یا نوشیدن، چیزی بد برای گوریل‌ها.`,
+ans:`1 e · 2 a · 3 d · 4 b · 5 c.`},
+{ex:"08–09",p:159,t:"Listen: tick signposts, then complete the notes",
+en:`First listen (track 67) and tick the signposting phrases you hear. Then listen again and complete (NO MORE THAN TWO WORDS). The speaker mentions **several possible answers** but only one is correct – e.g. a few colours may be mentioned; choose the one for older males.`,
+fa:`اول گوش بده (ترک ۶۷) و عبارت‌های راهنمایی را که می‌شنوی تیک بزن. بعد دوباره گوش بده و کامل کن (حداکثر دو کلمه). گوینده **چند جواب احتمالی** می‌گوید ولی فقط یکی درست است – مثلاً چند رنگ گفته می‌شود؛ رنگ مربوط به نرهای مسن‌تر را انتخاب کن.`,
+ans:`1 ground · 2 grey · 3 blackbacks / black backs · 4 water · 5 Hunting.`},
+{ex:"10",p:160,t:"Bullfrog notes: turn gaps into questions",
+en:`Match gaps 1–6 with questions a–f. Rephrasing each gap as a question (*When did it come to Britain? How much does it weigh?*) tells you to listen for a century, a number, a body part, a colour…`,
+fa:`جاهای خالی ۱ تا ۶ را به سؤال‌های a تا f وصل کن. تبدیل هر جای خالی به یک سؤال (*کی به بریتانیا آمد؟ چقدر وزن دارد؟*) می‌گوید منتظر یک قرن، یک عدد، یک عضو بدن، یک رنگ… باشی.`,
+ans:`1 d · 2 a · 3 c · 4 b · 5 e · 6 f.`},
+{ex:"11–12",p:160,t:"Listen and complete (ONE WORD AND/OR A NUMBER) + check",
+en:`Listen (track 68) and complete. Then check: spelling, numbers as **digits** (750, 100,000), and **singular or plural** for Q5 (*snakes* – plural, because it's a type of food in general). Losing marks on spelling or plural -s is the most avoidable mistake in IELTS Listening.`,
+fa:`گوش بده (ترک ۶۸) و کامل کن. بعد چک کن: املا، عدد به‌صورت **رقم** (750، 100,000) و **مفرد یا جمع** برای سؤال ۵ (*snakes* – جمع، چون نوعی غذا به‌طور کلی است). از دست دادن نمره به خاطر املا یا s جمع، قابل‌پیشگیری‌ترین اشتباه لیسنینگ آیلتس است.`,
+ans:`1 19th / nineteenth · 2 750 · 3 head · 4 yellow · 5 snakes · 6 100,000.`},
+{ex:"13",p:161,t:"Exam skills: the box jellyfish",
+en:`Complete the notes (ONE WORD AND/OR A NUMBER). Use the headings (Habitat, Appearance, How it stings, Dangers, What to do) to follow the talk. Predict: gap 1 – a place (*near ___*); gap 2 – a number of metres; gap 3 – a number of eyes; gap 4 – a verb; gap 6 – a liquid.`,
+fa:`یادداشت‌ها را کامل کن (یک کلمه و/یا یک عدد). از تیترها (Habitat، Appearance، How it stings، Dangers، What to do) برای دنبال کردن صحبت استفاده کن. حدس بزن: جای ۱ – یک مکان (*near ___*)؛ جای ۲ – عدد متر؛ جای ۳ – تعداد چشم؛ جای ۴ – یک فعل؛ جای ۶ – یک مایع.`,
+ans:`1 Australia · 2 3 · 3 24 · 4 stick · 5 pain · 6 (sea)water.`}
+]},
+{k:"S",p:162,aims:["describe animals: characteristics and habitat","give a Part 2 talk about a wild animal","answer Part 3 questions and develop answers with examples and reasons"],
+en:`**Part 2**: describing an animal needs three groups of words: **body parts** (*fur, feathers, claws, horns, a trunk, a tail*), **habitat** (*plains, jungle, desert, ocean, mountains*), and **feelings/attitudes** (*people respect / fear / admire it*).
+
+**Part 3**: the most important rule – **answer the question you were asked**. Begin in a way that fits the question (*They definitely should…*, *There are two things the government can do…*, *There's a big difference…*). Then **develop**:
+**Answer → Reason → Example** (any order). If you don't have a real example, a **hypothetical** one is fine: *For instance, I read that…*.
+Vary your opinion phrases: *I feel…, I believe…, It seems to me that…* – not always *I think*.`,
+fa:`**پارت ۲**: توصیف یک حیوان به سه گروه کلمه نیاز دارد: **عضوهای بدن** (*fur (خز)، feathers (پر)، claws (چنگال)، horns (شاخ)، a trunk (خرطوم)، a tail (دم)*)، **زیستگاه** (*plains (دشت)، jungle، desert، ocean، mountains*) و **احساس/نگرش** (*people respect / fear / admire it*).
+
+**پارت ۳**: مهم‌ترین قانون – **به همان سؤالی که پرسیده شد جواب بده**. شروعت مناسب سؤال باشد (*They definitely should…*، *There are two things the government can do…*، *There's a big difference…*). بعد **گسترش بده**:
+**جواب ← دلیل ← مثال** (به هر ترتیبی). اگر مثال واقعی نداری، یک مثال **فرضی** هم قبول است: *For instance, I read that…*.
+عبارت‌های نظرت را متنوع کن: *I feel…، I believe…، It seems to me that…* – نه همیشه *I think*.`,
+steps:[
+{ex:"01",p:162,t:"Animals, characteristics and habitats",
+en:`Match each picture with an animal, a characteristic and a habitat: *eagle – big claws – nest*, *dolphin – long fin – underwater*, *camel – round hump – desert*, *deer – hard antlers – forest*.`,
+fa:`هر تصویر را به یک حیوان، یک ویژگی و یک زیستگاه وصل کن: *eagle (عقاب) – big claws – nest (لانه)*، *dolphin – long fin (باله) – underwater*، *camel – round hump (کوهان) – desert*، *deer – hard antlers (شاخ گوزن) – forest*.`,
+ans:`A eagle: big claws, nest · B dolphin: long fin, underwater · C camel: round hump, desert · D deer: hard antlers, forest.`},
+{ex:"02",p:162,t:"Describe an animal",
+en:`Describe one animal: what it is, what's special about it, where it lives. Use *It has…*, *It's got…*, *It's known for…*, *It lives in…*, *You can find it in…*.`,
+fa:`یک حیوان را توصیف کن: چیست، چه ویژگی خاصی دارد، کجا زندگی می‌کند. از *It has…*، *It's got…*، *It's known for…* (به … معروف است)، *It lives in…*، *You can find it in…* استفاده کن.`},
+{ex:"03",p:163,t:"Notes for 'a wild animal from your country'",
+en:`Complete the notes: what it looks like (3 points), where it lives, what it eats, how people feel about it (3 points). For Iran you could choose e.g. the Persian leopard or the Asiatic cheetah – both iconic and endangered, giving you plenty to say about people's feelings.`,
+fa:`یادداشت‌ها را کامل کن: چه شکلی است (۳ نکته)، کجا زندگی می‌کند، چه می‌خورد، مردم چه حسی به آن دارند (۳ نکته). برای ایران می‌توانی مثلاً پلنگ ایرانی یا یوزپلنگ آسیایی را انتخاب کنی – هر دو نمادین و در خطر انقراض، پس درباره‌ی حس مردم حرف زیادی برای گفتن داری.`},
+{ex:"04",p:163,t:"Give the talk + ask follow-up questions",
+en:`Talk for two minutes from your notes. Then think of one or two follow-up questions about the animal (*Have you ever seen one? Is it protected?*) and answer them in 2–3 sentences.`,
+fa:`با یادداشت‌هایت دو دقیقه حرف بزن. بعد یکی دو سؤال پیگیری درباره‌ی حیوان فکر کن (*تا حالا دیده‌ای‌اش؟ حفاظت‌شده است؟*) و در ۲–۳ جمله جواب بده.`},
+{ex:"05",p:164,t:"Part 3: match questions with response beginnings",
+en:`Match four questions to beginnings, then listen (track 70) to check. The beginning must fit the question type: *Should…?* → *They definitely should*; *What can governments do?* → *There are two things they can do*; *Is there any difference…?* → *There's a big difference*; *How might we… in the future?* → *in the future, it might be a good idea to…*`,
+fa:`چهار سؤال را به شروع‌های جواب وصل کن، بعد گوش بده (ترک ۷۰) و چک کن. شروع باید با نوع سؤال جور باشد: *Should…?* ← *They definitely should*؛ *What can governments do?* ← *There are two things they can do*؛ *Is there any difference…?* ← *There's a big difference*؛ *How might we… in the future?* ← *in the future, it might be a good idea to…*`,
+ans:`1 b · 2 a · 3 d · 4 c.`},
+{ex:"06",p:164,t:"Answer the four questions",
+en:`Answer the four questions using the beginnings. Record yourself. Did your first sentence **directly answer** the question?`,
+fa:`با استفاده از شروع‌ها به چهار سؤال جواب بده. صدایت را ضبط کن. آیا جمله‌ی اولت **مستقیم** به سؤال جواب داد؟`},
+{ex:"07",p:164,t:"Developing answers: Answer – Example – Reason",
+en:`Listen (track 71) and complete the table for three questions on hunting. Example phrases: *For example, …*, *For instance, …*, *By way of example, …*. Reason phrases: *The reason why I think that is…*, *One reason for this is that…*. Notice how each answer becomes 3–4 sentences.`,
+fa:`گوش بده (ترک ۷۱) و جدول سه سؤال درباره‌ی شکار را کامل کن. عبارت‌های مثال: *For example, …*، *For instance, …*، *By way of example, …*. عبارت‌های دلیل: *The reason why I think that is…*، *One reason for this is that…*. ببین هر جواب چطور ۳–۴ جمله می‌شود.`,
+ans:`1 Answer: fines to animal charities (also for buyers) · Example: a government took money from people buying animal furs · Reason: helps charities protect wildlife. 2 Answer: stop buying things made from animals · Example: designers using fake fur · Reason: lower demand → less hunting. 3 Answer: less hunting · Reason: many animals are close to extinction · Example: almost no white rhinos left.`},
+{ex:"08",p:165,t:"Make your own table and practise",
+en:`Make a similar Answer–Example–Reason table with your own ideas for the same questions, then answer aloud. The order can change – sometimes reason first, then example, if that makes more sense.`,
+fa:`یک جدول مشابه جواب–مثال–دلیل با ایده‌های خودت برای همان سؤال‌ها بساز، بعد بلند جواب بده. ترتیب می‌تواند عوض شود – گاهی اول دلیل، بعد مثال، اگر منطقی‌تر است.`},
+{ex:"09–10",p:165,t:"Ideas for pets and zoos",
+en:`Check the words (*responsibility, patience, risky, unique, inconvenient, breed, release, monitor, animal welfare*), then match idea groups A–D to the Pets questions and E–H to the Zoos questions. These are **ready-made idea banks** for Part 3.`,
+fa:`کلمه‌ها را چک کن (*responsibility، patience (صبر)، risky، unique، inconvenient (دردسرساز)، breed (تکثیر کردن)، release (رها کردن)، monitor (زیر نظر گرفتن)، animal welfare (رفاه حیوانات)*)، بعد گروه ایده‌های A تا D را به سؤال‌های حیوان خانگی و E تا H را به سؤال‌های باغ‌وحش وصل کن. این‌ها **بانک ایده‌ی آماده** برای پارت ۳ هستند.`,
+ans:`Pets: 1 C · 2 B · 3 A · 4 D · Zoos: 1 G · 2 F · 3 E · 4 H.`},
+{ex:"11",p:166,t:"Exam skills: Part 3 on pets and zoos",
+en:`Answer the eight Part 3 questions (4 on pets, 4 on zoos). For each: (1) a direct first sentence that fits the question type, (2) a reason, (3) an example – real or hypothetical. Aim for 20–40 seconds each. Record, listen, improve.`,
+fa:`به هشت سؤال پارت ۳ جواب بده (۴ تا حیوان خانگی، ۴ تا باغ‌وحش). برای هر کدام: (۱) جمله‌ی اول مستقیم و مناسب نوع سؤال، (۲) یک دلیل، (۳) یک مثال – واقعی یا فرضی. برای هر کدام ۲۰ تا ۴۰ ثانیه. ضبط کن، گوش بده، بهترش کن.`}
+]}
+]});
 
 const B={n:101,series:"m",title:"Mindset for IELTS Level 1",color:"#7c3aed",pdfOff:1,pdfPages:194,
 src:{pub:"Cambridge University Press",year:"2017",authors:"Greg Archer, Lucy Passmore, Peter Crosthwaite, Susan Hutchison, Natasha De Souza, Marc Loewenthal, Jishan Uddin, Claire Wijayatilake",level:"Level 1 – target band 5.5 (هدف نمره‌ی ۵٫۵)"},
