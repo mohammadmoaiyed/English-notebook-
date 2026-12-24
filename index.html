@@ -566,6 +566,7 @@ nav.tabs button.on{background:var(--ac);color:var(--on)}
 <script src="grammar.js"></script>
 <script src="grammar-book.js"></script>
 <script src="cambridge.js"></script>
+<script src="cam/17.js"></script>
 <script src="cam/19.js"></script>
 <script src="cam/20.js"></script>
 <script src="cam/21.js"></script>
@@ -1535,7 +1536,7 @@ function pkRender(){
 const CAM=window.ENB_CAM||{books:[]};
 const CAMB=new Map(CAM.books.map(b=>[b.n,b]));
 const CAMN=[11,12,13,14,15,16,17,18,19,20,21];
-const CAMC={11:"#64748b",12:"#64748b",13:"#64748b",14:"#64748b",15:"#64748b",16:"#64748b",17:"#64748b",18:"#64748b",19:"#c2410c",20:"#0f766e",21:"#7c3aed"};
+const CAMC={11:"#64748b",12:"#64748b",13:"#b45309",14:"#be185d",15:"#64748b",16:"#64748b",17:"#0369a1",18:"#64748b",19:"#c2410c",20:"#0f766e",21:"#7c3aed"};
 const CAMT=[["v","لغت","📚"],["g","گرامر","✏️"],["t","تدریس","🎓"],["d","تمرین","🎯"],["m","آزمون","⏱️"]];
 const CSKN={L:"Listening",R:"Reading",W:"Writing",S:"Speaking"};
 let camNav={b:null,t:"v",u:null,o:null};
@@ -1779,6 +1780,7 @@ let CDT=null;
 function mkCountdown(sec){clearInterval(CDT);const end=Date.now()+sec*1000,e=$("mk-cd");const f=()=>{const l=Math.max(0,end-Date.now());if(e)e.textContent=mmss(l/1000);if(!l){clearInterval(CDT);if(e)e.textContent="تمام ✓";try{navigator.vibrate&&navigator.vibrate(300)}catch(_){}}};f();CDT=setInterval(f,500)}
 /* Writing Task 1 visuals */
 function chartView(c){
+  if(c.type==="multi")return c.charts.map(chartView).join("");
   if(c.type==="svg")return '<div class="svgw">'+c.svg+'</div>';
   if(c.type==="table")return (c.title?'<h4>'+esc(c.title)+'</h4>':'')+'<div style="overflow:auto"><table class="ctab"><tr>'+c.head.map(x=>'<th>'+esc(x)+'</th>').join("")+'</tr>'+c.rows.map(r=>'<tr>'+r.map((x,i)=>i?'<td>'+esc(x)+'</td>':'<th>'+esc(x)+'</th>').join("")+'</tr>').join("")+'</table></div>'+(c.note?'<p class="hint">'+esc(c.note)+'</p>':'');
   const COL=["#2563eb","#dc2626","#16a34a","#d97706","#7c3aed","#0891b2"];
