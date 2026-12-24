@@ -1,6 +1,6 @@
 // Offline support: keeps the app's own files so it opens without internet.
-const CACHE="english-notebook-v23";
-const FILES=["./","./index.html","./manifest.webmanifest","./icon.svg","./icon-192.png","./icon-512.png","./packs.js","./grammar.js","./grammar-book.js","./cambridge.js","./cam/13.js","./cam/14.js","./cam/17.js","./cam/19.js","./cam/20.js","./cam/21.js"];
+const CACHE="english-notebook-v24";
+const FILES=["./","./index.html","./manifest.webmanifest","./icon.svg","./icon-192.png","./icon-512.png","./packs.js","./grammar.js","./grammar-book.js","./grammar-more.js","./cambridge.js","./cam/13.js","./cam/14.js","./cam/17.js","./cam/19.js","./cam/20.js","./cam/21.js"];
 self.addEventListener("install",e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()))});
 self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
 self.addEventListener("fetch",e=>{
