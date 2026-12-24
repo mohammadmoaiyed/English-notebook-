@@ -131,7 +131,28 @@ mark{background:color-mix(in srgb,var(--dn) 30%,transparent);color:inherit;borde
 body[data-app=c]{--ac:#c2410c;--acs:#fdeee4;--ac:light-dark(#c2410c,#fb9a64);--acs:light-dark(#fdeee4,#3a2216)}
 .apps button[data-v=c]{grid-column:1/-1;flex-direction:row;justify-content:center;gap:8px;font-weight:bold;background:linear-gradient(90deg,light-dark(#fdeee4,#3a2216),light-dark(#e7f6f3,#123430),light-dark(#efe8fd,#2a2245));color:light-dark(#7a2e0a,#fbd2b8)}
 .apps button[data-v=c].on{background:var(--ac);color:var(--on)}
+.apps button[data-v=m]{grid-column:1/-1;flex-direction:row;justify-content:center;gap:8px;font-weight:bold;background:linear-gradient(90deg,light-dark(#efe8fd,#2a2245),light-dark(#e0f2fe,#102a3a));color:light-dark(#4c1d95,#ddd6fe)}
+.apps button[data-v=m].on{background:var(--ac);color:var(--on)}
+.apps button[data-v=b]{grid-column:1/-1;flex-direction:row;justify-content:center;gap:8px}
 .camtabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px}.camtabs button{min-width:0;padding:6px 2px;font-size:13px;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.camtabs button i{display:block;font-style:normal;font-size:17px;margin-bottom:2px}
+.mpv{margin:10px 0;border:1px solid var(--bd);border-radius:12px;background:var(--card);overflow:hidden}
+.mpbar{display:flex;gap:4px;align-items:center;flex-wrap:wrap;padding:6px;background:var(--acs);position:sticky;top:0;z-index:2}
+.mpbar button{min-height:34px;padding:4px 9px;border-radius:8px;border:1px solid var(--bd);background:var(--card);color:var(--tx);font:inherit;font-size:13px;cursor:pointer}
+.mpbar .mpn{flex:1;text-align:center;font-size:13px;font-weight:bold}
+.mpc{overflow:auto;max-height:78vh;-webkit-overflow-scrolling:touch;direction:ltr;background:#fff;min-height:60px}
+.mpc canvas{display:block;margin:0 auto}
+.mpv.full{position:fixed;inset:0;z-index:50;margin:0;border-radius:0;display:flex;flex-direction:column}
+.mpv.full .mpc{max-height:none;flex:1}
+.mstep{display:flex;gap:8px;align-items:center;padding:9px 4px;border-bottom:1px solid var(--bd);cursor:pointer}
+.mstep:last-child{border-bottom:0}.mstep .no{min-width:44px;font-size:12px;color:var(--mu)}.mstep .tt{flex:1}.mstep.ok .tt{opacity:.7}
+.mnav{display:flex;gap:6px;justify-content:space-between;margin-top:10px}.mnav .btn{margin:0;flex:1}
+.mans{margin-top:10px;padding:10px 12px;border-radius:12px;background:rgba(22,163,74,.08);border:1px solid rgba(22,163,74,.3)}
+.mans summary{font-weight:bold}
+.mnote{width:100%;min-height:90px;box-sizing:border-box;margin-top:6px;font:inherit;padding:8px;border-radius:10px;border:1px solid var(--bd);background:var(--bg);color:var(--tx)}
+.mskill{display:flex;align-items:center;gap:8px;padding:10px 6px;border-bottom:1px solid var(--bd);cursor:pointer}.mskill:last-child{border-bottom:0}.mskill b{flex:1}
+.mskill i{font-style:normal;font-size:20px}
+.msrc{font-size:13px;line-height:1.7}
+.linkb{background:none;border:0;color:var(--ac);font:inherit;font-size:12px;text-decoration:underline;cursor:pointer;padding:2px}
 .lsn{margin-top:10px;padding:10px 12px;border-radius:12px;background:var(--acs)}
 .lsn .lbl{font-size:12px;font-weight:bold;color:var(--ac);margin-bottom:4px}
 .lsn p{margin:6px 0}.lsn ul{margin:6px 0;padding-inline-start:20px}.lsn h4{margin:8px 0 4px}
@@ -211,11 +232,19 @@ nav.tabs button.on{background:var(--ac);color:var(--on)}
 <button data-a="app" data-v="s"><i aria-hidden="true">📖</i>مطالعه</button>
 <button data-a="app" data-v="o"><i aria-hidden="true">⚙️</i>تنظیمات</button>
 <button data-a="app" data-v="c"><i aria-hidden="true">🏆</i>Cambridge IELTS 11–21</button>
+<button data-a="app" data-v="m"><i aria-hidden="true">🧠</i>Mindset for IELTS</button>
+<button data-a="app" data-v="b"><i aria-hidden="true">🗒️</i>دفتر خالی</button>
 </nav>
 
 <!-- ============ CAMBRIDGE ============ -->
 <section id="app-c" class="hide">
 <div id="c-main"></div>
+</section>
+<section id="app-m" class="hide">
+<div id="m-main"></div>
+</section>
+<section id="app-b" class="hide">
+<div id="b-main"></div>
 </section>
 
 <!-- ============ TODAY ============ -->
@@ -568,6 +597,7 @@ nav.tabs button.on{background:var(--ac);color:var(--on)}
 <script src="grammar-book.js"></script>
 <script src="grammar-more.js"></script>
 <script src="cambridge.js"></script>
+<script src="mind/101.js"></script>
 <script src="cam/11.js"></script><script src="cam/12.js"></script>
 <script src="cam/13.js"></script>
 <script src="cam/14.js"></script>
@@ -581,8 +611,8 @@ nav.tabs button.on{background:var(--ac);color:var(--on)}
 const $=i=>document.getElementById(i);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const DAY=864e5,MIN=6e4,OLDINT=[0,1,3,7,14,30];
-const D={v:[],g:[],e:[],s:[],p:[],w:[],n:[],c:[]};
-const KIND={v:"vocab",g:"grammar",e:"errors",s:"study",p:"packs",w:"practice",n:"grammarnotes",c:"cambridge"};
+const D={v:[],g:[],e:[],s:[],p:[],w:[],n:[],c:[],b:[]};
+const KIND={v:"vocab",g:"grammar",e:"errors",s:"study",p:"packs",w:"practice",n:"grammarnotes",c:"cambridge",b:"notebook"};
 const DEF={
   P:{"واژگان":6,"گرامر":5,"Listening":6,"Reading":4,"Writing":3,"Speaking":3,"مرور":0,"آزمون":0},WS:6,
   SS:["واژگان","گرامر","Listening","Reading","Writing","Speaking","مرور","آزمون"],
@@ -604,7 +634,7 @@ let tt=null;
 function toast(m){const t=$("toast");t.textContent=m;t.classList.remove("hide");clearTimeout(tt);tt=setTimeout(()=>t.classList.add("hide"),3500)}
 
 /* ================= storage (this device + optional GitHub sync) ================= */
-let TS={v:{},g:{},e:{},s:{},p:{},w:{},n:{},c:{}};
+let TS={v:{},g:{},e:{},s:{},p:{},w:{},n:{},c:{},b:{}};
 let SY={token:"",gist:"",last:0,on:false},AI={key:"",model:"claude-opus-5-5",vocab:true};
 try{SY=Object.assign(SY,JSON.parse(localStorage.getItem(LK+"sync")||"{}"))}catch(e){}
 try{AI=Object.assign(AI,JSON.parse(localStorage.getItem(LK+"ai")||"{}"))}catch(e){}
@@ -624,7 +654,7 @@ function localLoad(){
   for(const k in D){try{D[k]=JSON.parse(localStorage.getItem(LK+k)||"[]")}catch(e){D[k]=[]}}
   try{const s=JSON.parse(localStorage.getItem(LK+"set")||"null");if(s)SET=merge(clone(DEF),s)}catch(e){}
   try{RL=JSON.parse(localStorage.getItem(LK+"rl")||"{}")||{}}catch(e){RL={}}
-  try{TS=Object.assign({v:{},g:{},e:{},s:{},p:{},w:{},n:{},c:{}},JSON.parse(localStorage.getItem(LK+"del")||"{}"))}catch(e){}
+  try{TS=Object.assign({v:{},g:{},e:{},s:{},p:{},w:{},n:{},c:{},b:{}},JSON.parse(localStorage.getItem(LK+"del")||"{}"))}catch(e){}
 }
 function store(key,val){try{localStorage.setItem(LK+key,JSON.stringify(val));if(lastErr){lastErr="";syncUI()}}catch(e){lastErr="حافظه مرورگر پر است یا اجازه ذخیره ندارد. از «تنظیمات» یک پشتیبان بگیر.";syncUI()}}
 const localSave=k=>store(k,D[k]);
@@ -648,7 +678,7 @@ async function gh(path,opt){
   if(!r.ok){const e=new Error("http "+r.status);e.status=r.status;throw e}
   return r.status===204?null:r.json();
 }
-const snap=()=>({app:"english-notebook",version:5,v:D.v,g:D.g,e:D.e,s:D.s,p:D.p,w:D.w,n:D.n,c:D.c,del:TS,set:SET,rl:RL});
+const snap=()=>({app:"english-notebook",version:5,v:D.v,g:D.g,e:D.e,s:D.s,p:D.p,w:D.w,n:D.n,c:D.c,b:D.b,del:TS,set:SET,rl:RL});
 async function findOrCreate(){
   if(SY.gist)return false;
   for(let page=1;page<=5;page++){
@@ -934,14 +964,14 @@ function setTab(a,t){
   if(t==="pr")epRender();
 }
 let app="t";
-const HASH={t:"today",v:"vocab",p:"packs",g:"grammar",x:"practice",e:"errors",s:"study",o:"settings",c:"cambridge"};
+const HASH={t:"today",v:"vocab",p:"packs",g:"grammar",x:"practice",e:"errors",s:"study",o:"settings",c:"cambridge",m:"mindset",b:"notebook"};
 function setApp(a){
-  if(a!=="x"){try{ttsStop();lookClose()}catch(e){}}if(a!=="c"&&MK){clearInterval(MKT)}
+  if(a!=="x"){try{ttsStop();lookClose()}catch(e){}}if(a!=="c"&&a!=="m"&&MK){clearInterval(MKT)}if(MK&&(a==="c"||a==="m")&&((CAMB.get(MK.b)||{}).series==="m"?"m":"c")!==a){clearInterval(MKT);MK=null}
   app=a;document.body.dataset.app=a;
   for(const k in HASH)$("app-"+k).classList.toggle("hide",k!==a);
   document.querySelectorAll("#apps button").forEach(b=>b.classList.toggle("on",b.dataset.v===a));
   if(location.hash!=="#"+HASH[a])history.replaceState(null,"","#"+HASH[a]);
-  if(a==="t")tRender();else if(a==="c")camRender();else if(a==="x")xTab(xtab);else if(a==="s")sRender();else if(a==="o"){setUI();growAll()}else setTab(a,tabs[a]);
+  if(a==="t")tRender();else if(a==="c"||a==="m"){camNav=NAVS[a];camRender()}else if(a==="b")nbRender();else if(a==="x")xTab(xtab);else if(a==="s")sRender();else if(a==="o"){setUI();growAll()}else setTab(a,tabs[a]);
   window.scrollTo(0,0);
 }
 function fromHash(){const h=location.hash.slice(1);for(const k in HASH)if(HASH[k]===h)return k;return"t"}
@@ -1438,7 +1468,7 @@ addEventListener("hashchange",()=>{const a=fromHash();if(a!==app)setApp(a)});
 /* ================= ready-made word packs ================= */
 const PKX=["ipa","def","syn","ant","col","fam","forms","reg","unit"];
 const ED=window.ENB_DATA||{packs:[],read:[],wprompts:[],speak:{p1:[],p2:[],p3:[]}};
-const CAMP=((window.ENB_CAM||{}).books||[]).filter(b=>b.vocab&&b.vocab.w).map(b=>({id:"c"+b.n,base:b.n*1e6,name:"Cambridge IELTS "+b.n,desc:b.vocab.desc||"",w:b.vocab.w,cam:b.n}));
+const CAMP=((window.ENB_CAM||{}).books||[]).filter(b=>b.vocab&&b.vocab.w).map(b=>({id:"c"+b.n,base:b.n*1e6,name:b.title||("Cambridge IELTS "+b.n),desc:b.vocab.desc||"",w:b.vocab.w,cam:b.n}));
 const PACKS=[...(ED.packs||[]),...CAMP].map(p=>({id:p.id,name:p.name,desc:p.desc,cam:p.cam,items:p.w.trim().split("\n").map((l,i)=>{const a=l.split("|").map(x=>(x||"").trim()),o={id:p.base+i,pk:p.id,word:a[0]||"",pos:a[1]||"",fa:a[2]||"",ex:a[3]||""};PKX.forEach((k,j)=>{if(a[4+j])o[k]=a[4+j]});return o})}));
 const PKITEM=new Map();PACKS.forEach(p=>p.items.forEach(it=>PKITEM.set(it.id,it)));
 function pkFill(){D.p.forEach(w=>{const it=PKITEM.get(w.id);if(!it)return;PKX.forEach(k=>{if(it[k]&&w[k]==null)w[k]=it[k]});const n=D.n.find(x=>x.id==="pn-"+w.id);if(n){if(w.mine==null&&n.ex)w.mine=n.ex;if(w.note==null&&n.note)w.note=n.note}})}
@@ -1464,7 +1494,7 @@ function pkSet(id,act){
   if(act==="known"){if(!w)w=pkMake(it);Object.assign(w,{st:"review",step:0,ivl:60,ease:+SET.srs.ease||2.5,due:dayStart()+60*DAY,arch:0});toast("«بلدم» ثبت شد؛ ۶۰ روز دیگر یک بار مرور می‌شود.")}
   else if(act==="learn"){if(!w)w=pkMake(it);w.arch=0;w.pri=1;w.due=0;toast("به اول صف یادگیری امروز رفت.")}
   else if(act==="reset"){if(!w)return;for(const k of Object.keys(w))if(!["id","pk","word","pos","fa","ex"].includes(k))delete w[k];w.st="new";w.due=0;toast("این کلمه از اول یاد گرفته می‌شود.")}
-  D.p.sort(byId);write("p",w);SES.p=null;counts();pkRender();if(app==="c")camRender();
+  D.p.sort(byId);write("p",w);SES.p=null;counts();pkRender();if(app==="c"||app==="m")camRender();
 }
 function toMine(o,silent){
   const key=lw(o.word);if(!key)return null;
@@ -1546,6 +1576,199 @@ const CAMT=[["v","لغت","📚"],["g","گرامر","✏️"],["t","تدریس",
 const CSKN={L:"Listening",R:"Reading",W:"Writing",S:"Speaking"};
 let camNav={b:null,t:"v",u:null,o:null};
 let MK=null,MKT=null;
+/* ================= Mindset for IELTS (separate section) ================= */
+const MINDN=[100,101,102,103];
+const MINDC={100:"#0e7490",101:"#7c3aed",102:"#c2410c",103:"#be123c"};
+const MINDNM={100:"Foundation",101:"Level 1",102:"Level 2",103:"Level 3"};
+const MINDBAND={100:"زیر ۵",101:"۵٫۵",102:"۶٫۵",103:"۷٫۵"};
+const MINDT=[["u","کلاس","👩‍🏫"],["v","لغت","📚"],["g","گرامر","✏️"],["t","تدریس","🎓"],["d","تمرین","🎯"],["m","آزمون","⏱️"]];
+const MSK={R:["Reading","خواندن","📖"],W:["Writing","نوشتن","✍️"],L:["Listening","شنیدن","🎧"],S:["Speaking","صحبت کردن","🗣️"]};
+const bkName=b=>b.title||("Cambridge IELTS "+b.n);
+const NAVS={c:camNav,m:{b:null,t:"u",u:null,o:null}};
+const fan=n=>Number(n).toLocaleString("fa-IR");
+function mLS(k,d){try{const v=localStorage.getItem(LK+k);return v==null?d:JSON.parse(v)}catch(e){return d}}
+function mLSset(k,v){try{localStorage.setItem(LK+k,JSON.stringify(v))}catch(e){toast("جا برای ذخیره نیست.")}}
+const mDone=n=>mLS("mdone-"+n,{});
+const mShift=n=>+mLS("mshift-"+n,0)||0;
+const mSec=(b,key)=>{const m=/^(\d+)([RWLS])$/.exec(key||"");if(!m)return null;const u=(b.units||[]).find(x=>x.n===+m[1]);const s=u&&(u.skills||[]).find(x=>x.k===m[2]);return s?{u,s,key}:null};
+const mSid=(key,s,i)=>key+"-"+(s.id||s.ex||("x"+i));
+const mPage=(b,p)=>fan(p-(b.pdfOff||0));
+function mSecProg(b,u,s){const d=mDone(b.n),st=s.steps||[];return [st.filter((x,i)=>d[mSid(u.n+s.k,x,i)]).length,st.length]}
+function mBookProg(b){let a=0,t=0;(b.units||[]).forEach(u=>(u.skills||[]).forEach(s=>{const [x,y]=mSecProg(b,u,s);a+=x;t+=y}));return [a,t]}
+
+/* ---- the PDF stays on this device only (IndexedDB), never synced or uploaded ---- */
+const MPDF={docs:{},has:{},zoom:+mLS("mzoom",1)||1};
+let PDFLIB=null;
+function mdb(){return new Promise((res,rej)=>{const r=indexedDB.open("enb-books",1);r.onupgradeneeded=()=>r.result.createObjectStore("pdf");r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)})}
+async function mdbDo(mode,fn){const db=await mdb();return new Promise((res,rej)=>{const tx=db.transaction("pdf",mode),rq=fn(tx.objectStore("pdf"));tx.oncomplete=()=>res(rq&&rq.result);tx.onerror=()=>rej(tx.error);tx.onabort=()=>rej(tx.error)})}
+async function mpdfHas(n){if(MPDF.has[n]!==undefined)return MPDF.has[n];try{MPDF.has[n]=!!(await mdbDo("readonly",s=>s.count(n)))}catch(e){MPDF.has[n]=false}return MPDF.has[n]}
+async function mpdfDoc(n){
+  if(!MPDF.docs[n])MPDF.docs[n]=(async()=>{
+    const blob=await mdbDo("readonly",s=>s.get(n));if(!blob)return null;
+    if(!PDFLIB){PDFLIB=await import("./lib/pdfjs/pdf.min.mjs");PDFLIB.GlobalWorkerOptions.workerSrc="./lib/pdfjs/pdf.worker.min.mjs"}
+    return PDFLIB.getDocument({data:new Uint8Array(await blob.arrayBuffer())}).promise;
+  })();
+  try{return await MPDF.docs[n]}catch(e){delete MPDF.docs[n];throw e}
+}
+async function mpdfPick(n,file){
+  if(!file)return;
+  if(!/pdf/i.test(file.type)&&!/\.pdf$/i.test(file.name)){toast("این فایل PDF نیست.");return}
+  toast("در حال ذخیره‌ی کتاب روی گوشی…");
+  try{
+    try{navigator.storage&&navigator.storage.persist&&await navigator.storage.persist()}catch(_){}
+    await mdbDo("readwrite",s=>s.put(file,n));MPDF.has[n]=true;delete MPDF.docs[n];
+    const doc=await mpdfDoc(n),b=CAMB.get(n);
+    toast(b&&b.pdfPages&&doc.numPages!==b.pdfPages?"کتاب ذخیره شد، ولی تعداد صفحه‌هایش ("+fan(doc.numPages)+") با نسخه‌ی من فرق دارد؛ اگر صفحه جابه‌جا بود، از دکمه‌ی «تنظیم صفحه» استفاده کن.":"کتاب ذخیره شد ✓ از این به بعد صفحه‌ها کنار درس نشان داده می‌شوند.");
+  }catch(e){MPDF.has[n]=false;toast("ذخیره نشد: "+(e&&e.message||e))}
+  camRender();
+}
+async function mpdfFill(){
+  for(const el of document.querySelectorAll(".mpv[data-mpg]")){
+    const n=+el.dataset.bk,b=CAMB.get(n)||{},pg=+el.dataset.mpg+mShift(n),box=el.querySelector(".mpc"),lab=el.querySelector(".mpn");
+    const tok=pg+"|"+MPDF.zoom+"|"+el.classList.contains("full");if(el.dataset.done===tok)continue;el.dataset.done=tok;
+    if(lab)lab.textContent="صفحه‌ی "+fan(pg-(b.pdfOff||0))+" کتاب";
+    if(!(await mpdfHas(n))){box.innerHTML=mPickBox(n,true);continue}
+    box.innerHTML='<div class="hint" style="padding:12px;direction:rtl">در حال باز کردن صفحه…</div>';
+    try{
+      const doc=await mpdfDoc(n);if(!doc){box.innerHTML=mPickBox(n,true);continue}
+      if(pg<1||pg>doc.numPages){box.innerHTML='<div class="hint" style="padding:12px;direction:rtl">این صفحه در فایل نیست.</div>';continue}
+      const page=await doc.getPage(pg),w=(box.clientWidth||340)-2,vp0=page.getViewport({scale:1}),css=Math.round(w*MPDF.zoom),dpr=Math.min(window.devicePixelRatio||1,2.5);
+      const vp=page.getViewport({scale:css/vp0.width*dpr}),c=document.createElement("canvas");
+      c.width=Math.floor(vp.width);c.height=Math.floor(vp.height);c.style.width=css+"px";
+      await page.render({canvasContext:c.getContext("2d"),viewport:vp}).promise;
+      if(el.dataset.done!==tok||!el.isConnected)continue;
+      box.innerHTML="";box.appendChild(c);
+    }catch(e){box.innerHTML='<div class="hint" style="padding:12px;direction:rtl">باز کردن صفحه نشد: '+esc(e&&e.message||e)+'</div>'}
+  }
+}
+function mPickBox(n,small){
+  return '<div style="padding:12px;direction:rtl;text-align:start"><p style="margin:0 0 6px">'+(small?'برای دیدن صفحه‌ی کتاب اینجا، یک بار فایل PDF کتاب را از گوشی‌ات انتخاب کن.':'')+'</p><label class="btn" style="display:inline-flex;align-items:center;margin:0">📂 انتخاب فایل PDF کتاب<input type="file" accept="application/pdf,.pdf" data-mpick="'+n+'" hidden></label><p class="hint" style="margin:6px 0 0">فایل فقط روی همین گوشی (داخل مرورگر) ذخیره می‌شود؛ جایی آپلود نمی‌شود و با همگام‌سازی هم نمی‌رود.</p></div>';
+}
+function mViewer(b,p){
+  return '<div class="mpv" data-bk="'+b.n+'" data-mpg="'+p+'"><div class="mpbar"><button data-a="mpg" data-v="-1">› قبلی</button><span class="mpn">صفحه‌ی '+mPage(b,p+mShift(b.n))+' کتاب</span><button data-a="mpg" data-v="1">بعدی ‹</button><button data-a="mzoom" data-v="1" aria-label="بزرگ‌تر">🔍+</button><button data-a="mzoom" data-v="-1" aria-label="کوچک‌تر">🔍−</button><button data-a="mfull" aria-label="تمام صفحه">⛶</button></div><div class="mpc"></div><div class="hint" style="padding:4px 8px">صفحه با درس نمی‌خواند؟ <button class="linkb" data-a="mshift" data-v="-1">یک صفحه عقب</button> · <button class="linkb" data-a="mshift" data-v="1">یک صفحه جلو</button></div></div>';
+}
+
+function mindLanding(){
+  return '<div class="box"><p style="margin:0">این بخش جداست: کتاب‌های <b>Mindset for IELTS</b> (انتشارات Cambridge University Press). هر کتاب، یونیت به یونیت و تمرین به تمرین، مثل معلم خصوصی به انگلیسی و فارسی درس داده می‌شود و صفحه‌ی خود کتاب کنار درس دیده می‌شود. لغت، گرامر، تدریس مهارت‌ها، تمرین اضافه و آزمون کامل هم دارد.</p><p class="hint">صفحه‌های کتاب از فایل PDF خودت نشان داده می‌شوند که فقط روی گوشی خودت می‌ماند. توضیح‌ها، تمرین‌های اضافه و آزمون‌ها تازه نوشته شده‌اند.</p></div><div class="tiles">'+
+    MINDN.map(n=>{const bk=CAMB.get(n),nm="Mindset for IELTS "+MINDNM[n];
+      if(!bk)return '<button class="tile" style="--tc:'+MINDC[n]+';opacity:.55" data-a="mindsoon"><b>'+nm+'</b><small>نمره‌ی هدف '+MINDBAND[n]+' · به‌زودی</small></button>';
+      const [a,t]=mBookProg(bk);
+      return '<button class="tile" style="--tc:'+(bk.color||MINDC[n])+'" data-a="camgo" data-v="'+n+'"><b>'+esc(bkName(bk))+'</b><small>نمره‌ی هدف '+MINDBAND[n]+' · '+fan((bk.units||[]).length)+' یونیت · '+fan(t)+' قدم درس'+((bk.mocks||[]).length?' · '+fan(bk.mocks.length)+' آزمون':'')+'</small><span class="bar"><i style="width:'+(t?Math.round(a/t*100):0)+'%"></i></span></button>'}).join("")+'</div>';
+}
+function mindUnits(b,tc){
+  const sec=mSec(b,camNav.u);
+  if(sec&&camNav.o!=null)return mindStep(b,sec,+camNav.o,tc);
+  if(sec)return mindSection(b,sec,tc);
+  const [a,t]=mBookProg(b),src=b.src||{};
+  if(MPDF.has[b.n]===undefined)mpdfHas(b.n).then(()=>{if(camNav.u==null&&camNav.t==="u")camRender()});
+  let h='<div class="box msrc" style="border-top:4px solid '+tc+'"><b>📕 '+esc(bkName(b))+'</b><br>منبع: '+esc(src.pub||"")+(src.year?' ('+esc(src.year)+')':'')+'<br>نویسندگان: <span dir="ltr">'+esc(src.authors||"")+'</span><br>سطح: '+esc(src.level||"")+'<div class="k" style="margin-top:6px"><span>قدم‌های خوانده‌شده: '+fan(a)+' از '+fan(t)+'</span></div><div class="bar"><i style="width:'+(t?Math.round(a/t*100):0)+'%;background:'+tc+'"></i></div></div>';
+  h+='<div class="box">'+(MPDF.has[b.n]?'<p style="margin:0">✅ فایل PDF کتاب روی این گوشی ذخیره است و صفحه‌ها کنار هر درس دیده می‌شوند.</p><div class="tools" style="margin-top:8px"><label class="btn" style="display:inline-flex;align-items:center;margin:0;background:transparent;color:var(--ac)">عوض کردن فایل<input type="file" accept="application/pdf,.pdf" data-mpick="'+b.n+'" hidden></label><button class="btn" style="margin:0;background:transparent;color:var(--dn);border-color:var(--dn)" data-a="mpdel" data-v="'+b.n+'">پاک کردن فایل از گوشی</button></div>':'<p style="margin:0"><b>قدم اول:</b> فایل PDF همین کتاب را یک بار انتخاب کن تا هر درس، صفحه‌ی خود کتاب را نشان بدهد.</p>'+mPickBox(b.n,false))+'</div>';
+  if(b.how)h+='<details class="box"><summary>این کتاب را چطور بخوانم؟ (راهنمای مطالعه)</summary><div class="lsn en" dir="ltr"><div class="lbl">English</div>'+md(b.how.en)+'</div><div class="lsn"><div class="lbl">فارسی</div>'+md(b.how.fa)+'</div></details>';
+  (b.units||[]).forEach(u=>{
+    h+='<div class="box" style="border-top:4px solid '+tc+'"><h3 style="margin-top:0"><span dir="ltr">Unit '+u.n+' · '+esc(u.t)+'</span> <small class="hint">'+esc(u.fa||"")+'</small></h3>'+
+      (u.skills||[]).map(s=>{const [x,y]=mSecProg(b,u,s),K=MSK[s.k];return '<div class="mskill" data-a="camunit" data-v="'+u.n+s.k+'"><i>'+K[2]+'</i><b><span dir="ltr">'+K[0]+'</span> · '+K[1]+'<br><small class="hint">صفحه‌ی '+mPage(b,s.p)+' کتاب · '+fan(y)+' قدم</small></b><span class="fa">'+(y&&x===y?'✅':fan(x)+'/'+fan(y))+' ›</span></div>'}).join("")+'</div>';
+  });
+  return h;
+}
+function mindSection(b,sec,tc){
+  const {u,s,key}=sec,K=MSK[s.k],d=mDone(b.n),st=s.steps||[];
+  let h='<div class="crumb"><button data-a="camunit" data-v="">→ همه‌ی یونیت‌ها</button><span dir="ltr">Unit '+u.n+' · '+K[0]+'</span></div>';
+  h+='<div class="box" style="border-top:4px solid '+tc+'"><h3 style="margin-top:0"><span dir="ltr">Unit '+u.n+': '+esc(u.t)+' — '+K[0]+'</span><br><small class="hint">'+esc(u.fa||"")+' · '+K[1]+' · از صفحه‌ی '+mPage(b,s.p)+' کتاب</small></h3>';
+  if(s.aims&&s.aims.length)h+='<div class="lsn en" dir="ltr"><div class="lbl">In this unit you will learn how to</div><ul>'+s.aims.map(x=>'<li>'+mdi(x)+'</li>').join("")+'</ul></div>';
+  if(s.en)h+='<div class="lsn en" dir="ltr"><div class="lbl">Your teacher says (English)</div>'+md(s.en)+'</div>';
+  if(s.fa)h+='<div class="lsn"><div class="lbl">معلمت می‌گوید (فارسی)</div>'+md(s.fa)+'</div>';
+  h+=(st.length?'<button class="btn" style="width:100%" data-a="camopen" data-v="'+Math.max(0,st.findIndex((x,i)=>!d[mSid(key,x,i)]))+'">'+(st.some((x,i)=>d[mSid(key,x,i)])?'ادامه‌ی درس ‹':'شروع درس ‹')+'</button>':'')+'</div>';
+  if(st.length)h+='<div class="box"><h3 style="margin-top:0">قدم‌های این درس (به ترتیب کتاب)</h3>'+st.map((x,i)=>{const ok=d[mSid(key,x,i)];return '<div class="mstep'+(ok?' ok':'')+'" data-a="camopen" data-v="'+i+'"><span class="no">'+(ok?'✅':'⬜')+' '+(x.ex?'تمرین '+esc(x.ex):'نکته')+'</span><span class="tt" dir="'+(isFa(x.t)?"rtl":"ltr")+'">'+esc(x.t||"")+'</span><small class="hint">ص '+mPage(b,x.p||s.p)+'</small></div>'}).join("")+'</div>';
+  return h;
+}
+function mindStep(b,sec,i,tc){
+  const {u,s,key}=sec,st=s.steps||[],x=st[i];if(!x){camNav.o=null;return mindSection(b,sec,tc)}
+  const id=mSid(key,x,i),ok=mDone(b.n)[id],note=mLS("mnote-"+b.n+"-"+id,"");
+  let h='<div class="crumb"><button data-a="camopen" data-v="">→ فهرست درس</button><span dir="ltr">Unit '+u.n+' · '+MSK[s.k][0]+'</span><span class="hint">قدم '+fan(i+1)+' از '+fan(st.length)+'</span></div>';
+  h+=mViewer(b,x.p||s.p);
+  h+='<div class="box" style="border-top:4px solid '+tc+'"><h3 style="margin-top:0">'+(x.ex?'تمرین '+esc(x.ex)+' · ':'')+'<span dir="'+(isFa(x.t)?"rtl":"ltr")+'">'+esc(x.t||"")+'</span></h3><p class="hint" style="margin-top:0">📍 صفحه‌ی '+mPage(b,x.p||s.p)+' کتاب'+(x.ex?' · تمرین '+esc(x.ex):'')+'</p>';
+  if(x.en)h+='<div class="lsn en" dir="ltr"><div class="lbl">Teacher (English)</div>'+md(x.en)+'</div>';
+  if(x.fa)h+='<div class="lsn"><div class="lbl">معلم (فارسی)</div>'+md(x.fa)+'</div>';
+  if(x.ans)h+='<details class="mans"><summary>✅ جواب و دلیلش (اول خودت حل کن)</summary>'+md(x.ans)+'</details>';
+  h+='<details class="adv"'+(note?' open':'')+'><summary>📝 یادداشت خودت برای این قدم'+(note?' ✓':'')+'</summary><textarea class="mnote" data-mnote="'+b.n+'-'+id+'" placeholder="جمله‌های کتاب، لغت‌ها، جواب‌های خودت… فقط روی همین گوشی ذخیره می‌شود.">'+esc(note)+'</textarea></details>';
+  h+='<label class="chk" style="margin-top:10px"><input type="checkbox" data-mdone="'+b.n+'|'+id+'"'+(ok?' checked':'')+'> این قدم را خواندم و فهمیدم</label>';
+  h+='<div class="mnav">'+(i>0?'<button class="btn" style="background:transparent;color:var(--ac)" data-a="mstep" data-v="'+(i-1)+'">› قدم قبل</button>':'<span></span>')+(i<st.length-1?'<button class="btn" data-a="mnext" data-v="'+b.n+'|'+id+'|'+(i+1)+'">قدم بعد ‹</button>':'<button class="btn" data-a="mnext" data-v="'+b.n+'|'+id+'|end">پایان این درس ✓</button>')+'</div></div>';
+  return h;
+}
+function mSetDone(n,id,on){const d=mDone(n);if(on)d[id]=1;else delete d[id];mLSset("mdone-"+n,d)}
+const MACT={
+  mstep(v){camNav.o=v;camRender();window.scrollTo(0,0)},
+  mnext(v){const [n,id,nx]=v.split("|");mSetDone(+n,id,true);if(nx==="end"){camNav.o=null;toast("آفرین! این درس تمام شد ✓")}else camNav.o=nx;camRender();window.scrollTo(0,0)},
+  mpg(v,btn){const el=btn.closest(".mpv");if(!el)return;el.dataset.mpg=Math.max(1,+el.dataset.mpg+(+v));mpdfFill()},
+  mzoom(v){MPDF.zoom=Math.min(3,Math.max(1,Math.round((MPDF.zoom+(+v)*.5)*10)/10));mLSset("mzoom",MPDF.zoom);mpdfFill()},
+  mfull(v,btn){const el=btn.closest(".mpv");if(!el)return;el.classList.toggle("full");document.body.style.overflow=el.classList.contains("full")?"hidden":"";mpdfFill()},
+  async mpdel(v){if(!(await mdbDo("readwrite",s=>s.delete(+v)).then(()=>1,()=>0)))return;MPDF.has[+v]=false;delete MPDF.docs[+v];toast("فایل کتاب از این گوشی پاک شد.");camRender()},
+  mshift(v,btn){const el=btn.closest("[data-bk]"),n=+(el?el.dataset.bk:camNav.b);mLSset("mshift-"+n,mShift(n)+(+v));toast("همه‌ی صفحه‌ها "+fan(Math.abs(mShift(n)))+" صفحه جابه‌جا نشان داده می‌شوند.");camRender()}
+};
+document.addEventListener("change",e=>{const t=e.target;
+  if(t.dataset&&t.dataset.mpick){mpdfPick(+t.dataset.mpick,t.files&&t.files[0]);t.value=""}
+  if(t.dataset&&t.dataset.mdone){const [n,id]=t.dataset.mdone.split("|");mSetDone(+n,id,t.checked)}
+});
+/* ================= Empty notebook: folders + titled notes (kind b, synced like the rest) ================= */
+let NBN={f:0,n:null,q:""},NBDEL=null;
+const nbF=id=>D.b.find(x=>x.type==="f"&&x.id==id);
+const nbKids=p=>D.b.filter(x=>x.type==="f"&&(x.p||0)==p).sort((a,b)=>String(a.name).localeCompare(String(b.name),"fa"));
+const nbNotes=f=>D.b.filter(x=>x.type==="n"&&(x.f||0)==f).sort((a,b)=>(b.u||0)-(a.u||0));
+function nbCount(f){return nbNotes(f).length+nbKids(f).reduce((s,k)=>s+nbCount(k.id),0)}
+function nbPath(f){const out=[];let x=nbF(f),g=0;while(x&&g++<30){out.unshift(x);x=nbF(x.p||0)}return out}
+const nbDate=t=>t?new Date(t).toLocaleDateString("fa-IR",{month:"short",day:"numeric"})+" "+hm2(t):"";
+function nbRender(){
+  const el=$("b-main");if(!el||app!=="b")return;
+  if(NBN.n!=null){const n=D.b.find(x=>x.type==="n"&&x.id==NBN.n);if(n){el.innerHTML=nbEdit(n);return}NBN.n=null}
+  const f=NBN.f&&nbF(NBN.f)?NBN.f:0;NBN.f=f;
+  const crumbs='<div class="crumb"><button data-a="nbgo" data-v="0">🗒️ دفتر</button>'+nbPath(f).map(x=>'<span>›</span><button data-a="nbgo" data-v="'+x.id+'">'+esc(x.name)+'</button>').join("")+'</div>';
+  let h=crumbs;
+  if(!f)h+='<div class="box"><p style="margin:0">دفتر خالی خودت: هر نکته‌ی اضافه را با یک عنوان بنویس و در پوشه‌ها مرتب کن. داخل هر پوشه می‌توانی پوشه‌ی دیگر هم بسازی. همه‌چیز خودکار ذخیره می‌شود (و اگر همگام‌سازی روشن باشد، روی گوشی‌های دیگرت هم می‌آید).</p></div>';
+  h+='<div class="box"><input id="nb-q" type="search" placeholder="🔍 جست‌وجو در همه‌ی یادداشت‌ها" value="'+esc(NBN.q)+'" style="width:100%;box-sizing:border-box"></div>';
+  if(NBN.q.trim()){
+    const q=NBN.q.trim().toLowerCase(),rs=D.b.filter(x=>x.type==="n"&&((x.t||"")+" "+(x.b||"")).toLowerCase().includes(q));
+    h+='<div class="box"><h3 style="margin-top:0">نتیجه‌ها ('+fan(rs.length)+')</h3>'+(rs.length?rs.map(nbRow).join(""):'<div class="empty">چیزی پیدا نشد.</div>')+'</div>';
+    el.innerHTML=h;return;
+  }
+  const fo=f?nbF(f):null;
+  if(fo)h+='<div class="box"><div class="tools" style="gap:6px;display:flex;flex-wrap:wrap;align-items:center"><input id="nb-fname" value="'+esc(fo.name)+'" aria-label="اسم پوشه" style="flex:1;min-width:140px"><button class="btn" style="margin:0" data-a="nbfren" data-v="'+f+'">ذخیره‌ی اسم</button><button class="btn" style="margin:0;background:transparent;color:var(--dn);border-color:var(--dn)" data-a="nbfdel" data-v="'+f+'">'+(NBDEL==="f"+f?'مطمئنی؟ دوباره بزن':'پاک کردن پوشه')+'</button></div></div>';
+  const kids=nbKids(f),notes=nbNotes(f);
+  h+='<div class="box"><h3 style="margin-top:0">📁 پوشه‌ها'+(f?' داخل «'+esc(fo.name)+'»':'')+'</h3>'+(kids.length?kids.map(k=>'<div class="wl" data-a="nbgo" data-v="'+k.id+'"><span>📁 '+esc(k.name)+'</span><span class="fa">'+fan(nbCount(k.id))+' یادداشت ›</span></div>').join(""):'<p class="hint" style="margin:0">هنوز پوشه‌ای نیست.</p>')+
+    '<div style="display:flex;gap:6px;margin-top:8px"><input id="nb-new" placeholder="اسم پوشه‌ی جدید" style="flex:1"><button class="btn" style="margin:0" data-a="nbfadd">➕ پوشه</button></div></div>';
+  h+='<div class="box"><h3 style="margin-top:0">📝 یادداشت‌ها'+(f?'':' (بیرون از پوشه)')+'</h3>'+(notes.length?notes.map(nbRow).join(""):'<p class="hint" style="margin:0">هنوز یادداشتی اینجا نیست.</p>')+'<button class="btn" style="width:100%" data-a="nbnadd" data-v="'+f+'">➕ یادداشت جدید</button></div>';
+  el.innerHTML=h;
+}
+function nbRow(n){const fo=nbF(n.f||0);return '<div class="wl" data-a="nbopen" data-v="'+n.id+'"><span><b>'+esc(n.t||"بدون عنوان")+'</b><br><small class="hint">'+esc(String(n.b||"").slice(0,70))+'</small></span><span class="fa">'+(NBN.q&&fo?'📁 '+esc(fo.name)+' · ':'')+nbDate(n.u)+' ›</span></div>'}
+function nbOpts(sel,p,dep){return nbKids(p).map(k=>'<option value="'+k.id+'"'+(k.id==sel?' selected':'')+'>'+"— ".repeat(dep)+esc(k.name)+'</option>'+nbOpts(sel,k.id,dep+1)).join("")}
+function nbEdit(n){
+  return '<div class="crumb"><button data-a="nbback">→ برگشت</button><span>'+(nbF(n.f||0)?'📁 '+esc(nbF(n.f).name):'🗒️ دفتر')+'</span></div><div class="box">'+
+    '<input id="nb-t" data-nbid="'+n.id+'" value="'+esc(n.t||"")+'" placeholder="عنوان" style="width:100%;box-sizing:border-box;font-size:18px;font-weight:bold">'+
+    '<textarea id="nb-b" data-nbid="'+n.id+'" placeholder="متن یادداشت…" dir="auto" style="width:100%;box-sizing:border-box;min-height:55vh;margin-top:8px;font:inherit;line-height:1.8">'+esc(n.b||"")+'</textarea>'+
+    '<p class="hint" id="nb-st">ذخیره‌ی خودکار · آخرین تغییر '+nbDate(n.u)+'</p>'+
+    '<div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center"><label class="hint">پوشه: <select id="nb-mv" data-nbid="'+n.id+'"><option value="0">بیرون از پوشه</option>'+nbOpts(n.f||0,0,0)+'</select></label>'+
+    '<button class="btn" style="margin:0" data-a="nbspeak" data-v="'+n.id+'">🔊 خواندن</button>'+
+    '<button class="btn" style="margin:0;background:transparent;color:var(--dn);border-color:var(--dn)" data-a="nbndel" data-v="'+n.id+'">'+(NBDEL==="n"+n.id?'مطمئنی؟ دوباره بزن':'پاک کردن')+'</button></div></div>';
+}
+function nbDelTree(f){nbKids(f).forEach(k=>nbDelTree(k.id));nbNotes(f).forEach(n=>removeItem("b",n.id));removeItem("b",f)}
+Object.assign(MACT,{
+  nbgo(v){NBN.f=+v||0;NBN.n=null;NBDEL=null;nbRender();window.scrollTo(0,0)},
+  nbopen(v){NBN.n=+v;NBDEL=null;nbRender();window.scrollTo(0,0)},
+  nbback(){NBN.n=null;NBDEL=null;nbRender()},
+  nbfadd(){const i=$("nb-new"),name=(i&&i.value||"").trim();if(!name){toast("اول اسم پوشه را بنویس.");i&&i.focus();return}const x={id:newId("b"),type:"f",name,p:NBN.f||0};D.b.unshift(x);write("b",x);nbRender();toast("پوشه ساخته شد ✓")},
+  nbfren(v){const fo=nbF(v),name=($("nb-fname").value||"").trim();if(!fo||!name)return;fo.name=name;write("b",fo);nbRender();toast("ذخیره شد ✓")},
+  nbfdel(v){if(NBDEL!=="f"+v){NBDEL="f"+v;nbRender();return}NBDEL=null;const fo=nbF(v);const up=fo?fo.p||0:0;nbDelTree(+v);NBN.f=up;nbRender();toast("پوشه و همه‌ی یادداشت‌هایش پاک شد.")},
+  nbnadd(v){const x={id:newId("b"),type:"n",f:+v||0,t:"",b:""};D.b.unshift(x);write("b",x);NBN.n=x.id;nbRender();setTimeout(()=>{const t=$("nb-t");t&&t.focus()},50)},
+  nbndel(v){if(NBDEL!=="n"+v){NBDEL="n"+v;nbRender();return}NBDEL=null;removeItem("b",+v);NBN.n=null;nbRender();toast("یادداشت پاک شد.")},
+  nbspeak(v){const n=D.b.find(x=>x.id==v);if(n&&n.b)speakText(n.b).catch(()=>toast("خواندن در این مرورگر کار نمی‌کند."))}
+});
+document.addEventListener("input",e=>{const t=e.target;
+  if(t.id==="nb-q"){NBN.q=t.value;debounced("nbq",()=>{nbRender();const q=$("nb-q");if(q){q.focus();q.setSelectionRange(q.value.length,q.value.length)}},250);return}
+  if((t.id==="nb-t"||t.id==="nb-b")&&t.dataset.nbid){const n=D.b.find(x=>x.id==t.dataset.nbid);if(!n)return;n[t.id==="nb-t"?"t":"b"]=t.value;n.u=Date.now();debounced("nbsave",()=>{write("b",n);const s=$("nb-st");if(s)s.textContent="ذخیره شد ✓ "+nbDate(n.u)},600)}
+});
+document.addEventListener("change",e=>{const t=e.target;if(t.id==="nb-mv"&&t.dataset.nbid){const n=D.b.find(x=>x.id==t.dataset.nbid);if(n){n.f=+t.value||0;write("b",n);toast("جابه‌جا شد ✓")}}});
+
+document.addEventListener("input",e=>{const t=e.target;if(t.dataset&&t.dataset.mnote){const k="mnote-"+t.dataset.mnote;if(t.value)mLSset(k,t.value);else try{localStorage.removeItem(LK+k)}catch(_){}}});
+
 const camKey=w=>lw(String(w||"").split(" – ")[0].replace(/\s*\([^)]*\)/g,""));
 const CAMIDX=new Map();PACKS.forEach(p=>p.items.forEach(it=>{const k=camKey(it.word);if(!CAMIDX.has(k))CAMIDX.set(k,it)}));
 function camLinks(b){
@@ -1569,9 +1792,10 @@ const band=(t,s)=>{for(const [m,b] of t)if(s>=m)return b;return 0};
 const camLim={L:30,R:60,W:60,S:14};
 
 function camRender(){
-  const el=$("c-main");if(!el||app!=="c")return;
+  const el=$(app==="m"?"m-main":"c-main");if(!el||(app!=="c"&&app!=="m"))return;
   if(MK){el.innerHTML=mkView();mkTick();return}
   const b=CAMB.get(camNav.b);
+  if(app==="m"&&!b){el.innerHTML=mindLanding();return}
   if(!b){
     el.innerHTML='<div class="box"><p style="margin:0">این بخش جداست: برای هر کتاب Cambridge IELTS، لغت‌ها، گرامر، تدریس مهارت‌ها (انگلیسی و فارسی)، تمرین و آزمون‌های شبیه‌ساز کامل خودش را دارد.</p><p class="hint">آزمون‌ها و متن‌ها تازه نوشته شده‌اند و از کتاب کپی نشده‌اند؛ نوع سؤال، موضوع، طول، سختی و زمان مثل کتاب است. لغتی که در جای دیگر دفتر هست اینجا هم دیده می‌شود ولی به همان کارت قبلی وصل است و دوباره مرور نمی‌شود.</p></div><div class="tiles">'+
       CAMN.map(n=>{const bk=CAMB.get(n);if(!bk)return '<button class="tile" style="--tc:'+CAMC[n]+';opacity:.55" data-a="camsoon" data-v="'+n+'"><b>Cambridge IELTS '+n+'</b><small>به‌زودی</small></button>';
@@ -1579,21 +1803,23 @@ function camRender(){
         return '<button class="tile" style="--tc:'+CAMC[n]+'" data-a="camgo" data-v="'+n+'"><b>Cambridge IELTS '+n+'</b><small>'+(nw?nw.toLocaleString("fa-IR")+' لغت تازه · ':'')+(bk.mocks||[]).length.toLocaleString("fa-IR")+' آزمون شبیه‌ساز</small>'+(nw?'<span class="bar"><i style="width:'+Math.round(seen/nw*100)+'%"></i></span>':'')+'</button>'}).join("")+'</div>';
     return;
   }
-  const tc=CAMC[b.n];
-  let h='<div class="crumb"><button data-a="camgo" data-v="">→ همه‌ی کتاب‌ها</button><span>Cambridge IELTS '+b.n+'</span></div>';
-  h+='<nav class="tabs camtabs" style="--ac:'+tc+'">'+CAMT.map(([k,n,ic])=>'<button class="'+(camNav.t===k?"on":"")+'" data-a="camtab" data-v="'+k+'"><i>'+ic+'</i>'+n+'</button>').join("")+'</nav>';
+  const tc=b.color||CAMC[b.n],TT=b.units?MINDT:CAMT;
+  let h='<div class="crumb"><button data-a="camgo" data-v="">→ همه‌ی کتاب‌ها</button><span>'+esc(bkName(b))+'</span></div>';
+  h+='<nav class="tabs camtabs" style="--ac:'+tc+(TT.length>5?';grid-template-columns:repeat('+TT.length+',minmax(0,1fr))':'')+'">'+TT.map(([k,n,ic])=>'<button class="'+(camNav.t===k?"on":"")+'" data-a="camtab" data-v="'+k+'"><i>'+ic+'</i>'+n+'</button>').join("")+'</nav>';
   const t=camNav.t;
-  if(t==="v")h+=camVocab(b,tc);
+  if(t==="u")h+=mindUnits(b,tc);
+  else if(t==="v")h+=camVocab(b,tc);
   else if(t==="m")h+=camMocks(b,tc);
   else h+=camLessons(b,t,tc);
   el.innerHTML=h;
+  if(t==="u")mpdfFill();
 }
 function camVocab(b,tc){
   const p=PACKS.find(x=>x.id==="c"+b.n),cards=new Map(D.p.map(w=>[w.id,w])),links=camLinks(b);
   if(!p)return '<div class="empty">لغت‌های این کتاب هنوز اضافه نشده.</div>';
   const gs=camGroups(p);
   links.forEach(x=>{if(!gs.some(g=>g.k===x.u))gs.push({k:x.u,items:[]})});
-  const gk=k=>{const m=/^Test (\d+) · (.*)$/.exec(k);return m?(+m[1])*10+["Listening","Reading","Writing & Speaking"].indexOf(m[2]):999};
+  const gk=k=>{const m=/^(?:Test|Unit) (\d+) · (.*)$/.exec(k);return m?(+m[1])*10+(b.units?["Reading","Writing","Listening","Speaking"]:["Listening","Reading","Writing & Speaking"]).indexOf(m[2]):999};
   gs.sort((a,b)=>gk(a.k)-gk(b.k));
   if(camNav.u==null){
     const n=p.items.length,seen=pkProg(p.items,cards);
@@ -1804,7 +2030,9 @@ function chartView(c){
 }
 document.addEventListener("click",e=>{
   const b=e.target.closest("[data-a]");if(!b)return;const a=b.dataset.a,v=b.dataset.v;
-  if(a==="camgo"){camNav={b:v?+v:null,t:"v",u:null,o:null};camRender();window.scrollTo(0,0)}
+  if(a==="camgo"){Object.assign(camNav,{b:v?+v:null,t:(CAMB.get(+v)||{}).units?"u":"v",u:null,o:null});camRender();window.scrollTo(0,0)}
+  else if(a==="mindsoon")toast("این کتاب هنوز اضافه نشده؛ هر وقت فایلش را بفرستی اضافه می‌شود.");
+  else if(MACT[a])MACT[a](v,b);
   else if(a==="camsoon")toast("این کتاب هنوز اضافه نشده؛ هر وقت فایلش را بفرستی اضافه می‌شود.");
   else if(a==="camtab"){camNav.t=v;camNav.u=null;camNav.o=null;camRender()}
   else if(a==="camunit"){camNav.u=v||null;pkWOpen.clear();camRender();window.scrollTo(0,0)}
@@ -2236,7 +2464,7 @@ document.addEventListener("click",e=>{
     case "pkset":pkSet(id,v);if(app==="t")tRender();break;
     case "pk2v":{const it=PITEM.get(+id);if(it){toMine(it);pkRender()}break}
     case "rp2v":{const s=SES.p,w=s&&D.p.find(x=>x.id==s.cur);if(w)toMine(w);break}
-    case "pkwopen":{const n=+v;pkWOpen.has(n)?pkWOpen.delete(n):pkWOpen.add(n);app==="c"?camRender():pkRender();break}
+    case "pkwopen":{const n=+v;pkWOpen.has(n)?pkWOpen.delete(n):pkWOpen.add(n);(app==="c"||app==="m")?camRender():pkRender();break}
     case "pknote":pkNoteSave(v);break;
     case "pkopen":pkOpen.has(v)?pkOpen.delete(v):pkOpen.add(v);pkRender();break;
     case "grlvl":$("gr-f").value=v;$("gr-q").value="";grOpen.clear();grRender();window.scrollTo(0,0);break;
@@ -2285,7 +2513,7 @@ document.addEventListener("input",e=>{
 });
 document.addEventListener("change",e=>{
   const t=e.target;
-  if(t.dataset.pkon){SET.pk.on=SET.pk.on||{};SET.pk.on[t.dataset.pkon]=t.checked;saveSet();SES.p=null;pkRender();if(app==="c")camRender();counts()}
+  if(t.dataset.pkon){SET.pk.on=SET.pk.on||{};SET.pk.on[t.dataset.pkon]=t.checked;saveSet();SES.p=null;pkRender();if(app==="c"||app==="m")camRender();counts()}
   if(t.dataset.set==="pk.mode"&&SES.p&&SES.p.cur!=null){const w=D.p.find(x=>x.id==SES.p.cur);SES.p.mode=w?pickMode("p",w):"f";SES.p.shown=false;SES.p.bl=null;renderRev("p")}
   if(t.dataset.set==="pk.newDay"){SES.p=null;counts()}
   if(t.dataset.tk!=null)tToggle(+t.dataset.tk,t.checked);
