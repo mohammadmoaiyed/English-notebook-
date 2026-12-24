@@ -313,7 +313,7 @@ mark{background:color-mix(in srgb,var(--dn) 30%,transparent);color:inherit;borde
 </nav>
 <div id="g-p-rd">
 <div class="box"><p class="hint" style="margin-top:0">مبحث‌های گرامر از پایه تا B2، به‌علاوه‌ی گرامرهای مخصوص آیلتس. ترتیب مبحث‌ها شبیه کتاب‌های Grammar in Use و Grammar for IELTS است، ولی توضیح‌ها و تمرین‌ها مخصوص همین دفتر نوشته شده‌اند. هر مبحث را باز کن، تمرینش را حل کن و با «+ مرور گرامر من» به مرور فاصله‌دار اضافه‌اش کن.</p>
-<div class="row"><div><label for="gr-f">سطح</label><select id="gr-f"><option value="">همه</option><option>A1</option><option>A2</option><option>B1</option><option>B2</option><option value="ielts">مخصوص آیلتس</option></select></div><div><label for="gr-q">جستجو</label><input id="gr-q" autocomplete="off" placeholder="مثلاً passive"></div></div>
+<div class="row"><div><label for="gr-f">سطح</label><select id="gr-f"><option value="">همه</option><option>A1</option><option>A2</option><option>B1</option><option>B2</option><option value="ielts">مخصوص آیلتس</option><option value="gfi">کتاب Grammar for IELTS (۲۵ یونیت)</option></select></div><div><label for="gr-q">جستجو</label><input id="gr-q" autocomplete="off" placeholder="مثلاً passive"></div></div>
 <button class="btn alt" data-a="graddall">همه‌ی مبحث‌های این فهرست را به مرور من اضافه کن</button></div>
 <div id="gr-list"></div>
 </div>
@@ -486,14 +486,15 @@ mark{background:color-mix(in srgb,var(--dn) 30%,transparent);color:inherit;borde
 <div id="xlook" class="hide" role="dialog" aria-label="معنی کلمه"></div>
 <script src="packs.js"></script>
 <script src="grammar.js"></script>
+<script src="grammar-book.js"></script>
 
 <script>
 {
 const $=i=>document.getElementById(i);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const DAY=864e5,MIN=6e4,OLDINT=[0,1,3,7,14,30];
-const D={v:[],g:[],e:[],s:[],p:[],w:[]};
-const KIND={v:"vocab",g:"grammar",e:"errors",s:"study",p:"packs",w:"practice"};
+const D={v:[],g:[],e:[],s:[],p:[],w:[],n:[]};
+const KIND={v:"vocab",g:"grammar",e:"errors",s:"study",p:"packs",w:"practice",n:"grammarnotes"};
 const DEF={
   P:{"واژگان":6,"گرامر":5,"Listening":6,"Reading":4,"Writing":3,"Speaking":3,"مرور":0,"آزمون":0},WS:6,
   SS:["واژگان","گرامر","Listening","Reading","Writing","Speaking","مرور","آزمون"],
@@ -515,7 +516,7 @@ let tt=null;
 function toast(m){const t=$("toast");t.textContent=m;t.classList.remove("hide");clearTimeout(tt);tt=setTimeout(()=>t.classList.add("hide"),3500)}
 
 /* ================= storage (this device + optional GitHub sync) ================= */
-let TS={v:{},g:{},e:{},s:{},p:{},w:{}};
+let TS={v:{},g:{},e:{},s:{},p:{},w:{},n:{}};
 let SY={token:"",gist:"",last:0,on:false},AI={key:"",model:"claude-opus-5-5",vocab:true};
 try{SY=Object.assign(SY,JSON.parse(localStorage.getItem(LK+"sync")||"{}"))}catch(e){}
 try{AI=Object.assign(AI,JSON.parse(localStorage.getItem(LK+"ai")||"{}"))}catch(e){}
@@ -535,7 +536,7 @@ function localLoad(){
   for(const k in D){try{D[k]=JSON.parse(localStorage.getItem(LK+k)||"[]")}catch(e){D[k]=[]}}
   try{const s=JSON.parse(localStorage.getItem(LK+"set")||"null");if(s)SET=merge(clone(DEF),s)}catch(e){}
   try{RL=JSON.parse(localStorage.getItem(LK+"rl")||"{}")||{}}catch(e){RL={}}
-  try{TS=Object.assign({v:{},g:{},e:{},s:{},p:{},w:{}},JSON.parse(localStorage.getItem(LK+"del")||"{}"))}catch(e){}
+  try{TS=Object.assign({v:{},g:{},e:{},s:{},p:{},w:{},n:{}},JSON.parse(localStorage.getItem(LK+"del")||"{}"))}catch(e){}
 }
 function store(key,val){try{localStorage.setItem(LK+key,JSON.stringify(val));if(lastErr){lastErr="";syncUI()}}catch(e){lastErr="حافظه مرورگر پر است یا اجازه ذخیره ندارد. از «تنظیمات» یک پشتیبان بگیر.";syncUI()}}
 const localSave=k=>store(k,D[k]);
@@ -559,7 +560,7 @@ async function gh(path,opt){
   if(!r.ok){const e=new Error("http "+r.status);e.status=r.status;throw e}
   return r.status===204?null:r.json();
 }
-const snap=()=>({app:"english-notebook",version:4,v:D.v,g:D.g,e:D.e,s:D.s,p:D.p,w:D.w,del:TS,set:SET,rl:RL});
+const snap=()=>({app:"english-notebook",version:5,v:D.v,g:D.g,e:D.e,s:D.s,p:D.p,w:D.w,n:D.n,del:TS,set:SET,rl:RL});
 async function findOrCreate(){
   if(SY.gist)return false;
   for(let page=1;page<=5;page++){
@@ -1265,7 +1266,7 @@ async function importFiles(files){
   jobs.forEach(([k,arr])=>{const ids=new Set(D[k].map(x=>String(x.id)));arr.forEach(o=>{if(!o||typeof o!=="object")return;const it=Object.assign({},o);if(it.id==null)it.id=newId(k);if(ids.has(String(it.id)))return;ids.add(String(it.id));D[k].push(it);todo.push([k,it])})});
   for(const k in D)D[k].sort(byId);
   if(!todo.length){msg.textContent=jobs.length?"همه موارد این فایل‌ها از قبل وجود دارند؛ چیزی اضافه نشد.":(msg.textContent||"چیزی برای وارد کردن پیدا نشد.");return}
-  const n={v:0,g:0,e:0,s:0,p:0,w:0};todo.forEach(([k])=>n[k]++);
+  const n={v:0,g:0,e:0,s:0,p:0,w:0,n:0};todo.forEach(([k])=>n[k]++);
   todo.forEach(([k,it])=>{if(!it.u)it.u=1});persistAll();dirty();
   msg.textContent="انتقال تمام شد: "+n.v+" کلمه، "+n.g+" مبحث گرامر، "+n.e+" اشتباه، "+n.s+" ثبت مطالعه."+(lastErr?" بعضی موارد ذخیره نشدند؛ دوباره همان فایل‌ها را انتخاب کن تا باقی‌مانده اضافه شود.":"");
   refreshAll();
@@ -1870,21 +1871,38 @@ setInterval(timerTick,1000);
 addEventListener("pagehide",()=>{ttsStop()});
 
 /* ================= ready-made grammar ================= */
-const GRM=(window.ENB_GRAMMAR||[]).map(r=>({rid:r[0],grp:r[1],lvl:r[2],topic:r[3],formula:r[4],use:r[5],ex:r[6],err:r[7],ielts:r[8],q:r[9]||[]}));
+const GEN=window.ENB_GRAMMAR_EN||{};
+const GRM=(window.ENB_GRAMMAR||[]).concat(window.ENB_GRAMMAR_BOOK||[]).map(r=>({rid:r[0],grp:r[1],lvl:r[2],topic:r[3],formula:r[4],use:r[5],ex:r[6],err:r[7],ielts:r[8],q:r[9]||[],en:r[10]||GEN[r[0]]||"",pts:r[11]||[],rel:r[12]||[]}));
+const grLvl=r=>r.grp==="gfi"?"Grammar for IELTS · یونیت "+r.lvl.slice(1):r.grp==="ielts"?"آیلتس "+r.lvl:r.lvl;
+const grNote=rid=>D.n.find(x=>x.rid===rid);
+function grNoteSave(rid){
+  const ex=$("gn-ex-"+rid),no=$("gn-no-"+rid);if(!ex||!no)return;
+  let it=grNote(rid);const a=ex.value.trim(),b=no.value.trim();
+  if(!it){if(!a&&!b){toast("چیزی ننوشتی.");return}it={id:"gn-"+rid,rid};D.n.unshift(it)}
+  it.ex=a;it.note=b;write("n",it);
+  const m=grMine(GRM.find(x=>x.rid===rid)||{rid});if(m&&(m.mine!==a||m.note!==b)){m.mine=a;m.note=b;write("g",m)}
+  const o=$("gn-ok-"+rid);if(o)o.textContent="ذخیره شد ✓";
+}
 const grOpen=new Set();
 function grMine(r){return D.g.find(x=>x.rid===r.rid)||D.g.find(x=>lw(x.topic)===lw(r.topic))}
-function grFilter(){const f=$("gr-f").value,q=lw($("gr-q").value);return GRM.filter(r=>(!f||(f==="ielts"?r.grp==="ielts":r.grp==="gen"&&r.lvl===f))&&(!q||(r.topic+" "+r.formula+" "+r.use).toLowerCase().includes(q)))}
+function grFilter(){const f=$("gr-f").value,q=lw($("gr-q").value);return GRM.filter(r=>(!f||(f==="ielts"||f==="gfi"?r.grp===f:r.grp==="gen"&&r.lvl===f))&&(!q||(r.topic+" "+r.formula+" "+r.use+" "+r.en+" "+r.pts.map(p=>p[0]+" "+p[1]).join(" ")).toLowerCase().includes(q)))}
 function grToMine(r,silent){
   if(grMine(r)){if(!silent)toast("این مبحث از قبل در مرور گرامر تو هست.");return 0}
-  const it={id:newId("g"),rid:r.rid,topic:r.topic,lvl:r.grp==="ielts"?"IELTS "+r.lvl:r.lvl,formula:r.formula,use:r.use,ex:r.ex,err:r.err,diff:"",ielts:r.ielts,mine:"",note:"",st:"new",due:0};
+  const nt=grNote(r.rid)||{};
+  const it={id:newId("g"),rid:r.rid,topic:r.topic,lvl:r.grp==="ielts"?"IELTS "+r.lvl:r.grp==="gfi"?"Grammar for IELTS "+r.lvl:r.lvl,formula:r.formula,use:r.use+(r.en?"\n\nEnglish: "+r.en:""),ex:r.ex,err:r.err,diff:"",ielts:r.ielts,mine:nt.ex||"",note:nt.note||"",st:"new",due:0};
   D.g.unshift(it);write("g",it);if(!silent){counts();toast("به مرور گرامر اضافه شد؛ از تب «مرور» می‌آید.")}return 1;
 }
 function grRender(){
   const el=$("gr-list");if(!el)return;const L=grFilter();
-  el.innerHTML=L.length?L.map(r=>{const m=grMine(r),op=grOpen.has(r.rid);
-    return '<div class="box"><div class="ew" data-a="gropen" data-v="'+r.rid+'">'+(op?"▴":"▾")+' <span dir="ltr">'+esc(r.topic)+'</span></div><div class="f"><span class="cnt">'+(r.grp==="ielts"?"آیلتس "+esc(r.lvl):esc(r.lvl))+'</span>'+(m?'<span class="cnt">در مرور من: '+esc(stateText(m))+'</span>':'')+'</div>'+
-      (op?'<div class="f"><b>ساختار</b><span class="v">'+esc(r.formula)+'</span></div><div class="f"><b>کاربرد</b><div>'+esc(r.use)+'</div></div><div class="f"><b>مثال‌ها</b><span class="v">'+esc(r.ex)+'</span></div><div class="f"><b>اشتباه رایج</b><div dir="auto">'+esc(r.err)+'</div></div>'+(r.ielts?'<div class="f"><b>نکته‌ی آیلتس</b><div>'+esc(r.ielts)+'</div></div>':'')+
+  el.innerHTML=L.length?L.map(r=>{const m=grMine(r),op=grOpen.has(r.rid),nt=grNote(r.rid)||{};
+    const rel=r.rel.map(id=>GRM.find(x=>x.rid===id)).filter(Boolean);
+    return '<div class="box"><div class="ew" data-a="gropen" data-v="'+r.rid+'">'+(op?"▴":"▾")+' <span dir="ltr">'+esc(r.topic)+'</span></div><div class="f"><span class="cnt">'+esc(grLvl(r))+'</span>'+(r.pts.length?'<span class="cnt">'+r.pts.length+' نکته</span>':'')+(m?'<span class="cnt">در مرور من: '+esc(stateText(m))+'</span>':'')+((nt.ex||nt.note)?'<span class="cnt">یادداشت من ✓</span>':'')+'</div>'+
+      (op?(r.en?'<div class="f"><b>English</b><div class="en">'+esc(r.en)+'</div></div>':'')+'<div class="f"><b>'+(r.pts.length?'خلاصه به فارسی':'کاربرد')+'</b><div>'+esc(r.use)+'</div></div>'+
+        (r.pts.length?'<div class="f"><b>همه‌ی نکته‌ها (انگلیسی + فارسی)</b>'+r.pts.map((p,k)=>'<div style="border-top:1px solid var(--bd);margin-top:10px;padding-top:8px"><div class="en"><b style="color:var(--tx);font-size:15px;display:inline">'+(k+1)+'. '+esc(p[0])+'</b></div><div class="en" style="white-space:pre-wrap;margin-top:4px">'+esc(p[1])+'</div><div style="margin-top:4px;white-space:pre-wrap">'+esc(p[2])+'</div><span class="v" style="margin-top:4px;color:var(--ac)">'+esc(p[3])+'</span></div>').join("")+'</div>':'')+
+        '<div class="f"><b>ساختار</b><span class="v">'+esc(r.formula)+'</span></div>'+(r.pts.length?'':'<div class="f"><b>مثال‌ها</b><span class="v">'+esc(r.ex)+'</span></div>')+'<div class="f"><b>اشتباه رایج</b><div dir="auto" style="white-space:pre-wrap">'+esc(r.err)+'</div></div>'+(r.ielts?'<div class="f"><b>نکته‌ی آیلتس</b><div>'+esc(r.ielts)+'</div></div>':'')+
         (r.q.length?'<div class="f"><b>تمرین</b>'+r.q.map((q,i)=>'<div class="en" style="margin-top:8px">'+(i+1)+'. '+esc(q[0])+'</div><div style="display:flex;gap:6px;margin-top:4px"><input id="gq-'+r.rid+'-'+i+'" class="en" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="جواب"><button class="btn alt sm" data-a="grchk" data-v="'+r.rid+'" data-i="'+i+'">بررسی</button></div><div id="gqr-'+r.rid+'-'+i+'"></div>').join("")+'</div>':'')+
+        (rel.length?'<div class="f"><b>مبحث‌های مرتبط در همین بخش</b>'+rel.map(x=>'<button class="btn alt sm" style="margin:4px 0 0 6px" data-a="grgo" data-v="'+x.rid+'"><span dir="ltr">'+esc(x.topic)+'</span></button>').join("")+'</div>':'')+
+        '<div class="f"><b>جمله‌ها و یادداشت‌های خودم (فقط در داده‌های خودت ذخیره می‌شود)</b><textarea id="gn-ex-'+r.rid+'" class="en" rows="3" placeholder="My own example sentences">'+esc(nt.ex||"")+'</textarea><textarea id="gn-no-'+r.rid+'" rows="2" style="margin-top:6px" placeholder="یادداشت من">'+esc(nt.note||"")+'</textarea><div style="display:flex;gap:8px;align-items:center;margin-top:6px"><button class="btn alt sm" data-a="grnote" data-v="'+r.rid+'">ذخیره‌ی یادداشت</button><span id="gn-ok-'+r.rid+'" style="color:var(--mu);font-size:13px"></span></div></div>'+
         (m?'':'<button class="btn" data-a="gradd" data-v="'+r.rid+'">+ مرور گرامر من</button>'):'')+'</div>'}).join(""):'<div class="empty">پیدا نشد.</div>';
 }
 const nAns=s=>lw(s).replace(/[’]/g,"'").replace(/[.,!?;:"]+/g,"").replace(/\s+/g," ").replace(/^-$/,"");
@@ -1965,6 +1983,8 @@ document.addEventListener("click",e=>{
     case "gradd":{const r=GRM.find(x=>x.rid===v);if(r){grToMine(r);grRender()}break}
     case "graddall":{let n=0;grFilter().forEach(r=>n+=grToMine(r,true));counts();grRender();toast(n?n+" مبحث به مرور گرامر اضافه شد.":"همه‌ی این مبحث‌ها از قبل در مرور تو هستند.");break}
     case "grchk":grChk(v,i);break;
+    case "grnote":grNoteSave(v);break;
+    case "grgo":{$("gr-f").value="";$("gr-q").value="";grOpen.add(v);grRender();const e=document.querySelector('[data-a="gropen"][data-v="'+v+'"]');if(e)e.scrollIntoView({block:"start"});break}
     case "epstart":epStart();break;
     case "epreset":EP=null;epRender();break;
     case "epch":epAnswer(v==="1");break;
