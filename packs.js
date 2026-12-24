@@ -4,849 +4,849 @@
 window.ENB_DATA = {
 packs: [
 {id:"a1", base:6000000, name:"A1 مبتدی", desc:"پایه‌ای‌ترین کلمه‌ها؛ اگر بلدی، سریع «بلدم» بزن و برو سراغ A2.", w:`
-be|verb|بودن|I am a student and my sister is a doctor.
-have|verb|داشتن|I have two brothers.
-go|verb|رفتن|We go to the park on Fridays.
-come|verb|آمدن|Can you come to my house tomorrow?
-eat|verb|خوردن|I eat breakfast at seven.
-drink|verb|نوشیدن|She drinks a lot of water.
-sleep|verb|خوابیدن|I sleep eight hours a night.
-work|verb|کار کردن|My father works in a bank.
-study|verb|درس خواندن|I study English every day.
-read|verb|خواندن|I read a book before bed.
-write|verb|نوشتن|Please write your name here.
-speak|verb|صحبت کردن|Do you speak English?
-listen|verb|گوش دادن|I listen to music in the car.
-watch|verb|تماشا کردن|We watch TV in the evening.
-play|verb|بازی کردن؛ نواختن|The children play football after school.
-buy|verb|خریدن|I buy bread every morning.
-cook|verb|آشپزی کردن|My mother cooks dinner.
-live|verb|زندگی کردن|I live in Tehran.
-like|verb|دوست داشتن|I like chocolate.
-want|verb|خواستن|I want a cup of tea.
-need|verb|نیاز داشتن|I need a new phone.
-know|verb|دانستن؛ شناختن|I know her phone number.
-open|verb|باز کردن|Please open the window.
-close|verb|بستن|Close the door, please.
-help|verb|کمک کردن|Can you help me?
-walk|verb|پیاده رفتن|I walk to work.
-run|verb|دویدن|He runs in the park every morning.
-sit|verb|نشستن|Please sit down.
-stand|verb|ایستادن|We stood in the rain for an hour.
-wait|verb|منتظر ماندن|Please wait here.
-family|noun|خانواده|I have a big family.
-mother|noun|مادر|My mother is a teacher.
-father|noun|پدر|My father is fifty years old.
-brother|noun|برادر|My brother is older than me.
-sister|noun|خواهر|My sister lives in Shiraz.
-friend|noun|دوست|Ali is my best friend.
-child|noun|بچه (جمع: children)|They have one child.
-house|noun|خانه (ساختمان)|Their house has a garden.
-room|noun|اتاق|My room is small.
-kitchen|noun|آشپزخانه|We eat in the kitchen.
-school|noun|مدرسه|The school is near my house.
-teacher|noun|معلم|Our teacher is very kind.
-student|noun|دانشجو؛ دانش‌آموز|She is a university student.
-job|noun|شغل|What is your job?
-money|noun|پول|I don't have much money.
-food|noun|غذا|Italian food is delicious.
-water|noun|آب|Can I have some water?
-bread|noun|نان|We buy fresh bread every day.
-breakfast|noun|صبحانه|I have breakfast at seven.
-lunch|noun|ناهار|We have lunch at one o'clock.
-dinner|noun|شام|Dinner is ready.
-day|noun|روز|Have a nice day!
-week|noun|هفته|I go to the gym three times a week.
-year|noun|سال|I was born in 1380.
-morning|noun|صبح|I drink tea in the morning.
-evening|noun|عصر، شب (اول شب)|We go for a walk in the evening.
-time|noun|زمان، وقت|What time is it?
-city|noun|شهر|Tehran is a big city.
-street|noun|خیابان|I live on a quiet street.
-car|noun|ماشین|My car is red.
-bus|noun|اتوبوس|I go to work by bus.
-shop|noun|مغازه|The shop opens at nine.
-book|noun|کتاب|This book is very interesting.
-phone|noun|تلفن، گوشی|My phone is on the table.
-hospital|noun|بیمارستان|My aunt is a nurse in a hospital.
-good|adjective|خوب|This is a good film.
-bad|adjective|بد|The weather is bad today.
-big|adjective|بزرگ|They live in a big house.
-small|adjective|کوچک|I have a small bag.
-new|adjective|جدید، نو|I have a new job.
-old|adjective|پیر؛ قدیمی|My grandfather is very old.
-young|adjective|جوان|My teacher is young.
-happy|adjective|خوشحال|I am happy today.
-sad|adjective|غمگین|She was sad when her cat died.
-hot|adjective|گرم، داغ|It is very hot in summer.
-cold|adjective|سرد|The water is cold.
-easy|adjective|آسان|This exercise is easy.
-difficult|adjective|سخت|English grammar is sometimes difficult.
-beautiful|adjective|زیبا|Isfahan is a beautiful city.
-hungry|adjective|گرسنه|I'm hungry. Let's eat.
-early|adverb|زود|I get up early.
-late|adverb|دیر|Don't be late!
-always|adverb|همیشه|I always drink tea in the morning.
-never|adverb|هرگز|I never eat meat.
-sometimes|adverb|گاهی|I sometimes go to the cinema.
-often|adverb|اغلب|We often visit our grandparents.
-today|adverb|امروز|I am busy today.
-tomorrow|adverb|فردا|See you tomorrow!
-yesterday|adverb|دیروز|I was at home yesterday.
-here|adverb|اینجا|Come here, please.
-there|adverb|آنجا|The bank is over there.
-very|adverb|خیلی|It is very cold.
-and|conjunction|و|I have a brother and a sister.
-but|conjunction|اما|I like tea but I don't like coffee.
-because|conjunction|چون|I stayed at home because I was ill.
-with|preposition|با|I live with my parents.
-near|preposition|نزدیک|The bank is near the station.
-next to|preposition|کنارِ|The shop is next to the bank.
-how much|phrase|چقدر (قیمت/مقدار غیرقابل شمارش)|How much is this shirt?
-thank you|phrase|متشکرم|Thank you for your help.
-smile|verb|لبخند زدن|She always smiles when she sees her grandchildren.
-umbrella|noun|چتر|Take an umbrella. It's going to rain.
-wallet|noun|کیف پول|I left my wallet at home.
-tourist|noun|گردشگر، توریست|Many tourists visit Isfahan in spring.
-magazine|noun|مجله|I read a sports magazine every week.
-midnight|noun|نیمه‌شب، ساعت ۱۲ شب|I went to bed after midnight.
-slowly|adverb|آهسته|Please speak slowly.
-bored|adjective|حوصله‌سررفته|I was bored, so I watched a film.
-clever|adjective|باهوش، زرنگ|She is a very clever student.
-nervous|adjective|عصبی، مضطرب|I always feel nervous before an exam.
+be|verb|بودن|I am a student and my sister is a doctor.|/biː/|to exist; used to describe a person or thing|exist||be happy, be at home|being (n)|be – was/were – been|
+have|verb|داشتن|I have two brothers.|/hæv/|to own or hold something; to eat or drink|own, possess|lack|have breakfast, have a shower, have fun||have – had – had|
+go|verb|رفتن|We go to the park on Fridays.|UK /ɡəʊ/ · US /ɡoʊ/|to move or travel to a place|travel, leave|come, stay|go home, go shopping, go to bed||go – went – gone|
+come|verb|آمدن|Can you come to my house tomorrow?|/kʌm/|to move towards the speaker or a place|arrive|go, leave|come home, come back, come in||come – came – come|
+eat|verb|خوردن|I eat breakfast at seven.|/iːt/|to put food in your mouth and swallow it|have||eat breakfast, eat out|food (n)|eat – ate – eaten|
+drink|verb|نوشیدن|She drinks a lot of water.|/drɪŋk/|to take liquid into your mouth and swallow it|have||drink water, drink tea|drink (n)|drink – drank – drunk|
+sleep|verb|خوابیدن|I sleep eight hours a night.|/sliːp/|to rest with your eyes closed|rest|wake up|sleep well, go to sleep|sleepy (adj), asleep (adj)|sleep – slept – slept|
+work|verb|کار کردن|My father works in a bank.|UK /wɜːk/ · US /wɜːrk/|to do a job, usually for money|labour|rest, relax|work hard, work at/for|worker (n), work (n)|works|
+study|verb|درس خواندن|I study English every day.|/ˈstʌdi/|to learn about a subject|learn||study English, study for an exam|student (n), study (n)|study – studies – studied|
+read|verb|خواندن|I read a book before bed.|/riːd/|to look at words and understand them|||read a book, read the news|reader (n), reading (n)|read – read /red/ – read /red/|
+write|verb|نوشتن|Please write your name here.|/raɪt/|to make words on paper or a screen|||write a letter, write an email|writer (n), writing (n)|write – wrote – written|
+speak|verb|صحبت کردن|Do you speak English?|/spiːk/|to say words; to talk|talk, say|listen|speak English, speak to sb|speaker (n), speech (n)|speak – spoke – spoken|
+listen|verb|گوش دادن|I listen to music in the car.|/ˈlɪsn/|to give attention to a sound|hear|speak|listen to music, listen carefully|listener (n)|listens|
+watch|verb|تماشا کردن|We watch TV in the evening.|UK /wɒtʃ/ · US /wɑːtʃ/|to look at something for some time|look at, see||watch TV, watch a film|watch (n)|watches|
+play|verb|بازی کردن؛ نواختن|The children play football after school.|/pleɪ/|to do a game or sport; to make music|||play football, play the guitar|player (n), playful (adj)|plays|
+buy|verb|خریدن|I buy bread every morning.|/baɪ/|to get something by paying money|purchase|sell|buy food, buy a ticket|buyer (n)|buy – bought – bought|
+cook|verb|آشپزی کردن|My mother cooks dinner.|/kʊk/|to make food ready to eat|prepare||cook dinner, cook a meal|cook (n), cooker (n), cooking (n)|cooks|
+live|verb|زندگی کردن|I live in Tehran.|/lɪv/|to have your home somewhere; to be alive|stay|die|live in a city, live with sb|life (n), alive (adj)|lives|
+like|verb|دوست داشتن|I like chocolate.|/laɪk/|to enjoy or think something is nice|enjoy, love|dislike, hate|like doing sth|likely (adj)|likes|
+want|verb|خواستن|I want a cup of tea.|UK /wɒnt/ · US /wɑːnt/|to wish to have or do something|wish, need||want to do sth||wants|
+need|verb|نیاز داشتن|I need a new phone.|/niːd/|to require something because it is necessary|require||need help, need to do sth|need (n)|needs|
+know|verb|دانستن؛ شناختن|I know her phone number.|UK /nəʊ/ · US /noʊ/|to have information in your mind|understand||know about sth, get to know sb|knowledge (n)|know – knew – known|
+open|verb|باز کردن|Please open the window.|UK /ˈəʊpən/ · US /ˈoʊpən/|to move something so it is not closed|unlock|close, shut|open a door/window|open (adj)|opens|
+close|verb|بستن|Close the door, please.|UK /kləʊz/ · US /kloʊz/|to move something so it is not open|shut|open|close the door, close a shop|closed (adj)|closes|
+help|verb|کمک کردن|Can you help me?|/help/|to make it easier for someone to do something|assist||help sb with sth, help sb do sth|help (n), helpful (adj)|helps|
+walk|verb|پیاده رفتن|I walk to work.|/wɔːk/|to move on foot|go on foot|run|walk to school, go for a walk|walk (n), walker (n)|walks|
+run|verb|دویدن|He runs in the park every morning.|/rʌn/|to move very quickly on foot|jog|walk|run fast, go for a run|runner (n)|run – ran – run|
+sit|verb|نشستن|Please sit down.|/sɪt/|to rest on a chair or the ground|sit down|stand|sit down, sit on a chair|seat (n)|sit – sat – sat|
+stand|verb|ایستادن|We stood in the rain for an hour.|/stænd/|to be on your feet|stand up|sit|stand up, stand in a queue||stand – stood – stood|
+wait|verb|منتظر ماندن|Please wait here.|/weɪt/|to stay until something happens|||wait for sb/sth, wait a minute||waits|
+family|noun|خانواده|I have a big family.|/ˈfæməli/|parents, children and other relatives|relatives||a big family, family members|familiar (adj)|families|
+mother|noun|مادر|My mother is a teacher.|UK /ˈmʌðə(r)/ · US /ˈmʌðər/|a female parent|mum, mom|father||||informal: mum (UK), mom (US)
+father|noun|پدر|My father is fifty years old.|UK /ˈfɑːðə(r)/ · US /ˈfɑːðər/|a male parent|dad|mother||||informal: dad
+brother|noun|برادر|My brother is older than me.|UK /ˈbrʌðə(r)/ · US /ˈbrʌðər/|a boy or man with the same parents as you||sister|older/younger brother|||
+sister|noun|خواهر|My sister lives in Shiraz.|UK /ˈsɪstə(r)/ · US /ˈsɪstər/|a girl or woman with the same parents as you||brother|older/younger sister|||
+friend|noun|دوست|Ali is my best friend.|/frend/|a person you know well and like|mate, pal|enemy|best friend, make friends|friendly (adj), friendship (n)||
+child|noun|بچه (جمع: children)|They have one child.|/tʃaɪld/|a young person; a son or daughter|kid|adult|a small child|childhood (n)|child – children|
+house|noun|خانه (ساختمان)|Their house has a garden.|/haʊs/|a building where people live|home||a big house, at sb's house|||
+room|noun|اتاق|My room is small.|/ruːm/|a part of a building with walls|||living room, bedroom|||
+kitchen|noun|آشپزخانه|We eat in the kitchen.|/ˈkɪtʃɪn/|a room where you cook food|||in the kitchen, kitchen table|||
+school|noun|مدرسه|The school is near my house.|/skuːl/|a place where children learn|||go to school, at school|schoolchild (n)||
+teacher|noun|معلم|Our teacher is very kind.|UK /ˈtiːtʃə(r)/ · US /ˈtiːtʃər/|a person whose job is teaching|tutor, instructor|student, pupil|English teacher|teach (v)||
+student|noun|دانشجو؛ دانش‌آموز|She is a university student.|UK /ˈstjuːdnt/ · US /ˈstuːdnt/|a person who is studying|pupil, learner|teacher|university student|study (v)||
+job|noun|شغل|What is your job?|UK /dʒɒb/ · US /dʒɑːb/|work you do for money|work, occupation||get a job, a good job|||
+money|noun|پول|I don't have much money.|/ˈmʌni/|coins and notes used to buy things|cash||spend/save money|||
+food|noun|غذا|Italian food is delicious.|/fuːd/|things that people and animals eat|||fast food, healthy food|feed (v)||
+water|noun|آب|Can I have some water?|UK /ˈwɔːtə(r)/ · US /ˈwɔːtər/|the clear liquid in rivers and rain|||drink water, a glass of water|||
+bread|noun|نان|We buy fresh bread every day.|/bred/|a food made from flour and baked|||a piece of bread, fresh bread|||
+breakfast|noun|صبحانه|I have breakfast at seven.|/ˈbrekfəst/|the first meal of the day|||have breakfast|||
+lunch|noun|ناهار|We have lunch at one o'clock.|/lʌntʃ/|a meal in the middle of the day|||have lunch, lunch break|||
+dinner|noun|شام|Dinner is ready.|UK /ˈdɪnə(r)/ · US /ˈdɪnər/|the main meal, usually in the evening|supper||have dinner, cook dinner|||
+day|noun|روز|Have a nice day!|/deɪ/|24 hours; the time when it is light|daytime|night|every day, all day|daily (adj)||
+week|noun|هفته|I go to the gym three times a week.|/wiːk/|seven days|||next week, every week|weekly (adj), weekend (n)||
+year|noun|سال|I was born in 1380.|UK /jɪə(r)/ · US /jɪr/|twelve months|||last year, every year|yearly (adj)||
+morning|noun|صبح|I drink tea in the morning.|UK /ˈmɔːnɪŋ/ · US /ˈmɔːrnɪŋ/|the early part of the day|a.m.|evening|in the morning, good morning|||
+evening|noun|عصر، شب (اول شب)|We go for a walk in the evening.|/ˈiːvnɪŋ/|the end of the day, before night||morning|in the evening, good evening|||
+time|noun|زمان، وقت|What time is it?|/taɪm/|minutes, hours, days etc.; a moment|||free time, on time, what time|timetable (n)||
+city|noun|شهر|Tehran is a big city.|/ˈsɪti/|a large town|town|village, countryside|big city, city centre||cities|
+street|noun|خیابان|I live on a quiet street.|/striːt/|a road in a town|road||on the street, main street|||
+car|noun|ماشین|My car is red.|UK /kɑː(r)/ · US /kɑːr/|a vehicle with four wheels|vehicle||drive a car, by car|||
+bus|noun|اتوبوس|I go to work by bus.|/bʌs/|a large vehicle that carries many people|||take the bus, by bus, bus stop||buses|
+shop|noun|مغازه|The shop opens at nine.|UK /ʃɒp/ · US /ʃɑːp/|a place where you buy things|store||go to the shop, a clothes shop|shopping (n), shop (v)||US: store
+book|noun|کتاب|This book is very interesting.|/bʊk/|pages with writing, held together|||read a book|book (v)||
+phone|noun|تلفن، گوشی|My phone is on the table.|UK /fəʊn/ · US /foʊn/|a device for talking to people far away|telephone, mobile||on the phone, phone number|phone (v)||
+hospital|noun|بیمارستان|My aunt is a nurse in a hospital.|UK /ˈhɒspɪtl/ · US /ˈhɑːspɪtl/|a place where sick people are treated|||go to hospital, in hospital|||
+good|adjective|خوب|This is a good film.|/ɡʊd/|of high quality; nice|nice, fine, great|bad|good at sth, a good idea|goodness (n), well (adv)|good – better – best|
+bad|adjective|بد|The weather is bad today.|/bæd/|not good; unpleasant|poor, awful|good|bad weather, bad at sth|badly (adv)|bad – worse – worst|
+big|adjective|بزرگ|They live in a big house.|/bɪɡ/|large in size|large, huge|small, little|a big house||big – bigger – biggest|
+small|adjective|کوچک|I have a small bag.|/smɔːl/|little in size|little, tiny|big, large|a small room||small – smaller – smallest|
+new|adjective|جدید، نو|I have a new job.|UK /njuː/ · US /nuː/|recently made or bought|modern, fresh|old|a new car, brand new|newly (adv)|new – newer – newest|
+old|adjective|پیر؛ قدیمی|My grandfather is very old.|UK /əʊld/ · US /oʊld/|having lived or existed a long time|ancient, elderly|new, young|an old man, how old||old – older – oldest|
+young|adjective|جوان|My teacher is young.|/jʌŋ/|not old|youthful|old|young people|youth (n)|young – younger – youngest|
+happy|adjective|خوشحال|I am happy today.|/ˈhæpi/|feeling pleased|glad, cheerful|sad, unhappy|happy with sth, happy birthday|happiness (n), happily (adv)|happy – happier – happiest|
+sad|adjective|غمگین|She was sad when her cat died.|/sæd/|unhappy|unhappy, upset|happy|feel sad|sadness (n), sadly (adv)|sad – sadder – saddest|
+hot|adjective|گرم، داغ|It is very hot in summer.|UK /hɒt/ · US /hɑːt/|very warm|warm|cold|hot weather, hot water|heat (n)|hot – hotter – hottest|
+cold|adjective|سرد|The water is cold.|UK /kəʊld/ · US /koʊld/|low in temperature|cool, chilly|hot|cold weather, feel cold|cold (n)|cold – colder – coldest|
+easy|adjective|آسان|This exercise is easy.|/ˈiːzi/|not difficult|simple|difficult, hard|an easy question|easily (adv), ease (n)|easy – easier – easiest|
+difficult|adjective|سخت|English grammar is sometimes difficult.|/ˈdɪfɪkəlt/|not easy|hard|easy|a difficult exam|difficulty (n)|more/most difficult|
+beautiful|adjective|زیبا|Isfahan is a beautiful city.|UK /ˈbjuːtɪfl/ · US /ˈbjuːtəfl/|very nice to look at|pretty, lovely|ugly|a beautiful city|beauty (n), beautifully (adv)|more/most beautiful|
+hungry|adjective|گرسنه|I'm hungry. Let's eat.|/ˈhʌŋɡri/|wanting to eat|starving|full|feel hungry|hunger (n)|hungrier – hungriest|
+early|adverb|زود|I get up early.|UK /ˈɜːli/ · US /ˈɜːrli/|before the usual time|soon|late|get up early, early morning||earlier – earliest|
+late|adverb|دیر|Don't be late!|/leɪt/|after the usual or right time|delayed|early|be late for sth|lately (adv)|later – latest|
+always|adverb|همیشه|I always drink tea in the morning.|/ˈɔːlweɪz/|every time|all the time|never||||
+never|adverb|هرگز|I never eat meat.|UK /ˈnevə(r)/ · US /ˈnevər/|not at any time||always||||
+sometimes|adverb|گاهی|I sometimes go to the cinema.|/ˈsʌmtaɪmz/|on some occasions|occasionally|never, always||||
+often|adverb|اغلب|We often visit our grandparents.|UK /ˈɒfn/ · US /ˈɔːfn/|many times|frequently|rarely, seldom|how often|||
+today|adverb|امروز|I am busy today.|/təˈdeɪ/|on this day||||||
+tomorrow|adverb|فردا|See you tomorrow!|UK /təˈmɒrəʊ/ · US /təˈmɑːroʊ/|the day after today||yesterday|tomorrow morning|||
+yesterday|adverb|دیروز|I was at home yesterday.|UK /ˈjestədeɪ/ · US /ˈjestərdeɪ/|the day before today||tomorrow|yesterday evening|||
+here|adverb|اینجا|Come here, please.|UK /hɪə(r)/ · US /hɪr/|in or to this place||there|come here, over here|||
+there|adverb|آنجا|The bank is over there.|UK /ðeə(r)/ · US /ðer/|in or to that place||here|over there, go there|||
+very|adverb|خیلی|It is very cold.|/ˈveri/|to a high degree|really, extremely||very good, very much|||
+and|conjunction|و|I have a brother and a sister.|/ænd/|used to join words or ideas|plus|||||
+but|conjunction|اما|I like tea but I don't like coffee.|/bʌt/|used to show a difference|however|||||
+because|conjunction|چون|I stayed at home because I was ill.|UK /bɪˈkɒz/ · US /bɪˈkɔːz/|for the reason that|as, since||because of sth|||
+with|preposition|با|I live with my parents.|/wɪð/|together; having or using||without|with friends, with a pen|||
+near|preposition|نزدیک|The bank is near the station.|UK /nɪə(r)/ · US /nɪr/|not far from|close to|far from|near here, near the station|nearby (adj), nearly (adv)||
+next to|preposition|کنارِ|The shop is next to the bank.|/ˈnekst tə/|beside|beside|||||
+how much|phrase|چقدر (قیمت/مقدار غیرقابل شمارش)|How much is this shirt?|/haʊ ˈmʌtʃ/|used to ask about price or amount|||how much is it? how much water?|||
+thank you|phrase|متشکرم|Thank you for your help.|/ˈθæŋk juː/|words you say to show you are grateful|thanks||thank you for sth|||informal: thanks
+smile|verb|لبخند زدن|She always smiles when she sees her grandchildren.|/smaɪl/|to make a happy face|grin|frown|smile at sb, a big smile|smile (n)|smiles|
+umbrella|noun|چتر|Take an umbrella. It's going to rain.|/ʌmˈbrelə/|a thing you hold over your head in the rain|||open an umbrella|||
+wallet|noun|کیف پول|I left my wallet at home.|UK /ˈwɒlɪt/ · US /ˈwɑːlɪt/|a small case for money and cards|purse||lose your wallet|||
+tourist|noun|گردشگر، توریست|Many tourists visit Isfahan in spring.|UK /ˈtʊərɪst/ · US /ˈtʊrɪst/|a person travelling for pleasure|visitor, traveller||tourist attraction|tourism (n)||
+magazine|noun|مجله|I read a sports magazine every week.|/ˌmæɡəˈziːn/|a thin book with pictures and articles, sold every week or month|||a fashion magazine|||
+midnight|noun|نیمه‌شب، ساعت ۱۲ شب|I went to bed after midnight.|/ˈmɪdnaɪt/|12 o'clock at night||midday, noon|at midnight|||
+slowly|adverb|آهسته|Please speak slowly.|UK /ˈsləʊli/ · US /ˈsloʊli/|not quickly|gradually|quickly, fast|speak slowly|slow (adj)||
+bored|adjective|حوصله‌سررفته|I was bored, so I watched a film.|UK /bɔːd/ · US /bɔːrd/|not interested and tired|fed up|interested, excited|bored with sth, get bored|boring (adj), boredom (n)||
+clever|adjective|باهوش، زرنگ|She is a very clever student.|UK /ˈklevə(r)/ · US /ˈklevər/|quick to learn and understand|smart, intelligent|stupid|a clever idea|cleverly (adv)||
+nervous|adjective|عصبی، مضطرب|I always feel nervous before an exam.|UK /ˈnɜːvəs/ · US /ˈnɜːrvəs/|worried and a little afraid|anxious, worried|calm, relaxed|nervous about sth|nervously (adv), nerve (n)||
 `},
 {id:"a2", base:1000000, name:"A2 پایه", desc:"کلمه‌های پرکاربرد روزمره؛ اول این بسته را تمام کن.", w:`
-borrow|verb|قرض گرفتن|Can I borrow your pen for a minute?
-lend|verb|قرض دادن|My brother lent me some money.
-arrive|verb|رسیدن|We arrived at the station at six.
-decide|verb|تصمیم گرفتن|She decided to study abroad.
-forget|verb|فراموش کردن|Don't forget to call your mother.
-remember|verb|به یاد آوردن، یادم بودن|I remember my first day at school.
-explain|verb|توضیح دادن|Can you explain this word to me?
-improve|verb|بهتر کردن، پیشرفت کردن|I want to improve my English.
-prefer|verb|ترجیح دادن|I prefer tea to coffee.
-describe|verb|توصیف کردن|Can you describe your best friend?
-agree|verb|موافق بودن|I agree with you.
-invite|verb|دعوت کردن|They invited us to dinner.
-hope|verb|امیدوار بودن|I hope you feel better soon.
-believe|verb|باور کردن|I can't believe it's already December.
-choose|verb|انتخاب کردن|You can choose any book you like.
-carry|verb|حمل کردن، با خود بردن|She always carries a bottle of water.
-grow|verb|رشد کردن؛ کاشتن|My father grows tomatoes in the garden.
-spend|verb|خرج کردن؛ گذراندن (وقت)|I spend two hours a day on English.
-save|verb|پس‌انداز کردن؛ نجات دادن|He is saving money for a new phone.
-win|verb|بردن، برنده شدن|Our team won the match.
-lose|verb|گم کردن؛ باختن|I lost my keys yesterday.
-change|verb|عوض کردن، تغییر دادن|You need to change trains in Tehran.
-check|verb|بررسی کردن، چک کردن|Please check your answers.
-fix|verb|تعمیر کردن|Can you fix my bike?
-order|verb|سفارش دادن|We ordered pizza for lunch.
-travel|verb|سفر کردن|I'd like to travel around the world.
-visit|verb|دیدن کردن، بازدید کردن|We visited my grandparents last weekend.
-return|verb|برگشتن؛ پس دادن|Please return the book next week.
-finish|verb|تمام کردن|I finished my homework at nine.
-continue|verb|ادامه دادن|Let's continue after the break.
-appointment|noun|قرار ملاقات (دکتر، اداری)|I have a doctor's appointment at four.
-journey|noun|سفر (مسیر رفتن)|The journey takes about three hours.
-weather|noun|هوا، آب‌وهوا|The weather is cold today.
-neighbour|noun|همسایه|Our neighbours are very friendly.
-price|noun|قیمت|The price of fruit has gone up.
-ticket|noun|بلیت|I bought two tickets for the concert.
-advice|noun|نصیحت، توصیه (غیرقابل شمارش)|Can you give me some advice?
-information|noun|اطلاعات (غیرقابل شمارش)|I need more information about the course.
-problem|noun|مشکل|There is a problem with my computer.
-reason|noun|دلیل|What is the reason for your decision?
-habit|noun|عادت|Reading before bed is a good habit.
-health|noun|سلامتی|Exercise is good for your health.
-skill|noun|مهارت|Listening is an important skill.
-subject|noun|درس؛ موضوع|Maths was my favourite subject.
-department|noun|بخش، دپارتمان|She works in the sales department.
-traffic|noun|ترافیک|There was a lot of traffic this morning.
-village|noun|روستا|My grandmother lives in a small village.
-century|noun|قرن|This building is from the 19th century.
-environment|noun|محیط زیست؛ محیط|We must protect the environment.
-experience|noun|تجربه|Travelling is a great experience.
-future|noun|آینده|What are your plans for the future?
-member|noun|عضو|He is a member of the football club.
-opinion|noun|نظر، عقیده|In my opinion, the film was boring.
-place|noun|مکان، جا|This is a nice place to live.
-rule|noun|قانون، قاعده|You must follow the rules.
-noise|noun|سروصدا|The noise from the street kept me awake.
-mistake|noun|اشتباه|Everyone makes mistakes.
-knowledge|noun|دانش|Her knowledge of history is amazing.
-salary|noun|حقوق ماهانه|He gets a good salary.
-customer|noun|مشتری|The shop has many customers on Fridays.
-busy|adjective|سرشلوغ، مشغول|I'm very busy this week.
-cheap|adjective|ارزان|This phone is cheap but good.
-expensive|adjective|گران|Living in a big city is expensive.
-dangerous|adjective|خطرناک|It's dangerous to drive fast.
-healthy|adjective|سالم|Fruit and vegetables are healthy.
-famous|adjective|مشهور|Isfahan is famous for its bridges.
-important|adjective|مهم|It's important to sleep well.
-necessary|adjective|ضروری، لازم|Is it necessary to book a table?
-popular|adjective|محبوب، پرطرفدار|Football is very popular in Iran.
-quiet|adjective|ساکت، آرام|The library is a quiet place.
-tired|adjective|خسته|I was tired after work.
-worried|adjective|نگران|She is worried about her exam.
-different|adjective|متفاوت|My sister and I are very different.
-similar|adjective|مشابه|Our houses are similar.
-polite|adjective|مؤدب|It's polite to say thank you.
-comfortable|adjective|راحت|This chair is very comfortable.
-crowded|adjective|شلوغ (پر از آدم)|The bus was crowded.
-modern|adjective|مدرن، امروزی|They live in a modern apartment.
-traditional|adjective|سنتی|Nowruz is a traditional festival.
-possible|adjective|ممکن|Is it possible to change my ticket?
-already|adverb|قبلاً، تا حالا|I have already eaten.
-still|adverb|هنوز|He still lives with his parents.
-almost|adverb|تقریباً|It's almost ten o'clock.
-especially|adverb|مخصوصاً|I love fruit, especially apples.
-probably|adverb|احتمالاً|It will probably rain tomorrow.
-suddenly|adverb|ناگهان|Suddenly the lights went out.
-usually|adverb|معمولاً|I usually get up at seven.
-recently|adverb|اخیراً|I have recently started a new job.
-together|adverb|با هم|We study together every evening.
-abroad|adverb|خارج از کشور|She wants to study abroad.
-although|conjunction|اگرچه|Although it was cold, we went out.
-because of|preposition|به خاطر، به دلیل|The flight was late because of the snow.
-during|preposition|در طول|I fell asleep during the film.
-instead of|preposition|به جای|I drank water instead of cola.
-look for|phrasal verb|دنبال چیزی گشتن|I'm looking for my glasses.
-get up|phrasal verb|بیدار شدن و بلند شدن|I get up early on weekdays.
-find out|phrasal verb|فهمیدن، پی بردن|I found out the truth yesterday.
-turn off|phrasal verb|خاموش کردن|Please turn off the lights.
-take care of|phrasal verb|مراقبت کردن از|She takes care of her little brother.
-make a decision|phrase|تصمیم گرفتن|I need to make a decision soon.
-luggage|noun|چمدان و بار سفر (غیرقابل شمارش)|You can take one piece of luggage on the plane.
-departure|noun|حرکت، عزیمت|The new departure time is 16:40.
-town centre|noun|مرکز شهر|The shops in the town centre close at nine.
-photographer|noun|عکاس|He works as a wildlife photographer.
-instrument|noun|ساز (موسیقی)؛ ابزار|Can you play a musical instrument?
-classical|adjective|کلاسیک (موسیقی)|Joe likes listening to classical music.
-professional|adjective|حرفه‌ای|She wants to be a professional musician.
-scientist|noun|دانشمند|He worked as a scientist in the Antarctic.
-available|adjective|در دسترس، موجود|Tickets are available online.
-freezing|adjective|خیلی سرد، یخ‌زده|It's freezing outside. Wear a coat.
-frightened|adjective|ترسیده|The child was frightened of the dog.
-offer|noun|پیشنهاد؛ تخفیف ویژه|There is a special offer on games this week.
-sale|noun|فروش؛ حراج|The shop is having a sale, so everything is cheaper.
-lonely|adjective|تنها (احساس تنهایی)|She felt lonely in the new city.
-deliver|verb|تحویل دادن، رساندن|They deliver pizza until midnight.
-distance|noun|فاصله|He films sharks from a safe distance.
-yawn|verb|خمیازه کشیدن|You yawn when you are tired or bored.
-nod|verb|سر تکان دادن (به نشانه‌ی بله)|He nodded his head to say yes.
-shake hands|phrase|دست دادن|In business meetings, people usually shake hands.
-transport|noun|حمل‌ونقل، وسیله‌ی رفت‌وآمد|What type of transport do you use to get to work?
-parking|noun|پارکینگ، جای پارک|Parking is cheaper if you book online.
-inform|verb|اطلاع دادن|Please inform us if you cannot come.
-trust|verb|اعتماد کردن|I trust my best friend completely.
-heat|verb|گرم کردن|Most homes are heated with natural gas.
-book a ticket|phrase|بلیت رزرو کردن|It's cheaper to book a ticket online.
-return ticket|noun|بلیت رفت و برگشت|A return ticket to Littlegate costs eight pounds.
+borrow|verb|قرض گرفتن|Can I borrow your pen for a minute?|UK /ˈbɒrəʊ/ · US /ˈbɑːroʊ/|to take something from someone and give it back later||lend|borrow sth from sb, borrow money|borrower (n)|borrows|
+lend|verb|قرض دادن|My brother lent me some money.|/lend/|to give something to someone for a short time||borrow|lend sb sth, lend money to sb|lender (n)|lend – lent – lent|
+arrive|verb|رسیدن|We arrived at the station at six.|/əˈraɪv/|to reach a place|reach, get to|leave, depart|arrive at/in, arrive late|arrival (n)|arrives|
+decide|verb|تصمیم گرفتن|She decided to study abroad.|/dɪˈsaɪd/|to make a choice about something|choose||decide to do sth, decide on sth|decision (n)|decides|
+forget|verb|فراموش کردن|Don't forget to call your mother.|UK /fəˈɡet/ · US /fərˈɡet/|to not remember||remember|forget to do sth, forget about sth|forgetful (adj)|forget – forgot – forgotten|
+remember|verb|به یاد آوردن، یادم بودن|I remember my first day at school.|UK /rɪˈmembə(r)/ · US /rɪˈmembər/|to keep or bring something back into your mind|recall|forget|remember to do sth, remember doing sth|memory (n)|remembers|
+explain|verb|توضیح دادن|Can you explain this word to me?|/ɪkˈspleɪn/|to make something clear and easy to understand|describe, clarify||explain sth to sb|explanation (n)|explains|
+improve|verb|بهتر کردن، پیشرفت کردن|I want to improve my English.|/ɪmˈpruːv/|to make or become better|get better|get worse|improve your English, improve skills|improvement (n)|improves|
+prefer|verb|ترجیح دادن|I prefer tea to coffee.|UK /prɪˈfɜː(r)/ · US /prɪˈfɜːr/|to like one thing more than another|||prefer A to B, prefer to do sth|preference (n), preferable (adj)|prefer – preferred|
+describe|verb|توصیف کردن|Can you describe your best friend?|/dɪˈskraɪb/|to say what someone or something is like|explain||describe sth to sb|description (n)|describes|
+agree|verb|موافق بودن|I agree with you.|/əˈɡriː/|to have the same opinion|accept|disagree|agree with sb, agree on sth, agree to do sth|agreement (n)|agrees|
+invite|verb|دعوت کردن|They invited us to dinner.|/ɪnˈvaɪt/|to ask someone to come to an event|ask||invite sb to sth|invitation (n)|invites|
+hope|verb|امیدوار بودن|I hope you feel better soon.|UK /həʊp/ · US /hoʊp/|to want something to happen|wish||hope to do sth, hope so|hope (n), hopeful (adj)|hopes|
+believe|verb|باور کردن|I can't believe it's already December.|/bɪˈliːv/|to think that something is true|trust|doubt|believe in sth, believe sb|belief (n)|believes|
+choose|verb|انتخاب کردن|You can choose any book you like.|/tʃuːz/|to pick one thing from several|select, pick||choose between, choose to do sth|choice (n)|choose – chose – chosen|
+carry|verb|حمل کردن، با خود بردن|She always carries a bottle of water.|/ˈkæri/|to hold something and take it with you|bring, take||carry a bag|carrier (n)|carry – carried|
+grow|verb|رشد کردن؛ کاشتن|My father grows tomatoes in the garden.|UK /ɡrəʊ/ · US /ɡroʊ/|to become bigger; to plant and look after|increase|shrink|grow up, grow vegetables|growth (n)|grow – grew – grown|
+spend|verb|خرج کردن؛ گذراندن (وقت)|I spend two hours a day on English.|/spend/|to use money or time|use|save|spend money on sth, spend time doing sth||spend – spent – spent|
+save|verb|پس‌انداز کردن؛ نجات دادن|He is saving money for a new phone.|/seɪv/|to keep money for later; to keep safe|keep|spend, waste|save money, save time, save a life|savings (n)|saves|
+win|verb|بردن، برنده شدن|Our team won the match.|/wɪn/|to be the best in a game or competition||lose|win a match, win a prize|winner (n)|win – won – won|
+lose|verb|گم کردن؛ باختن|I lost my keys yesterday.|/luːz/|to not win; to not be able to find something||win, find|lose a game, lose your keys|loss (n), loser (n)|lose – lost – lost|
+change|verb|عوض کردن، تغییر دادن|You need to change trains in Tehran.|/tʃeɪndʒ/|to become or make different|alter||change your mind, change jobs|change (n)|changes|
+check|verb|بررسی کردن، چک کردن|Please check your answers.|/tʃek/|to look at something to see if it is correct|examine||check your email, check in|check (n)|checks|
+fix|verb|تعمیر کردن|Can you fix my bike?|/fɪks/|to repair; to arrange|repair, mend|break|fix a car, fix a date||fixes|
+order|verb|سفارش دادن|We ordered pizza for lunch.|UK /ˈɔːdə(r)/ · US /ˈɔːrdər/|to ask for food or goods|||order food, order online|order (n)|orders|
+travel|verb|سفر کردن|I'd like to travel around the world.|/ˈtrævl/|to go from one place to another|journey||travel abroad, travel by train|traveller (n)|UK: travelled · US: traveled|
+visit|verb|دیدن کردن، بازدید کردن|We visited my grandparents last weekend.|/ˈvɪzɪt/|to go to see a person or place|||visit friends, visit a museum|visitor (n), visit (n)|visits|
+return|verb|برگشتن؛ پس دادن|Please return the book next week.|UK /rɪˈtɜːn/ · US /rɪˈtɜːrn/|to come or go back; to give back|come back, go back|leave|return home, return sth to sb|return (n)|returns|
+finish|verb|تمام کردن|I finished my homework at nine.|/ˈfɪnɪʃ/|to end something|end, complete|start, begin|finish work, finish doing sth|finish (n)|finishes|
+continue|verb|ادامه دادن|Let's continue after the break.|/kənˈtɪnjuː/|to keep doing something|carry on, go on|stop|continue to do sth, continue doing sth|continuous (adj)|continues|
+appointment|noun|قرار ملاقات (دکتر، اداری)|I have a doctor's appointment at four.|/əˈpɔɪntmənt/|an arranged time to meet someone|meeting||make an appointment, a doctor's appointment|appoint (v)||
+journey|noun|سفر (مسیر رفتن)|The journey takes about three hours.|UK /ˈdʒɜːni/ · US /ˈdʒɜːrni/|travelling from one place to another|trip||a long journey, go on a journey||journeys|
+weather|noun|هوا، آب‌وهوا|The weather is cold today.|UK /ˈweðə(r)/ · US /ˈweðər/|the conditions outside, such as rain or sun|||good/bad weather, weather forecast|||
+neighbour|noun|همسایه|Our neighbours are very friendly.|UK /ˈneɪbə(r)/ · US /ˈneɪbər/|a person who lives next to or near you|||next-door neighbour|neighbourhood (n)||US: neighbor
+price|noun|قیمت|The price of fruit has gone up.|/praɪs/|the money you pay for something|cost||a high/low price, price of sth|||
+ticket|noun|بلیت|I bought two tickets for the concert.|/ˈtɪkɪt/|a paper or card that lets you travel or enter|pass||buy a ticket, train ticket|||
+advice|noun|نصیحت، توصیه (غیرقابل شمارش)|Can you give me some advice?|/ədˈvaɪs/|an opinion about what someone should do|suggestion, tip||give/take advice, a piece of advice|advise (v)|uncountable|
+information|noun|اطلاعات (غیرقابل شمارش)|I need more information about the course.|UK /ˌɪnfəˈmeɪʃn/ · US /ˌɪnfərˈmeɪʃn/|facts about something|details, data||information about/on sth|inform (v), informative (adj)|uncountable|
+problem|noun|مشکل|There is a problem with my computer.|UK /ˈprɒbləm/ · US /ˈprɑːbləm/|something difficult that needs to be solved|difficulty, trouble|solution|have a problem, solve a problem|problematic (adj)||
+reason|noun|دلیل|What is the reason for your decision?|/ˈriːzn/|why something happens|cause||the reason for sth|reasonable (adj)||
+habit|noun|عادت|Reading before bed is a good habit.|/ˈhæbɪt/|something you do often, without thinking|routine||a good/bad habit, break a habit|habitual (adj)||
+health|noun|سلامتی|Exercise is good for your health.|/helθ/|the condition of your body and mind|||good/poor health, health care|healthy (adj)||
+skill|noun|مهارت|Listening is an important skill.|/skɪl/|the ability to do something well|ability||language skills, develop a skill|skilful (adj), skilled (adj)||
+subject|noun|درس؛ موضوع|Maths was my favourite subject.|/ˈsʌbdʒɪkt/|something you study at school; a topic|topic||favourite subject, change the subject|||
+department|noun|بخش، دپارتمان|She works in the sales department.|UK /dɪˈpɑːtmənt/ · US /dɪˈpɑːrtmənt/|a part of an organisation, shop or university|section||sales department, department store|||
+traffic|noun|ترافیک|There was a lot of traffic this morning.|/ˈtræfɪk/|cars, buses etc. on the road|||heavy traffic, traffic jam, traffic lights||uncountable|
+village|noun|روستا|My grandmother lives in a small village.|/ˈvɪlɪdʒ/|a very small town in the countryside||city|a small village|villager (n)||
+century|noun|قرن|This building is from the 19th century.|/ˈsentʃəri/|100 years|||the 21st century, for centuries||centuries|
+environment|noun|محیط زیست؛ محیط|We must protect the environment.|/ɪnˈvaɪrənmənt/|the natural world; the conditions around you|nature, surroundings||protect the environment, work environment|environmental (adj)||
+experience|noun|تجربه|Travelling is a great experience.|UK /ɪkˈspɪəriəns/ · US /ɪkˈspɪriəns/|knowledge from doing something; an event that affects you|||work experience, a great experience|experienced (adj)||
+future|noun|آینده|What are your plans for the future?|UK /ˈfjuːtʃə(r)/ · US /ˈfjuːtʃər/|the time after now||past|in the future, future plans|||
+member|noun|عضو|He is a member of the football club.|UK /ˈmembə(r)/ · US /ˈmembər/|a person who belongs to a group|||a family member, a member of a club|membership (n)||
+opinion|noun|نظر، عقیده|In my opinion, the film was boring.|/əˈpɪnjən/|what you think about something|view, idea||in my opinion, give your opinion|||
+place|noun|مکان، جا|This is a nice place to live.|/pleɪs/|a particular area or position|location, spot||take place, a nice place|place (v)||
+rule|noun|قانون، قاعده|You must follow the rules.|/ruːl/|something that tells you what is allowed|law, regulation||follow/break the rules|rule (v), ruler (n)||
+noise|noun|سروصدا|The noise from the street kept me awake.|/nɔɪz/|a loud or unpleasant sound|sound|silence|make a noise|noisy (adj)||
+mistake|noun|اشتباه|Everyone makes mistakes.|/mɪˈsteɪk/|something that is not correct|error||make a mistake, by mistake|mistaken (adj)||
+knowledge|noun|دانش|Her knowledge of history is amazing.|UK /ˈnɒlɪdʒ/ · US /ˈnɑːlɪdʒ/|what you know and understand|understanding|ignorance|general knowledge, knowledge of sth|know (v), knowledgeable (adj)|uncountable|
+salary|noun|حقوق ماهانه|He gets a good salary.|/ˈsæləri/|money you get every month for your job|pay, wages||a good salary, earn a salary||salaries|
+customer|noun|مشتری|The shop has many customers on Fridays.|UK /ˈkʌstəmə(r)/ · US /ˈkʌstəmər/|a person who buys things from a shop or business|client, buyer|seller|customer service|||
+busy|adjective|سرشلوغ، مشغول|I'm very busy this week.|/ˈbɪzi/|having a lot to do; full of people|occupied|free, quiet|busy with sth, a busy street|busily (adv)|busier – busiest|
+cheap|adjective|ارزان|This phone is cheap but good.|/tʃiːp/|costing little money|inexpensive|expensive|a cheap ticket|cheaply (adv)|cheaper – cheapest|
+expensive|adjective|گران|Living in a big city is expensive.|/ɪkˈspensɪv/|costing a lot of money|costly, dear|cheap|an expensive car|expense (n)|more/most expensive|
+dangerous|adjective|خطرناک|It's dangerous to drive fast.|/ˈdeɪndʒərəs/|likely to hurt you|risky, unsafe|safe|a dangerous road|danger (n)|more/most dangerous|
+healthy|adjective|سالم|Fruit and vegetables are healthy.|/ˈhelθi/|good for your body; well|fit, well|unhealthy, ill|a healthy diet, stay healthy|health (n)|healthier – healthiest|
+famous|adjective|مشهور|Isfahan is famous for its bridges.|/ˈfeɪməs/|known by many people|well-known|unknown|famous for sth|fame (n)||
+important|adjective|مهم|It's important to sleep well.|UK /ɪmˈpɔːtnt/ · US /ɪmˈpɔːrtnt/|having great value or effect|significant, essential|unimportant|important to/for sb|importance (n)||
+necessary|adjective|ضروری، لازم|Is it necessary to book a table?|UK /ˈnesəsəri/ · US /ˈnesəseri/|needed|essential, required|unnecessary|if necessary, necessary for sth|necessity (n), necessarily (adv)||
+popular|adjective|محبوب، پرطرفدار|Football is very popular in Iran.|UK /ˈpɒpjələ(r)/ · US /ˈpɑːpjələr/|liked by many people|well-liked|unpopular|popular with sb|popularity (n)||
+quiet|adjective|ساکت، آرام|The library is a quiet place.|/ˈkwaɪət/|making little noise; calm|silent, calm|noisy, loud|a quiet street, be quiet|quietly (adv)|quieter – quietest|
+tired|adjective|خسته|I was tired after work.|UK /ˈtaɪəd/ · US /ˈtaɪərd/|needing rest or sleep|exhausted, sleepy|energetic|tired of sth, feel tired|tiring (adj), tiredness (n)||
+worried|adjective|نگران|She is worried about her exam.|/ˈwʌrid/|unhappy because you think something bad may happen|anxious, nervous|calm, relaxed|worried about sth|worry (v/n), worrying (adj)||
+different|adjective|متفاوت|My sister and I are very different.|/ˈdɪfrənt/|not the same|unlike|same, similar|different from/to sth|difference (n), differ (v)||
+similar|adjective|مشابه|Our houses are similar.|UK /ˈsɪmələ(r)/ · US /ˈsɪmələr/|almost the same|alike|different|similar to sth|similarity (n), similarly (adv)||
+polite|adjective|مؤدب|It's polite to say thank you.|/pəˈlaɪt/|behaving well and respectfully|courteous|rude, impolite|polite to sb|politeness (n), politely (adv)||
+comfortable|adjective|راحت|This chair is very comfortable.|UK /ˈkʌmftəbl/ · US /ˈkʌmfərtəbl/|pleasant to use or be in; relaxed|cosy|uncomfortable|a comfortable chair, feel comfortable|comfort (n)||
+crowded|adjective|شلوغ (پر از آدم)|The bus was crowded.|/ˈkraʊdɪd/|full of people|packed, busy|empty|a crowded bus|crowd (n)||
+modern|adjective|مدرن، امروزی|They live in a modern apartment.|UK /ˈmɒdn/ · US /ˈmɑːdərn/|new; of the present time|up-to-date|old-fashioned, traditional|modern technology|modernise (v)||
+traditional|adjective|سنتی|Nowruz is a traditional festival.|/trəˈdɪʃənl/|following old customs|classic|modern|traditional food/music|tradition (n)||
+possible|adjective|ممکن|Is it possible to change my ticket?|UK /ˈpɒsəbl/ · US /ˈpɑːsəbl/|able to happen or be done|feasible|impossible|as soon as possible, if possible|possibility (n), possibly (adv)||
+already|adverb|قبلاً، تا حالا|I have already eaten.|/ɔːlˈredi/|before now or earlier than expected||||||
+still|adverb|هنوز|He still lives with his parents.|/stɪl/|continuing until now||||||
+almost|adverb|تقریباً|It's almost ten o'clock.|/ˈɔːlməʊst/|nearly but not completely|nearly||almost always, almost finished|||
+especially|adverb|مخصوصاً|I love fruit, especially apples.|/ɪˈspeʃəli/|more than usual; particularly|particularly|||||
+probably|adverb|احتمالاً|It will probably rain tomorrow.|UK /ˈprɒbəbli/ · US /ˈprɑːbəbli/|very likely|likely||most probably|probable (adj)||
+suddenly|adverb|ناگهان|Suddenly the lights went out.|/ˈsʌdənli/|quickly and unexpectedly|all of a sudden|gradually||sudden (adj)||
+usually|adverb|معمولاً|I usually get up at seven.|/ˈjuːʒuəli/|in most cases|normally, generally|rarely||usual (adj)||
+recently|adverb|اخیراً|I have recently started a new job.|/ˈriːsntli/|not long ago|lately||until recently|recent (adj)||
+together|adverb|با هم|We study together every evening.|UK /təˈɡeðə(r)/ · US /təˈɡeðər/|with each other|jointly|alone, apart|work together, get together|||
+abroad|adverb|خارج از کشور|She wants to study abroad.|/əˈbrɔːd/|in or to another country|overseas||go abroad, study abroad|||
+although|conjunction|اگرچه|Although it was cold, we went out.|UK /ɔːlˈðəʊ/ · US /ɔːlˈðoʊ/|despite the fact that|though, even though|||||
+because of|preposition|به خاطر، به دلیل|The flight was late because of the snow.|UK /bɪˈkɒz əv/ · US /bɪˈkɔːz əv/|as a result of|due to|||||
+during|preposition|در طول|I fell asleep during the film.|UK /ˈdjʊərɪŋ/ · US /ˈdʊrɪŋ/|all through or at some point in a period of time|throughout||during the day, during the war|||
+instead of|preposition|به جای|I drank water instead of cola.|/ɪnˈsted əv/|in place of|rather than||instead of doing sth|||
+look for|phrasal verb|دنبال چیزی گشتن|I'm looking for my glasses.|/ˈlʊk fɔː(r)/|to try to find|search for|find|look for a job, look for your keys||look for – looked for|
+get up|phrasal verb|بیدار شدن و بلند شدن|I get up early on weekdays.|/ˌɡet ˈʌp/|to get out of bed; to stand up|wake up|go to bed|get up early||get – got – got|
+find out|phrasal verb|فهمیدن، پی بردن|I found out the truth yesterday.|/ˌfaɪnd ˈaʊt/|to discover a fact|discover, learn||find out about sth, find out that||find – found – found|
+turn off|phrasal verb|خاموش کردن|Please turn off the lights.|UK /ˌtɜːn ˈɒf/ · US /ˌtɜːrn ˈɔːf/|to stop a machine or light working|switch off|turn on|turn off the light/TV||turns off|
+take care of|phrasal verb|مراقبت کردن از|She takes care of her little brother.|/ˌteɪk ˈkeər əv/|to look after|look after, care for|neglect|take care of a child/yourself||take – took – taken|
+make a decision|phrase|تصمیم گرفتن|I need to make a decision soon.|/ˌmeɪk ə dɪˈsɪʒn/|to decide|decide||make a quick/difficult decision|decide (v)|make – made – made|
+luggage|noun|چمدان و بار سفر (غیرقابل شمارش)|You can take one piece of luggage on the plane.|/ˈlʌɡɪdʒ/|bags and cases you take when travelling|baggage||carry luggage, hand luggage||uncountable|
+departure|noun|حرکت، عزیمت|The new departure time is 16:40.|UK /dɪˈpɑːtʃə(r)/ · US /dɪˈpɑːrtʃər/|the act of leaving, especially on a journey|leaving|arrival|departure time, departure lounge|depart (v)||
+town centre|noun|مرکز شهر|The shops in the town centre close at nine.|UK /ˌtaʊn ˈsentə(r)/ · US /ˌtaʊn ˈsentər/|the main business and shopping area of a town|city centre, downtown|suburbs|in the town centre|||US: downtown
+photographer|noun|عکاس|He works as a wildlife photographer.|UK /fəˈtɒɡrəfə(r)/ · US /fəˈtɑːɡrəfər/|a person who takes photos, often as a job|||a professional photographer|photograph (n/v), photography (n)||
+instrument|noun|ساز (موسیقی)؛ ابزار|Can you play a musical instrument?|/ˈɪnstrəmənt/|an object for making music; a tool|tool, device||play an instrument, musical instrument|instrumental (adj)||
+classical|adjective|کلاسیک (موسیقی)|Joe likes listening to classical music.|/ˈklæsɪkl/|traditional and serious in style (music, art)|traditional|modern, pop|classical music|classic (adj/n)||
+professional|adjective|حرفه‌ای|She wants to be a professional musician.|/prəˈfeʃənl/|doing something as a paid job; skilled|expert|amateur|a professional player, professional advice|profession (n), professionally (adv)||
+scientist|noun|دانشمند|He worked as a scientist in the Antarctic.|/ˈsaɪəntɪst/|a person who works in science|researcher||a famous scientist|science (n), scientific (adj)||
+available|adjective|در دسترس، موجود|Tickets are available online.|/əˈveɪləbl/|able to be used or bought; free to meet|free, obtainable|unavailable|available for sb, readily available|availability (n)||
+freezing|adjective|خیلی سرد، یخ‌زده|It's freezing outside. Wear a coat.|/ˈfriːzɪŋ/|very cold|icy, very cold|boiling, very hot|freezing cold|freeze (v)||
+frightened|adjective|ترسیده|The child was frightened of the dog.|/ˈfraɪtnd/|afraid|scared, afraid|brave, calm|frightened of sth|fright (n), frighten (v)||
+offer|noun|پیشنهاد؛ تخفیف ویژه|There is a special offer on games this week.|UK /ˈɒfə(r)/ · US /ˈɔːfər/|a cheap price; something that someone says they will give|deal, proposal||a special offer, accept an offer|offer (v)||
+sale|noun|فروش؛ حراج|The shop is having a sale, so everything is cheaper.|/seɪl/|when a shop sells things at lower prices; the act of selling|||on sale, for sale, a sale price|sell (v)||
+lonely|adjective|تنها (احساس تنهایی)|She felt lonely in the new city.|UK /ˈləʊnli/ · US /ˈloʊnli/|unhappy because you are alone|alone, isolated||feel lonely|loneliness (n)|lonelier – loneliest|
+deliver|verb|تحویل دادن، رساندن|They deliver pizza until midnight.|UK /dɪˈlɪvə(r)/ · US /dɪˈlɪvər/|to take something to a person or place|bring, send||deliver a parcel, deliver food|delivery (n)|delivers|
+distance|noun|فاصله|He films sharks from a safe distance.|/ˈdɪstəns/|the space between two places|||a long distance, in the distance|distant (adj)||
+yawn|verb|خمیازه کشیدن|You yawn when you are tired or bored.|/jɔːn/|to open your mouth wide because you are tired|||yawn loudly|yawn (n)|yawns|
+nod|verb|سر تکان دادن (به نشانه‌ی بله)|He nodded his head to say yes.|UK /nɒd/ · US /nɑːd/|to move your head down and up to say yes|||nod your head|nod (n)|nod – nodded|
+shake hands|phrase|دست دادن|In business meetings, people usually shake hands.|/ˌʃeɪk ˈhændz/|to hold someone's hand and move it up and down when you meet|||shake hands with sb|handshake (n)|shake – shook – shaken|
+transport|noun|حمل‌ونقل، وسیله‌ی رفت‌وآمد|What type of transport do you use to get to work?|UK /ˈtrænspɔːt/ · US /ˈtrænspɔːrt/|ways of travelling, like buses and trains|transportation||public transport|transport (v)||US: transportation
+parking|noun|پارکینگ، جای پارک|Parking is cheaper if you book online.|UK /ˈpɑːkɪŋ/ · US /ˈpɑːrkɪŋ/|leaving a car in a place for some time|||free parking, a parking space|park (v), car park (n)||
+inform|verb|اطلاع دادن|Please inform us if you cannot come.|UK /ɪnˈfɔːm/ · US /ɪnˈfɔːrm/|to tell someone facts|tell, notify||inform sb of/about sth|information (n)|informs|formal
+trust|verb|اعتماد کردن|I trust my best friend completely.|/trʌst/|to believe that someone is honest|believe in, rely on|distrust|trust sb, trust sb with sth|trust (n)|trusts|
+heat|verb|گرم کردن|Most homes are heated with natural gas.|/hiːt/|to make something warm or hot|warm up|cool|heat water, heat up food|heat (n), heater (n)|heats|
+book a ticket|phrase|بلیت رزرو کردن|It's cheaper to book a ticket online.|/ˌbʊk ə ˈtɪkɪt/|to arrange to buy a ticket before you travel|reserve a ticket||book a ticket online|booking (n)||
+return ticket|noun|بلیت رفت و برگشت|A return ticket to Littlegate costs eight pounds.|UK /rɪˌtɜːn ˈtɪkɪt/ · US /rɪˌtɜːrn ˈtɪkɪt/|a ticket to go somewhere and come back|round-trip ticket (US)|single ticket, one-way ticket||||US: round-trip ticket
 `},
 {id:"b1", base:2000000, name:"B1 متوسط", desc:"پل بین پایه و آیلتس؛ برای Writing و Speaking بند ۵ تا ۶.", w:`
-achieve|verb|به دست آوردن، دست یافتن|She achieved her goal of running a marathon.
-afford|verb|از عهده هزینه برآمدن|We can't afford a new car this year.
-avoid|verb|اجتناب کردن، دوری کردن|Try to avoid eating too much sugar.
-complain|verb|شکایت کردن، گله کردن|He complained about the noise.
-consider|verb|در نظر گرفتن، فکر کردن به|I'm considering a change of job.
-encourage|verb|تشویق کردن|My teacher encouraged me to read more.
-expect|verb|انتظار داشتن|I expect the results next week.
-manage|verb|از پس کاری برآمدن؛ مدیریت کردن|I managed to finish the report on time.
-mention|verb|اشاره کردن، ذکر کردن|She didn't mention the problem.
-persuade|verb|متقاعد کردن|I persuaded my friend to join the class.
-recommend|verb|توصیه کردن|Can you recommend a good dictionary?
-reduce|verb|کاهش دادن|We need to reduce our energy use.
-refuse|verb|نپذیرفتن، امتناع کردن|He refused to answer the question.
-require|verb|نیاز داشتن، لازم داشتن|This job requires good English.
-suggest|verb|پیشنهاد کردن|I suggest we take a taxi.
-support|verb|حمایت کردن|My family supports my decision.
-develop|verb|توسعه دادن، رشد کردن|The city has developed quickly.
-increase|verb|افزایش یافتن، افزایش دادن|The number of students has increased.
-protect|verb|محافظت کردن|Sunscreen protects your skin.
-solve|verb|حل کردن|We solved the problem together.
-compare|verb|مقایسه کردن|Compare your answers with your partner.
-deal with|phrasal verb|رسیدگی کردن به، کنار آمدن با|She deals with customer complaints.
-give up|phrasal verb|ترک کردن، دست کشیدن|He gave up smoking last year.
-put off|phrasal verb|به تعویق انداختن|Don't put off your homework until tomorrow.
-come up with|phrasal verb|(ایده) به ذهن رسیدن، ارائه دادن|She came up with a great idea.
-run out of|phrasal verb|تمام کردن (چیزی)|We've run out of milk.
-attitude|noun|نگرش، طرز فکر|He has a positive attitude to life.
-benefit|noun|فایده، مزیت|Regular exercise has many benefits.
-challenge|noun|چالش|Learning a language is a challenge.
-community|noun|جامعه، اجتماع محلی|The library is important for the local community.
-competition|noun|رقابت؛ مسابقه|There is strong competition for jobs.
-confidence|noun|اعتماد به نفس|Practice gives you confidence.
-effect|noun|اثر، تأثیر|Stress has a bad effect on health.
-evidence|noun|شواهد، مدرک (غیرقابل شمارش)|There is no evidence that he was there.
-facility|noun|امکانات، تسهیلات|The school has excellent sports facilities.
-government|noun|دولت، حکومت|The government plans to build new roads.
-opportunity|noun|فرصت|This job is a great opportunity.
-pollution|noun|آلودگی|Air pollution is a big problem in Tehran.
-purpose|noun|هدف، منظور|What is the purpose of your visit?
-quality|noun|کیفیت|The quality of the food was excellent.
-resource|noun|منبع|Water is a valuable natural resource.
-responsibility|noun|مسئولیت|Parents have a responsibility to their children.
-solution|noun|راه‌حل|We need to find a solution quickly.
-technology|noun|فناوری|Technology has changed the way we work.
-advantage|noun|مزیت|One advantage of city life is good transport.
-disadvantage|noun|عیب، نقطه ضعف|The main disadvantage is the cost.
-crime|noun|جرم، جنایت|Crime has fallen in the area.
-income|noun|درآمد|Many families have a low income.
-employee|noun|کارمند|The company has 200 employees.
-research|noun|تحقیق، پژوهش (غیرقابل شمارش)|Research shows that sleep helps memory.
-access|noun|دسترسی|Everyone should have access to clean water.
-behaviour|noun|رفتار|The children's behaviour was excellent.
-audience|noun|مخاطبان، تماشاگران|The audience loved the show.
-average|adjective|متوسط، میانگین|The average age of students is 20.
-common|adjective|رایج، معمول|It's a common mistake.
-efficient|adjective|کارآمد|Trains are an efficient way to travel.
-essential|adjective|ضروری، حیاتی|Water is essential for life.
-familiar|adjective|آشنا|This song sounds familiar.
-financial|adjective|مالی|They are having financial problems.
-local|adjective|محلی|We buy bread from the local bakery.
-obvious|adjective|آشکار، واضح|The answer is obvious.
-patient|adjective|صبور|You need to be patient with beginners.
-reliable|adjective|قابل اعتماد|My car is old but reliable.
-serious|adjective|جدی|Pollution is a serious problem.
-suitable|adjective|مناسب|This film is not suitable for children.
-valuable|adjective|ارزشمند|Thank you for your valuable advice.
-anxious|adjective|مضطرب، نگران|I always feel anxious before exams.
-independent|adjective|مستقل|She is very independent.
-generous|adjective|سخاوتمند|He is generous with his time.
-rapid|adjective|سریع|There has been a rapid increase in prices.
-actually|adverb|در واقع|Actually, I don't like coffee.
-gradually|adverb|به تدریج|My English is gradually improving.
-however|adverb|با این حال|The plan is good. However, it is expensive.
-therefore|adverb|بنابراین|He was ill; therefore, he stayed at home.
-eventually|adverb|سرانجام، در نهایت|We eventually found the hotel.
-unless|conjunction|مگر اینکه|You will fail unless you study.
-whereas|conjunction|در حالی که (برای تضاد)|I like tea, whereas my wife prefers coffee.
-despite|preposition|با وجود|Despite the rain, we enjoyed the trip.
-in addition|phrase|علاوه بر این|In addition, the hotel has a pool.
-on the other hand|phrase|از طرف دیگر|On the other hand, cities are noisy.
-take part in|phrase|شرکت کردن در|Over 100 students took part in the competition.
-pay attention to|phrase|توجه کردن به|Pay attention to the teacher.
-make progress|phrase|پیشرفت کردن|You are making good progress.
-have an impact on|phrase|تأثیر داشتن بر|Screens have an impact on how well children sleep.
-influence|verb|تأثیر گذاشتن بر|My parents influenced my choice of career.
-prevent|verb|جلوگیری کردن|Washing your hands can prevent illness.
-provide|verb|فراهم کردن، ارائه دادن|The hotel provides free breakfast.
-replace|verb|جایگزین کردن|Robots may replace some workers.
-attract|verb|جذب کردن|The city attracts millions of tourists.
-recognise|verb|شناختن، تشخیص دادن|I didn't recognise you with short hair.
-affect|verb|تأثیر گذاشتن بر|Bad weather affected our plans.
-waste|verb|هدر دادن|Don't waste your time.
-earn|verb|(پول) درآوردن|She earns a good salary.
-apply for|phrasal verb|درخواست دادن برای|I applied for a job at a bank.
-public transport|noun|حمل‌ونقل عمومی|Public transport in this city is cheap.
-career|noun|حرفه، مسیر شغلی|He wants a career in medicine.
-degree|noun|مدرک دانشگاهی؛ درجه|She has a degree in engineering.
-equipment|noun|تجهیزات (غیرقابل شمارش)|The gym has modern equipment.
-generation|noun|نسل|The younger generation uses technology more.
-boast|verb|لاف زدن، پز دادن|He is always boasting about how many languages he speaks.
-confess|verb|اعتراف کردن|She confessed that she had broken the vase.
-wildlife|noun|حیات وحش|The film shows the wildlife of the Antarctic.
-skilled|adjective|ماهر|You need to be a skilled diver to film under the ice.
-suburb|noun|حومه‌ی شهر|They live in a quiet suburb outside the town centre.
-survey|noun|نظرسنجی، بررسی|A recent survey shows that most people prefer to shop online.
-concentrate|verb|تمرکز کردن|I can't concentrate when the TV is on.
-realise|verb|متوجه شدن، فهمیدن|I realised that I had left my keys at home.
-sharply|adverb|به‌شدت، ناگهانی (افزایش/کاهش)|Prices rose sharply last year.
-bold|adjective|جسور، بی‌باک؛ (رنگ) پررنگ|It was a bold decision to change careers at 40.
-nervously|adverb|با اضطراب|He laughed nervously when the bear came closer.
+achieve|verb|به دست آوردن، دست یافتن|She achieved her goal of running a marathon.|/əˈtʃiːv/|to succeed in doing something after effort|accomplish, reach|fail|achieve a goal, achieve success|achievement (n)|achieves|
+afford|verb|از عهده هزینه برآمدن|We can't afford a new car this year.|UK /əˈfɔːd/ · US /əˈfɔːrd/|to have enough money or time for something|||can't afford to do sth|affordable (adj)|affords|
+avoid|verb|اجتناب کردن، دوری کردن|Try to avoid eating too much sugar.|/əˈvɔɪd/|to keep away from something; to stop something happening|escape, prevent|face|avoid doing sth, avoid a problem|avoidable (adj)|avoids|
+complain|verb|شکایت کردن، گله کردن|He complained about the noise.|/kəmˈpleɪn/|to say you are not happy about something|grumble|praise|complain about sth, complain to sb|complaint (n)|complains|
+consider|verb|در نظر گرفتن، فکر کردن به|I'm considering a change of job.|UK /kənˈsɪdə(r)/ · US /kənˈsɪdər/|to think carefully about something|think about|ignore|consider doing sth, consider sth carefully|consideration (n)|considers|
+encourage|verb|تشویق کردن|My teacher encouraged me to read more.|UK /ɪnˈkʌrɪdʒ/ · US /ɪnˈkɜːrɪdʒ/|to give someone confidence or support to do something|motivate, inspire|discourage|encourage sb to do sth|encouragement (n), encouraging (adj)|encourages|
+expect|verb|انتظار داشتن|I expect the results next week.|/ɪkˈspekt/|to think something will happen|anticipate||expect to do sth, expect sb to do sth|expectation (n)|expects|
+manage|verb|از پس کاری برآمدن؛ مدیریت کردن|I managed to finish the report on time.|/ˈmænɪdʒ/|to succeed in doing something difficult; to control|cope, run|fail|manage to do sth, manage a team|manager (n), management (n)|manages|
+mention|verb|اشاره کردن، ذکر کردن|She didn't mention the problem.|/ˈmenʃn/|to talk about something briefly|refer to||mention sth to sb, not to mention|mention (n)|mentions|
+persuade|verb|متقاعد کردن|I persuaded my friend to join the class.|UK /pəˈsweɪd/ · US /pərˈsweɪd/|to make someone agree to do something|convince|dissuade|persuade sb to do sth|persuasion (n), persuasive (adj)|persuades|
+recommend|verb|توصیه کردن|Can you recommend a good dictionary?|/ˌrekəˈmend/|to say that something is good or should be done|suggest, advise||recommend sth to sb, recommend doing sth|recommendation (n)|recommends|
+reduce|verb|کاهش دادن|We need to reduce our energy use.|UK /rɪˈdjuːs/ · US /rɪˈduːs/|to make something smaller or less|decrease, cut|increase|reduce costs, reduce pollution|reduction (n)|reduces|
+refuse|verb|نپذیرفتن، امتناع کردن|He refused to answer the question.|/rɪˈfjuːz/|to say you will not do or accept something|decline, reject|accept, agree|refuse to do sth, refuse an offer|refusal (n)|refuses|
+require|verb|نیاز داشتن، لازم داشتن|This job requires good English.|UK /rɪˈkwaɪə(r)/ · US /rɪˈkwaɪər/|to need|need, demand||be required to do sth|requirement (n)|requires|formal
+suggest|verb|پیشنهاد کردن|I suggest we take a taxi.|/səˈdʒest/|to give an idea for someone to consider|propose, recommend||suggest doing sth, suggest that|suggestion (n)|suggests|
+support|verb|حمایت کردن|My family supports my decision.|UK /səˈpɔːt/ · US /səˈpɔːrt/|to help someone; to agree with an idea|help, back|oppose|support a family, support an idea|support (n), supportive (adj)|supports|
+develop|verb|توسعه دادن، رشد کردن|The city has developed quickly.|/dɪˈveləp/|to grow or make something grow; to create|grow, build||develop skills, develop a product|development (n)|develops|
+increase|verb|افزایش یافتن، افزایش دادن|The number of students has increased.|/ɪnˈkriːs/|to become or make larger|rise, grow|decrease, reduce|increase by 10%, increase sharply|increase (n) /ˈɪnkriːs/|increases|
+protect|verb|محافظت کردن|Sunscreen protects your skin.|/prəˈtekt/|to keep safe from harm|defend, guard|harm, attack|protect sb from sth, protect the environment|protection (n), protective (adj)|protects|
+solve|verb|حل کردن|We solved the problem together.|UK /sɒlv/ · US /sɑːlv/|to find an answer to a problem|resolve, fix||solve a problem, solve a crime|solution (n)|solves|
+compare|verb|مقایسه کردن|Compare your answers with your partner.|UK /kəmˈpeə(r)/ · US /kəmˈper/|to look at how things are similar or different|contrast||compare A with/to B, compared to|comparison (n)|compares|
+deal with|phrasal verb|رسیدگی کردن به، کنار آمدن با|She deals with customer complaints.|/ˈdiːl wɪð/|to take action to solve a problem|handle, cope with|ignore|deal with a problem, deal with customers||deal – dealt – dealt|
+give up|phrasal verb|ترک کردن، دست کشیدن|He gave up smoking last year.|/ˌɡɪv ˈʌp/|to stop doing something|quit, stop|continue|give up smoking, give up hope||give – gave – given|
+put off|phrasal verb|به تعویق انداختن|Don't put off your homework until tomorrow.|UK /ˌpʊt ˈɒf/ · US /ˌpʊt ˈɔːf/|to delay doing something|postpone, delay||put off doing sth||put – put – put|
+come up with|phrasal verb|(ایده) به ذهن رسیدن، ارائه دادن|She came up with a great idea.|/ˌkʌm ˈʌp wɪð/|to think of an idea or plan|think of, invent||come up with an idea/solution||come – came – come|
+run out of|phrasal verb|تمام کردن (چیزی)|We've run out of milk.|/ˌrʌn ˈaʊt əv/|to have none left|use up||run out of money/time||run – ran – run|
+attitude|noun|نگرش، طرز فکر|He has a positive attitude to life.|UK /ˈætɪtjuːd/ · US /ˈætɪtuːd/|the way you think and feel about something|view, outlook||a positive attitude, attitude towards sth|||
+benefit|noun|فایده، مزیت|Regular exercise has many benefits.|/ˈbenɪfɪt/|a good effect or advantage|advantage|disadvantage, drawback|the benefits of sth, benefit from sth|beneficial (adj), benefit (v)||
+challenge|noun|چالش|Learning a language is a challenge.|/ˈtʃælɪndʒ/|something difficult that tests your ability|difficulty, test||face a challenge, a big challenge|challenging (adj)||
+community|noun|جامعه، اجتماع محلی|The library is important for the local community.|/kəˈmjuːnəti/|people who live in the same area or share interests|society||the local community, community centre||communities|
+competition|noun|رقابت؛ مسابقه|There is strong competition for jobs.|UK /ˌkɒmpəˈtɪʃn/ · US /ˌkɑːmpəˈtɪʃn/|an event where people try to win; trying to be better than others|contest, rivalry|cooperation|win a competition, strong competition|compete (v), competitive (adj)||
+confidence|noun|اعتماد به نفس|Practice gives you confidence.|UK /ˈkɒnfɪdəns/ · US /ˈkɑːnfɪdəns/|a feeling that you can do things well|self-belief|doubt, insecurity|lack confidence, gain confidence|confident (adj)||
+effect|noun|اثر، تأثیر|Stress has a bad effect on health.|/ɪˈfekt/|a result or change caused by something|result, impact|cause|have an effect on, side effect|effective (adj)||
+evidence|noun|شواهد، مدرک (غیرقابل شمارش)|There is no evidence that he was there.|/ˈevɪdəns/|facts that show something is true|proof||evidence of/for sth, strong evidence|evident (adj)|uncountable|
+facility|noun|امکانات، تسهیلات|The school has excellent sports facilities.|/fəˈsɪləti/|a building or service for a purpose|amenity||sports facilities, provide facilities||facilities|
+government|noun|دولت، حکومت|The government plans to build new roads.|UK /ˈɡʌvənmənt/ · US /ˈɡʌvərnmənt/|the group of people who control a country|administration, state||the government should, local government|govern (v)||
+opportunity|noun|فرصت|This job is a great opportunity.|UK /ˌɒpəˈtjuːnəti/ · US /ˌɑːpərˈtuːnəti/|a chance to do something|chance||have the opportunity to, job opportunities||opportunities|
+pollution|noun|آلودگی|Air pollution is a big problem in Tehran.|/pəˈluːʃn/|damage to air, water or land by harmful substances|contamination||air pollution, reduce pollution|pollute (v), polluted (adj)|uncountable|
+purpose|noun|هدف، منظور|What is the purpose of your visit?|UK /ˈpɜːpəs/ · US /ˈpɜːrpəs/|the reason for doing something|aim, goal||on purpose, the purpose of sth|purposeful (adj)||
+quality|noun|کیفیت|The quality of the food was excellent.|UK /ˈkwɒləti/ · US /ˈkwɑːləti/|how good or bad something is|standard||high quality, quality of life||qualities|
+resource|noun|منبع|Water is a valuable natural resource.|UK /rɪˈsɔːs/ · US /ˈriːsɔːrs/|something useful, like money, materials or skills|supply, asset||natural resources, limited resources|resourceful (adj)||
+responsibility|noun|مسئولیت|Parents have a responsibility to their children.|UK /rɪˌspɒnsəˈbɪləti/ · US /rɪˌspɑːnsəˈbɪləti/|a duty to deal with something|duty||take responsibility for sth|responsible (adj)||
+solution|noun|راه‌حل|We need to find a solution quickly.|/səˈluːʃn/|an answer to a problem|answer|problem|find a solution, solution to sth|solve (v)||
+technology|noun|فناوری|Technology has changed the way we work.|UK /tekˈnɒlədʒi/ · US /tekˈnɑːlədʒi/|scientific knowledge used to make machines and tools|||modern technology, information technology|technological (adj)|technologies|
+advantage|noun|مزیت|One advantage of city life is good transport.|UK /ədˈvɑːntɪdʒ/ · US /ədˈvæntɪdʒ/|something that helps you; a good point|benefit|disadvantage|take advantage of, the advantages of|advantageous (adj)||
+disadvantage|noun|عیب، نقطه ضعف|The main disadvantage is the cost.|UK /ˌdɪsədˈvɑːntɪdʒ/ · US /ˌdɪsədˈvæntɪdʒ/|something that makes things harder; a bad point|drawback|advantage|a major disadvantage|disadvantaged (adj)||
+crime|noun|جرم، جنایت|Crime has fallen in the area.|/kraɪm/|an illegal act|offence||commit a crime, crime rate|criminal (n/adj)||
+income|noun|درآمد|Many families have a low income.|/ˈɪnkʌm/|money you earn or receive|earnings, salary|expenses|low income, a source of income|||
+employee|noun|کارمند|The company has 200 employees.|/ɪmˈplɔɪiː/|a person who works for someone|worker, staff|employer|full-time employee|employ (v), employment (n)||
+research|noun|تحقیق، پژوهش (غیرقابل شمارش)|Research shows that sleep helps memory.|UK /rɪˈsɜːtʃ/ · US /ˈriːsɜːrtʃ/|careful study to find new facts|study, investigation||do research, research on/into sth|researcher (n), research (v)|uncountable|
+access|noun|دسترسی|Everyone should have access to clean water.|/ˈækses/|the right or way to use or reach something|entry||have access to sth, internet access|accessible (adj)|uncountable|
+behaviour|noun|رفتار|The children's behaviour was excellent.|UK /bɪˈheɪvjə(r)/ · US /bɪˈheɪvjər/|the way someone acts|conduct||good/bad behaviour|behave (v)||US: behavior
+audience|noun|مخاطبان، تماشاگران|The audience loved the show.|/ˈɔːdiəns/|the people who watch or listen to something|viewers, spectators||a large audience, target audience|||
+average|adjective|متوسط، میانگین|The average age of students is 20.|/ˈævərɪdʒ/|usual; the result of adding numbers and dividing|typical, normal|exceptional|on average, the average age|average (n)||
+common|adjective|رایج، معمول|It's a common mistake.|UK /ˈkɒmən/ · US /ˈkɑːmən/|happening often; shared|usual, frequent|rare, unusual|common sense, have sth in common|commonly (adv)||
+efficient|adjective|کارآمد|Trains are an efficient way to travel.|/ɪˈfɪʃnt/|working well without wasting time or energy|effective, productive|inefficient|energy-efficient, an efficient system|efficiency (n), efficiently (adv)||
+essential|adjective|ضروری، حیاتی|Water is essential for life.|/ɪˈsenʃl/|very important and necessary|vital, necessary|unnecessary|essential for/to sth|essence (n), essentially (adv)||
+familiar|adjective|آشنا|This song sounds familiar.|UK /fəˈmɪliə(r)/ · US /fəˈmɪliər/|well known to you|well-known|unfamiliar, strange|familiar with sth, look familiar|familiarity (n)||
+financial|adjective|مالی|They are having financial problems.|/faɪˈnænʃl/|connected with money|economic, monetary||financial problems, financial support|finance (n), financially (adv)||
+local|adjective|محلی|We buy bread from the local bakery.|UK /ˈləʊkl/ · US /ˈloʊkl/|of the area near you|nearby|national, global|local people, local shops|locally (adv)||
+obvious|adjective|آشکار، واضح|The answer is obvious.|UK /ˈɒbviəs/ · US /ˈɑːbviəs/|easy to see or understand|clear, evident|unclear, hidden|it is obvious that|obviously (adv)||
+patient|adjective|صبور|You need to be patient with beginners.|/ˈpeɪʃnt/|able to wait calmly|tolerant|impatient|be patient with sb|patience (n), patiently (adv)||
+reliable|adjective|قابل اعتماد|My car is old but reliable.|/rɪˈlaɪəbl/|able to be trusted|dependable, trustworthy|unreliable|a reliable source|rely (v), reliability (n)||
+serious|adjective|جدی|Pollution is a serious problem.|UK /ˈsɪəriəs/ · US /ˈsɪriəs/|bad or dangerous; not joking|severe; sincere|minor; funny|a serious problem, serious about sth|seriously (adv)||
+suitable|adjective|مناسب|This film is not suitable for children.|/ˈsuːtəbl/|right for a purpose|appropriate|unsuitable|suitable for sb/sth|suit (v)||
+valuable|adjective|ارزشمند|Thank you for your valuable advice.|/ˈvæljuəbl/|worth a lot; very useful|precious, useful|worthless|valuable experience|value (n)||
+anxious|adjective|مضطرب، نگران|I always feel anxious before exams.|/ˈæŋkʃəs/|worried and nervous|worried, nervous|calm, relaxed|anxious about sth|anxiety (n), anxiously (adv)||
+independent|adjective|مستقل|She is very independent.|/ˌɪndɪˈpendənt/|not needing help from others|self-reliant|dependent|independent of sb|independence (n)||
+generous|adjective|سخاوتمند|He is generous with his time.|/ˈdʒenərəs/|happy to give money, time or help|kind, giving|mean, selfish|generous to sb|generosity (n), generously (adv)||
+rapid|adjective|سریع|There has been a rapid increase in prices.|/ˈræpɪd/|very fast|quick, swift|slow|rapid growth, rapid change|rapidly (adv)||
+actually|adverb|در واقع|Actually, I don't like coffee.|/ˈæktʃuəli/|in fact; really|in fact, really|||actual (adj)||
+gradually|adverb|به تدریج|My English is gradually improving.|/ˈɡrædʒuəli/|slowly over a period of time|slowly, little by little|suddenly||gradual (adj)||
+however|adverb|با این حال|The plan is good. However, it is expensive.|UK /haʊˈevə(r)/ · US /haʊˈevər/|but; despite this|nevertheless, but|||||
+therefore|adverb|بنابراین|He was ill; therefore, he stayed at home.|UK /ˈðeəfɔː(r)/ · US /ˈðerfɔːr/|for that reason|so, thus, consequently|||||formal
+eventually|adverb|سرانجام، در نهایت|We eventually found the hotel.|/ɪˈventʃuəli/|in the end, after a long time|finally, in the end|||eventual (adj)||
+unless|conjunction|مگر اینکه|You will fail unless you study.|/ənˈles/|except if|if not|||||
+whereas|conjunction|در حالی که (برای تضاد)|I like tea, whereas my wife prefers coffee.|/ˌweərˈæz/|used to compare two different facts|while|||||formal
+despite|preposition|با وجود|Despite the rain, we enjoyed the trip.|/dɪˈspaɪt/|without being stopped by|in spite of||despite the fact that, despite sth|||
+in addition|phrase|علاوه بر این|In addition, the hotel has a pool.|/ɪn əˈdɪʃn/|also; as well|also, moreover, furthermore||in addition to sth|add (v)||formal
+on the other hand|phrase|از طرف دیگر|On the other hand, cities are noisy.|/ɒn ði ˈʌðə hænd/|used to give an opposite point|however, in contrast|||||
+take part in|phrase|شرکت کردن در|Over 100 students took part in the competition.|/ˌteɪk ˈpɑːt ɪn/|to join an activity|participate in, join||take part in a competition||take – took – taken|
+pay attention to|phrase|توجه کردن به|Pay attention to the teacher.|/ˌpeɪ əˈtenʃn tə/|to watch, listen or think carefully|focus on, concentrate on|ignore|pay close attention to||pay – paid – paid|
+make progress|phrase|پیشرفت کردن|You are making good progress.|UK /ˌmeɪk ˈprəʊɡres/ · US /ˌmeɪk ˈprɑːɡres/|to improve or move forward|improve, advance||make good/slow progress|progress (v)|make – made – made|
+have an impact on|phrase|تأثیر داشتن بر|Screens have an impact on how well children sleep.|/hæv ən ˈɪmpækt ɒn/|to have a strong effect on|affect, influence||have a big/negative impact on||have – had – had|
+influence|verb|تأثیر گذاشتن بر|My parents influenced my choice of career.|/ˈɪnfluəns/|to affect how someone thinks or acts|affect, shape||influence sb's decision|influence (n), influential (adj)|influences|
+prevent|verb|جلوگیری کردن|Washing your hands can prevent illness.|/prɪˈvent/|to stop something from happening|stop, avoid|allow, cause|prevent sb from doing sth|prevention (n)|prevents|
+provide|verb|فراهم کردن، ارائه دادن|The hotel provides free breakfast.|/prəˈvaɪd/|to give someone something they need|supply, offer||provide sb with sth, provide sth for sb|provision (n), provider (n)|provides|
+replace|verb|جایگزین کردن|Robots may replace some workers.|/rɪˈpleɪs/|to take the place of; to change for a new one|substitute||replace A with B|replacement (n)|replaces|
+attract|verb|جذب کردن|The city attracts millions of tourists.|/əˈtrækt/|to make someone come or be interested|draw, appeal to|repel|attract tourists, attract attention|attraction (n), attractive (adj)|attracts|
+recognise|verb|شناختن، تشخیص دادن|I didn't recognise you with short hair.|/ˈrekəɡnaɪz/|to know someone or something you have seen before; to accept|identify, acknowledge||recognise sb, recognise the importance of|recognition (n)|recognises|US: recognize
+affect|verb|تأثیر گذاشتن بر|Bad weather affected our plans.|/əˈfekt/|to change or influence something|influence, impact||be badly affected by sth|effect (n)|affects|
+waste|verb|هدر دادن|Don't waste your time.|/weɪst/|to use something badly or too much|squander|save|waste time/money|waste (n), wasteful (adj)|wastes|
+earn|verb|(پول) درآوردن|She earns a good salary.|UK /ɜːn/ · US /ɜːrn/|to get money for work|make, get|spend|earn money, earn a living|earnings (n)|earns|
+apply for|phrasal verb|درخواست دادن برای|I applied for a job at a bank.|/əˈplaɪ fɔː(r)/|to ask formally for a job, place etc.|||apply for a job/visa|application (n), applicant (n)|apply – applied|
+public transport|noun|حمل‌ونقل عمومی|Public transport in this city is cheap.|UK /ˌpʌblɪk ˈtrænspɔːt/ · US /ˌpʌblɪk ˈtrænspɔːrt/|buses, trains etc. that everyone can use|mass transit|private transport|use public transport|||US: public transportation
+career|noun|حرفه، مسیر شغلی|He wants a career in medicine.|UK /kəˈrɪə(r)/ · US /kəˈrɪr/|the jobs you do over your working life|profession, occupation||a successful career, career path|||
+degree|noun|مدرک دانشگاهی؛ درجه|She has a degree in engineering.|/dɪˈɡriː/|a university qualification; a unit of measurement|qualification||a degree in sth, 20 degrees|||
+equipment|noun|تجهیزات (غیرقابل شمارش)|The gym has modern equipment.|/ɪˈkwɪpmənt/|the tools and machines needed for an activity|gear, tools||sports equipment, a piece of equipment|equip (v)|uncountable|
+generation|noun|نسل|The younger generation uses technology more.|/ˌdʒenəˈreɪʃn/|people born at about the same time|age group||the younger generation, for generations|generate (v)||
+boast|verb|لاف زدن، پز دادن|He is always boasting about how many languages he speaks.|UK /bəʊst/ · US /boʊst/|to talk proudly about yourself|brag, show off||boast about sth|boastful (adj)|boasts|
+confess|verb|اعتراف کردن|She confessed that she had broken the vase.|/kənˈfes/|to admit you did something wrong|admit|deny|confess to sth, confess that|confession (n)|confesses|
+wildlife|noun|حیات وحش|The film shows the wildlife of the Antarctic.|/ˈwaɪldlaɪf/|animals and plants living in nature|nature, fauna||protect wildlife||uncountable|
+skilled|adjective|ماهر|You need to be a skilled diver to film under the ice.|/skɪld/|having the training to do something well|expert, trained|unskilled|skilled workers|skill (n)||
+suburb|noun|حومه‌ی شهر|They live in a quiet suburb outside the town centre.|UK /ˈsʌbɜːb/ · US /ˈsʌbɜːrb/|an area of houses outside the centre of a city|outskirts|city centre|live in the suburbs|suburban (adj)||
+survey|noun|نظرسنجی، بررسی|A recent survey shows that most people prefer to shop online.|UK /ˈsɜːveɪ/ · US /ˈsɜːrveɪ/|a set of questions to learn people's opinions|poll, questionnaire||carry out a survey|survey (v)||
+concentrate|verb|تمرکز کردن|I can't concentrate when the TV is on.|UK /ˈkɒnsntreɪt/ · US /ˈkɑːnsntreɪt/|to give all your attention to something|focus|be distracted|concentrate on sth|concentration (n)|concentrates|
+realise|verb|متوجه شدن، فهمیدن|I realised that I had left my keys at home.|/ˈriːəlaɪz/|to understand or become aware of something|notice, understand||realise that, realise a dream|realisation (n)|realises|US: realize
+sharply|adverb|به‌شدت، ناگهانی (افزایش/کاهش)|Prices rose sharply last year.|UK /ˈʃɑːpli/ · US /ˈʃɑːrpli/|suddenly and by a large amount; angrily|steeply, dramatically|slightly, gradually|rise/fall sharply|sharp (adj)||
+bold|adjective|جسور، بی‌باک؛ (رنگ) پررنگ|It was a bold decision to change careers at 40.|UK /bəʊld/ · US /boʊld/|brave and confident; strong in colour|brave, daring|shy, timid|a bold decision|boldly (adv)||
+nervously|adverb|با اضطراب|He laughed nervously when the bear came closer.|UK /ˈnɜːvəsli/ · US /ˈnɜːrvəsli/|in a worried and slightly afraid way|anxiously|calmly|laugh nervously|nervous (adj)||
 `},
 {id:"b2", base:3000000, name:"B2 پیشرفته", desc:"کلمه‌های Writing و Speaking آیلتس برای بند ۶.۵ به بالا.", w:`
-acknowledge|verb|پذیرفتن، تصدیق کردن|He acknowledged that he had made a mistake.
-adapt|verb|سازگار شدن، تطبیق دادن|Children adapt quickly to new environments.
-anticipate|verb|پیش‌بینی کردن، انتظار داشتن|We anticipate a rise in demand.
-assess|verb|ارزیابی کردن|Teachers assess students' progress regularly.
-contribute|verb|سهم داشتن، کمک کردن|Cars contribute to air pollution.
-deteriorate|verb|بدتر شدن|His health deteriorated quickly.
-emphasise|verb|تأکید کردن|The report emphasises the need for change.
-enhance|verb|بهبود بخشیدن (کیفیت)|Good lighting can enhance a room.
-ensure|verb|اطمینان حاصل کردن|Please ensure that all doors are locked.
-exaggerate|verb|اغراق کردن|He tends to exaggerate his problems.
-implement|verb|اجرا کردن (طرح، قانون)|The government implemented a new tax.
-justify|verb|توجیه کردن|How can you justify such high prices?
-maintain|verb|حفظ کردن، نگه داشتن|It's important to maintain a healthy weight.
-overcome|verb|غلبه کردن بر|She overcame her fear of flying.
-participate|verb|شرکت کردن|All students must participate in the discussion.
-pursue|verb|دنبال کردن (هدف، شغل)|He decided to pursue a career in law.
-restrict|verb|محدود کردن|The new law restricts the use of plastic bags.
-undermine|verb|تضعیف کردن|Constant criticism can undermine confidence.
-tackle|verb|مقابله کردن با، رسیدگی کردن به|We must tackle climate change now.
-cope with|phrasal verb|کنار آمدن با|Many students struggle to cope with stress.
-account for|phrasal verb|(درصدی را) تشکیل دادن؛ توضیح دادن|Women account for 60% of the workforce.
-bring about|phrasal verb|باعث شدن، به وجود آوردن|The internet brought about huge changes.
-abundance|noun|فراوانی|The region has an abundance of fresh water.
-burden|noun|بار، فشار (مسئولیت)|Rising costs are a burden on families.
-consequence|noun|پیامد، نتیجه|Climate change has serious consequences.
-controversy|noun|جنجال، بحث‌برانگیزی|The decision caused a lot of controversy.
-criticism|noun|انتقاد|The plan received strong criticism.
-demand|noun|تقاضا|There is a high demand for nurses.
-drawback|noun|عیب، ایراد|The main drawback is the high cost.
-expenditure|noun|هزینه، مخارج|Government expenditure on health has risen.
-incentive|noun|انگیزه، مشوق|Tax cuts are an incentive for businesses.
-infrastructure|noun|زیرساخت|The country needs better infrastructure.
-obstacle|noun|مانع|Lack of money is the main obstacle.
-outcome|noun|نتیجه، پیامد|The outcome of the election was surprising.
-perspective|noun|دیدگاه|Travel gives you a new perspective on life.
-priority|noun|اولویت|Education should be a top priority.
-shortage|noun|کمبود|There is a shortage of teachers.
-trend|noun|روند، گرایش|There is a growing trend towards online shopping.
-welfare|noun|رفاه|The government is responsible for public welfare.
-workforce|noun|نیروی کار|Women make up half of the workforce.
-lifestyle|noun|سبک زندگی|An inactive lifestyle can cause health problems.
-inequality|noun|نابرابری|Income inequality is increasing in many countries.
-awareness|noun|آگاهی|We need to raise awareness of the issue.
-alternative|noun|جایگزین، گزینه دیگر|Cycling is a healthy alternative to driving.
-phenomenon|noun|پدیده|Globalisation is a modern phenomenon.
-adequate|adjective|کافی، مناسب|Many people lack adequate housing.
-beneficial|adjective|سودمند، مفید|Exercise is beneficial to mental health.
-considerable|adjective|قابل توجه|The project cost a considerable amount of money.
-crucial|adjective|حیاتی، بسیار مهم|Sleep is crucial for learning.
-detrimental|adjective|زیان‌آور|Smoking is detrimental to health.
-inevitable|adjective|اجتناب‌ناپذیر|Change is inevitable.
-reluctant|adjective|بی‌میل، اکراه‌دار|He was reluctant to admit his mistake.
-sustainable|adjective|پایدار|We need sustainable sources of energy.
-widespread|adjective|گسترده، رایج|There is widespread support for the plan.
-vulnerable|adjective|آسیب‌پذیر|Elderly people are vulnerable to the cold.
-substantial|adjective|قابل توجه، زیاد|There was a substantial increase in sales.
-urban|adjective|شهری|Urban areas are becoming more crowded.
-rural|adjective|روستایی|Many young people leave rural areas.
-affordable|adjective|مقرون‌به‌صرفه|The city needs more affordable housing.
-harmful|adjective|مضر|Plastic is harmful to sea life.
-excessive|adjective|بیش از حد|Excessive screen time can harm children's eyes.
-fundamental|adjective|اساسی، بنیادی|Education is a fundamental right.
-consequently|adverb|در نتیجه|He didn't study; consequently, he failed.
-furthermore|adverb|علاوه بر این|Furthermore, the plan is too expensive.
-nevertheless|adverb|با این وجود|It was raining. Nevertheless, we went out.
-significantly|adverb|به‌طور قابل توجهی|Prices have risen significantly.
-increasingly|adverb|به‌طور فزاینده|English is increasingly important for jobs.
-predominantly|adverb|عمدتاً|The audience was predominantly young.
-arguably|adverb|می‌توان گفت (احتمالاً)|It is arguably the best film of the year.
-whereby|conjunction|که به‌وسیله آن (رسمی)|They introduced a system whereby workers can choose their hours.
-in terms of|phrase|از نظر|In terms of cost, the bus is the best option.
-as a result of|phrase|در نتیجه‌ی|As a result of the storm, many flights were cancelled.
-to a large extent|phrase|تا حد زیادی|I agree with this view to a large extent.
-play a key role in|phrase|نقش کلیدی داشتن در|Parents play a key role in a child's education.
-raise awareness|phrase|آگاهی را بالا بردن|The campaign aims to raise awareness of recycling.
-pose a threat to|phrase|تهدیدی برای ... بودن|Plastic pollution poses a threat to marine life.
-allocate|verb|اختصاص دادن|The government allocated more money to schools.
-discourage|verb|دلسرد کردن، منصرف کردن|High prices discourage people from buying.
-eliminate|verb|حذف کردن، از بین بردن|We cannot eliminate risk completely.
-foster|verb|پرورش دادن، تقویت کردن|Team sports foster cooperation.
-generate|verb|تولید کردن، ایجاد کردن|Tourism generates a lot of income.
-neglect|verb|غفلت کردن، نادیده گرفتن|Some parents neglect their children's emotional needs.
-promote|verb|ترویج کردن؛ ارتقا دادن|The campaign promotes healthy eating.
-regulate|verb|تنظیم و کنترل کردن (با قانون)|The government should regulate social media.
-cooperation|noun|همکاری|International cooperation is needed to protect the oceans.
-commitment|noun|تعهد|Learning a language requires commitment.
-emission|noun|انتشار (گاز)|Carbon emissions must be reduced.
-authority|noun|مقام مسئول؛ اختیار|Local authorities should improve public transport.
-productivity|noun|بهره‌وری|Working from home can increase productivity.
-sedentary|adjective|کم‌تحرک|Office workers often have a sedentary lifestyle.
-prosperous|adjective|مرفه، پررونق|The city became prosperous through trade.
-inadequate|adjective|ناکافی|The hospital has inadequate equipment.
-ambitious|adjective|بلندپرواز|She is very ambitious and wants to be a manager.
-compulsory|adjective|اجباری|Education is compulsory until the age of 18.
-diverse|adjective|متنوع|London is a diverse city.
-outweigh|verb|بیشتر بودن (اهمیت یا وزن)|The benefits outweigh the drawbacks.
-take into account|phrase|در نظر گرفتن|We must take cost into account.
-impulsive|adjective|دمدمی، بی‌فکر عمل‌کن|She is so impulsive that she buys things without thinking.
-extrovert|noun|برون‌گرا|He's an extrovert who loves meeting new people.
-grumble|verb|غر زدن|He's always grumbling about the weather.
-garrulous|adjective|پرحرف، وراج|The garrulous old man talked for an hour.
-effusive|adjective|پرشور و احساساتی (در ابراز احساسات)|She was effusive in her thanks.
+acknowledge|verb|پذیرفتن، تصدیق کردن|He acknowledged that he had made a mistake.|UK /əkˈnɒlɪdʒ/ · US /əkˈnɑːlɪdʒ/|to accept or admit that something is true|admit, recognise|deny|acknowledge that, widely acknowledged|acknowledgement (n)|acknowledges|formal
+adapt|verb|سازگار شدن، تطبیق دادن|Children adapt quickly to new environments.|/əˈdæpt/|to change to suit a new situation|adjust||adapt to sth, adapt quickly|adaptation (n), adaptable (adj)|adapts|
+anticipate|verb|پیش‌بینی کردن، انتظار داشتن|We anticipate a rise in demand.|/ænˈtɪsɪpeɪt/|to expect something and prepare for it|expect, foresee||anticipate problems/demand|anticipation (n)|anticipates|formal
+assess|verb|ارزیابی کردن|Teachers assess students' progress regularly.|/əˈses/|to judge the quality or amount of something|evaluate, judge||assess the impact/risk|assessment (n)|assesses|formal
+contribute|verb|سهم داشتن، کمک کردن|Cars contribute to air pollution.|/kənˈtrɪbjuːt/|to give or help to cause something|add to, give||contribute to sth|contribution (n), contributor (n)|contributes|
+deteriorate|verb|بدتر شدن|His health deteriorated quickly.|UK /dɪˈtɪəriəreɪt/ · US /dɪˈtɪriəreɪt/|to become worse|worsen, decline|improve|health/conditions deteriorate|deterioration (n)|deteriorates|formal
+emphasise|verb|تأکید کردن|The report emphasises the need for change.|/ˈemfəsaɪz/|to show that something is very important|stress, highlight|play down|emphasise the need for|emphasis (n)|emphasises|US: emphasize
+enhance|verb|بهبود بخشیدن (کیفیت)|Good lighting can enhance a room.|UK /ɪnˈhɑːns/ · US /ɪnˈhæns/|to improve the quality of something|improve, boost|reduce, damage|enhance quality/skills|enhancement (n)|enhances|formal
+ensure|verb|اطمینان حاصل کردن|Please ensure that all doors are locked.|UK /ɪnˈʃʊə(r)/ · US /ɪnˈʃʊr/|to make certain that something happens|make sure, guarantee||ensure that, ensure safety||ensures|formal
+exaggerate|verb|اغراق کردن|He tends to exaggerate his problems.|/ɪɡˈzædʒəreɪt/|to make something seem bigger or worse than it is|overstate|understate|exaggerate the problem|exaggeration (n)|exaggerates|
+implement|verb|اجرا کردن (طرح، قانون)|The government implemented a new tax.|/ˈɪmplɪment/|to put a plan or system into action|carry out, apply||implement a policy/plan|implementation (n)|implements|formal
+justify|verb|توجیه کردن|How can you justify such high prices?|/ˈdʒʌstɪfaɪ/|to show that something is right or reasonable|defend, explain||justify a decision, difficult to justify|justification (n), justifiable (adj)|justify – justified|
+maintain|verb|حفظ کردن، نگه داشتن|It's important to maintain a healthy weight.|/meɪnˈteɪn/|to keep something at the same level; to keep in good condition; to claim|keep, preserve; claim|neglect|maintain standards, maintain that|maintenance (n)|maintains|
+overcome|verb|غلبه کردن بر|She overcame her fear of flying.|UK /ˌəʊvəˈkʌm/ · US /ˌoʊvərˈkʌm/|to succeed in dealing with a problem|defeat, conquer|give in to|overcome difficulties/fear||overcome – overcame – overcome|
+participate|verb|شرکت کردن|All students must participate in the discussion.|UK /pɑːˈtɪsɪpeɪt/ · US /pɑːrˈtɪsɪpeɪt/|to take part in something|take part, join||participate in sth|participation (n), participant (n)|participates|formal
+pursue|verb|دنبال کردن (هدف، شغل)|He decided to pursue a career in law.|UK /pəˈsjuː/ · US /pərˈsuː/|to try to achieve something over time; to follow|seek, chase|abandon|pursue a career/goal|pursuit (n)|pursues|formal
+restrict|verb|محدود کردن|The new law restricts the use of plastic bags.|/rɪˈstrɪkt/|to limit something|limit, control||restrict access/use|restriction (n), restrictive (adj)|restricts|
+undermine|verb|تضعیف کردن|Constant criticism can undermine confidence.|UK /ˌʌndəˈmaɪn/ · US /ˌʌndərˈmaɪn/|to make something weaker gradually|weaken|strengthen, support|undermine confidence/authority||undermines|
+tackle|verb|مقابله کردن با، رسیدگی کردن به|We must tackle climate change now.|/ˈtækl/|to make an effort to deal with a problem|deal with, address|ignore|tackle a problem/issue||tackles|
+cope with|phrasal verb|کنار آمدن با|Many students struggle to cope with stress.|UK /ˈkəʊp wɪð/ · US /ˈkoʊp wɪð/|to deal successfully with something difficult|handle, manage||cope with stress/pressure||copes with|
+account for|phrasal verb|(درصدی را) تشکیل دادن؛ توضیح دادن|Women account for 60% of the workforce.|/əˈkaʊnt fɔː(r)/|to explain; to form an amount of|explain; make up||account for 20% of sth||accounts for|
+bring about|phrasal verb|باعث شدن، به وجود آوردن|The internet brought about huge changes.|/ˌbrɪŋ əˈbaʊt/|to cause something to happen|cause, lead to||bring about change||bring – brought – brought|
+abundance|noun|فراوانی|The region has an abundance of fresh water.|/əˈbʌndəns/|a large amount of something|plenty, wealth|shortage, scarcity|an abundance of sth, in abundance|abundant (adj)||formal
+burden|noun|بار، فشار (مسئولیت)|Rising costs are a burden on families.|UK /ˈbɜːdn/ · US /ˈbɜːrdn/|a heavy duty or responsibility|load, strain||a financial burden, a burden on sb|burdensome (adj)||
+consequence|noun|پیامد، نتیجه|Climate change has serious consequences.|UK /ˈkɒnsɪkwəns/ · US /ˈkɑːnsəkwens/|a result of something, often bad|result, effect|cause|serious consequences, as a consequence|consequent (adj), consequently (adv)||
+controversy|noun|جنجال، بحث‌برانگیزی|The decision caused a lot of controversy.|UK /ˈkɒntrəvɜːsi/ · US /ˈkɑːntrəvɜːrsi/|a lot of public disagreement about something|debate, dispute|agreement|cause controversy, controversy over sth|controversial (adj)|controversies|
+criticism|noun|انتقاد|The plan received strong criticism.|/ˈkrɪtɪsɪzəm/|saying what is bad about someone or something|disapproval|praise|face criticism, criticism of sth|criticise (v), critic (n), critical (adj)||
+demand|noun|تقاضا|There is a high demand for nurses.|UK /dɪˈmɑːnd/ · US /dɪˈmænd/|the need or wish to have something|need, requirement|supply|high demand, demand for sth|demand (v), demanding (adj)||
+drawback|noun|عیب، ایراد|The main drawback is the high cost.|/ˈdrɔːbæk/|a disadvantage|disadvantage, downside|advantage, benefit|a major drawback|||
+expenditure|noun|هزینه، مخارج|Government expenditure on health has risen.|UK /ɪkˈspendɪtʃə(r)/ · US /ɪkˈspendɪtʃər/|the amount of money spent|spending, costs|income|public expenditure, expenditure on sth|expend (v)||formal
+incentive|noun|انگیزه، مشوق|Tax cuts are an incentive for businesses.|/ɪnˈsentɪv/|something that encourages you to do something|motivation, reward|deterrent|an incentive to do sth, tax incentives|||
+infrastructure|noun|زیرساخت|The country needs better infrastructure.|UK /ˈɪnfrəstrʌktʃə(r)/ · US /ˈɪnfrəstrʌktʃər/|basic systems such as roads, power and water|||invest in infrastructure, transport infrastructure|||
+obstacle|noun|مانع|Lack of money is the main obstacle.|UK /ˈɒbstəkl/ · US /ˈɑːbstəkl/|something that stops you making progress|barrier, difficulty||overcome an obstacle, an obstacle to sth|||
+outcome|noun|نتیجه، پیامد|The outcome of the election was surprising.|/ˈaʊtkʌm/|the result of something|result, consequence||a positive outcome, the outcome of sth|||
+perspective|noun|دیدگاه|Travel gives you a new perspective on life.|UK /pəˈspektɪv/ · US /pərˈspektɪv/|a way of thinking about something|viewpoint, point of view||from a different perspective|||
+priority|noun|اولویت|Education should be a top priority.|UK /praɪˈɒrəti/ · US /praɪˈɔːrəti/|something more important than other things|||top priority, give priority to|prioritise (v)|priorities|
+shortage|noun|کمبود|There is a shortage of teachers.|UK /ˈʃɔːtɪdʒ/ · US /ˈʃɔːrtɪdʒ/|a lack of something needed|lack, scarcity|surplus, abundance|a shortage of water/staff|short (adj)||
+trend|noun|روند، گرایش|There is a growing trend towards online shopping.|/trend/|a general direction of change|tendency, pattern||a growing trend, follow a trend|trendy (adj)||
+welfare|noun|رفاه|The government is responsible for public welfare.|UK /ˈwelfeə(r)/ · US /ˈwelfer/|health and happiness; government help for people in need|well-being||animal welfare, the welfare state|||
+workforce|noun|نیروی کار|Women make up half of the workforce.|UK /ˈwɜːkfɔːs/ · US /ˈwɜːrkfɔːrs/|all the people who work in a company or country|staff, labour force||a skilled workforce|||
+lifestyle|noun|سبک زندگی|An inactive lifestyle can cause health problems.|/ˈlaɪfstaɪl/|the way a person lives|way of life||a healthy/sedentary lifestyle|||
+inequality|noun|نابرابری|Income inequality is increasing in many countries.|UK /ˌɪnɪˈkwɒləti/ · US /ˌɪnɪˈkwɑːləti/|an unfair difference between groups|unfairness, disparity|equality|income inequality, gender inequality|unequal (adj)|inequalities|
+awareness|noun|آگاهی|We need to raise awareness of the issue.|UK /əˈweənəs/ · US /əˈwernəs/|knowledge or understanding of something|knowledge, consciousness|ignorance|raise awareness of sth|aware (adj)||
+alternative|noun|جایگزین، گزینه دیگر|Cycling is a healthy alternative to driving.|UK /ɔːlˈtɜːnətɪv/ · US /ɔːlˈtɜːrnətɪv/|another possible choice|option, substitute||an alternative to sth|alternative (adj), alternatively (adv)||
+phenomenon|noun|پدیده|Globalisation is a modern phenomenon.|UK /fəˈnɒmɪnən/ · US /fəˈnɑːmɪnən/|a fact or event that can be observed|event, occurrence||a natural/social phenomenon|phenomenal (adj)|phenomenon – phenomena|formal
+adequate|adjective|کافی، مناسب|Many people lack adequate housing.|/ˈædɪkwət/|enough or good enough|sufficient, enough|inadequate|adequate food/housing|adequately (adv)||
+beneficial|adjective|سودمند، مفید|Exercise is beneficial to mental health.|/ˌbenɪˈfɪʃl/|having a good effect|helpful, advantageous|harmful, detrimental|beneficial to/for sb|benefit (n/v)||
+considerable|adjective|قابل توجه|The project cost a considerable amount of money.|/kənˈsɪdərəbl/|large in amount or importance|significant, substantial|small, minor|considerable time/effort|considerably (adv)||formal
+crucial|adjective|حیاتی، بسیار مهم|Sleep is crucial for learning.|/ˈkruːʃl/|extremely important|vital, essential|unimportant|crucial to/for sth, play a crucial role|crucially (adv)||
+detrimental|adjective|زیان‌آور|Smoking is detrimental to health.|/ˌdetrɪˈmentl/|causing harm|harmful, damaging|beneficial|detrimental to health|detriment (n)||formal
+inevitable|adjective|اجتناب‌ناپذیر|Change is inevitable.|/ɪnˈevɪtəbl/|certain to happen|unavoidable|avoidable|it is inevitable that|inevitably (adv)||
+reluctant|adjective|بی‌میل، اکراه‌دار|He was reluctant to admit his mistake.|/rɪˈlʌktənt/|not wanting to do something|unwilling|willing, eager|reluctant to do sth|reluctance (n), reluctantly (adv)||
+sustainable|adjective|پایدار|We need sustainable sources of energy.|/səˈsteɪnəbl/|able to continue without damaging the environment|eco-friendly|unsustainable|sustainable development/energy|sustainability (n), sustain (v)||
+widespread|adjective|گسترده، رایج|There is widespread support for the plan.|/ˈwaɪdspred/|existing in many places or among many people|common, extensive|rare, limited|widespread use/support|||
+vulnerable|adjective|آسیب‌پذیر|Elderly people are vulnerable to the cold.|/ˈvʌlnərəbl/|easy to hurt or attack|weak, at risk|safe, protected|vulnerable to sth, vulnerable groups|vulnerability (n)||
+substantial|adjective|قابل توجه، زیاد|There was a substantial increase in sales.|/səbˈstænʃl/|large in amount or value|considerable, significant|small, minor|a substantial increase|substantially (adv)||formal
+urban|adjective|شهری|Urban areas are becoming more crowded.|UK /ˈɜːbən/ · US /ˈɜːrbən/|of a town or city|city, metropolitan|rural|urban areas, urban life|urbanisation (n)||
+rural|adjective|روستایی|Many young people leave rural areas.|UK /ˈrʊərəl/ · US /ˈrʊrəl/|of the countryside|country|urban|rural areas, rural life|||
+affordable|adjective|مقرون‌به‌صرفه|The city needs more affordable housing.|UK /əˈfɔːdəbl/ · US /əˈfɔːrdəbl/|cheap enough for people to buy|cheap, reasonable|unaffordable, expensive|affordable housing|afford (v)||
+harmful|adjective|مضر|Plastic is harmful to sea life.|UK /ˈhɑːmfl/ · US /ˈhɑːrmfl/|causing damage|damaging, detrimental|harmless, beneficial|harmful to health, harmful effects|harm (n/v)||
+excessive|adjective|بیش از حد|Excessive screen time can harm children's eyes.|/ɪkˈsesɪv/|more than is necessary or reasonable|too much, extreme|moderate|excessive use of sth|excess (n), excessively (adv)||
+fundamental|adjective|اساسی، بنیادی|Education is a fundamental right.|/ˌfʌndəˈmentl/|basic and very important|basic, essential|minor|a fundamental change/right|fundamentally (adv)||
+consequently|adverb|در نتیجه|He didn't study; consequently, he failed.|UK /ˈkɒnsɪkwəntli/ · US /ˈkɑːnsəkwentli/|as a result|therefore, as a result|||consequence (n)||formal
+furthermore|adverb|علاوه بر این|Furthermore, the plan is too expensive.|UK /ˌfɜːðəˈmɔː(r)/ · US /ˈfɜːrðərmɔːr/|in addition|moreover, in addition|||||formal
+nevertheless|adverb|با این وجود|It was raining. Nevertheless, we went out.|UK /ˌnevəðəˈles/ · US /ˌnevərðəˈles/|despite that|however, nonetheless|||||formal
+significantly|adverb|به‌طور قابل توجهی|Prices have risen significantly.|/sɪɡˈnɪfɪkəntli/|by a large or important amount|considerably|slightly|increase significantly|significant (adj), significance (n)||
+increasingly|adverb|به‌طور فزاینده|English is increasingly important for jobs.|/ɪnˈkriːsɪŋli/|more and more|progressively||increasingly popular/common|increase (v)||
+predominantly|adverb|عمدتاً|The audience was predominantly young.|UK /prɪˈdɒmɪnəntli/ · US /prɪˈdɑːmɪnəntli/|mostly; mainly|mainly, mostly|||predominant (adj)||formal
+arguably|adverb|می‌توان گفت (احتمالاً)|It is arguably the best film of the year.|UK /ˈɑːɡjuəbli/ · US /ˈɑːrɡjuəbli/|used to say something can be argued as true|possibly|||arguable (adj), argue (v)||
+whereby|conjunction|که به‌وسیله آن (رسمی)|They introduced a system whereby workers can choose their hours.|UK /weəˈbaɪ/ · US /werˈbaɪ/|by which; through which||||||formal
+in terms of|phrase|از نظر|In terms of cost, the bus is the best option.|UK /ɪn ˈtɜːmz əv/ · US /ɪn ˈtɜːrmz əv/|when talking about a particular aspect|regarding, with regard to|||||
+as a result of|phrase|در نتیجه‌ی|As a result of the storm, many flights were cancelled.|/əz ə rɪˈzʌlt əv/|because of|because of, due to|||||
+to a large extent|phrase|تا حد زیادی|I agree with this view to a large extent.|/tə ə ˌlɑːdʒ ɪkˈstent/|mostly; in many ways|largely, mainly|to a small extent||||
+play a key role in|phrase|نقش کلیدی داشتن در|Parents play a key role in a child's education.|/ˌpleɪ ə ˌkiː ˈrəʊl ɪn/|to be very important in|be crucial to|||||
+raise awareness|phrase|آگاهی را بالا بردن|The campaign aims to raise awareness of recycling.|UK /ˌreɪz əˈweənəs/ · US /ˌreɪz əˈwernəs/|to make people know more about an issue|draw attention to||raise awareness of/about sth|||
+pose a threat to|phrase|تهدیدی برای ... بودن|Plastic pollution poses a threat to marine life.|UK /ˌpəʊz ə ˈθret tə/ · US /ˌpoʊz ə ˈθret tə/|to be a danger to|threaten, endanger||pose a serious threat to|||
+allocate|verb|اختصاص دادن|The government allocated more money to schools.|/ˈæləkeɪt/|to give money, time or space for a purpose|assign, distribute||allocate funds/resources to sth|allocation (n)|allocates|formal
+discourage|verb|دلسرد کردن، منصرف کردن|High prices discourage people from buying.|UK /dɪsˈkʌrɪdʒ/ · US /dɪsˈkɜːrɪdʒ/|to try to stop someone doing something; to make less confident|deter|encourage|discourage sb from doing sth|discouraging (adj)|discourages|
+eliminate|verb|حذف کردن، از بین بردن|We cannot eliminate risk completely.|/ɪˈlɪmɪneɪt/|to remove completely|remove, get rid of|add, include|eliminate poverty/waste|elimination (n)|eliminates|
+foster|verb|پرورش دادن، تقویت کردن|Team sports foster cooperation.|UK /ˈfɒstə(r)/ · US /ˈfɑːstər/|to encourage something to develop|encourage, promote|discourage|foster cooperation/creativity||fosters|formal
+generate|verb|تولید کردن، ایجاد کردن|Tourism generates a lot of income.|/ˈdʒenəreɪt/|to produce or create|produce, create||generate income/electricity/jobs|generation (n), generator (n)|generates|
+neglect|verb|غفلت کردن، نادیده گرفتن|Some parents neglect their children's emotional needs.|/nɪˈɡlekt/|to not give enough care or attention|ignore, overlook|look after, care for|neglect your health|neglect (n), negligent (adj)|neglects|
+promote|verb|ترویج کردن؛ ارتقا دادن|The campaign promotes healthy eating.|UK /prəˈməʊt/ · US /prəˈmoʊt/|to help something grow or become popular; to raise in rank|encourage, advertise|discourage|promote health/a product|promotion (n)|promotes|
+regulate|verb|تنظیم و کنترل کردن (با قانون)|The government should regulate social media.|/ˈreɡjuleɪt/|to control by rules|control, govern||regulate the industry/market|regulation (n), regulator (n)|regulates|formal
+cooperation|noun|همکاری|International cooperation is needed to protect the oceans.|UK /kəʊˌɒpəˈreɪʃn/ · US /koʊˌɑːpəˈreɪʃn/|working together for a shared aim|collaboration|competition, conflict|international cooperation|cooperate (v), cooperative (adj)||
+commitment|noun|تعهد|Learning a language requires commitment.|/kəˈmɪtmənt/|a promise or strong dedication to something|dedication, promise||make a commitment, commitment to sth|commit (v), committed (adj)||
+emission|noun|انتشار (گاز)|Carbon emissions must be reduced.|/iˈmɪʃn/|gas or substance sent into the air|discharge, release||carbon emissions, reduce emissions|emit (v)||
+authority|noun|مقام مسئول؛ اختیار|Local authorities should improve public transport.|UK /ɔːˈθɒrəti/ · US /əˈθɔːrəti/|power to control; an official organisation|power, control||local authorities, have authority over|authorise (v), authoritative (adj)|authorities|
+productivity|noun|بهره‌وری|Working from home can increase productivity.|UK /ˌprɒdʌkˈtɪvəti/ · US /ˌproʊdʌkˈtɪvəti/|the rate at which work is produced|efficiency, output||increase productivity|productive (adj), produce (v)||
+sedentary|adjective|کم‌تحرک|Office workers often have a sedentary lifestyle.|UK /ˈsedntri/ · US /ˈsednteri/|involving a lot of sitting and little exercise|inactive|active|a sedentary lifestyle/job|||formal
+prosperous|adjective|مرفه، پررونق|The city became prosperous through trade.|UK /ˈprɒspərəs/ · US /ˈprɑːspərəs/|rich and successful|wealthy, thriving|poor|a prosperous country|prosperity (n), prosper (v)||
+inadequate|adjective|ناکافی|The hospital has inadequate equipment.|/ɪnˈædɪkwət/|not enough or not good enough|insufficient|adequate, sufficient|inadequate funding|inadequacy (n)||
+ambitious|adjective|بلندپرواز|She is very ambitious and wants to be a manager.|/æmˈbɪʃəs/|wanting strongly to succeed; difficult to achieve|determined, driven|unambitious|an ambitious plan|ambition (n)||
+compulsory|adjective|اجباری|Education is compulsory until the age of 18.|/kəmˈpʌlsəri/|that must be done because of a rule|mandatory, obligatory|optional, voluntary|compulsory education|||
+diverse|adjective|متنوع|London is a diverse city.|UK /daɪˈvɜːs/ · US /daɪˈvɜːrs/|very different from each other; varied|varied, mixed|uniform, similar|a diverse society/range|diversity (n), diversify (v)||
+outweigh|verb|بیشتر بودن (اهمیت یا وزن)|The benefits outweigh the drawbacks.|/ˌaʊtˈweɪ/|to be more important than|exceed, override||the benefits outweigh the drawbacks||outweighs|formal
+take into account|phrase|در نظر گرفتن|We must take cost into account.|/ˌteɪk ˌɪntu əˈkaʊnt/|to consider something when judging|consider, allow for|ignore|take sth into account||take – took – taken|
+impulsive|adjective|دمدمی، بی‌فکر عمل‌کن|She is so impulsive that she buys things without thinking.|/ɪmˈpʌlsɪv/|doing things suddenly without thinking|rash, spontaneous|cautious, careful|an impulsive decision|impulse (n), impulsively (adv)||
+extrovert|noun|برون‌گرا|He's an extrovert who loves meeting new people.|UK /ˈekstrəvɜːt/ · US /ˈekstrəvɜːrt/|a lively person who likes being with others|outgoing person|introvert|a natural extrovert|extroverted (adj)||
+grumble|verb|غر زدن|He's always grumbling about the weather.|/ˈɡrʌmbl/|to complain in a quiet, annoyed way|moan, complain||grumble about sth|grumble (n)|grumbles|informal
+garrulous|adjective|پرحرف، وراج|The garrulous old man talked for an hour.|/ˈɡærələs/|talking too much about unimportant things|talkative, chatty|quiet, reserved|a garrulous old man|||formal
+effusive|adjective|پرشور و احساساتی (در ابراز احساسات)|She was effusive in her thanks.|/ɪˈfjuːsɪv/|showing a lot of feeling, especially praise|enthusiastic, gushing|reserved, restrained|effusive praise|effusively (adv)||formal
 `},
 {id:"ac", base:4000000, name:"آکادمیک آیلتس", desc:"کلمه‌های آکادمیک Reading و Writing (Task 1 و Task 2).", w:`
-analyse|verb|تحلیل کردن|The study analyses data from 30 countries.
-approach|noun|رویکرد، روش|We need a new approach to the problem.
-assume|verb|فرض کردن|Many people assume that technology is always good.
-concept|noun|مفهوم|The concept of time differs between cultures.
-constitute|verb|تشکیل دادن|Women constitute half of the population.
-context|noun|زمینه، بافت|You can guess the meaning from the context.
-derive|verb|سرچشمه گرفتن؛ به دست آوردن|Many English words derive from Latin.
-distribute|verb|توزیع کردن|Food was distributed to the villagers.
-establish|verb|تأسیس کردن؛ برقرار کردن|The university was established in 1934.
-estimate|verb|تخمین زدن|Experts estimate that the population will double.
-factor|noun|عامل|Cost is an important factor.
-function|noun|کارکرد، نقش|The main function of the heart is to pump blood.
-identify|verb|شناسایی کردن|The study identified three main causes.
-indicate|verb|نشان دادن|The figures indicate a rise in unemployment.
-interpret|verb|تفسیر کردن|The data can be interpreted in different ways.
-issue|noun|موضوع، مسئله|Climate change is a global issue.
-method|noun|روش|This method is cheap and effective.
-occur|verb|رخ دادن|The accident occurred at night.
-percent|noun|درصد|Twenty percent of students live on campus.
-period|noun|دوره، مدت|Over the same period, sales doubled.
-policy|noun|سیاست، خط‌مشی|The government's housing policy has failed.
-principle|noun|اصل|Equality is an important principle.
-proportion|noun|نسبت، سهم|A large proportion of the budget goes on health.
-range|noun|محدوده، طیف|The shop sells a wide range of products.
-region|noun|منطقه|The northern region gets more rain.
-significant|adjective|قابل توجه، مهم|There was a significant drop in sales.
-source|noun|منبع|The sun is a source of energy.
-specific|adjective|مشخص، خاص|Can you give a specific example?
-structure|noun|ساختار|The structure of the essay is clear.
-theory|noun|نظریه|Darwin's theory of evolution changed science.
-vary|verb|متفاوت بودن، تغییر کردن|Prices vary from shop to shop.
-aspect|noun|جنبه|Money affects every aspect of life.
-category|noun|دسته، طبقه|The products fall into three categories.
-decline|verb|کاهش یافتن|The number of smokers has declined.
-fluctuate|verb|نوسان داشتن|Oil prices fluctuated throughout the year.
-peak|verb|به اوج رسیدن|Sales peaked in July at 500 units.
-remain stable|phrase|ثابت ماندن|The figure remained stable at around 20%.
-a sharp rise|phrase|افزایش شدید|There was a sharp rise in house prices.
-a slight decrease|phrase|کاهش جزئی|The chart shows a slight decrease in 2010.
-respectively|adverb|به ترتیب|The figures for 2000 and 2010 were 10% and 15% respectively.
-approximately|adverb|تقریباً|Approximately 60% of people own a car.
-illustrate|verb|نشان دادن، به تصویر کشیدن|The graph illustrates changes in population.
-the majority of|phrase|اکثریت|The majority of people prefer to live in cities.
-a minority of|phrase|اقلیتی از|Only a minority of students walk to school.
-contrast|noun|تضاد، تفاوت|In contrast, sales in Asia increased.
-emerge|verb|پدیدار شدن، معلوم شدن|New problems emerged during the project.
-evaluate|verb|ارزیابی کردن|We need to evaluate the results carefully.
-hypothesis|noun|فرضیه|The results support the hypothesis.
-implication|noun|پیامد، دلالت|The findings have important implications for teachers.
-justification|noun|توجیه|There is no justification for violence.
-mechanism|noun|سازوکار|The body has a natural defence mechanism.
-objective|noun|هدف|The main objective is to reduce costs.
-perceive|verb|درک کردن، تلقی کردن|Many people perceive science as difficult.
-prior to|preposition|قبل از (رسمی)|Prior to 1990, few people had computers.
-rely on|phrasal verb|متکی بودن به|Many farmers rely on rain for their crops.
-sufficient|adjective|کافی|There is not sufficient evidence.
-transform|verb|متحول کردن، دگرگون کردن|The internet has transformed education.
-ultimately|adverb|در نهایت|Ultimately, the decision is yours.
-underlying|adjective|اساسی، زیربنایی|We must deal with the underlying causes of crime.
-undergo|verb|دستخوش ... شدن، متحمل شدن|The city has undergone major changes.
-virtually|adverb|تقریباً، عملاً|Virtually everyone has a mobile phone.
-legislation|noun|قوانین، قانون‌گذاری|New legislation protects workers' rights.
-it is widely believed that|phrase|به‌طور گسترده باور دارند که|It is widely believed that exercise reduces stress.
-there is no doubt that|phrase|شکی نیست که|There is no doubt that technology has changed our lives.
-from my perspective|phrase|از دیدگاه من|From my perspective, the benefits are greater.
-to sum up|phrase|به‌طور خلاصه، در پایان|To sum up, both views have some merit.
+analyse|verb|تحلیل کردن|The study analyses data from 30 countries.|/ˈænəlaɪz/|to study something in detail to understand it|examine, study||analyse data/results|analysis (n), analyst (n), analytical (adj)|analyses|US: analyze
+approach|noun|رویکرد، روش|We need a new approach to the problem.|UK /əˈprəʊtʃ/ · US /əˈproʊtʃ/|a way of dealing with something|method, way||a new approach to sth, take an approach|approach (v)||
+assume|verb|فرض کردن|Many people assume that technology is always good.|UK /əˈsjuːm/ · US /əˈsuːm/|to think something is true without proof|suppose, presume||assume that, it is assumed that|assumption (n)|assumes|
+concept|noun|مفهوم|The concept of time differs between cultures.|UK /ˈkɒnsept/ · US /ˈkɑːnsept/|an idea or principle|idea, notion||the concept of sth, a basic concept|conceptual (adj)||
+constitute|verb|تشکیل دادن|Women constitute half of the population.|UK /ˈkɒnstɪtjuːt/ · US /ˈkɑːnstətuːt/|to form or make up something|make up, form||constitute a threat, constitute 30% of|constitution (n)|constitutes|formal
+context|noun|زمینه، بافت|You can guess the meaning from the context.|UK /ˈkɒntekst/ · US /ˈkɑːntekst/|the situation in which something happens|situation, background||in this context, in the context of|contextual (adj)||
+derive|verb|سرچشمه گرفتن؛ به دست آوردن|Many English words derive from Latin.|/dɪˈraɪv/|to get something from a source|obtain, come from||derive from sth, derive pleasure from|derivation (n), derivative (n)|derives|formal
+distribute|verb|توزیع کردن|Food was distributed to the villagers.|/dɪˈstrɪbjuːt/|to give or spread things among people or places|share out, hand out|collect|distribute food, evenly distributed|distribution (n)|distributes|
+establish|verb|تأسیس کردن؛ برقرار کردن|The university was established in 1934.|/ɪˈstæblɪʃ/|to start an organisation; to prove a fact|found, set up; prove|abolish|establish a company, establish that|establishment (n)|establishes|
+estimate|verb|تخمین زدن|Experts estimate that the population will double.|/ˈestɪmeɪt/|to guess a number or amount roughly|calculate, judge||it is estimated that, estimate the cost|estimate (n) /ˈestɪmət/, estimation (n)|estimates|
+factor|noun|عامل|Cost is an important factor.|UK /ˈfæktə(r)/ · US /ˈfæktər/|one of the things that cause or influence a result|element, cause||a key/major factor, risk factor|||
+function|noun|کارکرد، نقش|The main function of the heart is to pump blood.|/ˈfʌŋkʃn/|the purpose or job of something|purpose, role||perform a function|function (v), functional (adj)||
+identify|verb|شناسایی کردن|The study identified three main causes.|/aɪˈdentɪfaɪ/|to recognise and name something|recognise, determine||identify a problem/cause|identification (n), identity (n)|identify – identified|
+indicate|verb|نشان دادن|The figures indicate a rise in unemployment.|/ˈɪndɪkeɪt/|to show or suggest|show, suggest||the data indicates that|indication (n), indicator (n)|indicates|
+interpret|verb|تفسیر کردن|The data can be interpreted in different ways.|UK /ɪnˈtɜːprɪt/ · US /ɪnˈtɜːrprɪt/|to explain the meaning of something|explain, understand||interpret data/results|interpretation (n), interpreter (n)|interprets|
+issue|noun|موضوع، مسئله|Climate change is a global issue.|/ˈɪʃuː/|an important topic or problem|problem, matter||a serious issue, address an issue|issue (v)||
+method|noun|روش|This method is cheap and effective.|/ˈmeθəd/|a way of doing something|way, technique||a method of/for doing sth|methodology (n), methodical (adj)||
+occur|verb|رخ دادن|The accident occurred at night.|UK /əˈkɜː(r)/ · US /əˈkɜːr/|to happen|happen, take place||occur naturally, accidents occur|occurrence (n)|occur – occurred|formal
+percent|noun|درصد|Twenty percent of students live on campus.|UK /pəˈsent/ · US /pərˈsent/|one part in every hundred (%)|||rise by 10 percent|percentage (n)||UK also: per cent
+period|noun|دوره، مدت|Over the same period, sales doubled.|UK /ˈpɪəriəd/ · US /ˈpɪriəd/|a length of time|time, phase||over a period of, the period from… to…|periodic (adj)||
+policy|noun|سیاست، خط‌مشی|The government's housing policy has failed.|UK /ˈpɒləsi/ · US /ˈpɑːləsi/|a plan of action by a government or organisation|strategy, plan||government policy, introduce a policy||policies|
+principle|noun|اصل|Equality is an important principle.|/ˈprɪnsəpl/|a basic rule or belief|rule, belief||in principle, the principle of sth|||
+proportion|noun|نسبت، سهم|A large proportion of the budget goes on health.|UK /prəˈpɔːʃn/ · US /prəˈpɔːrʃn/|a part of a whole; a share|share, percentage||a large proportion of, in proportion to|proportional (adj)||
+range|noun|محدوده، طیف|The shop sells a wide range of products.|/reɪndʒ/|a set of different things of the same type; limits|variety, scope||a wide range of, age range|range (v)||
+region|noun|منطقه|The northern region gets more rain.|/ˈriːdʒən/|a large area of a country or the world|area, zone||in the region, region of sth|regional (adj)||
+significant|adjective|قابل توجه، مهم|There was a significant drop in sales.|/sɪɡˈnɪfɪkənt/|large or important enough to notice|considerable, important|insignificant, minor|a significant increase/role|significance (n), significantly (adv)||
+source|noun|منبع|The sun is a source of energy.|UK /sɔːs/ · US /sɔːrs/|where something comes from|origin||a source of energy/income, a reliable source|source (v)||
+specific|adjective|مشخص، خاص|Can you give a specific example?|/spəˈsɪfɪk/|particular; detailed and exact|particular, precise|general, vague|specific to sth, a specific example|specify (v), specifically (adv)||
+structure|noun|ساختار|The structure of the essay is clear.|UK /ˈstrʌktʃə(r)/ · US /ˈstrʌktʃər/|the way parts are arranged; a building|organisation, framework||the structure of sth, social structure|structural (adj), structure (v)||
+theory|noun|نظریه|Darwin's theory of evolution changed science.|UK /ˈθɪəri/ · US /ˈθɪri/|a set of ideas to explain something|hypothesis|practice|in theory, a theory of sth|theoretical (adj)|theories|
+vary|verb|متفاوت بودن، تغییر کردن|Prices vary from shop to shop.|UK /ˈveəri/ · US /ˈveri/|to be different; to change|differ, change||vary from A to B, vary in size|variation (n), various (adj), variety (n)|vary – varied|
+aspect|noun|جنبه|Money affects every aspect of life.|/ˈæspekt/|one part or feature of something|feature, side||an important aspect of sth, in every aspect|||
+category|noun|دسته، طبقه|The products fall into three categories.|UK /ˈkætəɡəri/ · US /ˈkætəɡɔːri/|a group of things with shared features|class, group||fall into a category|categorise (v)|categories|
+decline|verb|کاهش یافتن|The number of smokers has declined.|/dɪˈklaɪn/|to become less or worse|decrease, fall|increase, rise|decline sharply, decline in sth|decline (n)|declines|
+fluctuate|verb|نوسان داشتن|Oil prices fluctuated throughout the year.|/ˈflʌktʃueɪt/|to go up and down many times|vary, change|remain stable|fluctuate between X and Y|fluctuation (n)|fluctuates|
+peak|verb|به اوج رسیدن|Sales peaked in July at 500 units.|/piːk/|to reach the highest point|reach a high|bottom out|peak at 50%, peak in 2010|peak (n)|peaks|
+remain stable|phrase|ثابت ماندن|The figure remained stable at around 20%.|/rɪˌmeɪn ˈsteɪbl/|to stay at the same level|level off, stay constant|fluctuate|remain stable at|stability (n)||
+a sharp rise|phrase|افزایش شدید|There was a sharp rise in house prices.|UK /ə ˌʃɑːp ˈraɪz/ · US /ə ˌʃɑːrp ˈraɪz/|a sudden large increase|a dramatic increase|a sharp fall||rise sharply (v)||
+a slight decrease|phrase|کاهش جزئی|The chart shows a slight decrease in 2010.|/ə ˌslaɪt ˈdiːkriːs/|a small fall|a small drop|a slight increase||decrease slightly (v)||
+respectively|adverb|به ترتیب|The figures for 2000 and 2010 were 10% and 15% respectively.|/rɪˈspektɪvli/|in the same order as mentioned||||||formal
+approximately|adverb|تقریباً|Approximately 60% of people own a car.|UK /əˈprɒksɪmətli/ · US /əˈprɑːksɪmətli/|about; close to an exact number|about, roughly|exactly||approximate (adj)||formal
+illustrate|verb|نشان دادن، به تصویر کشیدن|The graph illustrates changes in population.|/ˈɪləstreɪt/|to show or explain with examples or pictures|show, demonstrate||illustrate a point, as illustrated in|illustration (n)|illustrates|
+the majority of|phrase|اکثریت|The majority of people prefer to live in cities.|UK /ðə məˈdʒɒrəti əv/ · US /ðə məˈdʒɔːrəti əv/|most of|most of|the minority of||||
+a minority of|phrase|اقلیتی از|Only a minority of students walk to school.|UK /ə maɪˈnɒrəti əv/ · US /ə maɪˈnɔːrəti əv/|a small part of a group|a few|the majority of||||
+contrast|noun|تضاد، تفاوت|In contrast, sales in Asia increased.|UK /ˈkɒntrɑːst/ · US /ˈkɑːntræst/|a clear difference between things|difference|similarity|in contrast, by contrast, a sharp contrast|contrast (v) /kənˈtrɑːst/||
+emerge|verb|پدیدار شدن، معلوم شدن|New problems emerged during the project.|UK /ɪˈmɜːdʒ/ · US /ɪˈmɜːrdʒ/|to appear or become known|appear, arise|disappear|emerge from sth, it emerged that|emergence (n), emerging (adj)|emerges|
+evaluate|verb|ارزیابی کردن|We need to evaluate the results carefully.|/ɪˈvæljueɪt/|to judge the value or quality of something|assess, judge||evaluate the effectiveness of|evaluation (n)|evaluates|formal
+hypothesis|noun|فرضیه|The results support the hypothesis.|UK /haɪˈpɒθəsɪs/ · US /haɪˈpɑːθəsɪs/|an idea that has not yet been proved|theory, assumption||test a hypothesis|hypothetical (adj)|hypothesis – hypotheses|formal
+implication|noun|پیامد، دلالت|The findings have important implications for teachers.|/ˌɪmplɪˈkeɪʃn/|a possible effect or result; something suggested|consequence, effect||serious implications for sth|imply (v)||
+justification|noun|توجیه|There is no justification for violence.|/ˌdʒʌstɪfɪˈkeɪʃn/|a good reason for something|reason, grounds||there is no justification for|justify (v)||
+mechanism|noun|سازوکار|The body has a natural defence mechanism.|/ˈmekənɪzəm/|a part of a machine; a system for doing something|process, system||a mechanism for doing sth|mechanical (adj)||
+objective|noun|هدف|The main objective is to reduce costs.|/əbˈdʒektɪv/|an aim|aim, goal, target||achieve an objective|objective (adj), objectively (adv)||
+perceive|verb|درک کردن، تلقی کردن|Many people perceive science as difficult.|UK /pəˈsiːv/ · US /pərˈsiːv/|to notice or see something in a certain way|see, regard||be perceived as sth|perception (n)|perceives|formal
+prior to|preposition|قبل از (رسمی)|Prior to 1990, few people had computers.|UK /ˈpraɪə tə/ · US /ˈpraɪər tə/|before|before|after||prior (adj)||formal
+rely on|phrasal verb|متکی بودن به|Many farmers rely on rain for their crops.|/rɪˈlaɪ ɒn/|to depend on|depend on, count on||rely heavily on|reliable (adj), reliance (n)|rely – relied|
+sufficient|adjective|کافی|There is not sufficient evidence.|/səˈfɪʃnt/|enough|enough, adequate|insufficient|sufficient for sth|sufficiently (adv)||formal
+transform|verb|متحول کردن، دگرگون کردن|The internet has transformed education.|UK /trænsˈfɔːm/ · US /trænsˈfɔːrm/|to change completely|change, convert||transform sth into sth|transformation (n)|transforms|
+ultimately|adverb|در نهایت|Ultimately, the decision is yours.|/ˈʌltɪmətli/|in the end; finally|eventually, finally|||ultimate (adj)||
+underlying|adjective|اساسی، زیربنایی|We must deal with the underlying causes of crime.|UK /ˌʌndəˈlaɪɪŋ/ · US /ˌʌndərˈlaɪɪŋ/|real but not immediately obvious|basic, root||the underlying cause/problem|underlie (v)||
+undergo|verb|دستخوش ... شدن، متحمل شدن|The city has undergone major changes.|UK /ˌʌndəˈɡəʊ/ · US /ˌʌndərˈɡoʊ/|to experience a process or change|go through, experience||undergo changes/treatment||undergo – underwent – undergone|formal
+virtually|adverb|تقریباً، عملاً|Virtually everyone has a mobile phone.|UK /ˈvɜːtʃuəli/ · US /ˈvɜːrtʃuəli/|almost completely|almost, nearly|||virtual (adj)||
+legislation|noun|قوانین، قانون‌گذاری|New legislation protects workers' rights.|/ˌledʒɪsˈleɪʃn/|a law or group of laws|laws||introduce/pass legislation|legislate (v), legislative (adj)|uncountable|formal
+it is widely believed that|phrase|به‌طور گسترده باور دارند که|It is widely believed that exercise reduces stress.|/ɪt ɪz ˌwaɪdli bɪˈliːvd ðət/|many people think that|many people think that|||||formal
+there is no doubt that|phrase|شکی نیست که|There is no doubt that technology has changed our lives.|/ðeər ɪz nəʊ ˈdaʊt ðət/|it is certain that|undoubtedly, certainly|||||
+from my perspective|phrase|از دیدگاه من|From my perspective, the benefits are greater.|UK /frəm maɪ pəˈspektɪv/ · US /frəm maɪ pərˈspektɪv/|in my opinion|in my view, from my point of view|||||
+to sum up|phrase|به‌طور خلاصه، در پایان|To sum up, both views have some merit.|/tə ˌsʌm ˈʌp/|to give a short summary; in conclusion|in conclusion, to summarise|||||
 `},
 {id:"pv", base:5000000, name:"Phrasal verbs پرکاربرد", desc:"فعل‌های دوکلمه‌ای که در Speaking و Listening زیاد می‌آیند.", w:`
-look after|phrasal verb|مراقبت کردن از|She looks after her grandmother.
-look forward to|phrasal verb|مشتاقانه منتظر بودن|I'm looking forward to the holidays.
-look up|phrasal verb|(در دیکشنری) جستجو کردن|Look up new words in a dictionary.
-carry on|phrasal verb|ادامه دادن|Carry on with your work.
-get on with|phrasal verb|رابطه خوب داشتن با|I get on well with my colleagues.
-get over|phrasal verb|بهبود یافتن از، کنار آمدن با|It took him weeks to get over the flu.
-figure out|phrasal verb|فهمیدن، سر درآوردن|I can't figure out this problem.
-set up|phrasal verb|راه‌اندازی کردن|She set up her own business.
-take up|phrasal verb|(سرگرمی) را شروع کردن|I've taken up swimming.
-turn down|phrasal verb|رد کردن (پیشنهاد)؛ کم کردن (صدا)|He turned down the job offer.
-show up|phrasal verb|حاضر شدن، پیدا شدن|He showed up late for the meeting.
-point out|phrasal verb|اشاره کردن، خاطرنشان کردن|She pointed out a mistake in my essay.
-break down|phrasal verb|خراب شدن (ماشین)|Our car broke down on the motorway.
-bring up|phrasal verb|بزرگ کردن (بچه)؛ مطرح کردن|She was brought up by her grandparents.
-call off|phrasal verb|لغو کردن|The match was called off because of rain.
-catch up with|phrasal verb|عقب‌افتادگی را جبران کردن؛ رسیدن به|I need to catch up with my homework.
-cut down on|phrasal verb|مصرف چیزی را کم کردن|I'm trying to cut down on sugar.
-drop out|phrasal verb|ترک تحصیل کردن، کنار کشیدن|He dropped out of university.
-fill in|phrasal verb|پر کردن (فرم)|Please fill in this form.
-go on|phrasal verb|ادامه داشتن؛ اتفاق افتادن|What's going on here?
-hand in|phrasal verb|تحویل دادن|Hand in your essays on Monday.
-keep up with|phrasal verb|هم‌پای ... ماندن|It's hard to keep up with new technology.
-make up|phrasal verb|تشکیل دادن؛ از خود ساختن؛ آشتی کردن|Women make up 40% of the staff.
-pick up|phrasal verb|برداشتن؛ کم‌کم یاد گرفتن؛ دنبال کسی رفتن|I picked up some Spanish on holiday.
-put up with|phrasal verb|تحمل کردن|I can't put up with this noise.
-run into|phrasal verb|تصادفی کسی را دیدن|I ran into an old friend yesterday.
-sort out|phrasal verb|حل‌وفصل کردن، مرتب کردن|Let's sort out this problem.
-take after|phrasal verb|شبیه (یکی از والدین) بودن|She takes after her mother.
-take off|phrasal verb|بلند شدن (هواپیما)؛ درآوردن (لباس)|The plane took off on time.
-work out|phrasal verb|ورزش کردن؛ حل کردن|I work out three times a week.
-go up|phrasal verb|بالا رفتن، افزایش یافتن|Prices have gone up again.
-go down|phrasal verb|پایین آمدن، کاهش یافتن|Unemployment has gone down.
-come across|phrasal verb|به‌طور اتفاقی پیدا کردن|I came across an interesting article.
-end up|phrasal verb|در نهایت ... شدن، سر درآوردن|We ended up staying at home.
-grow up|phrasal verb|بزرگ شدن|I grew up in Shiraz.
-look into|phrasal verb|بررسی کردن|The police are looking into the case.
-stand for|phrasal verb|مخفف ... بودن|What does IELTS stand for?
-turn up|phrasal verb|حاضر شدن؛ زیاد کردن (صدا)|Only five people turned up.
-be made up of|phrasal verb|تشکیل شده بودن از|The team is made up of ten people.
-hold on|phrasal verb|صبر کردن (مثلاً پشت تلفن)|Hold on, I'll get a pen.
-hang out|phrasal verb|وقت گذراندن (با دوستان)|We usually hang out at a café after class.
-get off to a good start|phrasal verb|خوب شروع شدن|The day got off to a good start.
-go off|phrasal verb|(زنگ) به صدا درآمدن؛ (غذا) خراب شدن|My alarm went off at six.
-get off|phrasal verb|پیاده شدن (از اتوبوس/قطار)|Get off the bus at the next stop.
-get on|phrasal verb|رابطه‌ی خوب داشتن؛ سوار شدن|It's sad that you two don't get on.
-get by|phrasal verb|با حداقل‌ها گذران کردن|I can get by on a small salary.
-run out|phrasal verb|تمام شدن|Our time has run out.
-account for|phrasal verb|توضیح دادن علت؛ (درصدی) را تشکیل دادن|Women account for 60% of the students in this course.
-act as|phrasal verb|نقش ... را داشتن، به عنوان ... عمل کردن|The old school now acts as a community centre.
-agree to|phrasal verb|(با پیشنهاد یا درخواستی) موافقت کردن|The manager agreed to my request for a day off.
-aim at|phrasal verb|هدف گرفتن؛ برای ... طراحی شدن|The new TV show is aimed at teenagers.
-allow for|phrasal verb|در نظر گرفتن، حساب کردن|Allow for traffic when you plan your journey.
-amount to|phrasal verb|بالغ شدن بر، رسیدن به (مقدار)|Our monthly bills amount to about ten million tomans.
-aspire to|phrasal verb|آرزوی رسیدن به ... داشتن|Many young people aspire to a career in medicine.
-attribute to|phrasal verb|نسبت دادن به، ناشی از ... دانستن|Doctors attribute his good health to regular exercise.
-base on|phrasal verb|بر اساس ... ساختن|The film is based on a true story.
-be into|phrasal verb|به ... علاقه داشتن (غیررسمی)|My brother is really into football.
-believe in|phrasal verb|به ... اعتقاد داشتن|I believe in hard work.
-belong to|phrasal verb|مال ... بودن؛ عضو ... بودن|This phone belongs to my sister.
-bring about|phrasal verb|باعث (تغییر) شدن|The internet has brought about huge changes in education.
-bring back|phrasal verb|برگرداندن؛ (خاطره) را زنده کردن|This song brings back memories of my childhood.
-bring in|phrasal verb|(قانون یا سیستم جدید) را اجرا کردن؛ درآمد آوردن|The government brought in a new tax last year.
-bring out|phrasal verb|(محصول) را عرضه کردن|The company is bringing out a new phone in June.
-build up|phrasal verb|کم‌کم افزایش دادن یا ساختن|Exercise helps you build up your strength.
-call for|phrasal verb|خواستار ... شدن؛ لازم داشتن|Experts are calling for stricter rules on plastic.
-call on|phrasal verb|از کسی خواستن (رسمی)؛ سر زدن به|The minister called on companies to cut prices.
-care for|phrasal verb|مراقبت کردن از|Nurses care for patients day and night.
-carry out|phrasal verb|انجام دادن، اجرا کردن|The scientists carried out an experiment.
-catch up|phrasal verb|عقب‌افتادگی را جبران کردن|I missed two classes, so I need to catch up.
-cater for|phrasal verb|نیازهای ... را تأمین کردن|The hotel caters for families with young children.
-check in|phrasal verb|پذیرش گرفتن (هتل، فرودگاه)|We checked in at the hotel at three o'clock.
-check out|phrasal verb|تسویه کردن و ترک کردن (هتل)؛ بررسی کردن|We have to check out before noon.
-cheer up|phrasal verb|خوشحال کردن یا شدن|Cheer up! The exam wasn't that bad.
-clear up|phrasal verb|مرتب کردن؛ (هوا) باز شدن؛ (مشکل) حل کردن|The weather cleared up in the afternoon.
-close down|phrasal verb|تعطیل شدن برای همیشه|The old cinema closed down last year.
-come about|phrasal verb|اتفاق افتادن، پیش آمدن|How did this situation come about?
-come along|phrasal verb|همراه آمدن؛ پیشرفت کردن|We're going to the park. Do you want to come along?
-come around|phrasal verb|نظرش را عوض کردن (و موافق شدن)؛ سر زدن|My father didn't like the idea at first, but he came around.
-come back|phrasal verb|برگشتن|When are you coming back from your trip?
-come down|phrasal verb|پایین آمدن، کاهش یافتن|The price of laptops has come down a lot.
-come from|phrasal verb|اهل ... بودن؛ از ... آمدن|Most of our fruit comes from the south.
-come out|phrasal verb|منتشر شدن، عرضه شدن؛ معلوم شدن|Her new book comes out next month.
-come up|phrasal verb|مطرح شدن؛ پیش آمدن|A problem has come up at work, so I'll be late.
-come up against|phrasal verb|با (مشکل یا مخالفت) روبه‌رو شدن|The plan came up against strong opposition.
-come up with|phrasal verb|(ایده یا راه‌حل) پیدا کردن|She came up with a great idea for the project.
-consist of|phrasal verb|تشکیل شدن از|The test consists of four parts.
-count on|phrasal verb|روی کسی حساب کردن|You can always count on me.
-cut down|phrasal verb|(درخت) بریدن؛ کم کردن|They cut down hundreds of trees to build the road.
-deal with|phrasal verb|رسیدگی کردن به، کنار آمدن با|How do you deal with stress before exams?
-depend on|phrasal verb|بستگی داشتن به؛ متکی بودن به|Our plans depend on the weather.
-dispose of|phrasal verb|دور انداختن، از شر ... خلاص شدن|Batteries must be disposed of carefully.
-do up|phrasal verb|بستن (دکمه، زیپ)؛ نوسازی کردن (خانه)|They bought an old house and did it up.
-do without|phrasal verb|بدون ... سر کردن|I can't do without my morning tea.
-draw up|phrasal verb|(برنامه یا قرارداد) تهیه کردن|We drew up a list of things to buy.
-eat out|phrasal verb|بیرون غذا خوردن (رستوران)|We usually eat out on Thursday evenings.
-engage in|phrasal verb|مشغول ... شدن، شرکت کردن در|Students are encouraged to engage in sports.
-enter into|phrasal verb|وارد (قرارداد یا بحث) شدن|The two companies entered into an agreement.
-even out|phrasal verb|یکنواخت شدن، متعادل شدن|Prices went up and down but evened out at the end of the year.
-fall apart|phrasal verb|از هم پاشیدن، خراب شدن|My old shoes are falling apart.
-fall back on|phrasal verb|(در مواقع سختی) به ... متکی شدن|It's good to have some savings to fall back on.
-fill out|phrasal verb|پر کردن (فرم)|Please fill out this application form.
-find out|phrasal verb|فهمیدن، پی بردن|I found out that the shop was closed on Fridays.
-finish off|phrasal verb|تمام کردن (بخش آخر)|Let me finish off this email and then we can go.
-fit in|phrasal verb|جا افتادن، با بقیه جور شدن|It took me a few months to fit in at my new school.
-focus on|phrasal verb|تمرکز کردن روی|Today we will focus on writing skills.
-get across|phrasal verb|(منظور) را رساندن، فهماندن|He found it hard to get his message across.
-get at|phrasal verb|منظور داشتن (غیررسمی)؛ دسترسی پیدا کردن|What are you getting at?
-get away with|phrasal verb|قسر در رفتن، بدون مجازات ماندن|He cheated in the test and got away with it.
-get back|phrasal verb|برگشتن؛ پس گرفتن|What time did you get back last night?
-get in|phrasal verb|سوار (ماشین) شدن؛ وارد شدن؛ رسیدن|Get in the car, we're late!
-get out of|phrasal verb|پیاده شدن از (ماشین)؛ از زیر (کاری) در رفتن|He always tries to get out of washing the dishes.
-get round to|phrasal verb|بالاخره وقت کردن برای انجام کاری|I finally got round to cleaning my room.
-get through|phrasal verb|از (دوره‌ی سخت) گذشتن؛ قبول شدن؛ تماس برقرار کردن|She got through the exam with a good score.
-give away|phrasal verb|مجانی دادن، بخشیدن؛ لو دادن|He gave away all his old books to the library.
-give back|phrasal verb|پس دادن|Can you give back the book I lent you?
-give in|phrasal verb|تسلیم شدن، کوتاه آمدن|My parents finally gave in and bought me a phone.
-give up|phrasal verb|ترک کردن (عادت)؛ دست کشیدن|Don't give up; you're almost there.
-go back|phrasal verb|برگشتن|I'd love to go back to Kish one day.
-go into|phrasal verb|وارد (شغل یا جزئیات) شدن|I won't go into details now.
-go over|phrasal verb|مرور کردن، بررسی کردن|Let's go over the answers together.
-go through|phrasal verb|تحمل کردن (دوره‌ی سخت)؛ با دقت بررسی کردن|The country went through a difficult time in the 1990s.
-go together|phrasal verb|به هم آمدن، با هم جور بودن|Do these colours go together?
-hand out|phrasal verb|پخش کردن، توزیع کردن|The teacher handed out the test papers.
-have on|phrasal verb|به تن داشتن، پوشیده بودن|She had on a blue dress.
-head for|phrasal verb|به سمت ... رفتن|After class, we headed for the café.
-hear from|phrasal verb|خبر داشتن از، پیام گرفتن از|Have you heard from Ali recently?
-help out|phrasal verb|کمک کردن (به‌خصوص در شرایط سخت)|My cousin helps out in her father's shop.
-hold on to|phrasal verb|محکم نگه داشتن؛ از دست ندادن|Hold on to the rail when the bus moves.
-hold up|phrasal verb|معطل کردن، عقب انداختن|Sorry I'm late. I was held up in traffic.
-join in|phrasal verb|(در فعالیت) شرکت کردن، همراه شدن|Everyone joined in the singing.
-keep from|phrasal verb|مانع ... شدن؛ (چیزی را) از کسی پنهان کردن|The noise kept me from sleeping.
-keep on|phrasal verb|ادامه دادن (+ ing)|He kept on talking during the film.
-lay off|phrasal verb|اخراج کردن (به دلیل نبود کار)|The factory laid off 200 workers.
-lead to|phrasal verb|منجر شدن به|Stress can lead to health problems.
-lead up to|phrasal verb|منجر شدن به؛ دوره‌ی قبل از ... بودن|In the weeks leading up to the exam, I studied every day.
-let down|phrasal verb|ناامید کردن، دل کسی را شکستن|I promised to help him, and I don't want to let him down.
-let off|phrasal verb|بخشیدن، مجازات نکردن|The police let him off with a warning.
-live on|phrasal verb|با (مقدار پول یا غذایی) زندگی کردن|It's hard to live on a student's income.
-live up to|phrasal verb|در حد (انتظار) بودن|The hotel didn't live up to our expectations.
-look ahead|phrasal verb|به آینده نگاه کردن، برنامه‌ریزی کردن|Looking ahead, we need more teachers in the future.
-look at|phrasal verb|نگاه کردن به؛ بررسی کردن|In this essay, I will look at both sides of the argument.
-make up for|phrasal verb|جبران کردن|I worked on Saturday to make up for the day I missed.
-miss out on|phrasal verb|(فرصتی) را از دست دادن|Don't miss out on this chance to travel.
-name after|phrasal verb|به نام ... نام‌گذاری کردن|The street is named after a famous poet.
-name for|phrasal verb|به اسم ... نام‌گذاری کردن (بیشتر آمریکایی)|The city was named for its first governor.
-pass on|phrasal verb|(پیام یا چیزی) را منتقل کردن|Please pass on my thanks to your mother.
-pay back|phrasal verb|(قرض) را پس دادن|I'll pay you back next week.
-pick out|phrasal verb|انتخاب کردن، تشخیص دادن|She picked out a nice gift for her father.
-play down|phrasal verb|کم‌اهمیت جلوه دادن|The company played down the problem.
-put aside|phrasal verb|کنار گذاشتن (پول یا وقت)|I put aside some money every month.
-put forward|phrasal verb|(پیشنهاد یا نظر) مطرح کردن|He put forward a new plan at the meeting.
-put off|phrasal verb|به تعویق انداختن؛ دلسرد کردن|Don't put off your homework until tomorrow.
-put on|phrasal verb|پوشیدن؛ روشن کردن؛ (وزن) اضافه کردن|Put on your coat; it's cold outside.
-put up|phrasal verb|نصب کردن؛ (قیمت) بالا بردن؛ جا دادن (مهمان)|They put up posters all over the city.
-refer to|phrasal verb|اشاره کردن به؛ مراجعه کردن به|The chart refers to the year 2020.
-relate to|phrasal verb|مربوط بودن به؛ درک کردن و هم‌ذات‌پنداری|Many young people can relate to the main character.
-result in|phrasal verb|منجر شدن به، نتیجه دادن|The heavy rain resulted in floods.
-rule out|phrasal verb|رد کردن (احتمال)، کنار گذاشتن|The doctor ruled out a serious illness.
-see to|phrasal verb|رسیدگی کردن به، ترتیب ... را دادن|Don't worry about the tickets; I'll see to it.
-send for|phrasal verb|(کسی را) خبر کردن، احضار کردن|We sent for a doctor.
-send off|phrasal verb|فرستادن (با پست)؛ (در ورزش) اخراج کردن|I sent off my application yesterday.
-send away for|phrasal verb|با نامه یا اینترنت سفارش دادن|I sent away for a free sample.
-send out|phrasal verb|فرستادن (برای افراد زیاد)|The school sent out letters to all parents.
-set aside|phrasal verb|کنار گذاشتن (پول، زمان، زمین)|Try to set aside an hour a day for reading.
-set out|phrasal verb|راه افتادن؛ (با هدفی) شروع کردن؛ شرح دادن|We set out early in the morning.
-settle down|phrasal verb|ساکن شدن، سر و سامان گرفتن؛ آرام شدن|He wants to settle down and start a family.
-settle into|phrasal verb|به جای جدید عادت کردن|She soon settled into her new job.
-speak out|phrasal verb|علناً نظر دادن (به‌خصوص مخالفت)|Some doctors spoke out against the new law.
-speak up|phrasal verb|بلندتر حرف زدن؛ نظر خود را گفتن|Could you speak up, please? I can't hear you.
-stand by|phrasal verb|حمایت کردن؛ آماده بودن|My family stood by me in difficult times.
-stand up to|phrasal verb|ایستادگی کردن در برابر|You should stand up to bullies.
-start afresh|phrasal verb|از نو شروع کردن|After the fire, they had to start afresh.
-start over|phrasal verb|از اول شروع کردن|I made a mistake, so I had to start over.
-stay out of|phrasal verb|دخالت نکردن در، دور ماندن از|I try to stay out of their arguments.
-stick at|phrasal verb|پشتکار داشتن در (کاری)|Learning a language is hard, but stick at it.
-stick out|phrasal verb|بیرون زدن؛ توی چشم بودن|His red jacket really stuck out in the crowd.
-stick to|phrasal verb|پایبند ماندن به|Try to stick to your study plan.
-stick together|phrasal verb|کنار هم ماندن، از هم حمایت کردن|Our family always sticks together.
-save up|phrasal verb|پس‌انداز کردن (برای چیزی)|I'm saving up for a new laptop.
-switch off|phrasal verb|خاموش کردن؛ (ذهنی) استراحت کردن|Please switch off the lights when you leave.
-take away|phrasal verb|بردن، دور کردن؛ کم کردن|The waiter took away our plates.
-take down|phrasal verb|یادداشت کردن؛ پایین آوردن|I took down his phone number.
-take in|phrasal verb|فهمیدن و به خاطر سپردن؛ فریب دادن|There was too much information to take in.
-take on|phrasal verb|(مسئولیت یا کار) قبول کردن؛ استخدام کردن|The company is taking on new staff.
-take out|phrasal verb|بیرون آوردن؛ (وام) گرفتن؛ بیرون بردن|They took out a loan to buy a house.
-take over|phrasal verb|کنترل یا مسئولیت را به دست گرفتن|A larger company took over the business.
-think about|phrasal verb|فکر کردن درباره‌ی|I'm thinking about changing my job.
-think of|phrasal verb|به فکر ... افتادن؛ نظر داشتن درباره‌ی|What do you think of the new teacher?
-think over|phrasal verb|درباره‌ی چیزی خوب فکر کردن|Think it over and give me your answer tomorrow.
-throw away|phrasal verb|دور انداختن|Don't throw away plastic bottles; recycle them.
-throw out|phrasal verb|دور انداختن؛ بیرون کردن|We threw out all the old furniture.
-try out|phrasal verb|امتحان کردن (چیز جدید)|I'd like to try out the new app.
-turn into|phrasal verb|تبدیل شدن به|The small village has turned into a busy town.
-turn out|phrasal verb|معلوم شدن؛ (در پایان) ... از آب درآمدن|The test turned out to be easier than I thought.
-turn to|phrasal verb|(برای کمک) سراغ کسی رفتن|When I have a problem, I turn to my sister.
-use up|phrasal verb|تمام کردن، مصرف کردن (همه‌اش)|We've used up all the milk.
-wake up|phrasal verb|بیدار شدن|I usually wake up at six.
-work at|phrasal verb|روی (بهتر شدن) چیزی کار کردن|You need to work at your pronunciation.
-write up|phrasal verb|(گزارش) را کامل و مرتب نوشتن|I have to write up my notes after the lecture.
+look after|phrasal verb|مراقبت کردن از|She looks after her grandmother.|/ˌlʊk ˈɑːftə(r)/|to take care of someone or something|take care of, care for|neglect|look after children, look after yourself||look – looked – looked|
+look forward to|phrasal verb|مشتاقانه منتظر بودن|I'm looking forward to the holidays.|UK /ˌlʊk ˈfɔːwəd tə/ · US /ˌlʊk ˈfɔːrwərd tə/|to feel happy about something that will happen|anticipate|dread|look forward to doing sth||look – looked – looked|
+look up|phrasal verb|(در دیکشنری) جستجو کردن|Look up new words in a dictionary.|/ˌlʊk ˈʌp/|to find information in a book or online|search for, check||look up a word||look – looked – looked|
+carry on|phrasal verb|ادامه دادن|Carry on with your work.|UK /ˌkæri ˈɒn/ · US /ˌkæri ˈɑːn/|to continue|continue, go on|stop|carry on doing sth, carry on with sth||carry – carried – carried|informal
+get on with|phrasal verb|رابطه خوب داشتن با|I get on well with my colleagues.|UK /ˌɡet ˈɒn wɪð/ · US /ˌɡet ˈɑːn wɪð/|to have a friendly relationship with; to continue doing|get along with|fall out with|get on well with sb||get – got – got|informal
+get over|phrasal verb|بهبود یافتن از، کنار آمدن با|It took him weeks to get over the flu.|UK /ˌɡet ˈəʊvə(r)/ · US /ˌɡet ˈoʊvər/|to recover from an illness or a bad experience|recover from||get over an illness, get over a shock||get – got – got|
+figure out|phrasal verb|فهمیدن، سر درآوردن|I can't figure out this problem.|UK /ˌfɪɡər ˈaʊt/ · US /ˌfɪɡjər ˈaʊt/|to understand or solve something after thinking|work out, solve||figure out how to do sth||figure – figured – figured|informal
+set up|phrasal verb|راه‌اندازی کردن|She set up her own business.|/ˌset ˈʌp/|to start a business or organisation; to arrange|establish, found|close down|set up a company/business||set – set – set|
+take up|phrasal verb|(سرگرمی) را شروع کردن|I've taken up swimming.|/ˌteɪk ˈʌp/|to start a new hobby or activity; to use time or space|start, begin|give up|take up a sport, take up space||take – took – taken|
+turn down|phrasal verb|رد کردن (پیشنهاد)؛ کم کردن (صدا)|He turned down the job offer.|UK /ˌtɜːn ˈdaʊn/ · US /ˌtɜːrn ˈdaʊn/|to refuse an offer; to reduce the volume|refuse, reject|accept; turn up|turn down an offer/invitation||turn – turned – turned|
+show up|phrasal verb|حاضر شدن، پیدا شدن|He showed up late for the meeting.|UK /ˌʃəʊ ˈʌp/ · US /ˌʃoʊ ˈʌp/|to arrive, often late or unexpectedly|turn up, appear||show up late||show – showed – shown|informal
+point out|phrasal verb|اشاره کردن، خاطرنشان کردن|She pointed out a mistake in my essay.|/ˌpɔɪnt ˈaʊt/|to tell someone a fact they did not notice|mention, highlight||point out that, point out a mistake||point – pointed – pointed|
+break down|phrasal verb|خراب شدن (ماشین)|Our car broke down on the motorway.|/ˌbreɪk ˈdaʊn/|(of a machine) to stop working|stop working, fail||the car broke down|breakdown (n)|break – broke – broken|
+bring up|phrasal verb|بزرگ کردن (بچه)؛ مطرح کردن|She was brought up by her grandparents.|/ˌbrɪŋ ˈʌp/|to care for a child until it is an adult; to mention a subject|raise; raise, mention||bring up children, bring up a topic|upbringing (n)|bring – brought – brought|
+call off|phrasal verb|لغو کردن|The match was called off because of rain.|UK /ˌkɔːl ˈɒf/ · US /ˌkɔːl ˈɔːf/|to cancel an event|cancel||call off a match/meeting||call – called – called|
+catch up with|phrasal verb|عقب‌افتادگی را جبران کردن؛ رسیدن به|I need to catch up with my homework.|/ˌkætʃ ˈʌp wɪð/|to reach the same level or place as someone|reach|fall behind|catch up with classmates||catch – caught – caught|
+cut down on|phrasal verb|مصرف چیزی را کم کردن|I'm trying to cut down on sugar.|/ˌkʌt ˈdaʊn ɒn/|to use or do less of something|reduce|increase|cut down on sugar/costs||cut – cut – cut|
+drop out|phrasal verb|ترک تحصیل کردن، کنار کشیدن|He dropped out of university.|UK /ˌdrɒp ˈaʊt/ · US /ˌdrɑːp ˈaʊt/|to leave school or an activity before finishing|quit, leave||drop out of school/university|dropout (n)|drop – dropped – dropped|
+fill in|phrasal verb|پر کردن (فرم)|Please fill in this form.|/ˌfɪl ˈɪn/|to write the information needed on a form|complete, fill out||fill in a form||fill – filled – filled|
+go on|phrasal verb|ادامه داشتن؛ اتفاق افتادن|What's going on here?|UK /ˌɡəʊ ˈɒn/ · US /ˌɡoʊ ˈɑːn/|to continue; to happen|continue; happen|stop|go on doing sth, what's going on?||go – went – gone|
+hand in|phrasal verb|تحویل دادن|Hand in your essays on Monday.|/ˌhænd ˈɪn/|to give work to a teacher or person in authority|submit|hand out|hand in homework/an essay||hand – handed – handed|
+keep up with|phrasal verb|هم‌پای ... ماندن|It's hard to keep up with new technology.|/ˌkiːp ˈʌp wɪð/|to stay at the same level or speed as someone|keep pace with|fall behind|keep up with the news/technology||keep – kept – kept|
+make up|phrasal verb|تشکیل دادن؛ از خود ساختن؛ آشتی کردن|Women make up 40% of the staff.|/ˌmeɪk ˈʌp/|to form; to invent a story; to become friends again|form, constitute; invent; reconcile|fall out|make up 10% of, make up a story|make-up (n)|make – made – made|
+pick up|phrasal verb|برداشتن؛ کم‌کم یاد گرفتن؛ دنبال کسی رفتن|I picked up some Spanish on holiday.|/ˌpɪk ˈʌp/|to lift; to learn without effort; to collect someone|lift; learn; collect|put down; drop off|pick up a language, pick sb up from school||pick – picked – picked|
+put up with|phrasal verb|تحمل کردن|I can't put up with this noise.|/ˌpʊt ˈʌp wɪð/|to accept something unpleasant without complaining|tolerate, stand, bear||put up with noise/bad behaviour||put – put – put|informal
+run into|phrasal verb|تصادفی کسی را دیدن|I ran into an old friend yesterday.|/ˌrʌn ˈɪntuː/|to meet someone by chance; to meet a problem|bump into; encounter||run into an old friend, run into problems||run – ran – run|
+sort out|phrasal verb|حل‌وفصل کردن، مرتب کردن|Let's sort out this problem.|UK /ˌsɔːt ˈaʊt/ · US /ˌsɔːrt ˈaʊt/|to solve a problem; to organise|resolve, fix; arrange||sort out a problem||sort – sorted – sorted|informal
+take after|phrasal verb|شبیه (یکی از والدین) بودن|She takes after her mother.|UK /ˌteɪk ˈɑːftə(r)/ · US /ˌteɪk ˈæftər/|to look or behave like an older relative|resemble||take after your mother||take – took – taken|
+take off|phrasal verb|بلند شدن (هواپیما)؛ درآوردن (لباس)|The plane took off on time.|UK /ˌteɪk ˈɒf/ · US /ˌteɪk ˈɔːf/|(of a plane) to leave the ground; to remove clothes; to become successful|depart; remove|land; put on|the plane took off, take off your coat|take-off (n)|take – took – taken|
+work out|phrasal verb|ورزش کردن؛ حل کردن|I work out three times a week.|UK /ˌwɜːk ˈaʊt/ · US /ˌwɜːrk ˈaʊt/|to exercise; to find the answer; to develop well|exercise; calculate, solve||work out at the gym, work out a problem|workout (n)|work – worked – worked|
+go up|phrasal verb|بالا رفتن، افزایش یافتن|Prices have gone up again.|UK /ˌɡəʊ ˈʌp/ · US /ˌɡoʊ ˈʌp/|to increase|rise, increase|go down, fall|prices go up||go – went – gone|
+go down|phrasal verb|پایین آمدن، کاهش یافتن|Unemployment has gone down.|UK /ˌɡəʊ ˈdaʊn/ · US /ˌɡoʊ ˈdaʊn/|to decrease|fall, decrease|go up, rise|prices go down, go down by 5%||go – went – gone|
+come across|phrasal verb|به‌طور اتفاقی پیدا کردن|I came across an interesting article.|UK /ˌkʌm əˈkrɒs/ · US /ˌkʌm əˈkrɔːs/|to find or meet by chance; to seem|find, discover||come across an article, come across as friendly||come – came – come|
+end up|phrasal verb|در نهایت ... شدن، سر درآوردن|We ended up staying at home.|/ˌend ˈʌp/|to finally be in a place or situation|finish up||end up doing sth, end up in hospital||end – ended – ended|
+grow up|phrasal verb|بزرگ شدن|I grew up in Shiraz.|UK /ˌɡrəʊ ˈʌp/ · US /ˌɡroʊ ˈʌp/|to develop from a child into an adult|mature||grow up in a city|grown-up (n/adj)|grow – grew – grown|
+look into|phrasal verb|بررسی کردن|The police are looking into the case.|/ˌlʊk ˈɪntuː/|to investigate|investigate, examine|ignore|look into a problem/complaint||look – looked – looked|
+stand for|phrasal verb|مخفف ... بودن|What does IELTS stand for?|UK /ˈstænd fɔː(r)/ · US /ˈstænd fɔːr/|to be a short form of; to support an idea|represent, mean||what does UN stand for?||stand – stood – stood|
+turn up|phrasal verb|حاضر شدن؛ زیاد کردن (صدا)|Only five people turned up.|UK /ˌtɜːn ˈʌp/ · US /ˌtɜːrn ˈʌp/|to arrive; to increase the volume|arrive, show up; increase|turn down|turn up late, turn up the music||turn – turned – turned|
+be made up of|phrasal verb|تشکیل شده بودن از|The team is made up of ten people.|/bi ˌmeɪd ˈʌp əv/|to consist of|consist of, comprise||be made up of three parts||be – was/were – been|
+hold on|phrasal verb|صبر کردن (مثلاً پشت تلفن)|Hold on, I'll get a pen.|UK /ˌhəʊld ˈɒn/ · US /ˌhoʊld ˈɑːn/|to wait for a short time|wait, hang on||hold on a minute||hold – held – held|informal
+hang out|phrasal verb|وقت گذراندن (با دوستان)|We usually hang out at a café after class.|/ˌhæŋ ˈaʊt/|to spend time with friends in a relaxed way|spend time, socialise||hang out with friends|hangout (n)|hang – hung – hung|informal
+get off to a good start|phrasal verb|خوب شروع شدن|The day got off to a good start.|/ˌɡet ɒf tu ə ˌɡʊd ˈstɑːt/|to begin well|start well|get off to a bad start|||get – got – got|
+go off|phrasal verb|(زنگ) به صدا درآمدن؛ (غذا) خراب شدن|My alarm went off at six.|UK /ˌɡəʊ ˈɒf/ · US /ˌɡoʊ ˈɔːf/|(of an alarm) to ring; (of food) to go bad; to explode|ring; go bad, spoil||the alarm went off, the milk has gone off||go – went – gone|
+get off|phrasal verb|پیاده شدن (از اتوبوس/قطار)|Get off the bus at the next stop.|UK /ˌɡet ˈɒf/ · US /ˌɡet ˈɔːf/|to leave a bus, train or plane|leave|get on|get off the bus||get – got – got|
+get on|phrasal verb|رابطه‌ی خوب داشتن؛ سوار شدن|It's sad that you two don't get on.|UK /ˌɡet ˈɒn/ · US /ˌɡet ˈɑːn/|to have a friendly relationship; to enter a bus, train or plane|get along; board|get off|get on well, get on the train||get – got – got|
+get by|phrasal verb|با حداقل‌ها گذران کردن|I can get by on a small salary.|/ˌɡet ˈbaɪ/|to manage with little money or knowledge|manage, survive||get by on a small salary||get – got – got|
+run out|phrasal verb|تمام شدن|Our time has run out.|/ˌrʌn ˈaʊt/|to be used up; to have none left|be used up||run out of time/money||run – ran – run|
+account for|phrasal verb|توضیح دادن علت؛ (درصدی) را تشکیل دادن|Women account for 60% of the students in this course.|UK /əˈkaʊnt fɔː(r)/ · US /əˈkaʊnt fɔːr/|to explain the reason for; to form a part of|explain; make up||account for 20% of sth||account – accounted – accounted|
+act as|phrasal verb|نقش ... را داشتن، به عنوان ... عمل کردن|The old school now acts as a community centre.|/ˈækt æz/|to have a particular role or use|serve as, function as||act as a guide||act – acted – acted|
+agree to|phrasal verb|(با پیشنهاد یا درخواستی) موافقت کردن|The manager agreed to my request for a day off.|/əˈɡriː tə/|to say yes to a request or plan|accept, consent to|refuse|agree to a plan, agree to do sth||agree – agreed – agreed|
+aim at|phrasal verb|هدف گرفتن؛ برای ... طراحی شدن|The new TV show is aimed at teenagers.|/ˈeɪm æt/|to point at a target; to be intended for|target, be intended for||be aimed at young people||aim – aimed – aimed|
+allow for|phrasal verb|در نظر گرفتن، حساب کردن|Allow for traffic when you plan your journey.|UK /əˈlaʊ fɔː(r)/ · US /əˈlaʊ fɔːr/|to consider something when planning|take into account||allow for delays||allow – allowed – allowed|
+amount to|phrasal verb|بالغ شدن بر، رسیدن به (مقدار)|Our monthly bills amount to about ten million tomans.|/əˈmaʊnt tə/|to add up to a total; to be the same as|total, come to||amount to $1 million||amount – amounted – amounted|
+aspire to|phrasal verb|آرزوی رسیدن به ... داشتن|Many young people aspire to a career in medicine.|UK /əˈspaɪə tə/ · US /əˈspaɪər tə/|to have a strong wish to achieve something|aim for, hope for||aspire to a career in medicine|aspiration (n)|aspire – aspired – aspired|formal
+attribute to|phrasal verb|نسبت دادن به، ناشی از ... دانستن|Doctors attribute his good health to regular exercise.|/əˈtrɪbjuːt tə/|to say that something is caused by|put down to, ascribe to||attribute success to hard work|attribution (n)|attribute – attributed – attributed|formal
+base on|phrasal verb|بر اساس ... ساختن|The film is based on a true story.|/ˈbeɪs ɒn/|to use something as the starting point for|found on, build on||be based on facts/a true story|basis (n)|base – based – based|
+be into|phrasal verb|به ... علاقه داشتن (غیررسمی)|My brother is really into football.|/bi ˈɪntuː/|to be very interested in|be keen on, like|dislike|be into music/sport||be – was/were – been|informal
+believe in|phrasal verb|به ... اعتقاد داشتن|I believe in hard work.|/bɪˈliːv ɪn/|to be sure that something exists or is good|have faith in|doubt|believe in God, believe in yourself|belief (n)|believe – believed – believed|
+belong to|phrasal verb|مال ... بودن؛ عضو ... بودن|This phone belongs to my sister.|UK /bɪˈlɒŋ tə/ · US /bɪˈlɔːŋ tə/|to be owned by; to be a member of|be owned by||belong to a club|belongings (n)|belong – belonged – belonged|
+bring about|phrasal verb|باعث (تغییر) شدن|The internet has brought about huge changes in education.|/ˌbrɪŋ əˈbaʊt/|to cause something to happen|cause, lead to||bring about change||bring – brought – brought|
+bring back|phrasal verb|برگرداندن؛ (خاطره) را زنده کردن|This song brings back memories of my childhood.|/ˌbrɪŋ ˈbæk/|to return something; to make you remember|return; recall||bring back memories||bring – brought – brought|
+bring in|phrasal verb|(قانون یا سیستم جدید) را اجرا کردن؛ درآمد آوردن|The government brought in a new tax last year.|/ˌbrɪŋ ˈɪn/|to introduce a new law or system; to earn|introduce; earn|abolish|bring in a new law||bring – brought – brought|
+bring out|phrasal verb|(محصول) را عرضه کردن|The company is bringing out a new phone in June.|/ˌbrɪŋ ˈaʊt/|to produce and sell a new product|release, launch|withdraw|bring out a new model||bring – brought – brought|
+build up|phrasal verb|کم‌کم افزایش دادن یا ساختن|Exercise helps you build up your strength.|/ˌbɪld ˈʌp/|to increase or develop gradually|develop, increase|reduce|build up strength/confidence|build-up (n)|build – built – built|
+call for|phrasal verb|خواستار ... شدن؛ لازم داشتن|Experts are calling for stricter rules on plastic.|UK /ˈkɔːl fɔː(r)/ · US /ˈkɔːl fɔːr/|to demand publicly; to need|demand; require||call for action/change||call – called – called|
+call on|phrasal verb|از کسی خواستن (رسمی)؛ سر زدن به|The minister called on companies to cut prices.|UK /ˈkɔːl ɒn/ · US /ˈkɔːl ɑːn/|to formally ask someone to do something; to visit|urge; visit||call on the government to act||call – called – called|formal
+care for|phrasal verb|مراقبت کردن از|Nurses care for patients day and night.|UK /ˈkeə fɔː(r)/ · US /ˈker fɔːr/|to look after someone who is ill, old or young|look after, take care of|neglect|care for elderly parents||care – cared – cared|
+carry out|phrasal verb|انجام دادن، اجرا کردن|The scientists carried out an experiment.|/ˌkæri ˈaʊt/|to do a task, study or plan|conduct, perform||carry out research/a survey||carry – carried – carried|
+catch up|phrasal verb|عقب‌افتادگی را جبران کردن|I missed two classes, so I need to catch up.|/ˌkætʃ ˈʌp/|to reach the same level after being behind|close the gap|fall behind|catch up on work||catch – caught – caught|
+cater for|phrasal verb|نیازهای ... را تأمین کردن|The hotel caters for families with young children.|UK /ˈkeɪtə fɔː(r)/ · US /ˈkeɪtər fɔːr/|to provide what a group of people needs|provide for, serve||cater for all ages||cater – catered – catered|
+check in|phrasal verb|پذیرش گرفتن (هتل، فرودگاه)|We checked in at the hotel at three o'clock.|/ˌtʃek ˈɪn/|to report your arrival at a hotel or airport|register|check out|check in at the airport|check-in (n)|check – checked – checked|
+check out|phrasal verb|تسویه کردن و ترک کردن (هتل)؛ بررسی کردن|We have to check out before noon.|/ˌtʃek ˈaʊt/|to pay and leave a hotel; to look at something|leave; examine|check in|check out of a hotel, check it out|checkout (n)|check – checked – checked|
+cheer up|phrasal verb|خوشحال کردن یا شدن|Cheer up! The exam wasn't that bad.|UK /ˌtʃɪər ˈʌp/ · US /ˌtʃɪr ˈʌp/|to become or make someone happier|brighten up|depress|cheer sb up||cheer – cheered – cheered|
+clear up|phrasal verb|مرتب کردن؛ (هوا) باز شدن؛ (مشکل) حل کردن|The weather cleared up in the afternoon.|UK /ˌklɪər ˈʌp/ · US /ˌklɪr ˈʌp/|to tidy; (of weather) to become bright; to solve|tidy; resolve||clear up a mess/a misunderstanding||clear – cleared – cleared|
+close down|phrasal verb|تعطیل شدن برای همیشه|The old cinema closed down last year.|UK /ˌkləʊz ˈdaʊn/ · US /ˌkloʊz ˈdaʊn/|(of a business) to stop operating permanently|shut down|open, set up|the factory closed down||close – closed – closed|
+come about|phrasal verb|اتفاق افتادن، پیش آمدن|How did this situation come about?|/ˌkʌm əˈbaʊt/|to happen|happen, occur||how did this come about?||come – came – come|
+come along|phrasal verb|همراه آمدن؛ پیشرفت کردن|We're going to the park. Do you want to come along?|UK /ˌkʌm əˈlɒŋ/ · US /ˌkʌm əˈlɔːŋ/|to go somewhere with someone; to make progress|come with; progress||come along with us||come – came – come|
+come around|phrasal verb|نظرش را عوض کردن (و موافق شدن)؛ سر زدن|My father didn't like the idea at first, but he came around.|/ˌkʌm əˈraʊnd/|to change your opinion and agree; to visit|change your mind; visit||come around to an idea||come – came – come|
+come back|phrasal verb|برگشتن|When are you coming back from your trip?|/ˌkʌm ˈbæk/|to return|return|go away|come back home|comeback (n)|come – came – come|
+come down|phrasal verb|پایین آمدن، کاهش یافتن|The price of laptops has come down a lot.|/ˌkʌm ˈdaʊn/|to fall or decrease|fall, drop|go up|prices came down||come – came – come|
+come from|phrasal verb|اهل ... بودن؛ از ... آمدن|Most of our fruit comes from the south.|UK /ˈkʌm frɒm/ · US /ˈkʌm frʌm/|to be born in or have a place as your home; to start in|originate in||come from Iran||come – came – come|
+come out|phrasal verb|منتشر شدن، عرضه شدن؛ معلوم شدن|Her new book comes out next month.|/ˌkʌm ˈaʊt/|to be published or available; to become known|be released; be revealed||the book came out in 2020||come – came – come|
+come up|phrasal verb|مطرح شدن؛ پیش آمدن|A problem has come up at work, so I'll be late.|/ˌkʌm ˈʌp/|to be mentioned; to happen unexpectedly|arise, crop up||the topic came up, something came up||come – came – come|
+come up against|phrasal verb|با (مشکل یا مخالفت) روبه‌رو شدن|The plan came up against strong opposition.|/ˌkʌm ˈʌp əˌɡenst/|to have to deal with a difficulty|face, encounter||come up against problems/opposition||come – came – come|
+come up with|phrasal verb|(ایده یا راه‌حل) پیدا کردن|She came up with a great idea for the project.|/ˌkʌm ˈʌp wɪð/|to think of an idea or plan|think of, devise||come up with a solution||come – came – come|
+consist of|phrasal verb|تشکیل شدن از|The test consists of four parts.|/kənˈsɪst əv/|to be formed from|be made up of, comprise||consist of three parts||consist – consisted – consisted|
+count on|phrasal verb|روی کسی حساب کردن|You can always count on me.|UK /ˈkaʊnt ɒn/ · US /ˈkaʊnt ɑːn/|to rely on someone|rely on, depend on||you can count on me||count – counted – counted|
+cut down|phrasal verb|(درخت) بریدن؛ کم کردن|They cut down hundreds of trees to build the road.|/ˌkʌt ˈdaʊn/|to make a tree fall by cutting; to reduce|fell; reduce|plant; increase|cut down trees||cut – cut – cut|
+deal with|phrasal verb|رسیدگی کردن به، کنار آمدن با|How do you deal with stress before exams?|/ˈdiːl wɪð/|to take action about a problem|handle, tackle|ignore|deal with a complaint||deal – dealt – dealt|
+depend on|phrasal verb|بستگی داشتن به؛ متکی بودن به|Our plans depend on the weather.|UK /dɪˈpend ɒn/ · US /dɪˈpend ɑːn/|to be decided by; to need for support|rely on; be determined by||it depends on the weather|dependent (adj), dependence (n)|depend – depended – depended|
+dispose of|phrasal verb|دور انداختن، از شر ... خلاص شدن|Batteries must be disposed of carefully.|UK /dɪˈspəʊz əv/ · US /dɪˈspoʊz əv/|to get rid of something|get rid of, throw away|keep|dispose of waste|disposal (n), disposable (adj)|dispose – disposed – disposed|formal
+do up|phrasal verb|بستن (دکمه، زیپ)؛ نوسازی کردن (خانه)|They bought an old house and did it up.|/ˌduː ˈʌp/|to fasten; to repair and decorate an old building|fasten; renovate|undo|do up a coat, do up a house||do – did – done|informal
+do without|phrasal verb|بدون ... سر کردن|I can't do without my morning tea.|/ˌduː wɪˈðaʊt/|to manage without something|manage without, go without||can't do without my phone||do – did – done|
+draw up|phrasal verb|(برنامه یا قرارداد) تهیه کردن|We drew up a list of things to buy.|/ˌdrɔː ˈʌp/|to prepare a written plan or document|prepare, draft||draw up a plan/contract||draw – drew – drawn|
+eat out|phrasal verb|بیرون غذا خوردن (رستوران)|We usually eat out on Thursday evenings.|/ˌiːt ˈaʊt/|to eat in a restaurant|dine out|eat in|eat out once a week||eat – ate – eaten|
+engage in|phrasal verb|مشغول ... شدن، شرکت کردن در|Students are encouraged to engage in sports.|/ɪnˈɡeɪdʒ ɪn/|to take part in an activity|take part in, participate in||engage in physical activity|engagement (n)|engage – engaged – engaged|formal
+enter into|phrasal verb|وارد (قرارداد یا بحث) شدن|The two companies entered into an agreement.|/ˈentər ˌɪntuː/|to start an agreement or discussion|begin, embark on||enter into an agreement||enter – entered – entered|formal
+even out|phrasal verb|یکنواخت شدن، متعادل شدن|Prices went up and down but evened out at the end of the year.|/ˌiːvn ˈaʊt/|to become level or equal|level out, balance||prices evened out||even – evened – evened|
+fall apart|phrasal verb|از هم پاشیدن، خراب شدن|My old shoes are falling apart.|UK /ˌfɔːl əˈpɑːt/ · US /ˌfɔːl əˈpɑːrt/|to break into pieces; to stop working well|collapse, break down||the old chair fell apart||fall – fell – fallen|
+fall back on|phrasal verb|(در مواقع سختی) به ... متکی شدن|It's good to have some savings to fall back on.|UK /ˌfɔːl ˈbæk ɒn/ · US /ˌfɔːl ˈbæk ɑːn/|to use something when other things fail|rely on, resort to||fall back on savings||fall – fell – fallen|
+fill out|phrasal verb|پر کردن (فرم)|Please fill out this application form.|/ˌfɪl ˈaʊt/|to complete a form|fill in, complete||fill out an application form||fill – filled – filled|
+find out|phrasal verb|فهمیدن، پی بردن|I found out that the shop was closed on Fridays.|/ˌfaɪnd ˈaʊt/|to discover information|discover, learn||find out the truth, find out about sth||find – found – found|
+finish off|phrasal verb|تمام کردن (بخش آخر)|Let me finish off this email and then we can go.|UK /ˌfɪnɪʃ ˈɒf/ · US /ˌfɪnɪʃ ˈɔːf/|to complete the last part of something|complete, finish|start|finish off a report||finish – finished – finished|
+fit in|phrasal verb|جا افتادن، با بقیه جور شدن|It took me a few months to fit in at my new school.|/ˌfɪt ˈɪn/|to feel accepted in a group; to find time for|belong; find time for|stand out|fit in at a new school||fit – fitted/fit – fitted/fit|
+focus on|phrasal verb|تمرکز کردن روی|Today we will focus on writing skills.|UK /ˈfəʊkəs ɒn/ · US /ˈfoʊkəs ɑːn/|to give attention to one thing|concentrate on|ignore|focus on your studies|focus (n)|focus – focused – focused|
+get across|phrasal verb|(منظور) را رساندن، فهماندن|He found it hard to get his message across.|UK /ˌɡet əˈkrɒs/ · US /ˌɡet əˈkrɔːs/|to make an idea understood|communicate, convey||get your message across||get – got – got|
+get at|phrasal verb|منظور داشتن (غیررسمی)؛ دسترسی پیدا کردن|What are you getting at?|/ˈɡet æt/|to suggest something indirectly; to reach|mean, imply; reach||what are you getting at?||get – got – got|informal
+get away with|phrasal verb|قسر در رفتن، بدون مجازات ماندن|He cheated in the test and got away with it.|/ˌɡet əˈweɪ wɪð/|to do something wrong and not be punished|escape punishment||get away with cheating||get – got – got|informal
+get back|phrasal verb|برگشتن؛ پس گرفتن|What time did you get back last night?|/ˌɡet ˈbæk/|to return; to have something again|return; recover||get back home, get your money back||get – got – got|
+get in|phrasal verb|سوار (ماشین) شدن؛ وارد شدن؛ رسیدن|Get in the car, we're late!|/ˌɡet ˈɪn/|to enter a car; to arrive; to be chosen|enter; arrive|get out|get in the car||get – got – got|
+get out of|phrasal verb|پیاده شدن از (ماشین)؛ از زیر (کاری) در رفتن|He always tries to get out of washing the dishes.|/ˌɡet ˈaʊt əv/|to leave a car; to avoid doing something|leave; avoid|get into|get out of the car, get out of doing homework||get – got – got|informal
+get round to|phrasal verb|بالاخره وقت کردن برای انجام کاری|I finally got round to cleaning my room.|/ˌɡet ˈraʊnd tə/|to finally do something you have wanted to do|find time for||get round to cleaning||get – got – got|informal
+get through|phrasal verb|از (دوره‌ی سخت) گذشتن؛ قبول شدن؛ تماس برقرار کردن|She got through the exam with a good score.|/ˌɡet ˈθruː/|to survive a difficult time; to pass; to reach someone by phone|survive; pass||get through a hard time, get through an exam||get – got – got|
+give away|phrasal verb|مجانی دادن، بخشیدن؛ لو دادن|He gave away all his old books to the library.|/ˌɡɪv əˈweɪ/|to give something free; to tell a secret|donate; reveal|keep|give away clothes, give away a secret|giveaway (n)|give – gave – given|
+give back|phrasal verb|پس دادن|Can you give back the book I lent you?|/ˌɡɪv ˈbæk/|to return something to its owner|return|keep|give back a book||give – gave – given|
+give in|phrasal verb|تسلیم شدن، کوتاه آمدن|My parents finally gave in and bought me a phone.|/ˌɡɪv ˈɪn/|to stop fighting or arguing and accept|surrender, yield|resist|give in to pressure||give – gave – given|
+give up|phrasal verb|ترک کردن (عادت)؛ دست کشیدن|Don't give up; you're almost there.|/ˌɡɪv ˈʌp/|to stop doing something; to stop trying|quit, stop|take up, continue|give up smoking, never give up||give – gave – given|
+go back|phrasal verb|برگشتن|I'd love to go back to Kish one day.|UK /ˌɡəʊ ˈbæk/ · US /ˌɡoʊ ˈbæk/|to return|return||go back home, go back to work||go – went – gone|
+go into|phrasal verb|وارد (شغل یا جزئیات) شدن|I won't go into details now.|UK /ˌɡəʊ ˈɪntuː/ · US /ˌɡoʊ ˈɪntuː/|to start working in a profession; to discuss in detail|enter; discuss||go into teaching, go into detail||go – went – gone|
+go over|phrasal verb|مرور کردن، بررسی کردن|Let's go over the answers together.|UK /ˌɡəʊ ˈəʊvə(r)/ · US /ˌɡoʊ ˈoʊvər/|to check or review carefully|review, revise||go over your notes||go – went – gone|
+go through|phrasal verb|تحمل کردن (دوره‌ی سخت)؛ با دقت بررسی کردن|The country went through a difficult time in the 1990s.|UK /ˌɡəʊ ˈθruː/ · US /ˌɡoʊ ˈθruː/|to experience something difficult; to examine carefully|experience, undergo; examine||go through a hard time||go – went – gone|
+go together|phrasal verb|به هم آمدن، با هم جور بودن|Do these colours go together?|UK /ˌɡəʊ təˈɡeðə(r)/ · US /ˌɡoʊ təˈɡeðər/|to look or taste good together|match|clash|these colours go together||go – went – gone|
+hand out|phrasal verb|پخش کردن، توزیع کردن|The teacher handed out the test papers.|/ˌhænd ˈaʊt/|to give things to each person in a group|distribute, give out|collect|hand out leaflets|handout (n)|hand – handed – handed|
+have on|phrasal verb|به تن داشتن، پوشیده بودن|She had on a blue dress.|UK /ˌhæv ˈɒn/ · US /ˌhæv ˈɑːn/|to wear|wear||have a coat on||have – had – had|
+head for|phrasal verb|به سمت ... رفتن|After class, we headed for the café.|UK /ˈhed fɔː(r)/ · US /ˈhed fɔːr/|to move towards a place|go towards, make for||head for home||head – headed – headed|
+hear from|phrasal verb|خبر داشتن از، پیام گرفتن از|Have you heard from Ali recently?|UK /ˈhɪə frɒm/ · US /ˈhɪr frʌm/|to receive news or a message from someone|get news from||look forward to hearing from you||hear – heard – heard|
+help out|phrasal verb|کمک کردن (به‌خصوص در شرایط سخت)|My cousin helps out in her father's shop.|/ˌhelp ˈaʊt/|to help, especially in a difficult situation|assist||help out with the housework||help – helped – helped|informal
+hold on to|phrasal verb|محکم نگه داشتن؛ از دست ندادن|Hold on to the rail when the bus moves.|UK /ˌhəʊld ˈɒn tə/ · US /ˌhoʊld ˈɑːn tə/|to keep holding; to keep and not lose|keep, cling to|let go of|hold on to your dreams||hold – held – held|
+hold up|phrasal verb|معطل کردن، عقب انداختن|Sorry I'm late. I was held up in traffic.|UK /ˌhəʊld ˈʌp/ · US /ˌhoʊld ˈʌp/|to delay|delay||be held up in traffic|hold-up (n)|hold – held – held|
+join in|phrasal verb|(در فعالیت) شرکت کردن، همراه شدن|Everyone joined in the singing.|/ˌdʒɔɪn ˈɪn/|to take part in an activity with others|take part, participate||join in the game||join – joined – joined|
+keep from|phrasal verb|مانع ... شدن؛ (چیزی را) از کسی پنهان کردن|The noise kept me from sleeping.|UK /ˈkiːp frɒm/ · US /ˈkiːp frʌm/|to stop someone doing something; to not tell someone something|prevent; hide||keep sb from doing sth||keep – kept – kept|
+keep on|phrasal verb|ادامه دادن (+ ing)|He kept on talking during the film.|UK /ˌkiːp ˈɒn/ · US /ˌkiːp ˈɑːn/|to continue doing something|continue, carry on|stop|keep on trying||keep – kept – kept|
+lay off|phrasal verb|اخراج کردن (به دلیل نبود کار)|The factory laid off 200 workers.|UK /ˌleɪ ˈɒf/ · US /ˌleɪ ˈɔːf/|to stop employing workers because there is no work|dismiss, make redundant|hire, take on|lay off staff|lay-off (n)|lay – laid – laid|
+lead to|phrasal verb|منجر شدن به|Stress can lead to health problems.|/ˈliːd tə/|to cause or result in|cause, result in||lead to problems||lead – led – led|
+lead up to|phrasal verb|منجر شدن به؛ دوره‌ی قبل از ... بودن|In the weeks leading up to the exam, I studied every day.|/ˌliːd ˈʌp tə/|to come before and cause; to be the time before|precede||the days leading up to the exam||lead – led – led|
+let down|phrasal verb|ناامید کردن، دل کسی را شکستن|I promised to help him, and I don't want to let him down.|/ˌlet ˈdaʊn/|to disappoint someone|disappoint|support|let sb down|letdown (n)|let – let – let|
+let off|phrasal verb|بخشیدن، مجازات نکردن|The police let him off with a warning.|UK /ˌlet ˈɒf/ · US /ˌlet ˈɔːf/|to not punish someone|excuse, forgive|punish|let sb off with a warning||let – let – let|
+live on|phrasal verb|با (مقدار پول یا غذایی) زندگی کردن|It's hard to live on a student's income.|UK /ˈlɪv ɒn/ · US /ˈlɪv ɑːn/|to have a certain amount of money or food to live|survive on||live on a small income||live – lived – lived|
+live up to|phrasal verb|در حد (انتظار) بودن|The hotel didn't live up to our expectations.|/ˌlɪv ˈʌp tə/|to be as good as expected|meet, match|fall short of|live up to expectations||live – lived – lived|
+look ahead|phrasal verb|به آینده نگاه کردن، برنامه‌ریزی کردن|Looking ahead, we need more teachers in the future.|/ˌlʊk əˈhed/|to think about and plan for the future|plan ahead||look ahead to the future||look – looked – looked|
+look at|phrasal verb|نگاه کردن به؛ بررسی کردن|In this essay, I will look at both sides of the argument.|/ˈlʊk æt/|to turn your eyes towards; to examine|watch; examine, consider||look at the data||look – looked – looked|
+make up for|phrasal verb|جبران کردن|I worked on Saturday to make up for the day I missed.|UK /ˌmeɪk ˈʌp fɔː(r)/ · US /ˌmeɪk ˈʌp fɔːr/|to compensate for something bad or missing|compensate for||make up for lost time||make – made – made|
+miss out on|phrasal verb|(فرصتی) را از دست دادن|Don't miss out on this chance to travel.|UK /ˌmɪs ˈaʊt ɒn/ · US /ˌmɪs ˈaʊt ɑːn/|to lose a chance to do or have something good|lose, miss||miss out on an opportunity||miss – missed – missed|
+name after|phrasal verb|به نام ... نام‌گذاری کردن|The street is named after a famous poet.|UK /ˈneɪm ˌɑːftə(r)/ · US /ˈneɪm ˌæftər/|to give someone or something the name of another|||be named after a famous person||name – named – named|
+name for|phrasal verb|به اسم ... نام‌گذاری کردن (بیشتر آمریکایی)|The city was named for its first governor.|UK /ˈneɪm fɔː(r)/ · US /ˈneɪm fɔːr/|to give the name of another person or thing (mainly US)|name after||be named for sb||name – named – named|US
+pass on|phrasal verb|(پیام یا چیزی) را منتقل کردن|Please pass on my thanks to your mother.|UK /ˌpɑːs ˈɒn/ · US /ˌpæs ˈɑːn/|to give something to another person|transfer, hand on||pass on a message/knowledge||pass – passed – passed|
+pay back|phrasal verb|(قرض) را پس دادن|I'll pay you back next week.|/ˌpeɪ ˈbæk/|to return money you borrowed|repay|borrow|pay back a loan||pay – paid – paid|
+pick out|phrasal verb|انتخاب کردن، تشخیص دادن|She picked out a nice gift for her father.|/ˌpɪk ˈaʊt/|to choose; to recognise among others|select, choose; identify||pick out a dress||pick – picked – picked|
+play down|phrasal verb|کم‌اهمیت جلوه دادن|The company played down the problem.|/ˌpleɪ ˈdaʊn/|to make something seem less important|minimise, downplay|exaggerate, play up|play down the risks||play – played – played|
+put aside|phrasal verb|کنار گذاشتن (پول یا وقت)|I put aside some money every month.|/ˌpʊt əˈsaɪd/|to save money or time for later|save, set aside|spend|put aside money for a holiday||put – put – put|
+put forward|phrasal verb|(پیشنهاد یا نظر) مطرح کردن|He put forward a new plan at the meeting.|UK /ˌpʊt ˈfɔːwəd/ · US /ˌpʊt ˈfɔːrwərd/|to suggest an idea or plan|propose, suggest|withdraw|put forward a proposal||put – put – put|
+put off|phrasal verb|به تعویق انداختن؛ دلسرد کردن|Don't put off your homework until tomorrow.|UK /ˌpʊt ˈɒf/ · US /ˌpʊt ˈɔːf/|to delay; to make someone not want something|postpone; discourage||put off a meeting, be put off by sth|off-putting (adj)|put – put – put|
+put on|phrasal verb|پوشیدن؛ روشن کردن؛ (وزن) اضافه کردن|Put on your coat; it's cold outside.|UK /ˌpʊt ˈɒn/ · US /ˌpʊt ˈɑːn/|to dress in; to switch on; to gain weight|wear; switch on; gain|take off; switch off; lose|put on a coat, put on weight||put – put – put|
+put up|phrasal verb|نصب کردن؛ (قیمت) بالا بردن؛ جا دادن (مهمان)|They put up posters all over the city.|/ˌpʊt ˈʌp/|to fix on a wall; to raise; to let someone stay|hang; raise; accommodate|take down; lower|put up a sign, put up prices||put – put – put|
+refer to|phrasal verb|اشاره کردن به؛ مراجعه کردن به|The chart refers to the year 2020.|UK /rɪˈfɜː tə/ · US /rɪˈfɜːr tə/|to mention; to look at for information|mention; consult||refer to a dictionary|reference (n)|refer – referred – referred|
+relate to|phrasal verb|مربوط بودن به؛ درک کردن و هم‌ذات‌پنداری|Many young people can relate to the main character.|/rɪˈleɪt tə/|to be connected with; to understand someone's feelings|concern; identify with||relate to sb's problems|relation (n), relationship (n)|relate – related – related|
+result in|phrasal verb|منجر شدن به، نتیجه دادن|The heavy rain resulted in floods.|/rɪˈzʌlt ɪn/|to cause a particular result|lead to, cause||result in an increase||result – resulted – resulted|
+rule out|phrasal verb|رد کردن (احتمال)، کنار گذاشتن|The doctor ruled out a serious illness.|/ˌruːl ˈaʊt/|to decide that something is not possible|exclude, eliminate|consider|rule out the possibility||rule – ruled – ruled|
+see to|phrasal verb|رسیدگی کردن به، ترتیب ... را دادن|Don't worry about the tickets; I'll see to it.|/ˈsiː tə/|to deal with or take care of|deal with, attend to|neglect|see to a problem||see – saw – seen|
+send for|phrasal verb|(کسی را) خبر کردن، احضار کردن|We sent for a doctor.|UK /ˈsend fɔː(r)/ · US /ˈsend fɔːr/|to ask someone to come|call, summon||send for a doctor||send – sent – sent|
+send off|phrasal verb|فرستادن (با پست)؛ (در ورزش) اخراج کردن|I sent off my application yesterday.|UK /ˌsend ˈɒf/ · US /ˌsend ˈɔːf/|to post; to order a player to leave the field|post; dismiss||send off a letter, be sent off||send – sent – sent|
+send away for|phrasal verb|با نامه یا اینترنت سفارش دادن|I sent away for a free sample.|UK /ˌsend əˈweɪ fɔː(r)/ · US /ˌsend əˈweɪ fɔːr/|to order something by post or online|order||send away for a catalogue||send – sent – sent|
+send out|phrasal verb|فرستادن (برای افراد زیاد)|The school sent out letters to all parents.|/ˌsend ˈaʊt/|to send to many people|distribute, issue||send out invitations||send – sent – sent|
+set aside|phrasal verb|کنار گذاشتن (پول، زمان، زمین)|Try to set aside an hour a day for reading.|/ˌset əˈsaɪd/|to save for a special purpose|reserve, put aside||set aside time/money/land||set – set – set|
+set out|phrasal verb|راه افتادن؛ (با هدفی) شروع کردن؛ شرح دادن|We set out early in the morning.|/ˌset ˈaʊt/|to start a journey; to begin with an aim; to explain|set off; aim; present||set out on a journey, set out to do sth||set – set – set|
+settle down|phrasal verb|ساکن شدن، سر و سامان گرفتن؛ آرام شدن|He wants to settle down and start a family.|/ˌsetl ˈdaʊn/|to start a quiet life in one place; to become calm|settle; calm down||settle down and have a family||settle – settled – settled|
+settle into|phrasal verb|به جای جدید عادت کردن|She soon settled into her new job.|/ˌsetl ˈɪntuː/|to get used to a new place or job|adjust to||settle into a new job||settle – settled – settled|
+speak out|phrasal verb|علناً نظر دادن (به‌خصوص مخالفت)|Some doctors spoke out against the new law.|/ˌspiːk ˈaʊt/|to say your opinion publicly, especially against something|speak up||speak out against injustice||speak – spoke – spoken|
+speak up|phrasal verb|بلندتر حرف زدن؛ نظر خود را گفتن|Could you speak up, please? I can't hear you.|/ˌspiːk ˈʌp/|to speak louder; to give your opinion|speak louder; speak out||please speak up||speak – spoke – spoken|
+stand by|phrasal verb|حمایت کردن؛ آماده بودن|My family stood by me in difficult times.|/ˌstænd ˈbaɪ/|to support someone; to be ready|support; be ready|abandon|stand by a friend|standby (n)|stand – stood – stood|
+stand up to|phrasal verb|ایستادگی کردن در برابر|You should stand up to bullies.|/ˌstænd ˈʌp tə/|to defend yourself against a strong person|resist, confront|give in to|stand up to a bully||stand – stood – stood|
+start afresh|phrasal verb|از نو شروع کردن|After the fire, they had to start afresh.|/ˌstɑːt əˈfreʃ/|to begin again in a new way|start over, begin again||||start – started – started|
+start over|phrasal verb|از اول شروع کردن|I made a mistake, so I had to start over.|UK /ˌstɑːt ˈəʊvə(r)/ · US /ˌstɑːrt ˈoʊvər/|to begin again from the start|start afresh, begin again||||start – started – started|US
+stay out of|phrasal verb|دخالت نکردن در، دور ماندن از|I try to stay out of their arguments.|/ˌsteɪ ˈaʊt əv/|to not get involved|keep out of|get involved in|stay out of trouble||stay – stayed – stayed|
+stick at|phrasal verb|پشتکار داشتن در (کاری)|Learning a language is hard, but stick at it.|/ˈstɪk æt/|to keep working hard at something|persevere with, persist with|give up|stick at it||stick – stuck – stuck|informal
+stick out|phrasal verb|بیرون زدن؛ توی چشم بودن|His red jacket really stuck out in the crowd.|/ˌstɪk ˈaʊt/|to come out from a surface; to be easy to notice|protrude; stand out||stick out like a sore thumb||stick – stuck – stuck|
+stick to|phrasal verb|پایبند ماندن به|Try to stick to your study plan.|/ˈstɪk tə/|to continue doing what you planned|keep to, follow|abandon|stick to a plan/diet||stick – stuck – stuck|
+stick together|phrasal verb|کنار هم ماندن، از هم حمایت کردن|Our family always sticks together.|UK /ˌstɪk təˈɡeðə(r)/ · US /ˌstɪk təˈɡeðər/|to stay together and support each other|support each other||||stick – stuck – stuck|informal
+save up|phrasal verb|پس‌انداز کردن (برای چیزی)|I'm saving up for a new laptop.|/ˌseɪv ˈʌp/|to keep money to buy something later|save|spend|save up for a car||save – saved – saved|
+switch off|phrasal verb|خاموش کردن؛ (ذهنی) استراحت کردن|Please switch off the lights when you leave.|UK /ˌswɪtʃ ˈɒf/ · US /ˌswɪtʃ ˈɔːf/|to turn off; to stop thinking about something|turn off; relax|switch on|switch off the light||switch – switched – switched|
+take away|phrasal verb|بردن، دور کردن؛ کم کردن|The waiter took away our plates.|/ˌteɪk əˈweɪ/|to remove; to subtract|remove; subtract|add|take away the pain|takeaway (n)|take – took – taken|
+take down|phrasal verb|یادداشت کردن؛ پایین آوردن|I took down his phone number.|/ˌteɪk ˈdaʊn/|to write down; to remove from a high place|note down; remove|put up|take down notes||take – took – taken|
+take in|phrasal verb|فهمیدن و به خاطر سپردن؛ فریب دادن|There was too much information to take in.|/ˌteɪk ˈɪn/|to understand and remember; to deceive|absorb, understand; deceive||take in information||take – took – taken|
+take on|phrasal verb|(مسئولیت یا کار) قبول کردن؛ استخدام کردن|The company is taking on new staff.|UK /ˌteɪk ˈɒn/ · US /ˌteɪk ˈɑːn/|to accept work or responsibility; to employ|accept, undertake; hire|turn down; lay off|take on responsibility, take on staff||take – took – taken|
+take out|phrasal verb|بیرون آوردن؛ (وام) گرفتن؛ بیرون بردن|They took out a loan to buy a house.|/ˌteɪk ˈaʊt/|to remove; to get a loan; to take someone to a restaurant etc.|remove; obtain||take out a loan||take – took – taken|
+take over|phrasal verb|کنترل یا مسئولیت را به دست گرفتن|A larger company took over the business.|UK /ˌteɪk ˈəʊvə(r)/ · US /ˌteɪk ˈoʊvər/|to take control of something|take control of, assume||take over a company|takeover (n)|take – took – taken|
+think about|phrasal verb|فکر کردن درباره‌ی|I'm thinking about changing my job.|/ˈθɪŋk əˌbaʊt/|to consider|consider||think about the future||think – thought – thought|
+think of|phrasal verb|به فکر ... افتادن؛ نظر داشتن درباره‌ی|What do you think of the new teacher?|/ˈθɪŋk əv/|to have an idea; to have an opinion about|come up with; regard||think of a plan, what do you think of…?||think – thought – thought|
+think over|phrasal verb|درباره‌ی چیزی خوب فکر کردن|Think it over and give me your answer tomorrow.|UK /ˌθɪŋk ˈəʊvə(r)/ · US /ˌθɪŋk ˈoʊvər/|to consider carefully before deciding|consider, reflect on||think over an offer||think – thought – thought|
+throw away|phrasal verb|دور انداختن|Don't throw away plastic bottles; recycle them.|/ˌθrəʊ əˈweɪ/|to get rid of something you do not want|discard, dispose of|keep|throw away rubbish|throwaway (adj)|throw – threw – thrown|
+throw out|phrasal verb|دور انداختن؛ بیرون کردن|We threw out all the old furniture.|/ˌθrəʊ ˈaʊt/|to get rid of; to make someone leave|discard; expel|keep|throw out old clothes||throw – threw – thrown|
+try out|phrasal verb|امتحان کردن (چیز جدید)|I'd like to try out the new app.|/ˌtraɪ ˈaʊt/|to test something new|test||try out a new recipe|tryout (n)|try – tried – tried|
+turn into|phrasal verb|تبدیل شدن به|The small village has turned into a busy town.|UK /ˌtɜːn ˈɪntuː/ · US /ˌtɜːrn ˈɪntuː/|to change and become something else|become, change into||turn into a city||turn – turned – turned|
+turn out|phrasal verb|معلوم شدن؛ (در پایان) ... از آب درآمدن|The test turned out to be easier than I thought.|UK /ˌtɜːn ˈaʊt/ · US /ˌtɜːrn ˈaʊt/|to happen in a particular way; to be discovered to be|prove, end up||it turned out that, turn out well|turnout (n)|turn – turned – turned|
+turn to|phrasal verb|(برای کمک) سراغ کسی رفتن|When I have a problem, I turn to my sister.|UK /ˈtɜːn tə/ · US /ˈtɜːrn tə/|to go to someone for help|rely on, approach||turn to sb for help||turn – turned – turned|
+use up|phrasal verb|تمام کردن، مصرف کردن (همه‌اش)|We've used up all the milk.|/ˌjuːz ˈʌp/|to use all of something|exhaust, finish||use up resources||use – used – used|
+wake up|phrasal verb|بیدار شدن|I usually wake up at six.|/ˌweɪk ˈʌp/|to stop sleeping|awaken|fall asleep|wake up early||wake – woke – woken|
+work at|phrasal verb|روی (بهتر شدن) چیزی کار کردن|You need to work at your pronunciation.|UK /ˈwɜːk æt/ · US /ˈwɜːrk æt/|to try hard to improve something|work on||work at your English||work – worked – worked|
+write up|phrasal verb|(گزارش) را کامل و مرتب نوشتن|I have to write up my notes after the lecture.|/ˌraɪt ˈʌp/|to write a full report from notes|write out||write up a report|write-up (n)|write – wrote – written|
 `},
 {id:"irr", base:7000000, name:"فعل‌های بی‌قاعده", desc:"شکل ساده، گذشته و قسمت سوم همه‌ی فعل‌های بی‌قاعده‌ی رایج (فهرست کتاب Grammar for IELTS)، با معنی و مثال.", w:`
-be – was/were – been|irregular verb|بودن|I was tired yesterday, but I have been fine today.
-beat – beat – beaten|irregular verb|شکست دادن؛ زدن|Our team beat them last week; we have never been beaten at home.
-become – became – become|irregular verb|شدن|She became a teacher in 2015.
-begin – began – begun|irregular verb|شروع کردن، شروع شدن|The class began at nine and the test has just begun.
-bend – bent – bent|irregular verb|خم کردن، خم شدن|He bent down to pick up the pen.
-bet – bet – bet|irregular verb|شرط بستن|I bet you can't finish it in an hour.
-bite – bit – bitten|irregular verb|گاز گرفتن|The dog bit my hand. I've never been bitten before.
-bleed – bled – bled|irregular verb|خونریزی کردن|His knee bled after he fell off his bike.
-blow – blew – blown|irregular verb|وزیدن؛ فوت کردن|The wind blew all night and many trees were blown down.
-break – broke – broken|irregular verb|شکستن|I broke my phone screen. It's broken again!
-bring – brought – brought|irregular verb|آوردن|She brought some cake to the party.
-build – built – built|irregular verb|ساختن|This bridge was built in 1990.
-burn – burnt/burned – burnt/burned|irregular verb|سوختن، سوزاندن|I burnt my finger while cooking.
-burst – burst – burst|irregular verb|ترکیدن|The balloon burst with a loud noise.
-buy – bought – bought|irregular verb|خریدن|I bought a new bag yesterday.
-catch – caught – caught|irregular verb|گرفتن؛ (اتوبوس) رسیدن به؛ (بیماری) گرفتن|I caught a cold last week.
-choose – chose – chosen|irregular verb|انتخاب کردن|Have you chosen a topic for your essay?
-come – came – come|irregular verb|آمدن|He came home late. Spring has come early this year.
-cost – cost – cost|irregular verb|هزینه داشتن|The tickets cost a lot of money.
-creep – crept – crept|irregular verb|آرام و یواشکی رفتن|The cat crept towards the bird.
-cut – cut – cut|irregular verb|بریدن|I cut my hair short last month.
-deal – dealt – dealt|irregular verb|رسیدگی کردن؛ (ورق) دادن|The manager dealt with the problem quickly.
-dig – dug – dug|irregular verb|کندن (زمین)|The workers dug a deep hole.
-do – did – done|irregular verb|انجام دادن|Have you done your homework? I did it last night.
-draw – drew – drawn|irregular verb|نقاشی کردن (با مداد)؛ کشیدن|My son drew a picture of our house.
-dream – dreamt/dreamed – dreamt/dreamed|irregular verb|خواب دیدن؛ آرزو داشتن|I dreamt about my exam last night.
-drink – drank – drunk|irregular verb|نوشیدن|I drank two glasses of water.
-drive – drove – driven|irregular verb|رانندگی کردن|We drove to Rasht last weekend.
-eat – ate – eaten|irregular verb|خوردن|Have you eaten lunch yet?
-fall – fell – fallen|irregular verb|افتادن|Prices have fallen since last year.
-feed – fed – fed|irregular verb|غذا دادن|She fed the birds in the park.
-feel – felt – felt|irregular verb|احساس کردن|I felt nervous before the interview.
-fight – fought – fought|irregular verb|جنگیدن، دعوا کردن|The two brothers fought over the remote control.
-find – found – found|irregular verb|پیدا کردن|I found my keys under the sofa.
-fly – flew – flown|irregular verb|پرواز کردن|We flew to Mashhad. Have you ever flown?
-forbid – forbade – forbidden|irregular verb|ممنوع کردن|Smoking is forbidden in this building.
-forget – forgot – forgotten|irregular verb|فراموش کردن|I forgot her birthday. I've never forgotten it before.
-forgive – forgave – forgiven|irregular verb|بخشیدن|She forgave him for being late.
-freeze – froze – frozen|irregular verb|یخ زدن|The lake froze last winter.
-get – got – got (US: gotten)|irregular verb|گرفتن، به دست آوردن؛ شدن|I got a good mark in the test.
-give – gave – given|irregular verb|دادن|My father gave me a watch.
-go – went – gone|irregular verb|رفتن|She went to Tabriz. She has gone for a week.
-grow – grew – grown|irregular verb|رشد کردن، بزرگ شدن؛ کاشتن|The city has grown quickly.
-hang – hung – hung|irregular verb|آویزان کردن|We hung the picture on the wall.
-have – had – had|irregular verb|داشتن؛ خوردن|We had dinner at a nice restaurant.
-hear – heard – heard|irregular verb|شنیدن|Have you heard the news?
-hide – hid – hidden|irregular verb|قایم کردن، پنهان شدن|The children hid behind the door.
-hit – hit – hit|irregular verb|زدن، برخورد کردن|A car hit the tree.
-hold – held – held|irregular verb|نگه داشتن؛ برگزار کردن|The meeting was held on Monday.
-hurt – hurt – hurt|irregular verb|آسیب زدن، درد کردن|I hurt my back at the gym.
-keep – kept – kept|irregular verb|نگه داشتن|She kept all her old letters.
-kneel – knelt – knelt|irregular verb|زانو زدن|He knelt down to tie his shoes.
-know – knew – known|irregular verb|دانستن، شناختن|I've known him for ten years.
-lay – laid – laid|irregular verb|گذاشتن، پهن کردن؛ (تخم) گذاشتن|She laid the baby on the bed.
-lead – led – led|irregular verb|رهبری کردن؛ منجر شدن|The guide led us through the old city.
-lean – leant/leaned – leant/leaned|irregular verb|تکیه دادن، خم شدن|He leant against the wall.
-learn – learnt/learned – learnt/learned|irregular verb|یاد گرفتن|I learnt to swim when I was seven.
-leave – left – left|irregular verb|ترک کردن، رفتن؛ جا گذاشتن|I left my umbrella on the bus.
-let – let – let|irregular verb|اجازه دادن|My parents let me travel alone last year.
-lie – lay – lain|irregular verb|دراز کشیدن|He lay on the beach all afternoon.
-light – lit – lit|irregular verb|روشن کردن (آتش، شمع)|We lit candles for the party.
-lose – lost – lost|irregular verb|گم کردن؛ باختن|I lost my wallet yesterday.
-make – made – made|irregular verb|ساختن، درست کردن|She made a cake for my birthday.
-mean – meant – meant|irregular verb|معنی دادن؛ منظور داشتن|Sorry, I didn't mean to hurt you.
-meet – met – met|irregular verb|ملاقات کردن، آشنا شدن|We met at university.
-pay – paid – paid|irregular verb|پرداختن|Have you paid the bill?
-put – put – put|irregular verb|گذاشتن|I put the milk in the fridge.
-read – read – read|irregular verb|خواندن (تلفظ گذشته: «رِد»)|I read that book last summer.
-ride – rode – ridden|irregular verb|سوار شدن، راندن (دوچرخه، اسب)|I rode my bike to work.
-ring – rang – rung|irregular verb|زنگ زدن، زنگ خوردن|The phone rang twice.
-rise – rose – risen|irregular verb|بالا رفتن، طلوع کردن|Unemployment rose sharply in 2020.
-run – ran – run|irregular verb|دویدن؛ اداره کردن|She ran five kilometres this morning.
-say – said – said|irregular verb|گفتن|He said he was busy.
-see – saw – seen|irregular verb|دیدن|I saw a great film last night.
-sell – sold – sold|irregular verb|فروختن|They sold their car last month.
-send – sent – sent|irregular verb|فرستادن|I sent you an email this morning.
-set – set – set|irregular verb|تنظیم کردن؛ قرار دادن؛ (خورشید) غروب کردن|I set my alarm for six.
-shake – shook – shaken|irregular verb|تکان دادن، لرزیدن|The building shook during the earthquake.
-shine – shone – shone|irregular verb|درخشیدن|The sun shone all day.
-shoot – shot – shot|irregular verb|شلیک کردن؛ فیلم‌برداری کردن|The film was shot in Isfahan.
-show – showed – shown|irregular verb|نشان دادن|The chart shows the number of visitors.
-shrink – shrank – shrunk|irregular verb|کوچک شدن، آب رفتن|My shirt shrank in the wash.
-shut – shut – shut|irregular verb|بستن|Please shut the door.
-sing – sang – sung|irregular verb|آواز خواندن|She sang at her sister's wedding.
-sink – sank – sunk|irregular verb|غرق شدن، فرو رفتن|The ship sank in the storm.
-sit – sat – sat|irregular verb|نشستن|We sat in the garden after dinner.
-sleep – slept – slept|irregular verb|خوابیدن|I slept for ten hours.
-slide – slid – slid|irregular verb|سُر خوردن|The children slid down the hill.
-smell – smelt/smelled – smelt/smelled|irregular verb|بو دادن، بو کردن|The kitchen smelt of fresh bread.
-speak – spoke – spoken|irregular verb|صحبت کردن|Have you spoken to the teacher?
-spell – spelt/spelled – spelt/spelled|irregular verb|هجی کردن|You've spelt my name wrong.
-spend – spent – spent|irregular verb|خرج کردن؛ (وقت) گذراندن|We spent a week in Kish.
-spill – spilt/spilled – spilt/spilled|irregular verb|ریختن (مایع)|I spilt coffee on my shirt.
-split – split – split|irregular verb|تقسیم کردن، شکافتن|We split the bill between four people.
-spoil – spoilt/spoiled – spoilt/spoiled|irregular verb|خراب کردن؛ لوس کردن|The rain spoilt our picnic.
-spread – spread – spread|irregular verb|پخش شدن، گسترش یافتن|The news spread quickly.
-spring – sprang – sprung|irregular verb|پریدن، جهیدن|The cat sprang onto the table.
-stand – stood – stood|irregular verb|ایستادن|We stood in the queue for an hour.
-steal – stole – stolen|irregular verb|دزدیدن|My bike was stolen last night.
-stick – stuck – stuck|irregular verb|چسباندن؛ گیر کردن|The car got stuck in the snow.
-sting – stung – stung|irregular verb|نیش زدن|A bee stung my arm.
-strike – struck – struck|irregular verb|ضربه زدن؛ (فکری) به ذهن رسیدن|An idea suddenly struck me.
-swear – swore – sworn|irregular verb|قسم خوردن؛ فحش دادن|He swore he was telling the truth.
-swell – swelled – swollen|irregular verb|ورم کردن|My ankle swelled after I fell.
-swim – swam – swum|irregular verb|شنا کردن|I swam in the sea every day of the holiday.
-swing – swung – swung|irregular verb|تاب خوردن، چرخیدن|The door swung open.
-take – took – taken|irregular verb|بردن، گرفتن؛ طول کشیدن|The journey took three hours.
-teach – taught – taught|irregular verb|درس دادن|My mother taught me to cook.
-tear – tore – torn|irregular verb|پاره کردن|I tore my jeans on a nail.
-tell – told – told|irregular verb|گفتن (به کسی)|She told me a funny story.
-think – thought – thought|irregular verb|فکر کردن|I thought the test was easy.
-throw – threw – thrown|irregular verb|پرتاب کردن|He threw the ball to his son.
-understand – understood – understood|irregular verb|فهمیدن|I didn't understand the question.
-wake – woke – woken|irregular verb|بیدار شدن، بیدار کردن|The noise woke me at midnight.
-wear – wore – worn|irregular verb|پوشیدن|She wore a red scarf.
-weep – wept – wept|irregular verb|گریستن (رسمی)|She wept when she heard the news.
-win – won – won|irregular verb|بردن، برنده شدن|Our team won the final.
-write – wrote – written|irregular verb|نوشتن|He has written three books.
+be – was/were – been|irregular verb|بودن|I was tired yesterday, but I have been fine today.|/biː/ – /wɒz, wɜː(r)/ – /biːn/|to exist; to have a quality or position|exist||be able to, be about to|being (n)|is/am/are · being|
+beat – beat – beaten|irregular verb|شکست دادن؛ زدن|Our team beat them last week; we have never been beaten at home.|/biːt/ – /biːt/ – /ˈbiːtn/|to defeat in a game; to hit many times|defeat; hit|lose to|beat a team, beat a record||beats · beating|
+become – became – become|irregular verb|شدن|She became a teacher in 2015.|/bɪˈkʌm/ – /bɪˈkeɪm/ – /bɪˈkʌm/|to start to be|get, turn into||become famous, become a doctor||becomes · becoming|
+begin – began – begun|irregular verb|شروع کردن، شروع شدن|The class began at nine and the test has just begun.|/bɪˈɡɪn/ – /bɪˈɡæn/ – /bɪˈɡʌn/|to start|start, commence|end, finish|begin to do sth, begin with|beginning (n), beginner (n)|begins · beginning|
+bend – bent – bent|irregular verb|خم کردن، خم شدن|He bent down to pick up the pen.|/bend/ – /bent/ – /bent/|to make or become curved; to move your body forward|curve, lean|straighten|bend down, bend the rules|bend (n)|bends · bending|
+bet – bet – bet|irregular verb|شرط بستن|I bet you can't finish it in an hour.|/bet/ – /bet/ – /bet/|to risk money on a result; to feel sure|gamble, wager||bet on sth, I bet (that)|bet (n)|bets · betting|informal: I bet
+bite – bit – bitten|irregular verb|گاز گرفتن|The dog bit my hand. I've never been bitten before.|/baɪt/ – /bɪt/ – /ˈbɪtn/|to cut with your teeth|nip, chew||bite your nails, be bitten by a dog|bite (n)|bites · biting|
+bleed – bled – bled|irregular verb|خونریزی کردن|His knee bled after he fell off his bike.|/bliːd/ – /bled/ – /bled/|to lose blood|||bleed heavily|blood (n), bleeding (n)|bleeds · bleeding|
+blow – blew – blown|irregular verb|وزیدن؛ فوت کردن|The wind blew all night and many trees were blown down.|UK /bləʊ/ – /bluː/ – /bləʊn/ · US /bloʊ/ – /bluː/ – /bloʊn/|(of wind) to move; to send air out of your mouth|||the wind blows, blow out candles|blow (n)|blows · blowing|
+break – broke – broken|irregular verb|شکستن|I broke my phone screen. It's broken again!|UK /breɪk/ – /brəʊk/ – /ˈbrəʊkən/ · US /breɪk/ – /broʊk/ – /ˈbroʊkən/|to separate into pieces; to stop working|smash; damage|fix, repair|break a record, break the law, break a promise|break (n), broken (adj)|breaks · breaking|
+bring – brought – brought|irregular verb|آوردن|She brought some cake to the party.|/brɪŋ/ – /brɔːt/ – /brɔːt/|to take something or someone with you to a place|carry, take|take away|bring sth to sb, bring about||brings · bringing|
+build – built – built|irregular verb|ساختن|This bridge was built in 1990.|/bɪld/ – /bɪlt/ – /bɪlt/|to make a building or structure|construct, erect|demolish|build a house, build confidence|building (n), builder (n)|builds · building|
+burn – burnt/burned – burnt/burned|irregular verb|سوختن، سوزاندن|I burnt my finger while cooking.|UK /bɜːn/ – /bɜːnt/ – /bɜːnt/ · US /bɜːrn/ – /bɜːrnd/ – /bɜːrnd/|to be on fire; to damage by fire or heat|||burn fossil fuels, burn calories|burn (n)|burns · burning|US mostly: burned
+burst – burst – burst|irregular verb|ترکیدن|The balloon burst with a loud noise.|UK /bɜːst/ – /bɜːst/ – /bɜːst/ · US /bɜːrst/ – /bɜːrst/ – /bɜːrst/|to break open suddenly|explode, pop||burst into tears, a burst pipe|burst (n)|bursts · bursting|
+buy – bought – bought|irregular verb|خریدن|I bought a new bag yesterday.|/baɪ/ – /bɔːt/ – /bɔːt/|to get something by paying|purchase|sell|buy sth for sb|buyer (n)|buys · buying|
+catch – caught – caught|irregular verb|گرفتن؛ (اتوبوس) رسیدن به؛ (بیماری) گرفتن|I caught a cold last week.|/kætʃ/ – /kɔːt/ – /kɔːt/|to take hold of something moving; to get on a bus or train; to get an illness|grab; take; get|miss; drop|catch a bus, catch a cold||catches · catching|
+choose – chose – chosen|irregular verb|انتخاب کردن|Have you chosen a topic for your essay?|UK /tʃuːz/ – /tʃəʊz/ – /ˈtʃəʊzn/ · US /tʃuːz/ – /tʃoʊz/ – /ˈtʃoʊzn/|to decide which one you want|select, pick||choose between, choose to do sth|choice (n)|chooses · choosing|
+come – came – come|irregular verb|آمدن|He came home late. Spring has come early this year.|/kʌm/ – /keɪm/ – /kʌm/|to move towards the speaker or a place|arrive, approach|go|come back, come true||comes · coming|
+cost – cost – cost|irregular verb|هزینه داشتن|The tickets cost a lot of money.|UK /kɒst/ – /kɒst/ – /kɒst/ · US /kɔːst/ – /kɔːst/ – /kɔːst/|to have a price; to cause a loss|||cost a lot, cost sb their job|cost (n), costly (adj)|costs · costing|
+creep – crept – crept|irregular verb|آرام و یواشکی رفتن|The cat crept towards the bird.|/kriːp/ – /krept/ – /krept/|to move slowly and quietly|sneak, tiptoe||creep into a room|creepy (adj)|creeps · creeping|
+cut – cut – cut|irregular verb|بریدن|I cut my hair short last month.|/kʌt/ – /kʌt/ – /kʌt/|to divide with a knife; to reduce|slice; reduce|increase|cut costs, cut down|cut (n)|cuts · cutting|
+deal – dealt – dealt|irregular verb|رسیدگی کردن؛ (ورق) دادن|The manager dealt with the problem quickly.|/diːl/ – /delt/ – /delt/|to take action about something; to give out cards|handle; distribute||deal with a problem|deal (n), dealer (n)|deals · dealing|
+dig – dug – dug|irregular verb|کندن (زمین)|The workers dug a deep hole.|/dɪɡ/ – /dʌɡ/ – /dʌɡ/|to make a hole in the ground|excavate||dig a hole||digs · digging|
+do – did – done|irregular verb|انجام دادن|Have you done your homework? I did it last night.|/duː/ – /dɪd/ – /dʌn/|to perform an action|perform, carry out||do homework, do your best|deed (n)|does · doing|
+draw – drew – drawn|irregular verb|نقاشی کردن (با مداد)؛ کشیدن|My son drew a picture of our house.|/drɔː/ – /druː/ – /drɔːn/|to make a picture with a pencil; to pull; to attract|sketch; pull; attract||draw a picture, draw attention, draw a conclusion|drawing (n)|draws · drawing|
+dream – dreamt/dreamed – dreamt/dreamed|irregular verb|خواب دیدن؛ آرزو داشتن|I dreamt about my exam last night.|/driːm/ – /dremt/ – /dremt/|to see pictures in your sleep; to hope for something|imagine, wish||dream about/of sth|dream (n)|dreams · dreaming|US mostly: dreamed
+drink – drank – drunk|irregular verb|نوشیدن|I drank two glasses of water.|/drɪŋk/ – /dræŋk/ – /drʌŋk/|to take liquid into your mouth|||drink water|drink (n)|drinks · drinking|
+drive – drove – driven|irregular verb|رانندگی کردن|We drove to Rasht last weekend.|UK /draɪv/ – /drəʊv/ – /ˈdrɪvn/ · US /draɪv/ – /droʊv/ – /ˈdrɪvn/|to control a car; to cause|steer; cause||drive to work, drive sb crazy|driver (n), drive (n)|drives · driving|
+eat – ate – eaten|irregular verb|خوردن|Have you eaten lunch yet?|/iːt/ – /et, eɪt/ – /ˈiːtn/|to put food in your mouth and swallow|consume||eat out, eat healthily||eats · eating|
+fall – fell – fallen|irregular verb|افتادن|Prices have fallen since last year.|/fɔːl/ – /fel/ – /ˈfɔːlən/|to drop down; to become less|drop; decrease|rise|fall down, fall asleep, fall in love|fall (n)|falls · falling|
+feed – fed – fed|irregular verb|غذا دادن|She fed the birds in the park.|/fiːd/ – /fed/ – /fed/|to give food to|nourish|starve|feed the cat, feed on sth|food (n)|feeds · feeding|
+feel – felt – felt|irregular verb|احساس کردن|I felt nervous before the interview.|/fiːl/ – /felt/ – /felt/|to experience an emotion or sensation; to touch|sense||feel tired, feel like doing sth|feeling (n)|feels · feeling|
+fight – fought – fought|irregular verb|جنگیدن، دعوا کردن|The two brothers fought over the remote control.|/faɪt/ – /fɔːt/ – /fɔːt/|to use force against someone; to try hard to stop something|battle, struggle||fight against crime, fight for rights|fight (n), fighter (n)|fights · fighting|
+find – found – found|irregular verb|پیدا کردن|I found my keys under the sofa.|/faɪnd/ – /faʊnd/ – /faʊnd/|to discover something you were looking for|discover, locate|lose|find out, find it difficult to|finding (n)|finds · finding|
+fly – flew – flown|irregular verb|پرواز کردن|We flew to Mashhad. Have you ever flown?|UK /flaɪ/ – /fluː/ – /fləʊn/ · US /flaɪ/ – /fluː/ – /floʊn/|to move through the air|||fly to London, time flies|flight (n)|flies · flying|
+forbid – forbade – forbidden|irregular verb|ممنوع کردن|Smoking is forbidden in this building.|UK /fəˈbɪd/ – /fəˈbæd/ – /fəˈbɪdn/ · US /fərˈbɪd/ – /fərˈbæd/ – /fərˈbɪdn/|to not allow|ban, prohibit|allow, permit|forbid sb to do sth|forbidden (adj)|forbids · forbidding|formal
+forget – forgot – forgotten|irregular verb|فراموش کردن|I forgot her birthday. I've never forgotten it before.|UK /fəˈɡet/ – /fəˈɡɒt/ – /fəˈɡɒtn/ · US /fərˈɡet/ – /fərˈɡɑːt/ – /fərˈɡɑːtn/|to not remember||remember|forget to do sth|forgetful (adj)|forgets · forgetting|
+forgive – forgave – forgiven|irregular verb|بخشیدن|She forgave him for being late.|UK /fəˈɡɪv/ – /fəˈɡeɪv/ – /fəˈɡɪvn/ · US /fərˈɡɪv/ – /fərˈɡeɪv/ – /fərˈɡɪvn/|to stop being angry with someone|pardon, excuse|blame|forgive sb for sth|forgiveness (n)|forgives · forgiving|
+freeze – froze – frozen|irregular verb|یخ زدن|The lake froze last winter.|UK /friːz/ – /frəʊz/ – /ˈfrəʊzn/ · US /friːz/ – /froʊz/ – /ˈfroʊzn/|to become ice; to stop moving|||water freezes at 0°C, frozen food|freezer (n), freezing (adj)|freezes · freezing|
+get – got – got (US: gotten)|irregular verb|گرفتن، به دست آوردن؛ شدن|I got a good mark in the test.|UK /ɡet/ – /ɡɒt/ – /ɡɒt/ · US /ɡet/ – /ɡɑːt/ – /ˈɡɑːtn/|to receive or obtain; to become|obtain, receive; become|give|get a job, get better, get married||gets · getting|informal in many uses
+give – gave – given|irregular verb|دادن|My father gave me a watch.|/ɡɪv/ – /ɡeɪv/ – /ˈɡɪvn/|to hand something to someone|provide, offer|take|give advice, give up||gives · giving|
+go – went – gone|irregular verb|رفتن|She went to Tabriz. She has gone for a week.|UK /ɡəʊ/ – /went/ – /ɡɒn/ · US /ɡoʊ/ – /went/ – /ɡɔːn/|to move to another place|travel, leave|come|go home, go shopping||goes · going|
+grow – grew – grown|irregular verb|رشد کردن، بزرگ شدن؛ کاشتن|The city has grown quickly.|UK /ɡrəʊ/ – /ɡruː/ – /ɡrəʊn/ · US /ɡroʊ/ – /ɡruː/ – /ɡroʊn/|to become bigger; to plant and look after|increase, develop|shrink|grow up, grow vegetables|growth (n)|grows · growing|
+hang – hung – hung|irregular verb|آویزان کردن|We hung the picture on the wall.|/hæŋ/ – /hʌŋ/ – /hʌŋ/|to fix at the top so the lower part is free|suspend||hang a picture, hang out||hangs · hanging|
+have – had – had|irregular verb|داشتن؛ خوردن|We had dinner at a nice restaurant.|/hæv/ – /hæd/ – /hæd/|to own; to eat or drink; to experience|own, possess||have lunch, have a good time||has · having|
+hear – heard – heard|irregular verb|شنیدن|Have you heard the news?|UK /hɪə(r)/ – /hɜːd/ – /hɜːd/ · US /hɪr/ – /hɜːrd/ – /hɜːrd/|to receive sounds with your ears|||hear a noise, hear from sb|hearing (n)|hears · hearing|
+hide – hid – hidden|irregular verb|قایم کردن، پنهان شدن|The children hid behind the door.|/haɪd/ – /hɪd/ – /ˈhɪdn/|to put out of sight; to go where you can't be seen|conceal|show, reveal|hide sth from sb|hidden (adj)|hides · hiding|
+hit – hit – hit|irregular verb|زدن، برخورد کردن|A car hit the tree.|/hɪt/ – /hɪt/ – /hɪt/|to touch with force; to reach a level|strike; reach|miss|hit a record high, hit the ball|hit (n)|hits · hitting|
+hold – held – held|irregular verb|نگه داشتن؛ برگزار کردن|The meeting was held on Monday.|UK /həʊld/ – /held/ – /held/ · US /hoʊld/ – /held/ – /held/|to have in your hand; to organise an event|grip; organise|let go, release|hold a meeting, hold on|holder (n)|holds · holding|
+hurt – hurt – hurt|irregular verb|آسیب زدن، درد کردن|I hurt my back at the gym.|UK /hɜːt/ – /hɜːt/ – /hɜːt/ · US /hɜːrt/ – /hɜːrt/ – /hɜːrt/|to cause pain or injury; to feel pain|injure, harm|heal|hurt yourself, my back hurts|hurtful (adj)|hurts · hurting|
+keep – kept – kept|irregular verb|نگه داشتن|She kept all her old letters.|/kiːp/ – /kept/ – /kept/|to continue to have; to stay in a state|retain; remain|lose, give away|keep calm, keep a promise, keep doing sth||keeps · keeping|
+kneel – knelt – knelt|irregular verb|زانو زدن|He knelt down to tie his shoes.|/niːl/ – /nelt/ – /nelt/|to go down onto your knees|||kneel down||kneels · kneeling|US also: kneeled
+know – knew – known|irregular verb|دانستن، شناختن|I've known him for ten years.|UK /nəʊ/ – /njuː/ – /nəʊn/ · US /noʊ/ – /nuː/ – /noʊn/|to have information; to be familiar with|understand; be familiar with||know about sth, get to know sb|knowledge (n)|knows · knowing|
+lay – laid – laid|irregular verb|گذاشتن، پهن کردن؛ (تخم) گذاشتن|She laid the baby on the bed.|/leɪ/ – /leɪd/ – /leɪd/|to put something down flat; (of birds) to produce eggs|place, put||lay the table, lay eggs||lays · laying|
+lead – led – led|irregular verb|رهبری کردن؛ منجر شدن|The guide led us through the old city.|/liːd/ – /led/ – /led/|to show the way; to be in charge; to cause|guide; head|follow|lead to sth, lead a team|leader (n), leadership (n)|leads · leading|
+lean – leant/leaned – leant/leaned|irregular verb|تکیه دادن، خم شدن|He leant against the wall.|/liːn/ – /lent/ – /lent/|to bend your body; to rest against something|bend, rest||lean against the wall||leans · leaning|US mostly: leaned
+learn – learnt/learned – learnt/learned|irregular verb|یاد گرفتن|I learnt to swim when I was seven.|UK /lɜːn/ – /lɜːnt/ – /lɜːnt/ · US /lɜːrn/ – /lɜːrnd/ – /lɜːrnd/|to get knowledge or a skill|study, pick up|forget|learn English, learn from mistakes|learner (n), learning (n)|learns · learning|US mostly: learned
+leave – left – left|irregular verb|ترک کردن، رفتن؛ جا گذاشتن|I left my umbrella on the bus.|/liːv/ – /left/ – /left/|to go away from; to let something stay|depart; abandon|arrive, stay|leave home, leave sth behind||leaves · leaving|
+let – let – let|irregular verb|اجازه دادن|My parents let me travel alone last year.|/let/ – /let/ – /let/|to allow|allow, permit|prevent, forbid|let sb do sth, let sb down||lets · letting|
+lie – lay – lain|irregular verb|دراز کشیدن|He lay on the beach all afternoon.|/laɪ/ – /leɪ/ – /leɪn/|to be in a flat position|recline|stand up|lie down, lie in bed||lies · lying|
+light – lit – lit|irregular verb|روشن کردن (آتش، شمع)|We lit candles for the party.|/laɪt/ – /lɪt/ – /lɪt/|to make something start to burn; to give light to|ignite|put out|light a fire/candle|light (n), lighter (n)|lights · lighting|
+lose – lost – lost|irregular verb|گم کردن؛ باختن|I lost my wallet yesterday.|/luːz/ – /lɒst/ – /lɒst/|to not be able to find; to not win|misplace|find, win|lose weight, lose a game|loss (n)|loses · losing|
+make – made – made|irregular verb|ساختن، درست کردن|She made a cake for my birthday.|/meɪk/ – /meɪd/ – /meɪd/|to create or produce; to cause|create, produce||make a mistake, make a decision|maker (n)|makes · making|
+mean – meant – meant|irregular verb|معنی دادن؛ منظور داشتن|Sorry, I didn't mean to hurt you.|/miːn/ – /ment/ – /ment/|to have a meaning; to intend|signify; intend||what does it mean?, mean to do sth|meaning (n)|means · meaning|
+meet – met – met|irregular verb|ملاقات کردن، آشنا شدن|We met at university.|/miːt/ – /met/ – /met/|to see and talk to someone; to come together|encounter||meet a friend, meet a deadline|meeting (n)|meets · meeting|
+pay – paid – paid|irregular verb|پرداختن|Have you paid the bill?|/peɪ/ – /peɪd/ – /peɪd/|to give money for something|||pay for sth, pay attention|payment (n), pay (n)|pays · paying|
+put – put – put|irregular verb|گذاشتن|I put the milk in the fridge.|/pʊt/ – /pʊt/ – /pʊt/|to move into a place or position|place, set||put on, put off||puts · putting|
+read – read – read|irregular verb|خواندن (تلفظ گذشته: «رِد»)|I read that book last summer.|/riːd/ – /red/ – /red/|to look at words and understand them|||read a book, read aloud|reader (n), reading (n)|reads · reading|
+ride – rode – ridden|irregular verb|سوار شدن، راندن (دوچرخه، اسب)|I rode my bike to work.|UK /raɪd/ – /rəʊd/ – /ˈrɪdn/ · US /raɪd/ – /roʊd/ – /ˈrɪdn/|to sit on and control a bike or horse|||ride a bike/horse|ride (n), rider (n)|rides · riding|
+ring – rang – rung|irregular verb|زنگ زدن، زنگ خوردن|The phone rang twice.|/rɪŋ/ – /ræŋ/ – /rʌŋ/|to make a bell sound; to phone|call, phone||ring a bell, ring sb up|ring (n)|rings · ringing|UK: ring sb
+rise – rose – risen|irregular verb|بالا رفتن، طلوع کردن|Unemployment rose sharply in 2020.|UK /raɪz/ – /rəʊz/ – /ˈrɪzn/ · US /raɪz/ – /roʊz/ – /ˈrɪzn/|to go up; to increase|increase, go up|fall, drop|prices rise, the sun rises|rise (n)|rises · rising|
+run – ran – run|irregular verb|دویدن؛ اداره کردن|She ran five kilometres this morning.|/rʌn/ – /ræn/ – /rʌn/|to move fast on foot; to manage|sprint; manage|walk|run a business, run out of||runs · running|
+say – said – said|irregular verb|گفتن|He said he was busy.|/seɪ/ – /sed/ – /sed/|to speak words|tell, state||say sth to sb, say that|saying (n)|says /sez/ · saying|
+see – saw – seen|irregular verb|دیدن|I saw a great film last night.|/siː/ – /sɔː/ – /siːn/|to notice with your eyes; to understand; to meet|notice, watch; understand||see a doctor, I see||sees · seeing|
+sell – sold – sold|irregular verb|فروختن|They sold their car last month.|UK /sel/ – /səʊld/ – /səʊld/ · US /sel/ – /soʊld/ – /soʊld/|to give something for money||buy|sell sth to sb, sell out|seller (n), sale (n)|sells · selling|
+send – sent – sent|irregular verb|فرستادن|I sent you an email this morning.|/send/ – /sent/ – /sent/|to make something go to another place|post, dispatch|receive|send an email, send sb sth||sends · sending|
+set – set – set|irregular verb|تنظیم کردن؛ قرار دادن؛ (خورشید) غروب کردن|I set my alarm for six.|/set/ – /set/ – /set/|to put in a place; to decide a time or goal; (of the sun) to go down|place; fix|rise|set a goal, set an alarm, the sun sets|set (n), setting (n)|sets · setting|
+shake – shook – shaken|irregular verb|تکان دادن، لرزیدن|The building shook during the earthquake.|/ʃeɪk/ – /ʃʊk/ – /ˈʃeɪkən/|to move quickly up and down or side to side|tremble, wobble||shake hands, shake your head||shakes · shaking|
+shine – shone – shone|irregular verb|درخشیدن|The sun shone all day.|UK /ʃaɪn/ – /ʃɒn/ – /ʃɒn/ · US /ʃaɪn/ – /ʃoʊn/ – /ʃoʊn/|to give out bright light|glow, sparkle||the sun shines|shiny (adj)|shines · shining|
+shoot – shot – shot|irregular verb|شلیک کردن؛ فیلم‌برداری کردن|The film was shot in Isfahan.|UK /ʃuːt/ – /ʃɒt/ – /ʃɒt/ · US /ʃuːt/ – /ʃɑːt/ – /ʃɑːt/|to fire a gun; to film|fire; film||shoot a film|shot (n)|shoots · shooting|
+show – showed – shown|irregular verb|نشان دادن|The chart shows the number of visitors.|UK /ʃəʊ/ – /ʃəʊd/ – /ʃəʊn/ · US /ʃoʊ/ – /ʃoʊd/ – /ʃoʊn/|to let someone see; to prove|display; demonstrate|hide|show sb sth, the graph shows|show (n)|shows · showing|
+shrink – shrank – shrunk|irregular verb|کوچک شدن، آب رفتن|My shirt shrank in the wash.|/ʃrɪŋk/ – /ʃræŋk/ – /ʃrʌŋk/|to become smaller|contract, decrease|grow, expand|shrink in the wash|shrinkage (n)|shrinks · shrinking|
+shut – shut – shut|irregular verb|بستن|Please shut the door.|/ʃʌt/ – /ʃʌt/ – /ʃʌt/|to close|close|open|shut the door, shut down||shuts · shutting|
+sing – sang – sung|irregular verb|آواز خواندن|She sang at her sister's wedding.|/sɪŋ/ – /sæŋ/ – /sʌŋ/|to make music with your voice|||sing a song|singer (n), song (n)|sings · singing|
+sink – sank – sunk|irregular verb|غرق شدن، فرو رفتن|The ship sank in the storm.|/sɪŋk/ – /sæŋk/ – /sʌŋk/|to go down under water|go under|float|the ship sank|sink (n)|sinks · sinking|
+sit – sat – sat|irregular verb|نشستن|We sat in the garden after dinner.|/sɪt/ – /sæt/ – /sæt/|to rest on a chair or seat|be seated|stand|sit down, sit an exam|seat (n)|sits · sitting|
+sleep – slept – slept|irregular verb|خوابیدن|I slept for ten hours.|/sliːp/ – /slept/ – /slept/|to rest with your eyes closed|rest|wake|sleep well|sleep (n), sleepy (adj)|sleeps · sleeping|
+slide – slid – slid|irregular verb|سُر خوردن|The children slid down the hill.|/slaɪd/ – /slɪd/ – /slɪd/|to move smoothly over a surface|glide, slip||slide down|slide (n)|slides · sliding|
+smell – smelt/smelled – smelt/smelled|irregular verb|بو دادن، بو کردن|The kitchen smelt of fresh bread.|/smel/ – /smelt/ – /smelt/|to notice with your nose; to have a smell|sniff||smell good, smell of sth|smell (n), smelly (adj)|smells · smelling|US mostly: smelled
+speak – spoke – spoken|irregular verb|صحبت کردن|Have you spoken to the teacher?|UK /spiːk/ – /spəʊk/ – /ˈspəʊkən/ · US /spiːk/ – /spoʊk/ – /ˈspoʊkən/|to say words; to talk|talk||speak English, speak to sb|speech (n), speaker (n)|speaks · speaking|
+spell – spelt/spelled – spelt/spelled|irregular verb|هجی کردن|You've spelt my name wrong.|/spel/ – /spelt/ – /spelt/|to say or write the letters of a word|||how do you spell…?|spelling (n)|spells · spelling|US mostly: spelled
+spend – spent – spent|irregular verb|خرج کردن؛ (وقت) گذراندن|We spent a week in Kish.|/spend/ – /spent/ – /spent/|to use money; to pass time|pay; pass|save|spend money on, spend time doing|spending (n)|spends · spending|
+spill – spilt/spilled – spilt/spilled|irregular verb|ریختن (مایع)|I spilt coffee on my shirt.|/spɪl/ – /spɪlt/ – /spɪlt/|to let liquid fall out by accident|||spill coffee|spill (n)|spills · spilling|US mostly: spilled
+split – split – split|irregular verb|تقسیم کردن، شکافتن|We split the bill between four people.|/splɪt/ – /splɪt/ – /splɪt/|to divide; to break into parts|divide, separate|join|split the bill, split up||splits · splitting|
+spoil – spoilt/spoiled – spoilt/spoiled|irregular verb|خراب کردن؛ لوس کردن|The rain spoilt our picnic.|/spɔɪl/ – /spɔɪlt/ – /spɔɪlt/|to ruin; to give a child too much|ruin||spoil the fun, a spoilt child||spoils · spoiling|US mostly: spoiled
+spread – spread – spread|irregular verb|پخش شدن، گسترش یافتن|The news spread quickly.|/spred/ – /spred/ – /spred/|to cover a larger area; to move to more people|extend, circulate||spread news/a disease|spread (n)|spreads · spreading|
+spring – sprang – sprung|irregular verb|پریدن، جهیدن|The cat sprang onto the table.|/sprɪŋ/ – /spræŋ/ – /sprʌŋ/|to jump suddenly|leap, jump||spring to mind|spring (n)|springs · springing|
+stand – stood – stood|irregular verb|ایستادن|We stood in the queue for an hour.|/stænd/ – /stʊd/ – /stʊd/|to be on your feet; to accept something bad|rise; tolerate|sit|stand up, can't stand sth||stands · standing|
+steal – stole – stolen|irregular verb|دزدیدن|My bike was stolen last night.|UK /stiːl/ – /stəʊl/ – /ˈstəʊlən/ · US /stiːl/ – /stoʊl/ – /ˈstoʊlən/|to take something that is not yours|rob, take||steal money from sb|stolen (adj)|steals · stealing|
+stick – stuck – stuck|irregular verb|چسباندن؛ گیر کردن|The car got stuck in the snow.|/stɪk/ – /stʌk/ – /stʌk/|to fix with glue; to become fixed|glue, attach||stick to a plan, get stuck|sticky (adj)|sticks · sticking|
+sting – stung – stung|irregular verb|نیش زدن|A bee stung my arm.|/stɪŋ/ – /stʌŋ/ – /stʌŋ/|(of an insect) to hurt with a sharp part; to hurt|prick||be stung by a bee|sting (n)|stings · stinging|
+strike – struck – struck|irregular verb|ضربه زدن؛ (فکری) به ذهن رسیدن|An idea suddenly struck me.|/straɪk/ – /strʌk/ – /strʌk/|to hit; (of an idea) to come into your mind; to stop work in protest|hit; occur to||strike a deal, it struck me that|strike (n), striking (adj)|strikes · striking|
+swear – swore – sworn|irregular verb|قسم خوردن؛ فحش دادن|He swore he was telling the truth.|UK /sweə(r)/ – /swɔː(r)/ – /swɔːn/ · US /swer/ – /swɔːr/ – /swɔːrn/|to promise seriously; to use rude words|promise, vow; curse||swear to tell the truth||swears · swearing|
+swell – swelled – swollen|irregular verb|ورم کردن|My ankle swelled after I fell.|UK /swel/ – /sweld/ – /ˈswəʊlən/ · US /swel/ – /sweld/ – /ˈswoʊlən/|to become larger, usually because of injury|expand|shrink|a swollen ankle|swelling (n)|swells · swelling|
+swim – swam – swum|irregular verb|شنا کردن|I swam in the sea every day of the holiday.|/swɪm/ – /swæm/ – /swʌm/|to move through water using your body|||swim in the sea, go swimming|swimmer (n)|swims · swimming|
+swing – swung – swung|irregular verb|تاب خوردن، چرخیدن|The door swung open.|/swɪŋ/ – /swʌŋ/ – /swʌŋ/|to move backwards and forwards|sway||swing your arms|swing (n)|swings · swinging|
+take – took – taken|irregular verb|بردن، گرفتن؛ طول کشیدن|The journey took three hours.|/teɪk/ – /tʊk/ – /ˈteɪkən/|to carry or move; to need time|carry; need|give|take a bus, it takes an hour, take part||takes · taking|
+teach – taught – taught|irregular verb|درس دادن|My mother taught me to cook.|/tiːtʃ/ – /tɔːt/ – /tɔːt/|to help someone learn|instruct, educate|learn|teach sb sth, teach sb to do sth|teacher (n), teaching (n)|teaches · teaching|
+tear – tore – torn|irregular verb|پاره کردن|I tore my jeans on a nail.|UK /teə(r)/ – /tɔː(r)/ – /tɔːn/ · US /ter/ – /tɔːr/ – /tɔːrn/|to pull apart and damage paper or cloth|rip|mend|tear sth up|tear (n)|tears · tearing|
+tell – told – told|irregular verb|گفتن (به کسی)|She told me a funny story.|UK /tel/ – /təʊld/ – /təʊld/ · US /tel/ – /toʊld/ – /toʊld/|to give information to someone|inform||tell sb sth, tell the truth, tell a story||tells · telling|
+think – thought – thought|irregular verb|فکر کردن|I thought the test was easy.|/θɪŋk/ – /θɔːt/ – /θɔːt/|to have an opinion; to use your mind|believe; consider||think about/of sth, think that|thought (n), thoughtful (adj)|thinks · thinking|
+throw – threw – thrown|irregular verb|پرتاب کردن|He threw the ball to his son.|UK /θrəʊ/ – /θruː/ – /θrəʊn/ · US /θroʊ/ – /θruː/ – /θroʊn/|to send through the air with your hand|toss|catch|throw a ball, throw away|throw (n)|throws · throwing|
+understand – understood – understood|irregular verb|فهمیدن|I didn't understand the question.|UK /ˌʌndəˈstænd/ – /ˌʌndəˈstʊd/ – /ˌʌndəˈstʊd/ · US /ˌʌndərˈstænd/ – /ˌʌndərˈstʊd/ – /ˌʌndərˈstʊd/|to know the meaning of something|comprehend, get|misunderstand|understand why/how|understanding (n)|understands · understanding|
+wake – woke – woken|irregular verb|بیدار شدن، بیدار کردن|The noise woke me at midnight.|UK /weɪk/ – /wəʊk/ – /ˈwəʊkən/ · US /weɪk/ – /woʊk/ – /ˈwoʊkən/|to stop sleeping; to make someone stop sleeping|awaken|fall asleep|wake up early|awake (adj)|wakes · waking|
+wear – wore – worn|irregular verb|پوشیدن|She wore a red scarf.|UK /weə(r)/ – /wɔː(r)/ – /wɔːn/ · US /wer/ – /wɔːr/ – /wɔːrn/|to have clothes on your body|have on||wear a uniform, wear out||wears · wearing|
+weep – wept – wept|irregular verb|گریستن (رسمی)|She wept when she heard the news.|/wiːp/ – /wept/ – /wept/|to cry|cry|laugh|weep with joy||weeps · weeping|formal
+win – won – won|irregular verb|بردن، برنده شدن|Our team won the final.|/wɪn/ – /wʌn/ – /wʌn/|to be the best in a competition|triumph|lose|win a prize/match|winner (n)|wins · winning|
+write – wrote – written|irregular verb|نوشتن|He has written three books.|UK /raɪt/ – /rəʊt/ – /ˈrɪtn/ · US /raɪt/ – /roʊt/ – /ˈrɪtn/|to make words on paper or a screen|||write an essay, write down|writer (n), writing (n)|writes · writing|
 `},
 {id:"vb", base:8000000, name:"Vocabulary for IELTS", desc:"همه‌ی لغت‌های کتاب Vocabulary for IELTS، یونیت به یونیت، با معنی، مثال، تلفظ، هم‌معنی، متضاد و collocation. لغت‌هایی که در بسته‌های دیگر بودند تکرار نشده‌اند.", w:`
 adolescence|noun|نوجوانی (دوره‌ی بلوغ)|Many people remember adolescence as a confusing but exciting time.|/ˌædəˈlesns/|the period of life when a child develops into an adult|youth, teens|adulthood|during adolescence, early/late adolescence|adolescent (n/adj)||formal|Vocabulary for IELTS · U1 Growing up
