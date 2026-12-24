@@ -1094,6 +1094,525 @@ steps:[
 {ex:"R8",p:70,t:"A recipe: match pictures to steps",en:`Match seven instructions to pictures. Use the sequencing words (*First, Next, While…, Finally*) to find the order.`,fa:`هفت دستور را به تصویرها وصل کن. از کلمه‌های ترتیب (First، Next، While…، Finally) برای پیدا کردن ترتیب کمک بگیر.`,ans:`1 D · 2 F · 3 A · 4 C · 5 E · 6 B · 7 G.`}
 ]}
 ]});
+U.push({n:6,t:"Transport and places in town",fa:"حمل‌ونقل و مکان‌های شهر",skills:[
+{k:"V",t:"Lead-in: famous buildings and monuments",p:71,aims:["name types of buildings and monuments","talk about famous places"],
+en:`Your city and its places is a favourite Speaking topic ("Tell me about your hometown", "Describe a famous building"). Start with five words for landmarks: **statue, castle, stadium, tower, bridge**.`,
+fa:`شهرت و مکان‌هایش موضوع محبوب اسپیکینگ است («درباره‌ی شهرت بگو»، «یک ساختمان معروف را توصیف کن»). با پنج کلمه برای بناهای معروف شروع کن: **statue** (مجسمه)، **castle** (قلعه)، **stadium** (ورزشگاه)، **tower** (برج)، **bridge** (پل).`,
+steps:[
+{ex:"01",p:71,t:"Match words to photos",en:`Match five words to photos of famous landmarks.`,fa:`پنج کلمه را به عکس‌های بناهای معروف وصل کن.`,ans:`1 bridge · 2 stadium · 3 statue · 4 castle · 5 tower.`},
+{ex:"02",p:71,t:"Names and countries",en:`Name each place and its country. Use *It's the… in…* or *It's in…*.`,fa:`اسم هر مکان و کشورش را بگو: It's the… in… یا It's in….`,ans:`1 Sydney Harbour Bridge, Australia · 2 Bird's Nest stadium, China · 3 Statue of Liberty, USA · 4 Neuschwanstein Castle, Germany · 5 Leaning Tower of Pisa, Italy.`},
+{ex:"03",p:71,t:"Famous places you know",en:`Name more famous buildings and monuments and the cities they're in, including any in your own town. Add one fact: *Azadi Tower is in Tehran. It was built in the 1970s and it's a symbol of the city.*`,fa:`بناها و یادبودهای معروف دیگر و شهرشان را نام ببر، از جمله در شهر خودت. یک اطلاعات اضافه کن: Azadi Tower is in Tehran. It was built in the 1970s and it's a symbol of the city.`,ans:`Your own answers.`}
+]},
+{k:"R",t:"Reading and vocabulary: signs, notices and messages",p:72,aims:["group words for places and transport","understand the main idea of short real-world texts"],
+en:`Short real-world texts – signs, notices, messages, emails – appear in IELTS General Training Reading Section 1. The bullet box: read the **whole** text, find the **key words**, and decide the **main idea** (what is it telling you to do or know?).
+The mini tip warns: all the options often use words from the notice; only one matches its **meaning**.`,
+fa:`متن‌های کوتاه واقعی – تابلو، اطلاعیه، پیام، ایمیل – در بخش ۱ ریدینگ آیلتس جنرال می‌آیند. کادر کتاب: **کل** متن را بخوان، **کلمه‌های کلیدی** را پیدا کن و **ایده‌ی اصلی** را تشخیص بده (به تو می‌گوید چه کار کنی یا چه بدانی؟).
+نکته: معمولاً همه‌ی گزینه‌ها کلمه‌هایی از اطلاعیه دارند؛ فقط یکی با **معنی** آن جور است.`,
+steps:[
+{ex:"04",p:72,t:"Places or transport?",en:`Put 16 words into two columns: places in a city and travel/transport. Some fit both (e.g. *car park*). New words: **motorway** (big fast road), **coach** (long-distance bus), **platform** (where you wait for a train), **the underground** (metro).`,fa:`۱۶ کلمه را در دو ستون بگذار: مکان‌های شهر و سفر/حمل‌ونقل. بعضی به هر دو می‌خورند (مثل car park). لغت‌های تازه: **motorway** (آزادراه)، **coach** (اتوبوس بین‌شهری)، **platform** (سکوی قطار)، **the underground** (مترو).`,ans:`Places: square, car park, post office, police station, library, sports centre, restaurant, cafe, shopping centre, department store · Transport: car park, motorbike, coach, platform, motorway, ticket, the underground.`},
+{ex:"05",p:72,t:"Words from the signs",en:`Read seven short texts and add the blue words to your table.`,fa:`هفت متن کوتاه را بخوان و کلمه‌های آبی را به جدولت اضافه کن.`,ans:`Places: supermarket, park, town centre, station, museum, castle, theatre · Transport: parking, bus, trains, flight, boat trip, bicycles, walk, by car.`},
+{ex:"06",p:73,t:"What does each text say? (A, B or C)",en:`Seven questions. For each text ask: **who** wrote it, **to whom**, and **why** (to invite, warn, suggest, inform)? Then find the option with the same purpose.
+- Q1: free for a time, then you pay → which option says that?
+- Q2: the message has details of time and place, but its **purpose** is an invitation.
+- Q3: *delayed* = late, not closed.
+- Q6: the last sentence of the notice offers help from staff.`,fa:`هفت سؤال. برای هر متن بپرس: **چه کسی** نوشته، **برای چه کسی**، و **چرا** (دعوت، هشدار، پیشنهاد، اطلاع)؟ بعد گزینه‌ای با همان هدف را پیدا کن.
+- سؤال ۱: مدتی مجانی، بعد پولی ← کدام گزینه همین را می‌گوید؟
+- سؤال ۲: پیام جزئیات زمان و مکان دارد ولی **هدفش** دعوت است.
+- سؤال ۳: delayed = با تأخیر، نه بسته.
+- سؤال ۶: جمله‌ی آخر اطلاعیه کمک کارکنان را پیشنهاد می‌دهد.`,ans:`1 **C** · 2 **B** · 3 **B** · 4 **A** · 5 **A** · 6 **C** · 7 **A**.`}
+]},
+{k:"L",t:"Listening: gap-fill and map labelling",p:73,aims:["catch numbers, days, prices and spellings","use prepositions of place","label a map from a description"],
+en:`Two of the most common IELTS Listening tasks:
+1. **Gap-fill** with specific information – days, prices, numbers, **spellings** and **postcodes**. Read the gaps first to know what to listen for. Practise the alphabet aloud so spelling questions are easy.
+2. **Map labelling** – you need prepositions of place: *next to, opposite, between, on the left of, on the right of, in front of, behind*.`,
+fa:`دو تا از رایج‌ترین تست‌های لیسنینگ آیلتس:
+۱. **جای خالی** با اطلاعات مشخص – روز، قیمت، عدد، **هجی** و **کد پستی**. اول جاهای خالی را بخوان تا بدانی دنبال چه باشی. الفبا را بلند تمرین کن تا سؤال‌های هجی راحت شوند.
+۲. **برچسب زدن نقشه** – حرف‌های اضافه‌ی مکان لازم است: next to (کنار)، opposite (روبه‌رو)، between (بین)، on the left of، on the right of، in front of (جلوی)، behind (پشت).`,
+steps:[
+{ex:"07",p:73,t:"Circle what you hear",en:`Listen to Part 1 about a new shopping centre and circle the times, days, numbers and prices you hear. Be careful with similar sounds: *thirteen/thirty*, *£2.50/£3.50*.`,fa:`به قسمت ۱ درباره‌ی یک مرکز خرید جدید گوش بده و ساعت‌ها، روزها، عددها و قیمت‌هایی را که می‌شنوی علامت بزن. مراقب صداهای شبیه باش: thirteen/thirty، £2.50/£3.50.`,ans:`10am, 6pm, Thursday, 8pm, Wednesday, 635, 729, £3.50, £2.00.`},
+{ex:"08",p:74,t:"Complete the information",en:`Five gaps: an architect's surname (spelled out), a postcode, a day, a number of buses and a journey time. Write letters exactly as spelled; postcodes are letters + numbers.`,fa:`پنج جای خالی: فامیل یک معمار (هجی می‌شود)، یک کد پستی، یک روز، تعداد اتوبوس‌ها و مدت سفر. حروف را دقیقاً همان‌طور که هجی می‌شود بنویس؛ کد پستی ترکیب حرف و عدد است.`,ans:`1 Gadzen · 2 WT3 5BX · 3 Thursday · 4 2 / two · 5 15 / fifteen minutes.`},
+{ex:"09",p:74,t:"Prepositions of place",en:`Match five phrases to diagrams.`,fa:`پنج عبارت را به نمودارها وصل کن.`,ans:`1 on the left of · 2 on the right of · 3 opposite · 4 next to · 5 between.`},
+{ex:"10",p:74,t:"Label the map",en:`Listen to Part 2 and match six shops to letters A–F. Before listening, find the **entrances**, the stairs and the labelled shops – speakers describe positions starting from these. Follow with your finger as you listen.`,fa:`به قسمت ۲ گوش بده و شش مغازه را به حروف A تا F وصل کن. قبل از گوش دادن **ورودی‌ها**، پله‌ها و مغازه‌های اسم‌دار را پیدا کن – گوینده موقعیت‌ها را از این‌ها شروع می‌کند. موقع گوش دادن با انگشت دنبال کن.`,ans:`1 **F** cinema · 2 **C** supermarket · 3 **A** Green's department store · 4 **E** pharmacy · 5 **B** book store · 6 **D** mobile phone shop.`},
+{ex:"11",p:75,t:"Check",en:`Compare with a partner, then listen again and check.`,fa:`با هم‌کلاسی مقایسه کن، بعد دوباره گوش بده و چک کن.`,ans:`See Exercise 10.`},
+{ex:"12",p:75,t:"Ask about the map",en:`Ask and answer: *Where can I buy…? – At the… It's on the ground floor, opposite the…* Use each preposition at least once.`,fa:`بپرس و جواب بده: Where can I buy…? – At the… It's on the ground floor, opposite the… هر حرف اضافه را حداقل یک بار به کار ببر.`,ans:`Your own questions and answers.`}
+]},
+{k:"G",t:"Grammar: comparatives and superlatives",p:75,aims:["form comparatives and superlatives","use them to compare places and give facts"],
+en:`| adjective | comparative | superlative |
+|---|---|---|
+| one syllable: small | small**er** (than) | the small**est** |
+| CVC: big | big**ger** | the big**gest** |
+| two syllables + y: easy | eas**ier** | the eas**iest** |
+| long: expensive | **more** expensive | **the most** expensive |
+| good / bad / far | better / worse / further | the best / the worst / the furthest |
+- Comparative compares **two** things: *Trains are faster **than** buses.*
+- Superlative = number one in a group: *It's **the** oldest library **in** the world.* / *one of **the** busiest stations*.
+- *more* + noun = a bigger number: *more students than any other city*.`,
+fa:`| صفت | تفضیلی | عالی |
+|---|---|---|
+| یک‌هجایی: small | small**er** (than) | the small**est** |
+| بی‌صدا-صدادار-بی‌صدا: big | big**ger** | the big**gest** |
+| دوهجایی + y: easy | eas**ier** | the eas**iest** |
+| بلند: expensive | **more** expensive | **the most** expensive |
+| good / bad / far | better / worse / further | the best / the worst / the furthest |
+- تفضیلی **دو** چیز را مقایسه می‌کند: Trains are faster **than** buses.
+- عالی = اولِ یک گروه: It's **the** oldest library **in** the world. / one of **the** busiest stations.
+- more + اسم = تعداد بیشتر: more students than any other city.`,
+steps:[
+{ex:"13",p:75,t:"Make the forms",en:`Write comparative and superlative forms of eight adjectives. Decide the group first: one syllable? CVC? ends in -y? long?`,fa:`شکل تفضیلی و عالی هشت صفت را بنویس. اول گروه را تشخیص بده: یک‌هجایی؟ CVC؟ با y تمام می‌شود؟ بلند؟`,ans:`taller, tallest · more famous, the most famous · hotter, hottest · busier, busiest · more interesting, the most interesting · friendlier, friendliest · older, oldest · thinner, thinnest.`},
+{ex:"14",p:76,t:"Facts about a city",en:`Ten facts about Manchester: choose the correct form. Signals: *than* → comparative; *the… in/of* or *one of the* → superlative; *first/last* are like superlatives.`,fa:`ده حقیقت درباره‌ی منچستر: شکل درست را انتخاب کن. نشانه‌ها: than ← تفضیلی؛ the… in/of یا one of the ← عالی؛ first/last مثل عالی‌اند.`,ans:`1 largest · 2 more · 3 oldest · 4 More · 5 first · 6 best · 7 larger · 8 most · 9 busiest · 10 More.`},
+{ex:"15",p:76,t:"Discuss the facts",en:`Which facts did you know? Which surprised you? *I didn't know that… / The most surprising fact for me was…*`,fa:`کدام حقیقت‌ها را می‌دانستی؟ کدام تعجب‌آور بود؟ I didn't know that… / The most surprising fact for me was…`,ans:`Your own answers.`},
+{ex:"16",p:76,t:"Write about a city you know",en:`Write 6–8 sentences about a city with comparatives and superlatives: *Isfahan is one of the most beautiful cities in Iran. It's smaller than Tehran but it has more historical buildings…*`,fa:`۶ تا ۸ جمله درباره‌ی یک شهر با تفضیلی و عالی بنویس: Isfahan is one of the most beautiful cities in Iran. It's smaller than Tehran but it has more historical buildings…`,ans:`Your own sentences.`},
+{ex:"17",p:76,t:"Share in groups",en:`Read your sentences and vote on the most interesting and most surprising fact. The bullet box: in speaking, **show the topic vocabulary and grammar you know** – avoid very short answers.`,fa:`جمله‌هایت را بخوان و به جالب‌ترین و عجیب‌ترین حقیقت رأی بدهید. نکته‌ی کتاب: در اسپیکینگ **لغت و گرامر مربوط به موضوع را نشان بده** – جواب خیلی کوتاه نده.`,ans:`Your own answers.`}
+]},
+{k:"S",t:"Speaking: talking about transport and towns",p:77,aims:["answer Part 1 questions about transport and hometown","reflect on your answers and make them longer"],
+en:`Ten real Part 1–style questions about transport and your hometown. The goal: use the unit's vocabulary and comparatives, and **extend** every answer. A simple extension method: **answer + because + example** (or a comparison).`,
+fa:`ده سؤال واقعی به سبک بخش ۱ درباره‌ی حمل‌ونقل و شهرت. هدف: لغت‌های یونیت و صفت‌های تفضیلی را به کار ببری و هر جواب را **گسترش بدهی**. روش ساده‌ی گسترش: **جواب + because + مثال** (یا مقایسه).`,
+steps:[
+{ex:"18",p:77,t:"Ask and answer",en:`Ask each other the transport and hometown questions. Model (my own): *"Is traffic a problem in your town?" – "Yes, a big one. The roads are much busier than they were ten years ago, so it can take an hour to cross the city at rush hour. I usually take the metro because it's faster."*`,fa:`سؤال‌های حمل‌ونقل و شهر را از هم بپرسید. نمونه در متن انگلیسی هست: جواب + مقایسه + نتیجه + عادت شخصی.`,ans:`Your own answers.`},
+{ex:"19",p:77,t:"Reflect",en:`Discuss: which unit words did you use? Which did you forget? Did you use comparatives? Did you give short answers, and how could you make them longer? Make a list of 5 words to use next time.`,fa:`بحث کنید: کدام لغت‌های یونیت را به کار بردی؟ کدام یادت رفت؟ تفضیلی گفتی؟ جواب کوتاه دادی و چطور می‌شد بلندترش کرد؟ لیست ۵ کلمه برای دفعه‌ی بعد بنویس.`,ans:`Your own reflection.`}
+]},
+{k:"W",t:"Writing: a longer email (about 100 words)",p:77,aims:["plan before writing","answer all questions in an email","use linkers: if, so, because, after that"],
+en:`A pen-friend asks where to go in your country, why those places are interesting, and how to travel. This is exactly the shape of an IELTS General Training Task 1 letter: **answer every question**, **plan first**, and **link** ideas.`,
+fa:`یک دوست مکاتبه‌ای می‌پرسد در کشورت کجا برود، چرا آن جاها جالب‌اند و چطور سفر کند. این دقیقاً شکل نامه‌ی Task 1 آیلتس جنرال است: **به همه‌ی سؤال‌ها جواب بده**، **اول برنامه بریز** و ایده‌ها را **وصل کن**.`,
+steps:[
+{ex:"20",p:77,t:"Read the task",en:`Underline the three questions in the friend's email. Each one needs at least one sentence in your reply.`,fa:`زیر سه سؤال ایمیل دوست خط بکش. هر کدام حداقل یک جمله در جوابت لازم دارد.`,ans:`1 Where should I go? 2 Why are those places interesting? 3 What's the best way to travel around?`},
+{ex:"21",p:77,t:"Plan",en:`Notes for each question: two places, one or two reasons each (use superlatives: *the most beautiful, the oldest*), and transport for each.`,fa:`برای هر سؤال یادداشت: دو مکان، برای هر کدام یکی دو دلیل (با صفت عالی: the most beautiful، the oldest)، و وسیله‌ی رفت‌وآمد هر کدام.`,ans:`Your own plan.`},
+{ex:"22",p:77,t:"Write the email",en:`Write about 100 words, starting with the given opening. Use *if, so, because, after that*.
+Model (my own, about Iran): *Hi Sandy, I'm really pleased you're coming to visit my country. The first place you should visit is Isfahan. It's one of the most beautiful cities in Iran, with amazing old bridges and a huge square. The best way to get around is on foot or by taxi. After that, go to Shiraz, because it has lovely gardens and it's close to Persepolis, the most famous ancient site in the country. You can take a coach there – it's cheaper than flying. If you need more ideas, just ask! Best wishes, Reza*`,fa:`حدود ۱۰۰ کلمه بنویس و با جمله‌ی داده‌شده شروع کن. از if، so، because، after that استفاده کن. یک نمونه درباره‌ی ایران در متن انگلیسی هست.`,ans:`Your own email.`},
+{ex:"23",p:77,t:"Peer correction",en:`Swap and check comparatives/superlatives, spelling and punctuation. Common mistakes: *more better* ✗, *the most big* ✗, *more cheap* ✗.`,fa:`ایمیل‌ها را عوض کنید و تفضیلی/عالی، املا و نقطه‌گذاری را چک کنید. اشتباه‌های رایج: more better ✗، the most big ✗، more cheap ✗.`,ans:`Your own corrections.`}
+]},
+{k:"X",t:"Grammar and vocabulary review",p:78,aims:["revise places, prepositions and adjectives","practise comparatives and superlatives"],
+en:`Revision of Unit 6.`,fa:`مرور یونیت ۶.`,
+steps:[
+{ex:"R1",p:78,t:"Places and activities",en:`Match ten activities to places.`,fa:`ده کار را به مکان‌ها وصل کن.`,ans:`1 F · 2 G · 3 B · 4 E · 5 J · 6 A · 7 D · 8 H · 9 C · 10 I.`},
+{ex:"R2",p:78,t:"Places and word sets",en:`Match seven places to sets of related words.`,fa:`هفت مکان را به دسته‌های کلمه وصل کن.`,ans:`1 train · 2 department store · 3 motorway · 4 cafe · 5 street · 6 castle · 7 airport.`},
+{ex:"R3",p:78,t:"Map: prepositions",en:`Complete eight sentences about a map.`,fa:`هشت جمله درباره‌ی نقشه را کامل کن.`,ans:`1 opposite · 2 across · 3 between · 4 next to · 5 behind · 6 on your right · 7 in front of · 8 on your left.`},
+{ex:"R4",p:79,t:"Choose the adjective",en:`Seven choices in a story. Collocations: *feel bored*, *new clothes*, *favourite shops*, *full of people*, *careful not to…*, *feel tired*, *a healthy snack*.`,fa:`هفت انتخاب در یک داستان. ترکیب‌ها: feel bored، new clothes، favourite shops، full of people، careful not to…، feel tired، a healthy snack.`,ans:`1 bored · 2 new · 3 favourite · 4 full · 5 careful · 6 tired · 7 healthy.`},
+{ex:"R5",p:79,t:"Adjectives in context",en:`Complete seven sentences.`,fa:`هفت جمله را کامل کن.`,ans:`1 comfortable · 2 modern · 3 friendly · 4 interesting · 5 old · 6 high · 7 famous.`},
+{ex:"R6",p:79,t:"-er/-est or more/most?",en:`Sort 16 adjectives into two groups.`,fa:`۱۶ صفت را در دو گروه بگذار.`,ans:`-er/-est: clean, low, high, cheap, old, new, fast, strong · more/the most: expensive, modern, comfortable, difficult, important, careful, interesting, crowded.`},
+{ex:"R7",p:79,t:"Comparatives in sentences",en:`Ten sentences with the comparative form.`,fa:`ده جمله با شکل تفضیلی.`,ans:`1 safer / faster · 2 worse · 3 cheaper · 4 older · 5 bigger · 6 earlier · 7 prettier · 8 thinner · 9 better · 10 further.`},
+{ex:"R8",p:80,t:"X is…, but Y is more…",en:`Complete eight contrasts with a comparative.`,fa:`هشت مقایسه را با تفضیلی کامل کن.`,ans:`1 more expensive · 2 more interesting · 3 hotter · 4 prettier · 5 better · 6 more excited · 7 noisier · 8 worse.`},
+{ex:"R9",p:80,t:"Superlatives: three cars",en:`Seven sentences comparing three cars.`,fa:`هفت جمله برای مقایسه‌ی سه ماشین.`,ans:`1 the cheapest · 2 the most · 3 the largest · 4 the most · 5 the most expensive · 6 the smallest · 7 the oldest.`},
+{ex:"R10",p:80,t:"A holiday email",en:`Six adjectives in the right form.`,fa:`شش صفت در شکل درست.`,ans:`1 the best · 2 cheaper · 3 bigger · 4 the largest · 5 the most interesting · 6 the finest.`}
+]}
+]});
+U.push({n:7,t:"Jobs, work and study",fa:"شغل، کار و تحصیل",skills:[
+{k:"V",t:"Lead-in · Vocabulary: skills and abilities",p:81,aims:["describe work and study activities","talk about skills and abilities"],
+en:`"Do you work or are you a student?" is the very first question in IELTS Speaking Part 1. This unit gives you the language of **work, study and skills**.
+The side box says that *skills* (things you learn) and *abilities* (things you can do, learned or natural) are treated as the same idea here. You describe them with **can / be good at**: *I can speak three languages. I'm good at remembering information.*`,
+fa:`«کار می‌کنی یا دانشجویی؟» اولین سؤال بخش ۱ اسپیکینگ آیلتس است. این یونیت زبانِ **کار، تحصیل و مهارت‌ها** را می‌دهد.
+کادر کنار صفحه می‌گوید skills (چیزهایی که یاد می‌گیری) و abilities (توانایی‌ها، یادگرفته یا ذاتی) اینجا یکی حساب می‌شوند. آن‌ها را با **can / be good at** توصیف می‌کنی: I can speak three languages. I'm good at remembering information.`,
+steps:[
+{ex:"01",p:81,t:"What are the people doing?",en:`Match four photos to activities: helping the elderly (old people), wearing a uniform, meeting, studying.`,fa:`چهار عکس را به کارها وصل کن: helping the elderly (کمک به سالمندان)، wearing a uniform (لباس فرم پوشیدن)، meeting (جلسه)، studying.`,ans:`1 C · 2 D · 3 A · 4 B.`},
+{ex:"02",p:82,t:"Skills and abilities",en:`Match ten skills (A–J) to pictures. These phrases are useful in job interviews and Speaking: *talk to new people easily, read a map, work long hours, remember a lot of information, do well in exams*.`,fa:`ده مهارت (A تا J) را به تصویرها وصل کن. این عبارت‌ها در مصاحبه‌ی کاری و اسپیکینگ مفیدند: talk to new people easily (راحت با آدم‌های جدید حرف زدن)، read a map، work long hours، remember a lot of information، do well in exams.`,ans:`1 A · 2 I · 3 F · 4 D · 5 G · 6 B · 7 J · 8 H · 9 E · 10 C.`},
+{ex:"03",p:82,t:"What are you good at?",en:`Tell a partner which skills you're good and not good at. Use a range: *I'm really good at… / I'm OK at… / I'm not very good at… / I can't… at all.* Add an example each time.`,fa:`به هم‌کلاسی بگو در کدام مهارت‌ها خوبی و در کدام نه. از عبارت‌های متنوع استفاده کن: I'm really good at… / I'm OK at… / I'm not very good at… / I can't… at all. هر بار یک مثال بیاور.`,ans:`Your own answers. Note: *good at* + **-ing** or a noun: *good at cooking*, *good at maths*.`}
+]},
+{k:"L",t:"Listening: note completion",p:82,aims:["predict the type of missing information","complete notes with numbers, dates and names"],
+en:`Note completion is the most common IELTS Listening task. The tip box: **read the notes first and predict** what's missing – a number (date, time, year, age) or a word (noun, name, adjective). And if the answer is a number, write the **figure** (4, not *four*) to avoid spelling mistakes.`,
+fa:`کامل کردن یادداشت رایج‌ترین تست لیسنینگ آیلتس است. نکته‌ی کتاب: **اول یادداشت‌ها را بخوان و پیش‌بینی کن** چه چیزی جا افتاده – عدد (تاریخ، ساعت، سال، سن) یا کلمه (اسم، اسم خاص، صفت). و اگر جواب عدد است، **رقم** بنویس (4 نه four) تا اشتباه املایی نکنی.`,
+steps:[
+{ex:"04",p:82,t:"Predict the missing information",en:`Read notes about a TV programme on a famous chef's life and decide what type of answer each gap needs: Q1 a job; Q2 a day; Q3 a channel number; Q4 a time; Q5 an age; Q6–7 school subjects; Q8 a nationality/type of restaurant; Q9 a city; Q10 a show name; Q11–13 years; Q14 a number.`,fa:`یادداشت‌های یک برنامه‌ی تلویزیونی درباره‌ی زندگی یک سرآشپز معروف را بخوان و نوع جواب هر جای خالی را تعیین کن: ۱ شغل؛ ۲ روز؛ ۳ شماره‌ی کانال؛ ۴ ساعت؛ ۵ سن؛ ۶–۷ درس مدرسه؛ ۸ نوع رستوران؛ ۹ شهر؛ ۱۰ اسم برنامه؛ ۱۱–۱۳ سال؛ ۱۴ عدد.`,ans:`Your predictions (see the list above).`},
+{ex:"05",p:82,t:"Listen and complete",en:`Listen and fill all 14 gaps. Years are said in pairs: *two thousand and four* = 2004; *twenty oh five* = 2005. Times: *eight o'clock* = 8:00.`,fa:`گوش بده و هر ۱۴ جای خالی را پر کن. سال‌ها: two thousand and four = 2004؛ twenty oh five = 2005. ساعت: eight o'clock = 8:00.`,ans:`1 chef · 2 Wednesday · 3 3 · 4 8:00 · 5 16 · 6 maths · 7 English · 8 Italian · 9 London · 10 Dinner with Jack · 11 2004 · 12 2002 · 13 2005 · 14 2.`}
+]},
+{k:"G",t:"Grammar: can / can't / could / couldn't",p:83,aims:["talk about present and past ability"],
+en:`| | present ability | past ability |
+|---|---|---|
+| + | I **can** cook. | I **could** swim when I was five. |
+| − | I **can't** (cannot) drive. | I **couldn't** read until I was seven. |
+| ? | **Can** you read a map? | **Could** you play sport at school? |
+- After can/could: **base verb**, no *to*, no -s: *She can swim* (not *She cans swim* / *can to swim*).
+- Questions: just move can/could to the front – no *do*: *Can you…?* (not *Do you can…?*).`,
+fa:`| | توانایی حال | توانایی گذشته |
+|---|---|---|
+| + | I **can** cook. | I **could** swim when I was five. |
+| − | I **can't** (cannot) drive. | I **couldn't** read until I was seven. |
+| ? | **Can** you read a map? | **Could** you play sport at school? |
+- بعد از can/could: **شکل ساده‌ی فعل**، بدون to، بدون -s: She can swim (نه She cans swim / can to swim).
+- سؤال: فقط can/could را جلو بیاور – بدون do: Can you…? (نه Do you can…?).`,
+steps:[
+{ex:"06",p:83,t:"What could he do then? What can he do now?",en:`Talk about the chef's abilities in the past and now, using the notes from Exercise 5.`,fa:`درباره‌ی توانایی‌های سرآشپز در گذشته و حالا صحبت کن، با یادداشت‌های تمرین ۵.`,ans:`Possible: *At school he couldn't understand maths easily and he couldn't write very well. When he was 16 he could only cook simple food. Now he can cook many dishes and write books, but he can't work long hours like he could before.*`},
+{ex:"07",p:83,t:"Complete the table",en:`Put seven abilities in the right box: can / could / can't / couldn't.`,fa:`هفت توانایی را در خانه‌ی درست بگذار: can / could / can't / couldn't.`,ans:`can: write books; cook many types of food · could: cook only one type of food · can't: work long hours · couldn't: understand maths easily; write well; do well in exams.`},
+{ex:"08",p:83,t:"Complete the dialogue",en:`Six gaps. Look for time clues: *when I was younger / when I was a child / in the past* → could/couldn't; *now / I've been taking classes* → can.`,fa:`شش جای خالی. دنبال سرنخ زمانی بگرد: when I was younger / when I was a child / in the past ← could/couldn't؛ now / I've been taking classes ← can.`,ans:`1 can · 2 can't · 3 could · 4 couldn't · 5 couldn't · 6 can.`}
+]},
+{k:"S",t:"Speaking: describing skills and abilities",p:84,aims:["write and ask questions about abilities","give extended answers with reasons and examples"],
+en:`The tip: don't give short answers. Add a **reason** (*because…*) or an **example** (*for example… / like…*). This is the single most useful habit for Speaking Part 1.`,
+fa:`نکته: جواب کوتاه نده. یک **دلیل** (because…) یا یک **مثال** (for example… / like…) اضافه کن. این مفیدترین عادت برای بخش ۱ اسپیکینگ است.`,
+steps:[
+{ex:"09",p:84,t:"Write three more questions",en:`Add three questions with can/could: *Can you play a musical instrument? What could you do at ten that you can't do now? Which skill would you most like to learn?*`,fa:`سه سؤال با can/could اضافه کن: Can you play a musical instrument? What could you do at ten that you can't do now? Which skill would you most like to learn?`,ans:`Your own questions.`},
+{ex:"10",p:84,t:"Prepare",en:`One minute of notes for your answers. For each, note one reason or example.`,fa:`یک دقیقه یادداشت برای جواب‌هایت. برای هر کدام یک دلیل یا مثال یادداشت کن.`,ans:`Your own notes.`},
+{ex:"11",p:84,t:"Group interviews",en:`Ask and answer in groups and record the others' answers. Model (my own): *"What skills do you want to learn?" – "I'd love to learn to drive, because it would make my life much easier. At the moment I can't go anywhere without a taxi."*`,fa:`در گروه بپرسید و جواب بدهید و جواب بقیه را یادداشت کنید. نمونه در متن انگلیسی هست.`,ans:`Your own answers.`}
+]},
+{k:"R",t:"Vocabulary and reading: summer jobs (True / False / Not Given)",p:84,aims:["learn work-experience vocabulary","skim an article for main ideas","use a step-by-step strategy for True / False / Not Given"],
+en:`This lesson gives you a clear **five-step strategy** for True/False/Not Given:
+1. Read the statement carefully.
+2. Highlight its key words.
+3. Find the paragraph about it.
+4. Scan for the key words **or synonyms** (*young people = teenagers*).
+5. Decide: same meaning → True; opposite → False; **not mentioned exactly** → Not Given.
+Pay attention to strong words in statements – *only, need to, many, don't* – they often decide the answer.`,
+fa:`این درس یک **استراتژی پنج‌مرحله‌ای** روشن برای True/False/Not Given می‌دهد:
+۱. جمله را دقیق بخوان.
+۲. کلمه‌های کلیدی‌اش را مشخص کن.
+۳. پاراگراف مربوط را پیدا کن.
+۴. دنبال کلمه‌های کلیدی **یا هم‌معنی‌ها** بگرد (young people = teenagers).
+۵. تصمیم بگیر: همان معنی ← True؛ برعکس ← False؛ **دقیقاً گفته نشده** ← Not Given.
+به کلمه‌های قوی در جمله‌ها دقت کن – only، need to، many، don't – اغلب جواب را تعیین می‌کنند.`,
+steps:[
+{ex:"12",p:84,t:"Summer jobs",en:`Match five summer jobs to photos.`,fa:`پنج کار تابستانی را به عکس‌ها وصل کن.`,ans:`1 video game designer · 2 helping elderly people · 3 sports coach · 4 lifeguard · 5 sales assistant.`},
+{ex:"13",p:85,t:"Read the introduction",en:`What does a careers advisor do, and what will she do in this article?`,fa:`مشاور شغلی چه کار می‌کند و در این مقاله چه کار خواهد کرد؟`,ans:`1 Gives people advice about jobs and careers. · 2 Explains how young people can use their summer holiday to get useful work experience.`},
+{ex:"14",p:85,t:"Skim in two minutes",en:`Read the article once quickly: why is a summer job good, and how many types of job are described? Count the headings.`,fa:`مقاله را یک بار سریع بخوان: چرا کار تابستانی خوب است و چند نوع کار توصیف شده؟ عنوان‌ها را بشمار.`,ans:`1 You earn money, get work experience and learn new skills (it helps you find a job later). · 2 Five.`},
+{ex:"15",p:87,t:"The strategy, with an example",en:`Read the worked example. The statement says it is *difficult* for young people to find a job; the text says *many teenagers think* it's difficult, but *that's not the case at all*. The key's printed answer is C (Not Given), with the note that she says it's not the case. Think about this carefully: many teachers would mark this **False**, because the writer's view is the opposite. Follow the book here, but notice how close True/False/Not Given decisions can be – always ask **whose opinion** the statement is about.`,fa:`مثال حل‌شده را بخوان. جمله می‌گوید پیدا کردن کار برای جوان‌ها *سخت* است؛ متن می‌گوید *خیلی از نوجوان‌ها فکر می‌کنند* سخت است ولی *اصلاً این‌طور نیست*. جواب چاپی کتاب C (Not Given) است. دقت کن: خیلی از معلم‌ها این را **False** می‌دانند چون نظر نویسنده برعکس است. اینجا طبق کتاب برو، ولی ببین تصمیم‌ها چقدر می‌توانند نزدیک باشند – همیشه بپرس جمله درباره‌ی **نظر چه کسی** است.`,ans:`Book's answer: **C**.`},
+{ex:"16",p:87,t:"True, False or Not Given",en:`Eight statements. Watch the strong words:
+- Q2 *don't get paid very much* – is pay amount mentioned?
+- Q3 *need to have a car* vs "a car would be very useful, but if you don't…"
+- Q5 *shouldn't talk to other staff* vs "speak to customers and other staff".
+- Q6 *only need a certificate* vs a test, a certificate **and** a training course.
+- Q7 *evenings or weekends* – the text says long hours on some days, but which times?
+- Q8 *offer jobs* vs "probably won't find a job… but training programmes".`,fa:`هشت جمله. به کلمه‌های قوی دقت کن:
+- سؤال ۲: don't get paid very much – مقدار حقوق گفته شده؟
+- سؤال ۳: need to have a car در مقابل «ماشین خیلی مفید است ولی اگر نداری…»
+- سؤال ۵: shouldn't talk to other staff در مقابل «با مشتری و کارکنان صحبت می‌کنند».
+- سؤال ۶: only need a certificate در مقابل آزمون، گواهی **و** دوره‌ی آموزشی.
+- سؤال ۷: عصرها یا آخر هفته – متن می‌گوید بعضی روزها ساعت‌های طولانی، ولی کدام ساعت‌ها؟
+- سؤال ۸: offer jobs در مقابل «احتمالاً کار پیدا نمی‌کنی… ولی برنامه‌ی آموزشی».`,ans:`1 **A** True · 2 **C** Not Given · 3 **B** False · 4 **A** True · 5 **B** False · 6 **B** False · 7 **C** Not Given · 8 **B** False.`}
+]},
+{k:"W",t:"Writing: an email for a summer job",p:88,aims:["analyse a sample email against task features","write a 60–80 word application that covers every point"],
+en:`A short job application email. The lesson teaches you to **evaluate** writing like an examiner, using a checklist: does it answer **every** point? Is the structure right? Is the grammar correct (especially can/could)? Does it add irrelevant information? Is the word count right?`,
+fa:`یک ایمیل کوتاه درخواست کار. این درس یاد می‌دهد مثل ممتحن نوشته را **ارزیابی** کنی، با یک چک‌لیست: به **همه‌ی** نکته‌ها جواب داده؟ ساختار درست است؟ گرامر درست است (مخصوصاً can/could)؟ اطلاعات بی‌ربط اضافه کرده؟ تعداد کلمه درست است؟`,
+steps:[
+{ex:"17",p:88,t:"Read the task",en:`Three points to cover: which job, what skills you have, and what skills you didn't have before but have now. Discuss what you could write for each.`,fa:`سه نکته را باید پوشش بدهی: کدام کار، چه مهارت‌هایی داری، و چه مهارت‌هایی قبلاً نداشتی ولی حالا داری. بحث کن برای هر کدام چه می‌توانی بنویسی.`,ans:`Your own ideas.`},
+{ex:"18",p:88,t:"A sample email",en:`Read a student's email: which job does she want?`,fa:`ایمیل یک دانشجو را بخوان: کدام کار را می‌خواهد؟`,ans:`Hotel receptionist.`},
+{ex:"19",p:88,t:"Evaluate it",en:`Tick the features the sample uses. Look closely: she uses *could* for **present** skills (wrong – should be *can*); she never says what she couldn't do before but can now; and she adds restaurant experience that the task didn't ask for.`,fa:`ویژگی‌هایی که نمونه دارد را تیک بزن. دقیق نگاه کن: برای مهارت‌های **حال** از could استفاده کرده (غلط – باید can باشد)؛ هیچ‌جا نمی‌گوید قبلاً چه چیزی را نمی‌توانست و حالا می‌تواند؛ و تجربه‌ی رستوران را اضافه کرده که سؤال نخواسته بود.`,ans:`✓ says which job · ✓ says what skills she has · ✗ past vs now skills · ✓ structure (greeting + name) · ✗ grammar (could for present) · ✗ extra information · ✓ word count.`},
+{ex:"20",p:89,t:"Instructions for your email",en:`Read the four rules: greeting and polite ending (paragraphs help), 60–80 words, all parts and nothing extra, check can/can't/could/couldn't.`,fa:`چهار قانون را بخوان: سلام و پایان مؤدبانه (پاراگراف‌بندی کمک می‌کند)، ۶۰ تا ۸۰ کلمه، همه‌ی قسمت‌ها و هیچ چیز اضافه، چک کردن can/can't/could/couldn't.`,ans:`—`},
+{ex:"21",p:89,t:"Write your email",en:`Choose any job from the article. Model (my own, 74 words): *Dear Simon, I'm interested in the sports coach job at the summer camp. I can play football and basketball well, and I'm good at explaining things clearly, so I think I could teach children new skills. Two years ago I couldn't speak in front of a group because I was very shy, but now I can lead a team confidently after coaching at my local club. Kind regards, Ali*`,fa:`یکی از کارهای مقاله را انتخاب کن. نمونه‌ی ۷۴ کلمه‌ای در متن انگلیسی هست: کار + مهارت‌های حال (can) + مهارتی که قبلاً نداشتی (couldn't… but now I can…).`,ans:`Your own email.`},
+{ex:"22",p:89,t:"Peer check",en:`Use the same checklist on each other's emails and give one piece of advice.`,fa:`با همان چک‌لیست ایمیل همدیگر را بررسی کنید و یک توصیه بدهید.`,ans:`Your own check.`}
+]},
+{k:"X",t:"Grammar and vocabulary review",p:90,aims:["revise can/could and study verbs","revise jobs, workplaces and prepositions"],
+en:`Revision of Unit 7. Study collocations to remember: *pass / fail / take* an exam · *study* law · *finish* university · *get* a job · *learn* how to… · *teach* someone how to… · *start* a course / a new job.`,
+fa:`مرور یونیت ۷. ترکیب‌های تحصیلی مهم: pass / fail / take an exam (قبول شدن / رد شدن / امتحان دادن) · study law · finish university · get a job · learn how to… · teach someone how to… · start a course / a new job.`,
+steps:[
+{ex:"R1",p:90,t:"Match the halves",en:`Ten sentences with can/can't/could/couldn't.`,fa:`ده جمله با can/can't/could/couldn't.`,ans:`1 F · 2 B · 3 G · 4 J · 5 E · 6 A · 7 D · 8 C · 9 H · 10 I.`},
+{ex:"R2",p:90,t:"Study and work verbs",en:`Complete eight sentences with verbs in the right form.`,fa:`هشت جمله را با فعل در شکل درست کامل کن.`,ans:`1 passed · 2 studying / finishes · 3 get · 4 taught · 5 learn / take · 6 failed / take · 7 started / learn · 8 starting.`},
+{ex:"R3",p:91,t:"Jobs",en:`Match jobs to pictures.`,fa:`شغل‌ها را به تصویرها وصل کن.`,ans:`1 receptionist · 2 doctor · 3 waiter · 4 teacher · 5 lifeguard · 6 shop assistant · 7 cleaner · 8 chef.`},
+{ex:"R4",p:91,t:"Job adverts",en:`Complete three job adverts with eight phrases.`,fa:`سه آگهی کار را با هشت عبارت کامل کن.`,ans:`1 experience · 2 hard-working · 3 long hours · 4 speak another language · 5 friendly and helpful · 6 sports, art or music · 7 energy · 8 weekend.`},
+{ex:"R5",p:92,t:"in, on or at?",en:`Prepositions: **at** a workplace (at the swimming pool, at university, at work) · **in** a building/type of place (in a restaurant) · **on** days (on Monday) · **at** times (at five o'clock).`,fa:`حرف اضافه: **at** محل کار (at the swimming pool، at university، at work) · **in** داخل ساختمان (in a restaurant) · **on** روزها (on Monday) · **at** ساعت (at five o'clock).`,ans:`1 at · 2 at · 3 in · 4 on · 5 in / at · 6 at · 7 at.`},
+{ex:"R6",p:92,t:"Restaurant, hotel or shop?",en:`Sort 14 words into three workplaces.`,fa:`۱۴ کلمه را در سه محل کار دسته‌بندی کن.`,ans:`Restaurant: waiter, tables, chef, meal · Hotel: receptionist, rooms, guests, lift, cleaner · Shop: cash desk, clothes, changing rooms, shop assistant.`},
+{ex:"R7",p:92,t:"Conversation: can",en:`Choose the correct form: statement or question?`,fa:`شکل درست را انتخاب کن: خبری یا سؤالی؟`,ans:`1 Can you · 2 I can · 3 I can't · 4 can you · 5 I can.`},
+{ex:"R8",p:92,t:"can, can't, could, couldn't",en:`Four sentences: decide present or past, positive or negative.`,fa:`چهار جمله: حال یا گذشته، مثبت یا منفی.`,ans:`1 can · 2 can't · 3 couldn't · 4 couldn't.`},
+{ex:"R9",p:92,t:"Correct the email",en:`Five uses of can/could: correct or not?`,fa:`پنج کاربرد can/could: درست یا غلط؟`,ans:`1 ✗ → I **can** swim very well · 2 ✓ · 3 ✓ · 4 ✗ → **Could they** talk to new people easily? · 5 ✓.`}
+]}
+]});
+U.push({n:8,t:"Health and medicine",fa:"سلامت و پزشکی",skills:[
+{k:"L",t:"Lead-in · Listening 1: matching opinions to people",p:93,aims:["talk about keeping healthy","match opinions to speakers in a three-person conversation"],
+en:`Health and lifestyle appear in all parts of IELTS (Speaking: "How do you keep fit?"; Writing Task 2: "Should schools…?"). This listening has **three speakers** – harder, because you must know **who** says what. The tip: underline key words in each opinion; the opinions come **in the same order** as in the conversation.
+Also, agreeing with someone counts: if Sarah says "I agree with Samantha", the opinion belongs to both.`,
+fa:`سلامت و سبک زندگی در همه‌ی بخش‌های آیلتس می‌آید (اسپیکینگ: «چطور سالم می‌مانی؟»؛ رایتینگ Task 2: «آیا مدارس باید…؟»). این لیسنینگ **سه گوینده** دارد – سخت‌تر است چون باید بدانی **چه کسی** چه می‌گوید. نکته: زیر کلمه‌های کلیدی هر نظر خط بکش؛ نظرها **به همان ترتیب** مکالمه آمده‌اند.
+موافقت هم حساب است: اگر Sarah بگوید «با Samantha موافقم»، آن نظر مال هر دو است.`,
+steps:[
+{ex:"01",p:93,t:"Keeping healthy",en:`Answer three questions: what sport you play, how you keep healthy, and activities you enjoy or don't enjoy, with reasons.`,fa:`به سه سؤال جواب بده: چه ورزشی می‌کنی، چطور سالم می‌مانی، و چه فعالیت‌هایی را دوست داری یا نداری، با دلیل.`,ans:`Your own answers.`},
+{ex:"02",p:93,t:"Part 1: two short answers",en:`Listen to the beginning: where does Tom plan to go, and what is Sarah thinking of doing?`,fa:`به شروع گوش بده: Tom قصد دارد کجا برود و Sarah به چه کاری فکر می‌کند؟`,ans:`1 to the sports centre · 2 joining the gym.`},
+{ex:"03",p:94,t:"Part 2: who gives each opinion?",en:`Tick the person for six opinions. Before listening, underline: *too expensive · boring · fun with other people · outdoors · personal trainer · healthy diet*. Listen for **agreement words** (*Exactly, I agree, me too*) – one opinion is shared by two people.`,fa:`برای شش نظر گوینده را تیک بزن. قبل از گوش دادن زیر این‌ها خط بکش: too expensive · boring · fun with other people · outdoors · personal trainer · healthy diet. به **کلمه‌های موافقت** گوش بده (Exactly، I agree، me too) – یک نظر بین دو نفر مشترک است.`,ans:`1 Samantha · 2 Tom · 3 Sarah · 4 Samantha · 5 Samantha and Sarah · 6 Sarah.`}
+]},
+{k:"V",t:"Vocabulary and speaking: healthy activities",p:94,aims:["use healthy-lifestyle collocations","give opinions with reasons about health"],
+en:`Collocations for a healthy life: *eat fruit and vegetables · drink water · get enough sleep · go cycling · play tennis/basketball · enjoy art and music*. And the opposite: *watch TV for hours*.`,
+fa:`ترکیب‌های زندگی سالم: eat fruit and vegetables · drink water · get enough sleep (به اندازه‌ی کافی خوابیدن) · go cycling · play tennis/basketball · enjoy art and music. و برعکسش: watch TV for hours.`,
+steps:[
+{ex:"04",p:94,t:"Match activities to pictures",en:`Match eight activity phrases to pictures.`,fa:`هشت عبارت فعالیت را به تصویرها وصل کن.`,ans:`1 eat fruit and vegetables · 2 play basketball · 3 enjoy art and music · 4 go cycling · 5 play tennis · 6 drink water · 7 watch TV · 8 get enough sleep.`},
+{ex:"05",p:94,t:"Discuss",en:`Three questions; Q3 imagines you're stressed before exams – which activities help and why? Use *I think… because… / It helps you… / It's a good way to…*`,fa:`سه سؤال؛ سؤال ۳ فرض می‌کند قبل از امتحان استرس داری – کدام فعالیت‌ها کمک می‌کنند و چرا؟ از I think… because… / It helps you… / It's a good way to… استفاده کن.`,ans:`Your own answers.`}
+]},
+{k:"R",t:"Reading: an opinion essay (multiple choice)",p:95,aims:["skim and scan an essay","identify the writer's opinion","use a strategy for multiple-choice questions"],
+en:`This text is a model **opinion essay** – the same type you'll write in IELTS Task 2. Notice its shape: introduction with the writer's view (*However, I disagree…*), two body paragraphs (*Firstly… Secondly…*), conclusion (*In conclusion, I believe…*).
+The strategy for multiple choice: read the question and **all** options, highlight key words, find the paragraph, highlight the related information, then choose the option that matches **exactly**. Two options are distractors.`,
+fa:`این متن یک **مقاله‌ی نظری (opinion essay)** نمونه است – همان نوعی که در Task 2 آیلتس می‌نویسی. به شکلش دقت کن: مقدمه با نظر نویسنده (However, I disagree…)، دو پاراگراف بدنه (Firstly… Secondly…)، نتیجه‌گیری (In conclusion, I believe…).
+استراتژی چندگزینه‌ای: سؤال و **همه‌ی** گزینه‌ها را بخوان، کلمه‌های کلیدی را مشخص کن، پاراگراف را پیدا کن، اطلاعات مربوط را علامت بزن، و گزینه‌ای را انتخاب کن که **دقیقاً** جور است. دو گزینه انحرافی‌اند.`,
+steps:[
+{ex:"06",p:95,t:"Scan: which activities?",en:`Scan the essay in two minutes for activities from Exercise 4. Skimming = main idea; scanning = looking for specific words.`,fa:`مقاله را در دو دقیقه برای فعالیت‌های تمرین ۴ اسکن کن. Skimming = ایده‌ی کلی؛ scanning = دنبال کلمه‌های مشخص گشتن.`,ans:`watching TV, go cycling, play tennis, get enough sleep (sleep better).`},
+{ex:"07",p:95,t:"The writer's opinion",en:`Does the writer agree or disagree with the essay question, and what is the opinion? Look for *I disagree / I believe* in the introduction and *In conclusion* at the end.`,fa:`نویسنده با سؤال مقاله موافق است یا مخالف، و نظرش چیست؟ دنبال I disagree / I believe در مقدمه و In conclusion در آخر بگرد.`,ans:`1 Disagree. · 2 Sports lessons should continue because they keep students healthy and help them feel less stressed.`},
+{ex:"08",p:96,t:"The multiple-choice strategy",en:`Read the worked example. Notice how options B and C use ideas from the text (exam subjects, studying more) but those are the **parents'** views, which the writer rejects. A matches the writer's own view.`,fa:`مثال حل‌شده را بخوان. ببین گزینه‌های B و C از ایده‌های متن استفاده می‌کنند (درس‌های امتحانی، بیشتر درس خواندن) ولی آن‌ها نظر **والدین** است که نویسنده ردش می‌کند. A با نظر خود نویسنده جور است.`,ans:`**A**.`},
+{ex:"09",p:96,t:"Multiple choice",en:`Four questions. Q2: the text says exercise is *equally important* – match that to an option. Q3: careful – *less stressed* vs *more tired*. Q4: the essay says exercise *may even help* results – is that the same as *will help*? Choose the option the writer states firmly.`,fa:`چهار سؤال. سؤال ۲: متن می‌گوید ورزش *به همان اندازه مهم* است – با گزینه جورش کن. سؤال ۳: مراقب باش – less stressed در مقابل more tired. سؤال ۴: مقاله می‌گوید ورزش *شاید* به نتیجه کمک کند – آیا همان *حتماً کمک می‌کند* است؟ گزینه‌ای را انتخاب کن که نویسنده محکم گفته.`,ans:`1 **C** · 2 **B** · 3 **B** · 4 **A** (may help ≠ will help).`}
+]},
+{k:"G",t:"Grammar 1: should / shouldn't",p:97,aims:["give advice with should / shouldn't","form questions with should"],
+en:`**should** = a good idea / advice for · **shouldn't** = a bad idea / advice against.
+- Same form for everyone (no -s): *He **should** sleep more.*
+- Followed by the **base verb**: *should **go*** (not *should to go*).
+- Question: ***Should** I take a break?* – move *should* to the front.`,
+fa:`**should** = فکر خوب / توصیه به انجام · **shouldn't** = فکر بد / توصیه به انجام ندادن.
+- برای همه یک شکل (بدون -s): He **should** sleep more.
+- بعدش **شکل ساده‌ی فعل**: should **go** (نه should to go).
+- سؤال: **Should** I take a break? – should را جلو بیاور.`,
+steps:[
+{ex:"10",p:97,t:"What do the sentences mean?",en:`Three sentences with should/shouldn't express the parents' views. Choose the correct meaning for each.`,fa:`سه جمله با should/shouldn't نظر والدین را بیان می‌کنند. معنی درست هر کدام را انتخاب کن.`,ans:`1 bad · 2 wants · 3 not to go.`},
+{ex:"11",p:97,t:"Read the grammar box",en:`Check your answers with the box. Note the wrong question order shown: *Children should have…?* is not a correct question.`,fa:`جواب‌هایت را با کادر چک کن. به ترتیب غلط سؤال دقت کن: Children should have…? سؤال درستی نیست.`,ans:`—`},
+{ex:"12",p:97,t:"Choose should or shouldn't",en:`Five sentences of health advice. Read the second sentence for the clue (*It's really good for you* → should).`,fa:`پنج جمله‌ی توصیه‌ی سلامتی. سرنخ در جمله‌ی دوم است (It's really good for you ← should).`,ans:`1 should · 2 should · 3 shouldn't · 4 should · 5 shouldn't.`}
+]},
+{k:"S",t:"Speaking: describing a picture",p:97,aims:["organise a picture description: general → specific → opinion","give advice with should"],
+en:`A strong picture description has three steps:
+1. **General**: *The picture shows… / In this picture I can see…*
+2. **Specific details**: *It looks like… / I think he's + -ing…*
+3. **Opinion and advice**: *I think… because… / He should… / He shouldn't…*`,
+fa:`یک توصیف تصویر قوی سه مرحله دارد:
+۱. **کلی**: The picture shows… / In this picture I can see…
+۲. **جزئیات**: It looks like… / I think he's + ing…
+۳. **نظر و توصیه**: I think… because… / He should… / He shouldn't…`,
+steps:[
+{ex:"13",p:97,t:"Put the description in order",en:`Three sentences describe a picture of a boy at his computer at night. Put them in order using the three steps.`,fa:`سه جمله تصویر پسری را پشت کامپیوتر در شب توصیف می‌کنند. با سه مرحله مرتبشان کن.`,ans:`**C** (general) → **B** (details) → **A** (opinion and advice).`},
+{ex:"14",p:98,t:"Describe a picture (1–2 minutes)",en:`Describe a new picture following the six instructions: general, details, opinion and reasons, health vocabulary, advice with should/shouldn't, 1–2 minutes. Record yourself and check that all three steps are there.`,fa:`یک تصویر جدید را با شش دستور توصیف کن: کلی، جزئیات، نظر و دلیل، لغت سلامتی، توصیه با should/shouldn't، ۱ تا ۲ دقیقه. صدایت را ضبط کن و چک کن هر سه مرحله را گفته باشی.`,ans:`Your own description.`}
+]},
+{k:"L2",t:"Vocabulary and listening 2: how to relax (multiple choice)",p:98,aims:["learn phrases for relaxing","match speakers to activities","choose the exact answer from similar options"],
+en:`Phrases: *drink tea · do yoga · go for a walk · do exercise · read a book*. Then a five-speaker listening. The tip: speakers may mention details **similar to all three options**, but only one matches **exactly** what the question asks. Read the **first part** of each question carefully (*shouldn't*, *usually*, *to help him relax*).`,
+fa:`عبارت‌ها: drink tea · do yoga · go for a walk · do exercise · read a book. بعد یک لیسنینگ با پنج گوینده. نکته: گوینده‌ها ممکن است جزئیاتی **شبیه هر سه گزینه** بگویند، ولی فقط یکی **دقیقاً** جواب سؤال است. **اولِ** هر سؤال را دقیق بخوان (shouldn't، usually، to help him relax).`,
+steps:[
+{ex:"15",p:98,t:"Ways to relax",en:`Match five phrases to pictures. Note: *do* yoga / exercise, *go for* a walk.`,fa:`پنج عبارت را به تصویرها وصل کن. دقت کن: do yoga / exercise، go for a walk.`,ans:`1 do exercise · 2 drink tea · 3 read a book · 4 do yoga · 5 go for a walk.`},
+{ex:"16",p:99,t:"Match speakers to activities",en:`Listen to five people and match each to their favourite way to relax.`,fa:`به پنج نفر گوش بده و هر کدام را به روش استراحت مورد علاقه‌اش وصل کن.`,ans:`1 Jim – read a book · 2 Elena – do yoga · 3 Kate – do exercise · 4 Mike – go for a walk · 5 Mark – drink tea.`},
+{ex:"17",p:99,t:"Multiple choice",en:`Five questions. Q1 has a negative (*shouldn't*) – be careful. Q4: you may hear several times; which is his **usual** time? Q5: he may mention sleep and tea before bed, but what does he actually do?`,fa:`پنج سؤال. سؤال ۱ منفی است (shouldn't) – دقت کن. سؤال ۴: ممکن است چند زمان بشنوی؛ زمان **معمول** او کدام است؟ سؤال ۵: شاید از خواب و چای قبل از خواب حرف بزند، ولی واقعاً چه کار می‌کند؟`,ans:`1 **C** · 2 **B** · 3 **A** · 4 **B** · 5 **A**.`}
+]},
+{k:"G2",t:"Grammar 2: have to / don't have to",p:100,aims:["express obligation and lack of obligation"],
+en:`- **have to** = it's necessary / a rule: *We **have to** wear a uniform.* (he/she/it: **has to**)
+- **don't have to** = it's **not necessary** – you can choose: *We **don't have to** do it tonight.* (he/she/it: **doesn't have to**)
+- Question: ***Do** you **have to** play sport at school?*
+⚠️ *don't have to* is NOT the same as *mustn't*: *You don't have to come* = it's your choice; *You mustn't come* = it's forbidden.`,
+fa:`- **have to** = لازم است / قانون است: We **have to** wear a uniform. (he/she/it: **has to**)
+- **don't have to** = **لازم نیست** – انتخاب با توست: We **don't have to** do it tonight. (he/she/it: **doesn't have to**)
+- سؤال: **Do** you **have to** play sport at school?
+⚠️ don't have to با mustn't فرق دارد: You don't have to come = انتخاب با توست؛ You mustn't come = ممنوع است.`,
+steps:[
+{ex:"18",p:100,t:"Choose the correct form",en:`Five sentences. Ask: is it a rule/necessity, or a choice? And check the subject (he → has to).`,fa:`پنج جمله. بپرس: قانون/ضرورت است یا انتخاب؟ و فاعل را چک کن (he ← has to).`,ans:`1 have to · 2 don't have to · 3 Do you have to · 4 has to · 5 don't have to.`}
+]},
+{k:"W",t:"Writing: an email to a friend giving advice",p:100,aims:["read a model email","write an 80–100 word advice email using should and have to"],
+en:`Advice emails are a classic General Training Task 1 type. The language you need: *You should… / You shouldn't… / You don't have to… / It's a good idea to… / Make sure you…* plus a **reason** for each piece of advice.`,
+fa:`ایمیل توصیه یک نوع کلاسیک Task 1 جنرال است. زبان لازم: You should… / You shouldn't… / You don't have to… / It's a good idea to… / Make sure you… به‌علاوه‌ی یک **دلیل** برای هر توصیه.`,
+steps:[
+{ex:"19",p:100,t:"Read the model",en:`What activities does the friend say are a good idea?`,fa:`دوستش چه فعالیت‌هایی را پیشنهاد می‌دهد؟`,ans:`Playing tennis or basketball.`},
+{ex:"20",p:100,t:"Write your reply (80–100 words)",en:`Cover four points: activities to stay healthy, ways to relax, why it's important, and use should/shouldn't/have to/don't have to.
+Model (my own, 92 words): *Hi Alice, Great question! First, you should do some exercise every day – it doesn't have to be the gym; a fast walk or a bike ride is enough. You shouldn't sit at your desk for hours without a break. To relax, try yoga or reading before bed, and you should switch off your phone an hour before you sleep. You also have to eat properly, so make sure you have fruit and vegetables every day. Staying healthy gives you more energy and helps you study better. Love, Mina*`,fa:`چهار نکته را پوشش بده: فعالیت‌های سالم، راه‌های استراحت، چرا مهم است، و استفاده از should/shouldn't/have to/don't have to. یک نمونه‌ی ۹۲ کلمه‌ای در متن انگلیسی هست.`,ans:`Your own email.`},
+{ex:"21",p:100,t:"Compare",en:`Swap emails: what grammar and vocabulary did your partner use? Suggest one improvement.`,fa:`ایمیل‌ها را عوض کنید: هم‌کلاسی چه گرامر و لغتی به کار برده؟ یک پیشنهاد برای بهتر شدن بده.`,ans:`Your own feedback.`}
+]},
+{k:"X",t:"Grammar and vocabulary review",p:101,aims:["revise health collocations","practise should and have to"],
+en:`Revision of Unit 8.`,fa:`مرور یونیت ۸.`,
+steps:[
+{ex:"R1",p:101,t:"Sporting activities",en:`Match six phrases to pictures.`,fa:`شش عبارت را به تصویرها وصل کن.`,ans:`1 go cycling · 2 do yoga · 3 play tennis · 4 play basketball · 5 go for a walk · 6 do exercise.`},
+{ex:"R2",p:101,t:"Verbs in collocations",en:`Complete nine sentences with get, drink, do, eat, have, join, go, play.`,fa:`نه جمله را با get، drink، do، eat، have، join، go، play کامل کن.`,ans:`1 join · 2 drink / do · 3 eat / do · 4 go / get · 5 have / get · 6 play / go · 7 get · 8 drink · 9 play.`},
+{ex:"R3",p:102,t:"Correct or incorrect?",en:`Five mini-dialogues with should.`,fa:`پنج گفتگوی کوتاه با should.`,ans:`1 ✗ What **should you** eat to be healthy? · 2 ✓ · 3 ✗ No, you **shouldn't** play on your computer for so long. · 4 ✓ · 5 ✗ I think you **should** try it.`},
+{ex:"R4",p:102,t:"should / shouldn't + verb",en:`Six gaps in a conversation about a TV programme on health.`,fa:`شش جای خالی در گفتگویی درباره‌ی یک برنامه‌ی سلامت.`,ans:`1 should drink · 2 should get · 3 shouldn't watch · 4 should play · 5 should ride · 6 shouldn't eat.`},
+{ex:"R5",p:103,t:"have to or don't have to?",en:`Eight sentences: necessary or optional?`,fa:`هشت جمله: لازم یا اختیاری؟`,ans:`1 have to · 2 have to · 3 don't have to · 4 don't have to · 5 have to · 6 don't have to · 7 have to · 8 don't have to.`},
+{ex:"R6",p:103,t:"Rules at school and university",en:`Complete two texts with has to / have to / doesn't have to / don't have to.`,fa:`دو متن را با has to / have to / doesn't have to / don't have to کامل کن.`,ans:`1 have to · don't have to — 2 don't have to · have to.`},
+{ex:"R7",p:103,t:"Advice about tennis",en:`Six gaps with should / shouldn't.`,fa:`شش جای خالی با should / shouldn't.`,ans:`1 should · 2 should · 3 should · 4 should · 5 shouldn't · 6 should.`},
+{ex:"R8",p:103,t:"Match the halves",en:`Six opinions from the listening.`,fa:`شش نظر از لیسنینگ.`,ans:`1 C · 2 E · 3 D · 4 B · 5 F · 6 A.`}
+]}
+]});
+U.push({n:9,t:"Language",fa:"زبان",skills:[
+{k:"V",t:"Lead-in · Vocabulary and speaking: learning and communicating",p:104,aims:["talk about ways of learning English","use verbs + prepositions for communication (talk to, chat about, communicate by)"],
+en:`A very personal topic for you: **learning languages**. IELTS often asks "How did you learn English?", "Is English important in your country?".
+Communication verbs need the right **preposition**:
+- **talk to / with** someone · **talk about** something
+- **chat with** someone · **chat about** something
+- **communicate with** someone · **communicate by** email / phone
+- **discuss** something (NO preposition: *discuss a topic*, not *discuss about*)
+- **hold a conversation with** someone`,
+fa:`یک موضوع خیلی شخصی برای تو: **یادگیری زبان**. آیلتس اغلب می‌پرسد «انگلیسی را چطور یاد گرفتی؟»، «انگلیسی در کشورت مهم است؟».
+فعل‌های ارتباطی **حرف اضافه‌ی درست** می‌خواهند:
+- **talk to / with** someone · **talk about** something
+- **chat with** someone · **chat about** something
+- **communicate with** someone · **communicate by** email / phone
+- **discuss** something (بدون حرف اضافه: discuss a topic، نه discuss about)
+- **hold a conversation with** someone (گفتگو کردن با کسی)`,
+steps:[
+{ex:"01",p:104,t:"Ways of learning English",en:`Match eight ways of learning to pictures: study with a teacher, talk to native speakers, use a dictionary, listen to songs, keep a vocabulary notebook, watch videos online, read newspapers and magazines, write emails.`,fa:`هشت روش یادگیری را به تصویرها وصل کن: کلاس با معلم، صحبت با انگلیسی‌زبان‌ها، دیکشنری، آهنگ انگلیسی، دفتر لغت، ویدیوی آنلاین، روزنامه و مجله، نوشتن ایمیل.`,ans:`1 use a dictionary · 2 talk to people whose first language is English · 3 listen to songs in English · 4 write an email to a friend · 5 keep a vocabulary notebook · 6 study with a teacher in a classroom · 7 watch videos online · 8 read newspapers and magazines.`},
+{ex:"02",p:104,t:"What works best for you?",en:`Discuss which methods work best for you and why. This app is your vocabulary notebook! Example: *Keeping a vocabulary notebook works really well for me, because I review the words every day and I remember them much better.*`,fa:`بحث کن کدام روش‌ها برای تو بهتر جواب می‌دهند و چرا. همین برنامه دفتر لغت توست! مثال: Keeping a vocabulary notebook works really well for me, because I review the words every day and I remember them much better.`,ans:`Your own answers.`},
+{ex:"03",p:105,t:"Choose the preposition",en:`Five sentences; choose the correct preposition using the list above.`,fa:`پنج جمله؛ حرف اضافه‌ی درست را با لیست بالا انتخاب کن.`,ans:`1 to · 2 by · 3 about · 4 with · 5 with.`},
+{ex:"04",p:105,t:"Match the questions",en:`Match five question beginnings to endings.`,fa:`پنج شروع سؤال را به پایانشان وصل کن.`,ans:`1 C · 2 E · 3 D · 4 B · 5 A.`},
+{ex:"05",p:105,t:"Ask and answer",en:`Ask a partner the five questions and give extended answers.`,fa:`پنج سؤال را از هم‌کلاسی بپرس و جواب کامل بده.`,ans:`Your own answers.`}
+]},
+{k:"G",t:"Grammar: going to for future plans",p:105,aims:["talk and ask about plans with be going to","place time expressions correctly"],
+en:`**be going to + verb** = a plan you have already decided.
+- + *I**'m going to** learn five new phrases.*
+- − *We **aren't going to** talk about school.*
+- ? ***Are** you **going to** move to Canada? / Where **is** he **going to** study?*
+Time expressions (*tonight, this afternoon, next week, at the weekend*) usually go at the **end**.
+Don't forget **be**: *I going to…* ✗ → *I'm going to…* ✓. And don't drop **to**: *She is going buy…* ✗.
+*gonna* is fine in casual speech, but **never** in writing or formal English.`,
+fa:`**be going to + فعل** = برنامه‌ای که از قبل تصمیمش را گرفته‌ای.
+- + I**'m going to** learn five new phrases.
+- − We **aren't going to** talk about school.
+- ? **Are** you **going to** move to Canada? / Where **is** he **going to** study?
+عبارت‌های زمانی (tonight، this afternoon، next week، at the weekend) معمولاً **آخر** جمله می‌آیند.
+**be** را فراموش نکن: I going to… ✗ ← I'm going to… ✓. و **to** را نینداز: She is going buy… ✗.
+gonna در صحبت خودمانی اشکال ندارد ولی در نوشتن و انگلیسی رسمی **هرگز**.`,
+steps:[
+{ex:"06",p:105,t:"Complete the plans",en:`Five plans; choose the verb that fits: learn, meet, send, study, video call.`,fa:`پنج برنامه؛ فعل مناسب را انتخاب کن: learn، meet، send، study، video call.`,ans:`1 meet · 2 video call · 3 learn · 4 study · 5 send.`},
+{ex:"07",p:105,t:"How do we know it's the future?",en:`Answer two questions: what shows these are future plans, and which time adverbs are used?`,fa:`به دو سؤال جواب بده: چه چیزی نشان می‌دهد این‌ها برنامه‌ی آینده‌اند، و کدام قیدهای زمان به کار رفته؟`,ans:`1 The writer uses *going to*. · 2 tonight, this afternoon, next week, today, this morning, at the weekend.`},
+{ex:"08",p:106,t:"Read the grammar box",en:`Check your answers with the box. Notice the three patterns: statement, yes/no question, wh- question.`,fa:`جواب‌هایت را با کادر چک کن. به سه الگو دقت کن: جمله‌ی خبری، سؤال بله/خیر، سؤال با کلمه‌ی پرسشی.`,ans:`—`},
+{ex:"09",p:106,t:"Correct or incorrect?",en:`Six sentences: find the missing *be*, missing *to*, or wrong question order.`,fa:`شش جمله: be جاافتاده، to جاافتاده یا ترتیب غلط سؤال را پیدا کن.`,ans:`1 ✗ I **am going to** study · 2 ✓ · 3 ✓ · 4 ✗ She **is going to buy** · 5 ✗ **Are you going to tell** your parents…? · 6 ✓.`},
+{ex:"10",p:106,t:"Your plans",en:`Tell a partner about your plans: this weekend, next month, after your IELTS exam. *After my exam, I'm going to apply to…*`,fa:`درباره‌ی برنامه‌هایت به هم‌کلاسی بگو: این آخر هفته، ماه بعد، بعد از آزمون آیلتس. After my exam, I'm going to apply to…`,ans:`Your own answers.`}
+]},
+{k:"L",t:"Listening: discussing a language project",p:106,aims:["decide True/False while listening","note names and places"],
+en:`Two students plan a project about languages at their college. Listen for **numbers** and **opinions** (True/False), then for **places** connected to people.`,
+fa:`دو دانشجو پروژه‌ای درباره‌ی زبان‌ها در کالجشان برنامه‌ریزی می‌کنند. به **عددها** و **نظرها** (True/False) گوش بده، بعد به **مکان‌هایی** که به آدم‌ها مربوط‌اند.`,
+steps:[
+{ex:"11",p:106,t:"True or False",en:`Three statements. Q1: is the number *over* 200? Listen to the exact figure. Q2: an opinion – what does he think about using only numbers?`,fa:`سه جمله. سؤال ۱: عدد *بیشتر از* ۲۰۰ است؟ به عدد دقیق گوش بده. سؤال ۲: یک نظر – درباره‌ی استفاده‌ی فقط از عدد چه فکری دارد؟`,ans:`1 False · 2 True · 3 True.`},
+{ex:"12",p:107,t:"Where do they work?",en:`Complete a table: three staff members and the room where each works; then answer where the next person is going.`,fa:`جدول را کامل کن: سه نفر از کارکنان و اتاقی که هر کدام کار می‌کند؛ بعد بگو نفر بعدی کجا می‌رود.`,ans:`1 Student services · 2 College office · 3 Student administration office · 4 **A** the library.`}
+]},
+{k:"S",t:"Speaking: a longer talk about a topic",p:107,aims:["give a 1–2 minute talk about a language you are learning"],
+en:`A real Part 2 card: describe a language you're studying – what it is, how well you know it, how long you're going to study it, and **why** you're learning it. You get one minute to prepare. Perfect for using *going to* and *can/could*.`,
+fa:`یک کارت واقعی بخش ۲: زبانی که یاد می‌گیری را توصیف کن – چه زبانی، چقدر بلدی، چه مدت قصد داری بخوانی، و **چرا** یاد می‌گیری. یک دقیقه وقت آماده‌سازی داری. عالی برای استفاده از going to و can/could.`,
+steps:[
+{ex:"13",p:107,t:"Prepare",en:`One minute of notes. Example: *English – 4 yrs – can read well, speaking OK – IELTS in spring – going to study till band 6.5+ – why: university abroad, job, films.*`,fa:`یک دقیقه یادداشت. مثال: English – 4 yrs – can read well, speaking OK – IELTS in spring – going to study till band 6.5+ – why: university abroad, job, films.`,ans:`Your own notes.`},
+{ex:"14",p:107,t:"Give the talk and ask follow-up questions",en:`Speak for 1–2 minutes, then your partner asks follow-up questions (*What's the hardest part? How do you practise?*). Model opening (my own): *I'd like to talk about English, which I've been studying for about four years. I can read quite well now, but my speaking still needs work…*`,fa:`۱ تا ۲ دقیقه صحبت کن، بعد هم‌کلاسی سؤال‌های تکمیلی می‌پرسد (What's the hardest part? How do you practise?). شروع نمونه در متن انگلیسی هست.`,ans:`Your own talk.`}
+]},
+{k:"R",t:"Vocabulary and reading: collocations, main ideas, sentence completion",p:107,aims:["learn language-learning collocations","identify and summarise the main idea of a paragraph","complete sentences with no more than three words"],
+en:`Three skills:
+1. **Collocations** – words that naturally go together: *hold a conversation, make an effort, make progress, take someone's advice, have fun, practise your skills, have time*. Using them makes you sound natural (and raises your vocabulary score).
+2. **Main ideas** – most paragraphs have one main idea. Summarising each paragraph in a few words helps you understand and answer heading questions.
+3. **Sentence completion** with a word limit – the question **paraphrases** the text; you copy the missing words exactly and stay within the limit.`,
+fa:`سه مهارت:
+۱. **Collocation** – کلمه‌هایی که طبیعی با هم می‌آیند: hold a conversation، make an effort (تلاش کردن)، make progress (پیشرفت کردن)، take someone's advice (نصیحت کسی را گوش دادن)، have fun، practise your skills، have time. استفاده از این‌ها طبیعی‌ات می‌کند (و نمره‌ی لغت را بالا می‌برد).
+۲. **ایده‌ی اصلی** – بیشتر پاراگراف‌ها یک ایده‌ی اصلی دارند. خلاصه کردن هر پاراگراف در چند کلمه به فهم و سؤال‌های عنوان کمک می‌کند.
+۳. **کامل کردن جمله** با محدودیت کلمه – سؤال متن را **با کلمه‌های دیگر** می‌گوید؛ کلمه‌های جاافتاده را دقیقاً کپی کن و از حد کلمه بیشتر نشو.`,
+steps:[
+{ex:"15",p:107,t:"Collocations",en:`Choose the right verb for ten collocations. The box shows examples: we *have* extra lessons (not take), *take care* of someone (not have), *have* a cup of tea (not take).`,fa:`برای ده collocation فعل درست را انتخاب کن. کادر مثال می‌زند: have extra lessons (نه take)، take care of someone (نه have)، have a cup of tea (نه take).`,ans:`1 **C** hold · 2 **B** have · 3 **C** practise · 4 **A** make · 5 **B** do · 6 **C** have · 7 **C** speak · 8 **B** take · 9 **A** have · 10 **B** make.`},
+{ex:"16",p:108,t:"Skim the article",en:`Skim an article about a teenager with a special skill: who is he, and what's special about him?`,fa:`مقاله‌ای درباره‌ی نوجوانی با مهارتی خاص را سریع بخوان: او کیست و چه چیزش خاص است؟`,ans:`1 An American teenager. · 2 He can hold a conversation in over twenty languages.`},
+{ex:"17",p:108,t:"Main ideas of paragraphs 1–3",en:`Underline the words that best summarise each paragraph's main idea. Watch comparative/quantity grammar: *more languages than most people*, *lots of opportunities*.`,fa:`کلمه‌هایی را انتخاب کن که ایده‌ی اصلی هر پاراگراف را بهتر خلاصه می‌کنند. به گرامر مقایسه/مقدار دقت کن: more languages than most people، lots of opportunities.`,ans:`1 more / most · 2 lots of · 3 regularly.`},
+{ex:"18",p:109,t:"Summarise paragraphs 4–6",en:`Write one sentence for each of paragraphs 4, 5 and 6. Keep it short: what is the paragraph mainly about? Example style: *Learning a language also teaches you about a culture.*`,fa:`برای هر کدام از پاراگراف‌های ۴، ۵ و ۶ یک جمله بنویس. کوتاه: پاراگراف بیشتر درباره‌ی چیست؟ سبک نمونه: Learning a language also teaches you about a culture.`,ans:`Your own summaries. Possible: 4 – a language teaches you about people and their cultures · 5 – he is popular online, with videos in many languages · 6 – the key is to have fun and learn at your own speed.`},
+{ex:"19",p:109,t:"Study the worked example",en:`Compare the question sentence with the text sentence: *a large number of ___* = *hundreds of different countries*. The answer is copied from the text: *different countries* – two words, within the limit.`,fa:`جمله‌ی سؤال را با جمله‌ی متن مقایسه کن: a large number of ___ = hundreds of different countries. جواب از متن کپی می‌شود: different countries – دو کلمه، در حد مجاز.`,ans:`different countries.`},
+{ex:"20",p:109,t:"Complete the sentences (no more than three words)",en:`Five more sentences, each with a paragraph number. Find the paraphrase, copy the words exactly, and count them.`,fa:`پنج جمله‌ی دیگر، هر کدام با شماره‌ی پاراگراف. هم‌معنی را پیدا کن، کلمه‌ها را دقیقاً کپی کن و بشمارشان.`,ans:`2 to another country · 3 some work · 4 their cultures · 5 West Africa · 6 have fun.`}
+]},
+{k:"W",t:"Writing: a short essay (advantages and disadvantages)",p:109,aims:["plan an advantages/disadvantages essay","organise an essay with linking words","write a 220–250 word essay"],
+en:`Your first proper **IELTS Task 2-style essay**: *advantages and disadvantages*. The structure is simple and reliable:
+1. **Introduction** – introduce the topic + say what you'll discuss.
+2. **Advantages** – *Firstly… Furthermore / Additionally…*
+3. **Disadvantages** – *On the other hand… However / Additionally…*
+4. **Conclusion** – *To sum up / In conclusion…* + your opinion.
+Linking words organise your ideas and improve your Coherence and Cohesion score.`,
+fa:`اولین **مقاله‌ی واقعی به سبک Task 2 آیلتس**: *مزایا و معایب*. ساختار ساده و قابل‌اعتماد است:
+۱. **مقدمه** – معرفی موضوع + اینکه درباره‌ی چه بحث می‌کنی.
+۲. **مزایا** – Firstly… Furthermore / Additionally…
+۳. **معایب** – On the other hand… However / Additionally…
+۴. **نتیجه‌گیری** – To sum up / In conclusion… + نظرت.
+کلمه‌های ربط ایده‌ها را مرتب می‌کنند و نمره‌ی Coherence and Cohesion را بالا می‌برند.`,
+steps:[
+{ex:"21",p:109,t:"Discuss dictionaries",en:`What information is in a dictionary (meaning, pronunciation, word class, examples, collocations)? Paper or online – which do you prefer and why?`,fa:`در دیکشنری چه اطلاعاتی هست (معنی، تلفظ، نوع کلمه، مثال، ترکیب‌ها)؟ کاغذی یا آنلاین – کدام را ترجیح می‌دهی و چرا؟`,ans:`Your own answers.`},
+{ex:"22",p:109,t:"Brainstorm",en:`Essay question: advantages and disadvantages of online dictionaries in a language class. Make two lists. Ideas: quick and easy · audio pronunciation · light · BUT students may look up every word · may play games instead · don't learn to guess from context.`,fa:`سؤال مقاله: مزایا و معایب دیکشنری آنلاین در کلاس زبان. دو لیست بنویس. ایده‌ها: سریع و آسان · تلفظ صوتی · سبک · ولی ممکن است هر کلمه‌ای را جستجو کنند · ممکن است به‌جایش بازی کنند · حدس زدن از متن را یاد نمی‌گیرند.`,ans:`Your own notes.`},
+{ex:"23",p:110,t:"Order the essay parts",en:`Put four parts in order: introduction, advantages, disadvantages, conclusion.`,fa:`چهار قسمت را مرتب کن: مقدمه، مزایا، معایب، نتیجه‌گیری.`,ans:`C – D – A – B (or C – A – D – B).`},
+{ex:"24",p:110,t:"Read a model essay",en:`Read a student's essay on the online dictionary question (ignore the gaps for now). Notice one paragraph per idea group and the opinion in the conclusion.`,fa:`مقاله‌ی یک دانشجو درباره‌ی سؤال دیکشنری آنلاین را بخوان (فعلاً جاهای خالی را ول کن). به یک پاراگراف برای هر گروه ایده و نظر در نتیجه‌گیری دقت کن.`,ans:`—`},
+{ex:"25",p:110,t:"Fill the gaps (A, B or C)",en:`Eight gaps test *going to* and collocations: *know the meaning*, *make a mistake*, *look up / check a word*, *practise skills*, *make progress*.`,fa:`هشت جای خالی going to و collocationها را می‌سنجند: know the meaning، make a mistake، look up / check a word، practise skills، make progress.`,ans:`1 **C** am going to · 2 **B** know · 3 **C** making · 4 **C** check · 5 **A** practise · 6 **A** using · 7 **A** up · 8 **B** make.`},
+{ex:"26",p:110,t:"Linking words",en:`Sort the bold linking words by function: first main idea · extra information · a new, different idea · conclusion.`,fa:`کلمه‌های ربط پررنگ را بر اساس کارشان دسته‌بندی کن: اولین ایده‌ی اصلی · اطلاعات اضافه · ایده‌ی جدید و متفاوت · نتیجه‌گیری.`,ans:`1 Firstly · 2 Furthermore · 3 Additionally · 4 On the other hand · 5 However · 6 To sum up.`},
+{ex:"27",p:111,t:"Write your essay (220–250 words)",en:`Topic: advantages and disadvantages of taking English lessons with classmates from the same country. Include a clear introduction and conclusion, linking words, and both sides. The page shows a model – use it for **structure only**.
+Planning ideas (my own): advantages – classmates can explain difficult points; the teacher knows the typical mistakes of that group; you feel less nervous. Disadvantages – it's easy to switch to your first language; fewer chances to hear different accents; you may copy each other's mistakes.
+Opinion sentence for the conclusion: *In my view, it can work well, but only if students make a real effort to speak English all the time.*`,fa:`موضوع: مزایا و معایب کلاس انگلیسی با هم‌کلاسی‌های هم‌وطن. مقدمه و نتیجه‌ی روشن، کلمه‌های ربط و هر دو طرف را بیاور. صفحه یک نمونه دارد – **فقط برای ساختار** از آن استفاده کن.
+ایده‌های برنامه‌ریزی (از من): مزایا – هم‌کلاسی‌ها نکته‌های سخت را توضیح می‌دهند؛ معلم اشتباه‌های رایج آن گروه را می‌شناسد؛ کمتر استرس داری. معایب – راحت به زبان مادری برمی‌گردی؛ لهجه‌های مختلف کمتر می‌شنوی؛ اشتباه همدیگر را تکرار می‌کنید.
+جمله‌ی نظر برای نتیجه: In my view, it can work well, but only if students make a real effort to speak English all the time.`,ans:`Your own essay.`}
+]},
+{k:"X",t:"Grammar and vocabulary review",p:112,aims:["revise communication prepositions and going to","revise make/take collocations and linking words"],
+en:`Revision of Unit 9. Remember the make/take split: **make** a mistake / dinner / a noise / a difference / a guess / somebody laugh · **take** a test / an exam / a picture / a walk.`,
+fa:`مرور یونیت ۹. تفاوت make و take را به خاطر بسپار: **make** a mistake / dinner / a noise / a difference / a guess / somebody laugh · **take** a test / an exam / a picture / a walk.`,
+steps:[
+{ex:"R1",p:112,t:"Prepositions",en:`Seven sentences; some need no preposition.`,fa:`هفت جمله؛ بعضی حرف اضافه لازم ندارند.`,ans:`1 by · 2 to / with · 3 with · 4 – (speak English) · 5 about · 6 to / with · 7 – (discuss a topic).`},
+{ex:"R2",p:112,t:"Learning plans",en:`Match eight sentence halves.`,fa:`هشت نیمه‌جمله را وصل کن.`,ans:`1 B · 2 D · 3 H · 4 A · 5 F · 6 G · 7 C · 8 E.`},
+{ex:"R3",p:112,t:"going to: +, − and ?",en:`Complete sentences with the form shown in brackets.`,fa:`جمله‌ها را با شکلی که در پرانتز آمده کامل کن.`,ans:`(Example: I'm going to buy) · 1 I'm not going to worry · 2 Are you going to learn · 3 I'm going to try · 4 Are you going to meet · 5 She isn't going to live.`},
+{ex:"R4",p:113,t:"Write the questions",en:`Make five wh- questions with going to.`,fa:`پنج سؤال با کلمه‌ی پرسشی و going to بساز.`,ans:`1 Who are you going to do the language project with? · 2 Where are you going to buy a dictionary from? · 3 How are you going to improve your language skills? · 4 When are you going to tell the teacher you want to move up to a higher level class? · 5 Why are you not going to go to university next year?`},
+{ex:"R5",p:113,t:"Collocations in a conversation",en:`Eight nouns: time, advantage, skills, advice, effort, progress, fun, work.`,fa:`هشت اسم: time، advantage، skills، advice، effort، progress، fun، work.`,ans:`1 effort · 2 work · 3 advice · 4 fun · 5 time · 6 skills · 7 progress · 8 advantage.`},
+{ex:"R6",p:113,t:"Paraphrase: one to three words",en:`Six sentences rewrite the conversation; complete each with 1–3 words.`,fa:`شش جمله گفتگو را بازنویسی می‌کنند؛ هر کدام را با ۱ تا ۳ کلمه کامل کن.`,ans:`1 his English exam · 2 advice · 3 have fun · 4 long time · 5 make any progress · 6 English.`},
+{ex:"R7",p:114,t:"make or take?",en:`Sort ten nouns.`,fa:`ده اسم را دسته‌بندی کن.`,ans:`**make**: a mistake, dinner, somebody laugh, a noise, a difference, a guess · **take**: a test, an exam, a picture, a walk.`},
+{ex:"R8",p:114,t:"Choose the correct form",en:`Five sentences mixing tense and make/take.`,fa:`پنج جمله، ترکیب زمان و make/take.`,ans:`1 am going to take · 2 made · 3 makes · 4 take · 5 makes / making.`},
+{ex:"R9",p:114,t:"Linking words in the right place",en:`The five linking words in a paragraph are in the wrong places. Rearrange them.`,fa:`پنج کلمه‌ی ربط در یک پاراگراف جای غلط هستند. مرتبشان کن.`,ans:`1 Firstly · 2 additionally / furthermore · 3 Furthermore / Additionally · 4 However · 5 To sum up.`},
+{ex:"R10",p:114,t:"Verbs in the right form",en:`Six sentences with have, discuss, hold, communicate, try. Decide the tense from the context.`,fa:`شش جمله با have، discuss، hold، communicate، try. زمان را از متن تشخیص بده.`,ans:`1 are going to have · 2 are trying · 3 discussed / were discussing · 4 communicates · 5 to hold · 6 had / am having / will have / am going to have.`}
+]}
+]});
+U.push({n:10,t:"Science and technology",fa:"علم و فناوری",skills:[
+{k:"V",t:"Lead-in: technology words",p:115,aims:["name everyday devices","talk about what you use them for"],
+en:`The last unit is about **technology** – a very common IELTS topic in all four skills. Start with device names. Note the compound nouns: *smart**phone***, *smart watch*, *smart TV*, *desktop computer*, *landline telephone*.`,
+fa:`آخرین یونیت درباره‌ی **فناوری** است – موضوعی خیلی رایج در هر چهار مهارت آیلتس. با اسم دستگاه‌ها شروع کن. به اسم‌های ترکیبی دقت کن: smartphone، smart watch، smart TV، desktop computer (کامپیوتر رومیزی)، landline telephone (تلفن ثابت).`,
+steps:[
+{ex:"01",p:115,t:"Match words and pictures",en:`Eight words: desktop computer, laptop, smartphone, letter, tablet, landline telephone, smart TV, smart watch.`,fa:`هشت کلمه را به تصویرها وصل کن.`,ans:`1 smartphone · 2 letter · 3 laptop · 4 tablet · 5 landline telephone · 6 smart TV · 7 smart watch · 8 desktop computer.`},
+{ex:"02",p:115,t:"What do you use them for?",en:`Which ones do you use for studying, contacting friends, searching the internet? *I mostly use my laptop for studying because the screen is bigger, but I contact friends on my phone.*`,fa:`کدام را برای درس خواندن، ارتباط با دوستان، جستجوی اینترنت استفاده می‌کنی؟ I mostly use my laptop for studying because the screen is bigger, but I contact friends on my phone.`,ans:`Your own answers.`}
+]},
+{k:"R",t:"Vocabulary and reading: computers and the internet",p:116,aims:["spell technology words correctly","skim for the best title","complete paraphrased sentences (1–3 words)"],
+en:`**Spelling counts** in IELTS Listening and Reading: a misspelt answer is wrong. Learn these carefully: *crashed, shut down, website, device, network, attachment, download, stream, backup, store*.
+Note: **backup** (noun) / **back up** (verb) · **shut down** (verb, two words).
+Then the main skill of the unit: **paraphrasing** – saying the same idea with different words. IELTS questions almost never use the text's exact words. *not difficult* = *easy*; *don't all do the same thing* = *doing different things*.`,
+fa:`در Listening و Reading آیلتس **املا مهم است**: جواب با املای غلط، غلط حساب می‌شود. این‌ها را دقیق یاد بگیر: crashed (از کار افتاد)، shut down (خاموش کردن)، website، device (دستگاه)، network (شبکه)، attachment (پیوست)، download، stream (پخش آنلاین)، backup (نسخه‌ی پشتیبان)، store (ذخیره کردن).
+نکته: **backup** اسم است / **back up** فعل · **shut down** فعل دو کلمه‌ای.
+بعد مهارت اصلی یونیت: **Paraphrase** – گفتن همان ایده با کلمه‌های دیگر. سؤال‌های آیلتس تقریباً هیچ‌وقت عین کلمه‌های متن را به کار نمی‌برند. not difficult = easy؛ don't all do the same thing = doing different things.`,
+steps:[
+{ex:"03",p:116,t:"Correct spelling",en:`Five sentences, three spellings each; choose the correct one.`,fa:`پنج جمله، هر کدام سه املا؛ درست را انتخاب کن.`,ans:`1 crashed · 2 shut down · 3 websites · 4 devices · 5 network.`},
+{ex:"04",p:116,t:"Complete the sentences",en:`Use: attachments, backup, download, store, stream.`,fa:`با این کلمه‌ها: attachments، backup، download، store، stream.`,ans:`1 attachments · 2 download · 3 stream · 4 backup · 5 store.`},
+{ex:"05",p:116,t:"Skim for the best title",en:`Skim an article about how the internet works (servers, clients, peers). Three title options: new developments, how people communicate, why people use it. Choose the one that covers the **whole** text.`,fa:`مقاله‌ای درباره‌ی نحوه‌ی کار اینترنت (سرور، کلاینت، peer) را سریع بخوان. سه عنوان: پیشرفت‌های جدید، نحوه‌ی ارتباط مردم، چرا مردم استفاده می‌کنند. عنوانی را انتخاب کن که **کل** متن را پوشش دهد.`,ans:`**B** How people communicate on the internet.`},
+{ex:"06",p:117,t:"Paraphrased sentences (1–3 words)",en:`Five sentences rewrite the text; complete each. Look at the example: *not a difficult job* → *an easy job*. Tip: the opposite of *the same* is *different*.`,fa:`پنج جمله متن را بازنویسی می‌کنند؛ هر کدام را کامل کن. مثال: not a difficult job ← an easy job. نکته: متضاد the same می‌شود different.`,ans:`1 different things · 2 using a mail · 3 sends information · 4 to go online · 5 searching for information.`}
+]},
+{k:"L",t:"Listening: a lecture about smartphones",p:117,aims:["label parts of a diagram","complete a table with reasons (2–3 words)","note numbers in a table"],
+en:`A short lecture: a **diagram** with labels, then reasons, then numbers. For a diagram, read the labels first and follow the order. Spelling matters (*microphone*, *power button*).
+Reasons often use **to + verb**: *to protect the phone*, *to charge your phone*.`,
+fa:`یک سخنرانی کوتاه: یک **نمودار** با برچسب، بعد دلیل‌ها، بعد عددها. برای نمودار، اول برچسب‌ها را بخوان و ترتیب را دنبال کن. املا مهم است (microphone، power button).
+دلیل‌ها اغلب با **to + فعل** می‌آیند: to protect the phone، to charge your phone.`,
+steps:[
+{ex:"07",p:117,t:"Unscramble the parts",en:`Reorder the letters to get six parts of a smartphone.`,fa:`حروف را مرتب کن تا شش قسمت گوشی را بسازی.`,ans:`1 display · 2 power button · 3 input · 4 microphone · 5 power bar · 6 case.`},
+{ex:"08",p:118,t:"Why does it have each part? (Part 1)",en:`Listen and write the reason for each part (two to three words).`,fa:`گوش بده و دلیل هر قسمت را بنویس (دو تا سه کلمه).`,ans:`1 use an app · 2 on or off · 3 charge your phone, upload (some / your) files · 4 speak into · 5 check the battery · 6 protect the phone.`},
+{ex:"09",p:118,t:"Percentages (Part 2)",en:`Complete a table: % of population with smartphones in 2010, 2015, 2020, 2025.`,fa:`جدول را کامل کن: درصد جمعیت دارای گوشی هوشمند در ۲۰۱۰، ۲۰۱۵، ۲۰۲۰، ۲۰۲۵.`,ans:`1 38 · 2 62 · 3 78 · 4 86.`}
+]},
+{k:"G",t:"Grammar and vocabulary: will for predictions; describing changes",p:118,aims:["use will / won't for things you think are certain or probable in the future","use rise, increase, go up, fall, decrease, go down as verbs and nouns"],
+en:`**will + verb (no *to*)** for predictions: *People **will be** richer. Phones **won't look** the same. **Will** they **work** the same? What **will** smartphones **look** like?*
+Compare: **going to** = a plan already decided · **will** = a prediction or opinion about the future (often with *I think*, *probably*, *definitely*). Word order: *will **definitely** need* but ***probably** won't*.
+**Describing changes** – essential for Writing Task 1:
+| up | down |
+| rise – rose – a rise | fall – fell – a fall |
+| increase – increased – an increase | decrease – decreased – a decrease |
+| go up – went up | go down – went down |
+Prepositions: **from** 38% **to** 62% · rose **by** 24% (the difference) · finished **at/on** 86% · an increase **of** 24%.`,
+fa:`**will + فعل (بدون to)** برای پیش‌بینی: People **will be** richer. Phones **won't look** the same. **Will** they **work** the same? What **will** smartphones **look** like?
+مقایسه: **going to** = برنامه‌ی از قبل تصمیم‌گرفته · **will** = پیش‌بینی یا نظر درباره‌ی آینده (اغلب با I think، probably، definitely). ترتیب: will **definitely** need ولی **probably** won't.
+**توصیف تغییرات** – ضروری برای Writing Task 1:
+| بالا رفتن | پایین آمدن |
+| rise – rose – a rise | fall – fell – a fall |
+| increase – increased – an increase | decrease – decreased – a decrease |
+| go up – went up | go down – went down |
+حروف اضافه: **from** 38% **to** 62% · rose **by** 24% (مقدار تفاوت) · finished **at/on** 86% · an increase **of** 24%.`,
+steps:[
+{ex:"10",p:118,t:"Complete the will tables",en:`Listen again to Part 2 and complete statements, negatives and questions in three tables.`,fa:`دوباره بخش ۲ را گوش بده و جمله‌های مثبت، منفی و سؤال را در سه جدول کامل کن.`,ans:`1 People · 2 will · 3 be · 4 They · 5 won't · 6 look · 7 Will · 8 they · 9 look · 10 What · 11 will · 12 smartphones · 13 look.`},
+{ex:"11",p:118,t:"A school report",en:`Read a short school report with rising and falling results. Will the student be happy with it?`,fa:`یک کارنامه‌ی کوتاه با نمره‌های بالا و پایین رفته بخوان. دانش‌آموز از آن راضی خواهد بود؟`,ans:`Your own answer.`},
+{ex:"12",p:119,t:"Verbs and nouns of change",en:`Complete a chart: infinitive – past – noun, using words from the report.`,fa:`جدول را کامل کن: مصدر – گذشته – اسم، با کلمه‌های کارنامه.`,ans:`1 to rise · 2 rose · 3 to increase · 4 an increase · 5 to go up · 6 to fall · 7 a fall · 8 to decrease · 9 decreased · 10 went down.`},
+{ex:"13",p:119,t:"Draw the line",en:`Plot the four percentages from Exercise 9 on the axis and join them. You can see visually: a big rise first, then a smaller rise.`,fa:`چهار درصد تمرین ۹ را روی محور بگذار و وصل کن. با چشم می‌بینی: اول افزایش بزرگ، بعد افزایش کوچک‌تر.`,ans:`2010: 38% · 2015: 62% · 2020: 78% · 2025: 86%.`},
+{ex:"14",p:119,t:"Choose the correct answer",en:`Five gaps in a short description of the line: past form, from/to, *will continue*, *finish on*.`,fa:`پنج جای خالی در توصیف کوتاه خط: شکل گذشته، from/to، will continue، finish on.`,ans:`1 **B** from · 2 **A** to · 3 **C** rise · 4 **B** continue · 5 **A** finish.`}
+]},
+{k:"W",t:"Writing: describing a graph",p:120,aims:["describe the trend of each line in a line graph"],
+en:`Writing Task 1 begins here. For each line, say: **direction** (rose / fell / stayed the same), **numbers** (from… to…) and **time** (between 2010 and 2015). Past years → past simple; future years → will.
+Model (my own, about a different graph): *The number of people who owned a tablet rose steadily from about 10% in 2010 to 40% in 2020, and it will probably go up to 50% by 2025.*
+Group similar lines together and don't describe every point – choose the main changes.`,
+fa:`Writing Task 1 از اینجا شروع می‌شود. برای هر خط بگو: **جهت** (rose / fell / stayed the same)، **عددها** (from… to…) و **زمان** (between 2010 and 2015). سال‌های گذشته ← گذشته‌ی ساده؛ سال‌های آینده ← will.
+نمونه (از من، درباره‌ی نمودار دیگر): The number of people who owned a tablet rose steadily from about 10% in 2010 to 40% in 2020, and it will probably go up to 50% by 2025.
+خط‌های مشابه را با هم بگو و همه‌ی نقطه‌ها را توضیح نده – تغییرهای اصلی را انتخاب کن.`,
+steps:[
+{ex:"15",p:120,t:"Describe each line",en:`A line graph shows ownership of smartphones, laptops, smart watches and tablets, 2010–2025. Write one sentence for each line using the language from Exercise 12.`,fa:`یک نمودار خطی مالکیت گوشی هوشمند، لپ‌تاپ، ساعت هوشمند و تبلت را از ۲۰۱۰ تا ۲۰۲۵ نشان می‌دهد. برای هر خط یک جمله با زبان تمرین ۱۲ بنویس.`,ans:`Your own answers.`},
+{ex:"16",p:120,t:"Compare",en:`Compare with a partner. Did you use from/to/by correctly? Past for past years, will for future years?`,fa:`با هم‌کلاسی مقایسه کن. from/to/by را درست به کار بردی؟ گذشته برای سال‌های گذشته، will برای سال‌های آینده؟`,ans:`Your own answers.`}
+]},
+{k:"L",t:"Listening 2 and grammar: a talk about a gadget",p:120,aims:["learn gadget vocabulary from context","match answers to questions"],
+en:`A student answers a Part 2 question: *a piece of technology you'd like to buy in the future*. Useful words: **features** (important, interesting parts), **the latest model** (newest), **swipe** (move your finger across a screen), **out of date** (old), **memory** (part that stores data).`,
+fa:`یک دانشجو به سؤال بخش ۲ جواب می‌دهد: *وسیله‌ای فناورانه که می‌خواهی در آینده بخری*. کلمه‌های مفید: **features** (قسمت‌های مهم و جالب)، **the latest model** (جدیدترین مدل)، **swipe** (کشیدن انگشت روی صفحه)، **out of date** (قدیمی)، **memory** (حافظه).`,
+steps:[
+{ex:"17",p:120,t:"Listen to the answer",en:`Read the question and listen to the student's answers.`,fa:`سؤال را بخوان و به جواب‌های دانشجو گوش بده.`,ans:`—`},
+{ex:"18",p:120,t:"Words and definitions",en:`Match five underlined words to definitions.`,fa:`پنج کلمه‌ی زیرخط‌دار را به تعریف‌ها وصل کن.`,ans:`1 features · 2 latest model · 3 swipe · 4 out of date · 5 memory.`},
+{ex:"19",p:120,t:"Which question does each answer?",en:`Match his four answers to six questions (two extra).`,fa:`چهار جواب او را به شش سؤال وصل کن (دو تا اضافه).`,ans:`1 D · 2 C · 3 E · 4 A.`}
+]},
+{k:"S",t:"Speaking: describing a gadget",p:121,aims:["make your own Part 2 card","prepare and give a one-minute talk"],
+en:`Now it's your turn with the same topic. A useful structure for any "describe an object" card: **what it is → what it looks like → what it can do (features) → why you want it / how it will change your life**. Use *will* for predictions: *It will save me a lot of time.*`,
+fa:`حالا نوبت توست با همان موضوع. ساختار مفید برای هر کارت «یک شیء را توصیف کن»: **چیست ← چه شکلی است ← چه کار می‌کند (features) ← چرا می‌خواهی / چطور زندگی‌ات را تغییر می‌دهد**. برای پیش‌بینی will بگو: It will save me a lot of time.`,
+steps:[
+{ex:"20",p:121,t:"Write a card",en:`Choose four questions from Exercise 19 and write your own task card: *You should say… And you should say… You also need to say… And don't forget to tell me…*`,fa:`چهار سؤال از تمرین ۱۹ انتخاب کن و کارت خودت را بنویس: You should say… And you should say… You also need to say… And don't forget to tell me…`,ans:`Your own answers.`},
+{ex:"21",p:121,t:"Swap and prepare",en:`Swap cards with a partner. Two minutes to prepare notes.`,fa:`کارت‌ها را با هم‌کلاسی عوض کن. دو دقیقه برای یادداشت.`,ans:`Your own notes.`},
+{ex:"22",p:121,t:"Give your talk",en:`Speak for one minute. Model opening (my own): *I'd really like to buy a good e-reader. It's a thin, light device about the size of a small book, and the latest models have a screen that is easy on your eyes…*`,fa:`یک دقیقه صحبت کن. شروع نمونه در متن انگلیسی هست (یک کتاب‌خوان الکترونیکی).`,ans:`Your own talk.`}
+]},
+{k:"X",t:"Grammar and vocabulary review",p:122,aims:["revise technology words and will","revise describing graphs"],
+en:`Revision of Unit 10 and of the whole book's first Task 1 language. Remember: **rose by** = how much it changed · **rose to** = the final value.`,
+fa:`مرور یونیت ۱۰ و اولین زبان Task 1 کتاب. یادت باشد: **rose by** = چقدر تغییر کرد · **rose to** = مقدار نهایی.`,
+steps:[
+{ex:"R1",p:122,t:"Choose the correct word",en:`Five sentences with technology words.`,fa:`پنج جمله با کلمه‌های فناوری.`,ans:`1 stores · 2 network · 3 laptop · 4 Shut down · 5 apps / download.`},
+{ex:"R2",p:122,t:"Definitions",en:`Match six definitions to: stream, website, device, crash, attachment, backup.`,fa:`شش تعریف را به کلمه‌ها وصل کن.`,ans:`1 website · 2 backup · 3 device · 4 attachment · 5 crash · 6 stream.`},
+{ex:"R3",p:122,t:"An interview about the future",en:`Seven gaps with will: statements, negatives and questions.`,fa:`هفت جای خالی با will: مثبت، منفی و سؤال.`,ans:`1 will communicate · 2 won't be · 3 Will the cars be able · 4 will people eat · 5 will definitely need · 6 will be · 7 will the animals breathe.`},
+{ex:"R4",p:123,t:"Which part of the graph?",en:`Ten sentences describe parts of a two-line graph; some are extra. Check the numbers and years carefully.`,fa:`ده جمله قسمت‌هایی از نمودار دوخطی را توصیف می‌کنند؛ بعضی اضافه‌اند. عددها و سال‌ها را دقیق چک کن.`,ans:`(From the key) 1 from 2005 to 2010 · 2 extra · 3 between 2010 and 2015 · 4 extra · 5 in 2030 · 6 no match in the key · 7 extra · 8 between 2020 and 2025 · 9 between 2015 and 2020 · 10 extra.`},
+{ex:"R5",p:123,t:"Describe Line B",en:`Complete a description with: fall, down, rise, decrease, went, increased, years and percentages.`,fa:`توصیف خط B را با کلمه‌ها، سال‌ها و درصدها کامل کن.`,ans:`1 increased · 2 2005 · 3 55% · 4 went · 5 fall / decrease · 6 down · 7 2020 · 8 rise · 9 decrease / fall.`},
+{ex:"R6",p:124,t:"The best summary",en:`Three summaries of the graph. A good summary shows the **main trends** and the key difference – not every number.`,fa:`سه خلاصه از نمودار. خلاصه‌ی خوب **روندهای اصلی** و تفاوت کلیدی را نشان می‌دهد – نه همه‌ی عددها.`,ans:`**B** – it compares the main trends of the two lines. A is too general and not accurate; C has too many details, so it isn't a summary.`},
+{ex:"R7",p:124,t:"An email from a grandfather",en:`Nine choices: going to, latest model, out of date, features, swiping, screen, memory, store, case.`,fa:`نه انتخاب در ایمیل یک پدربزرگ.`,ans:`1 I'm going to · 2 latest model · 3 out of date · 4 features · 5 swiping · 6 screen · 7 memory · 8 store · 9 case.`}
+]}
+]});
 
 const B={n:100,series:"m",title:"Mindset for IELTS Foundation",color:"#0d9488",pdfOff:1,pdfPages:139,
 src:{pub:"Cambridge University Press",year:"2017",authors:"Greg Archer, Lucy Passmore, Peter Crosthwaite, Susan Hutchison",level:"Foundation – A2, before band 5.5 (پایه، قبل از Level 1)"},
