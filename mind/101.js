@@ -2954,6 +2954,7 @@ B.teach=[
 en:`**Level 1** aims at about **band 5.5**. It introduces almost every IELTS question type once, in a simple form, on everyday topics. Later levels repeat them with harder texts.
 
 **What each unit trains**
+
 | Unit | Reading | Writing | Listening | Speaking |
 |---|---|---|---|---|
 | 1 Relationships | skimming, scanning, short answers | Task 1 line graph (trends) | Section 1 form completion | Part 1 personal questions |

@@ -75,6 +75,7 @@ ans:`1 **A** Ava (helps her dad on the farm) · 2 **C** Nina (her mum takes her 
 en:`**Present simple** is the tense for **habits, routines and facts** – exactly what you need to describe a daily routine.
 
 Form:
+
 - I / you / we / they **work**
 - he / she / it **works** ← add **-s**
 - Spelling: watch → watch**es**, finish → finish**es**, go → go**es**, do → do**es** · study → stud**ies** (consonant + y) · but play → play**s** (vowel + y).
@@ -85,6 +86,7 @@ Form:
 fa:`**حال ساده (present simple)** زمانِ **عادت‌ها، کارهای تکراری و حقیقت‌ها** است – دقیقاً همان چیزی که برای توصیف برنامه‌ی روزانه لازم داری.
 
 ساختار:
+
 - I / you / we / they **work**
 - he / she / it **works** ← **-s** اضافه کن
 - املای -s: watch ← watch**es**، finish ← finish**es**، go ← go**es**، do ← do**es** · study ← stud**ies** (حرف بی‌صدا + y) · ولی play ← play**s** (حرف صدادار + y).
@@ -101,16 +103,20 @@ fa:`کادر گرامر را بخوان و سه سؤال را به سه جواب
 ans:`1 **B** (routines and habits) · 2 **C** (to say how often) · 3 **A** (-s).`},
 {ex:"08",p:14,t:"Sort verbs into spelling groups",
 en:`Find verbs in the lead-in and the reading and put them into four spelling groups for he/she/it:
+
 - Group 1 – just add **-s**: works, plays, gets up, lives, helps, cooks…
 - Group 2 – after **-ch, -sh, -s, -x** add **-es**: watches, catches, finishes, relaxes, teaches, switches.
 - Group 3 – consonant + **y** → **-ies**: tries, studies.
 - Group 4 – **go, do** → goes, does (and wash → washes).
+
 Why does Group 2 need -es? Because "watchs" can't be pronounced – the extra **e** adds a syllable /ɪz/.`,
 fa:`فعل‌ها را از شروع درس و ریدینگ پیدا کن و در چهار گروه املایی برای he/she/it بگذار:
+
 - گروه ۱ – فقط **-s**: works، plays، gets up، lives، helps، cooks…
 - گروه ۲ – بعد از **-ch، -sh، -s، -x** می‌شود **-es**: watches، catches، finishes، relaxes، teaches، switches.
 - گروه ۳ – حرف بی‌صدا + **y** ← **-ies**: tries، studies.
 - گروه ۴ – **go، do** ← goes، does (و wash ← washes).
+
 چرا گروه ۲ -es می‌خواهد؟ چون «watchs» قابل تلفظ نیست – آن **e** اضافه یک هجا /ɪz/ می‌سازد.`,
 ans:`Group 1: exercise, work, play, live, come, get up, help, swim, stay, cook, listen, practise · Group 2: catch, watch, relax, finish, switch, teach · Group 3: try, study.`},
 {ex:"09",p:14,t:"Speaking game: who is it?",
@@ -128,34 +134,42 @@ fa:`دو تمرین کوتاه ریدینگ که **دقت** را تمرین می
 steps:[
 {ex:"10",p:15,t:"A student's day: verbs in the correct form",
 en:`Sixteen gaps about a university student's routine; put each verb in brackets into the present simple. The subject is **he** almost every time, so most verbs need **-s/-es/-ies**. But watch out:
+
 - After **they** (he and a friend) → no -s.
 - **have → has** (irregular!).
 - *study → studies*, *watch → watches*, *go → goes*.
+
 Read the whole sentence first to find the subject.`,
 fa:`شانزده جای خالی درباره‌ی برنامه‌ی یک دانشجو؛ هر فعل داخل پرانتز را به حال ساده ببر. فاعل تقریباً همیشه **he** است، پس بیشتر فعل‌ها **-s/-es/-ies** می‌خواهند. ولی مراقب باش:
+
 - بعد از **they** (او و دوستش) ← بدون -s.
 - **have ← has** (بی‌قاعده!).
 - study ← studies، watch ← watches، go ← goes.
+
 اول کل جمله را بخوان تا فاعل را پیدا کنی.`,
 ans:`1 gets up · 2 has · 3 eats · 4 gets · 5 goes · 6 returns · 7 makes · 8 watches · 9 meets · 10 **go** (subject: they) · 11 studies · 12 goes · 13 cooks · 14 exercises · 15 sees · 16 falls.`},
 {ex:"12",p:15,t:"Housework: phrases with the same meaning",
 en:`Read a short text about a family's housework and match six phrases to six others with similar meaning.
 Learn these as pairs – they are perfect for Speaking ("Do you help at home?"):
+
 - **do the laundry** = wash the clothes
 - **tidy up** = put things away
 - **wash up** = clean the dishes
 - **make a meal** = prepare a meal
 - **put the rubbish out** = take out the bins
 - **do the cleaning** = do the housework
+
 Note the verb choice: we **do** the laundry / cleaning / housework, but **make** a meal / lunch / the bed.`,
 fa:`یک متن کوتاه درباره‌ی کارهای خانه‌ی یک خانواده بخوان و شش عبارت را به شش عبارت هم‌معنی وصل کن.
 این‌ها را جفتی یاد بگیر – برای اسپیکینگ عالی‌اند («تو خانه کمک می‌کنی؟»):
+
 - **do the laundry** (لباس شستن) = wash the clothes
 - **tidy up** (مرتب کردن) = put things away (هر چیز را سر جایش گذاشتن)
 - **wash up** (ظرف شستن) = clean the dishes
 - **make a meal** (غذا درست کردن) = prepare a meal
 - **put the rubbish out** (زباله بیرون بردن) = take out the bins
 - **do the cleaning** (نظافت) = do the housework
+
 دقت کن: laundry / cleaning / housework با **do** می‌آیند ولی meal / lunch / the bed با **make**.`,
 ans:`1 **C** · 2 **D** · 3 **F** · 4 **B** · 5 **A** · 6 **E**.`}
 ]},
@@ -236,30 +250,36 @@ ans:`Your own answers.`}
 en:`This is your first taste of **IELTS Speaking Part 2**: a task card with a topic and bullet points, 1 minute to make notes, then you speak for 1–2 minutes.
 
 Two rules from the tips:
+
 - Write **only short words or phrases** as notes. If you write full sentences and read them, you lose marks for fluency.
 - The bullet points are facts. If you can't think of something true, you may **invent** it – the examiner tests your English, not your life.`,
 fa:`این اولین آشنایی با **بخش ۲ اسپیکینگ آیلتس** است: یک کارت با موضوع و چند نکته، ۱ دقیقه برای یادداشت، بعد ۱ تا ۲ دقیقه صحبت.
 
 دو قانون از نکته‌های کتاب:
+
 - در یادداشت **فقط کلمه یا عبارت کوتاه** بنویس. اگر جمله‌ی کامل بنویسی و از رویش بخوانی، نمره‌ی روانی را از دست می‌دهی.
 - نکته‌های کارت اطلاعات واقعی می‌خواهند. اگر چیز واقعی به ذهنت نرسید، می‌توانی **از خودت بسازی** – ممتحن انگلیسی‌ات را می‌سنجد نه زندگی‌ات را.`,
 steps:[
 {ex:"19",p:17,t:"Plan the talk",
 en:`The card: describe your average day – what you do, who with, where – and explain what you enjoy most and why. Spend 2 minutes making notes.
 Good notes look like this:
+
 - *7am up – shower – breakfast w/ mum*
 - *bus → uni, classes 8–1*
 - *lunch friends canteen*
 - *eve: gym / Netflix*
 - *best: evening walk – relax, fresh air*
+
 Organise in **time order** – it's the easiest structure for a routine.`,
 fa:`کارت: یک روز معمولی‌ات را توصیف کن – چه کار می‌کنی، با چه کسی، کجا – و بگو چه چیزی را بیشتر دوست داری و چرا. ۲ دقیقه یادداشت بنویس.
 یادداشت خوب این شکلی است:
+
 - 7am up – shower – breakfast w/ mum
 - bus → uni, classes 8–1
 - lunch friends canteen
 - eve: gym / Netflix
 - best: evening walk – relax, fresh air
+
 به **ترتیب زمان** بچین – برای برنامه‌ی روزانه راحت‌ترین ساختار است.`,
 ans:`Your own notes. Check: no full sentences; every bullet on the card is covered, including **why** you enjoy the best part.`},
 {ex:"20",p:17,t:"Give the talk and get feedback",
@@ -289,10 +309,12 @@ fa:`صفحه‌های مرور آخر هر یونیت **تمرین اضافه** 
 steps:[
 {ex:"R1",p:18,t:"Telling the time",
 en:`Match ten digital times to times in words. Rules:
+
 - **past** for minutes 1–30 after the hour: 9:10 = *ten past nine*; 5:15 = *quarter past five*; 2:30 = *half past two*.
 - **to** for minutes 31–59, counting to the **next** hour: 6:45 = *quarter to seven*; 8:50 = *ten to nine*.
 - 24-hour times (14:30, 20:50) are said with the 12-hour clock: 14:30 = half past two.`,
 fa:`ده ساعت دیجیتال را به شکل نوشتاری‌شان وصل کن. قانون:
+
 - **past** برای دقیقه‌های ۱ تا ۳۰ بعد از ساعت: 9:10 = ten past nine؛ 5:15 = quarter past five؛ 2:30 = half past two.
 - **to** برای دقیقه‌های ۳۱ تا ۵۹، با شمردن تا ساعت **بعدی**: 6:45 = quarter to seven؛ 8:50 = ten to nine.
 - ساعت ۲۴ساعته (14:30، 20:50) را با ساعت ۱۲تایی می‌گوییم: 14:30 = half past two.`,
@@ -303,12 +325,16 @@ fa:`ده جای خالی؛ حروف داخل پرانتز به هم ریخته�
 ans:`1 have · 2 brush · 3 meet · 4 catch · 5 leave · 6 go · 7 watch · 8 do · 9 go (to) · 10 fall.`},
 {ex:"R3",p:18,t:"Make or do?",
 en:`Put ten nouns under **make** or **do**. General idea:
+
 - **make** = create or produce something: make dinner, make a mess, make a noise, make the bed.
 - **do** = activities, work and jobs: do homework, do the shopping, do the laundry, do the cleaning, do the housework.
+
 These are fixed – when unsure, learn the whole phrase.`,
 fa:`ده اسم را زیر **make** یا **do** بگذار. ایده‌ی کلی:
+
 - **make** = ساختن یا به وجود آوردن چیزی: make dinner، make a mess (شلوغ کردن)، make a noise، make the bed (مرتب کردن تخت).
 - **do** = فعالیت‌ها و کارها: do homework، do the shopping، do the laundry، do the cleaning، do the housework.
+
 این‌ها ثابت‌اند؛ اگر مطمئن نیستی کل عبارت را حفظ کن.`,
 ans:`**make**: a noise, lunch, the beds, dinner, a mess · **do**: some homework, the laundry, the shopping, the cleaning, the housework.`},
 {ex:"R4",p:19,t:"An email from a host family stay",
@@ -371,12 +397,14 @@ fa:`لیستی از وسایل دیگر خانه، اتاق به اتاق، بن
 ans:`Your own list.`},
 {ex:"06",p:23,t:"Explain the differences",
 en:`Explain five differences: house/flat, curtains/blinds, fridge/freezer, study/living room, bath/sink. Model answers in my own words:
+
 - *A house usually has its own entrance and garden, but a flat is one part of a bigger building.*
 - *Curtains are made of cloth and you pull them across; blinds go up and down.*
 - *A fridge keeps food cold, but a freezer keeps it frozen, below zero.*
 - *A study is for working quietly; a living room is where the family relaxes.*
 - *You can lie in a bath, but a sink is small – you wash your hands or face in it.*`,
 fa:`تفاوت پنج جفت را توضیح بده: house/flat، curtains/blinds، fridge/freezer، study/living room، bath/sink. نمونه‌ها:
+
 - خانه معمولاً ورودی و حیاط خودش را دارد، ولی آپارتمان بخشی از یک ساختمان بزرگ‌تر است.
 - پرده‌ی پارچه‌ای (curtains) را کنار می‌کشی؛ کرکره (blinds) بالا و پایین می‌رود.
 - یخچال غذا را خنک نگه می‌دارد، فریزر یخ‌زده (زیر صفر).
@@ -416,19 +444,23 @@ ans:`Andrew Taylor: 1, 3, 5 · Giorgio: 2, 4, 6.`}
 ]},
 {k:"G",t:"Grammar: present simple – positive, negative, questions",p:25,aims:["make positive, negative and question forms with be, other verbs and can"],
 en:`Three verb types behave differently:
+
 | | **be** | **other verbs** | **can** |
 |---|---|---|---|
 | + | I **am** a student. | I **live** with my parents. | I **can** speak English. |
 | − | I **am not** a student. | I **don't live** / she **doesn't live** | I **can't** speak… |
 | ? | **Are** you a student? | **Do** you live…? / **Does** she live…? | **Can** you speak…? |
+
 Key idea: **be** and **can** make questions and negatives by themselves (just move them or add *not*). **Other verbs** need the helper **do/does**. And after *does / doesn't* the main verb has **no -s**.
 Question words go first: **Where is** the flat? **What do** you want to study? **Why does** he want to live in the UK?`,
 fa:`سه نوع فعل رفتار متفاوت دارند:
+
 | | **be** | **فعل‌های دیگر** | **can** |
 |---|---|---|---|
 | + | I **am** a student. | I **live** with my parents. | I **can** speak English. |
 | − | I **am not** a student. | I **don't live** / she **doesn't live** | I **can't** speak… |
 | ? | **Are** you a student? | **Do** you live…? / **Does** she live…? | **Can** you speak…? |
+
 نکته‌ی اصلی: **be** و **can** خودشان سؤالی و منفی می‌شوند (فقط جابه‌جا می‌شوند یا not می‌گیرند). **فعل‌های دیگر** کمکی **do/does** لازم دارند. و بعد از does / doesn't فعل اصلی **-s ندارد**.
 کلمه‌ی پرسشی اول می‌آید: **Where is** the flat? **What do** you want to study? **Why does** he want to live in the UK?`,
 steps:[
@@ -469,12 +501,16 @@ ans:`1 **D** (example) · 2 **G** · 3 **A** · 4 **B** · 5 **E** · 6 **F**. E
 ]},
 {k:"G2",t:"Reading and grammar: adverbs of frequency – position",p:27,aims:["read a routine text with home vocabulary","place frequency adverbs before or after the verb"],
 en:`This part revisits a key rule from Unit 1 with more practice: **where do adverbs of frequency go?**
+
 - **Before** the main verb: *We usually **spend** time…* / *I never **forget**…*
 - **After** the verb **be**: *I **am** often tired.* / *She **is** never late.*
+
 In negative sentences they go after *don't*: *I don't **often** see him.*`,
 fa:`این قسمت یک قانون مهم یونیت ۱ را با تمرین بیشتر مرور می‌کند: **قیدهای تکرار کجا می‌آیند؟**
+
 - **قبل از** فعل اصلی: We usually **spend** time… / I never **forget**…
 - **بعد از** فعل **be**: I **am** often tired. / She **is** never late.
+
 در جمله‌ی منفی بعد از don't می‌آیند: I don't **often** see him.`,
 steps:[
 {ex:"17",p:27,t:"Your mornings",
@@ -596,12 +632,14 @@ fa:`به دو دوست که سفر ماجراجویانه برنامه‌ریز�
 ans:`cycling, hiking, cooking, climbing, white water rafting, sailing.`},
 {ex:"05",p:36,t:"Multiple choice (A, B or C)",
 en:`Listen again and answer five questions. Notes:
+
 - Q1: "a friend told me" = **someone he knows** (not the website).
 - Q2: listen for which place he *would like*; he may mention others and reject them.
 - Q3: prices – there may be a normal price and a price **if they book now**.
 - Q4: "does NOT include" – two things are included; find the one that isn't. Listen for paraphrase (e.g. *meals* = food, *getting there* = transport).
 - Q5: times are often corrected: "Let's say 7… actually, make it…"`,
 fa:`دوباره گوش بده و به پنج سؤال جواب بده. نکته‌ها:
+
 - سؤال ۱: «a friend told me» = **someone he knows** (نه وب‌سایت).
 - سؤال ۲: دنبال جایی باش که *دوست دارد*؛ ممکن است جاهای دیگر را بگوید و رد کند.
 - سؤال ۳: قیمت‌ها – شاید یک قیمت معمولی باشد و یک قیمت **اگر الان رزرو کنند**.
@@ -611,23 +649,27 @@ ans:`1 **C** · 2 **B** in the mountains · 3 **A** £500 · 4 **A** food · 5 *
 ]},
 {k:"G",t:"Grammar: present simple and present continuous",p:37,aims:["contrast habits (present simple) with actions now (present continuous)","spell -ing forms","form questions in both tenses"],
 en:`Two present tenses, two different jobs:
+
 | present simple | present continuous |
 |---|---|
 | habits, routines, facts | actions happening **now** or around now |
 | *I usually **sleep** eight hours.* | *At the moment I**'m resting**.* |
 | always, usually, every day, never | now, at the moment, today, this week |
 | ? **Do** you get up early? | ? **Are** you enjoying it? |
+
 Form of the continuous: **am/is/are + verb-ing**.
 -ing spelling: make → mak**ing** (drop e) · run → run**ning**, swim → swim**ming** (short vowel + one consonant: double it) · lie → l**ying**.
 Describing a **photo** → present continuous: *In this picture, two people are climbing.*
 **State verbs** (know, like, want, understand, belong, remember) are almost never continuous: *I **don't understand*** – not *I'm not understanding*.`,
 fa:`دو زمان حال، دو کار متفاوت:
+
 | حال ساده | حال استمراری |
 |---|---|
 | عادت، کار تکراری، حقیقت | کاری که **الان** یا این روزها در جریان است |
 | I usually **sleep** eight hours. | At the moment I**'m resting**. |
 | always، usually، every day، never | now، at the moment، today، this week |
 | ? **Do** you get up early? | ? **Are** you enjoying it? |
+
 ساخت استمراری: **am/is/are + فعل ing‌دار**.
 املای ing: make ← mak**ing** (e حذف) · run ← run**ning**، swim ← swim**ming** (صدادار کوتاه + یک بی‌صدا: دوبار) · lie ← l**ying**.
 توصیف **عکس** ← حال استمراری: In this picture, two people are climbing.
@@ -662,14 +704,18 @@ ans:`1 Why are you learning English? · 2 What time do you usually get up? · 3 
 ]},
 {k:"R",t:"Reading: use of distraction (True / False / Not Given)",p:39,aims:["skim an article","answer True / False / Not Given","avoid distractors – words that look like the answer but aren't"],
 en:`This is your first **True / False / Not Given** task – one of the most important (and hardest) IELTS Reading question types.
+
 - **True** = the text says the same thing (maybe in other words).
 - **False** = the text says the **opposite**.
 - **Not Given** = the text says **nothing** about it – you can't know.
+
 "Distraction" means the question uses words from the text but changes the meaning. Example: the text mentions *Olympic* (her dream), and the question says she *has won* an Olympic medal – the word is there, but the fact is different.`,
 fa:`این اولین تست **True / False / Not Given** است – یکی از مهم‌ترین (و سخت‌ترین) نوع سؤال‌های ریدینگ آیلتس.
+
 - **True** = متن همان را می‌گوید (شاید با کلمه‌های دیگر).
 - **False** = متن **برعکسش** را می‌گوید.
 - **Not Given** = متن **هیچ چیزی** درباره‌اش نمی‌گوید – نمی‌شود فهمید.
+
 «Distraction» یعنی سؤال کلمه‌های متن را می‌آورد ولی معنی را عوض می‌کند. مثلاً متن کلمه‌ی Olympic را دارد (رؤیای او) ولی سؤال می‌گوید مدال المپیک *برده* – کلمه هست، ولی حقیقت فرق دارد.`,
 steps:[
 {ex:"12",p:39,t:"Skim: who is she?",
@@ -761,9 +807,11 @@ steps:[
 U.push({n:4,t:"Travel and holidays",fa:"سفر و تعطیلات",skills:[
 {k:"V",t:"Lead-in · Vocabulary: holiday types and activities",p:48,aims:["name types of holidays","use holiday activity collocations (go on day trips, try traditional food)"],
 en:`Travel is a big IELTS topic: Part 2 cards like "Describe a trip you enjoyed" are very common. This lesson gives you two sets of words:
+
 - **holiday types**: a beach holiday · a city break (a short visit to a city) · an adventure holiday · a language exchange (you live with a family abroad to practise their language).
 - **activity collocations**: *go on* day trips / cultural visits / cycling tours · *visit* water parks / beach resorts · *see* local attractions / famous buildings · *try* traditional food · *stay with* a host family · *go* shopping / horse riding / mountain climbing.`,
 fa:`سفر موضوع مهم آیلتس است: کارت‌های بخش ۲ مثل «سفری که از آن لذت بردی را توصیف کن» خیلی رایج‌اند. این درس دو دسته لغت می‌دهد:
+
 - **نوع تعطیلات**: a beach holiday (ساحلی) · a city break (سفر کوتاه شهری) · an adventure holiday (ماجراجویی) · a language exchange (زندگی با خانواده‌ای در خارج برای تمرین زبانشان).
 - **ترکیب‌های فعالیت**: go on day trips (گردش یک‌روزه) / cultural visits / cycling tours · visit water parks / beach resorts · see local attractions (جاذبه‌های محلی) / famous buildings · try traditional food (غذای سنتی امتحان کردن) · stay with a host family · go shopping / horse riding / mountain climbing.`,
 steps:[
@@ -796,11 +844,13 @@ fa:`هشت توصیف را بخوان (حیات وحش، ساحل، خانواد
 ans:`Your own choice.`},
 {ex:"05",p:51,t:"Best holiday for each person",
 en:`Match four people to holidays (the example is done). Use the mini tips:
+
 - Julia (16): can't be abroad without adults, studies Spanish, wants local attractions and food → which holiday includes adults abroad **and** language?
 - Charlie: countryside, interested in **working with animals**.
 - Joanna: hot, **near the sea**, wants to **relax**.
 - Roger: museums **and** fun for children **and** shopping – one description has all three.`,
 fa:`چهار نفر را به تعطیلات وصل کن (مثال حل شده). از نکته‌ها کمک بگیر:
+
 - Julia (۱۶ ساله): بدون بزرگ‌تر نمی‌تواند خارج باشد، اسپانیایی می‌خواند، جاذبه و غذا می‌خواهد ← کدام تعطیلات هم بزرگ‌ترِ میزبان دارد هم زبان؟
 - Charlie: روستا و طبیعت، علاقه به **کار با حیوانات**.
 - Joanna: گرم، **نزدیک دریا**، می‌خواهد **استراحت** کند.
@@ -833,12 +883,16 @@ ans:`1 **B** in a house · 2 **A** two weeks · 3 **B** over 14 · 4 **B** they 
 ]},
 {k:"S",t:"Speaking: adding more detail and giving reasons",p:52,aims:["connect ideas with because, as and so","give extended answers with reasons"],
 en:`Short answers lose marks in IELTS Speaking. The easiest way to make answers longer and better is to **add a reason or a result**.
+
 - **because / as** + REASON: *I stayed at home **because** I was ill.* / ***As** I love animals, I chose the wildlife trip.* (*as* often starts the sentence)
 - **so** + RESULT: *I was ill, **so** I stayed at home.*
+
 Same two ideas, different order: because/as point to the **cause**, so points to the **effect**.`,
 fa:`جواب‌های کوتاه در اسپیکینگ آیلتس نمره کم می‌کنند. ساده‌ترین راه برای طولانی‌تر و بهتر کردن جواب، **اضافه کردن دلیل یا نتیجه** است.
+
 - **because / as** + دلیل: I stayed at home **because** I was ill. / **As** I love animals, I chose the wildlife trip. (as اغلب اول جمله می‌آید)
 - **so** + نتیجه: I was ill, **so** I stayed at home.
+
 همان دو ایده، ترتیب متفاوت: because/as به **علت** اشاره می‌کنند، so به **نتیجه**.`,
 steps:[
 {ex:"10",p:52,t:"Match the halves",
@@ -863,6 +917,7 @@ en:`| present simple | past simple |
 | **habits**: *I go to lessons twice a week.* | past **states**: *The city was beautiful.* |
 | − *I'm not… / I don't study* | − *It wasn't… / I didn't decide* |
 | ? *Are you…? / Do you study?* | ? *Was it…? / Did you decide?* |
+
 Regular past: + **-ed** (visited, stayed). Irregular verbs must be learned: go → **went**, buy → **bought**, eat → **ate**, take → **took**, see → **saw**, feel → **felt**.
 After **did / didn't** use the base form: *Did you **go**?* (not "did you went").`,
 fa:`| حال ساده | گذشته‌ی ساده |
@@ -871,6 +926,7 @@ fa:`| حال ساده | گذشته‌ی ساده |
 | **عادت**: I go to lessons twice a week. | **حالت** گذشته: The city was beautiful. |
 | − I'm not… / I don't study | − It wasn't… / I didn't decide |
 | ? Are you…? / Do you study? | ? Was it…? / Did you decide? |
+
 گذشته‌ی باقاعده: + **-ed** (visited، stayed). فعل‌های بی‌قاعده را باید حفظ کرد: go ← **went**، buy ← **bought**، eat ← **ate**، take ← **took**، see ← **saw**، feel ← **felt**.
 بعد از **did / didn't** شکل ساده‌ی فعل می‌آید: Did you **go**? (نه did you went).`,
 steps:[
@@ -941,16 +997,20 @@ fa:`یک دقیقه یادداشت برای چهار نکته: کجا، چه ک�
 ans:`Your own notes.`},
 {ex:"23",p:55,t:"Give the talk",
 en:`Speak for 1–2 minutes, then swap. A clear plan:
+
 - *I'm going to talk about a trip to… which I went on last…*
 - Why you went (*because / as*).
 - 2–3 things you did, in order (*First… Then… On the last day…*), each with a detail.
 - Why you liked it: two reasons, the best one last.
+
 Use past simple throughout; add a contrast with your usual holidays (present simple).`,
 fa:`۱ تا ۲ دقیقه صحبت کن، بعد جابه‌جا شوید. یک برنامه‌ی روشن:
+
 - I'm going to talk about a trip to… which I went on last…
 - چرا رفتی (because / as).
 - ۲–۳ کاری که کردی به ترتیب (First… Then… On the last day…)، هر کدام با یک جزئیات.
 - چرا دوستش داشتی: دو دلیل، بهترین را آخر بگو.
+
 از اول تا آخر گذشته‌ی ساده؛ یک مقایسه با تعطیلات همیشگی‌ات (حال ساده) اضافه کن.`,
 ans:`Your own talk.`}
 ]},
@@ -986,12 +1046,14 @@ steps:[
 {ex:"04",p:60,t:"What might you see at a food festival?",en:`Look at the photos and guess what a food festival has. Predicting first helps you read faster.`,fa:`به عکس‌ها نگاه کن و حدس بزن جشنواره‌ی غذا چه چیزهایی دارد. پیش‌بینی کمکت می‌کند سریع‌تر بخوانی.`,ans:`Possible: food stalls, famous chefs, traditional activities, arts and crafts.`},
 {ex:"05",p:60,t:"Skim the article",en:`Skim the short article and tick which of your ideas it mentions.`,fa:`مقاله‌ی کوتاه را سریع بخوان و ببین کدام ایده‌هایت را گفته.`,ans:`food stalls, famous chefs, traditional activities (performances), arts and crafts.`},
 {ex:"06",p:61,t:"True, False or Not Given",en:`Six statements. Key checks:
+
 - *every year* – does the text say it happens every year, or only where it is **this year**?
 - *only Chinese* – does it also mention food from other countries?
 - *learn to make* – watching chefs show you how = learning.
 - *children* – "all the family" includes children.
 - *only about cooking* – performances, arts and crafts too.
 - *ticket* – is any ticket information given at all?`,fa:`شش جمله. چک‌های کلیدی:
+
 - every year – متن می‌گوید هر سال برگزار می‌شود یا فقط می‌گوید **امسال** کجاست؟
 - only Chinese – غذای کشورهای دیگر هم گفته شده؟
 - learn to make – تماشای سرآشپزها که نشان می‌دهند = یاد گرفتن.
@@ -1009,8 +1071,10 @@ steps:[
 ]},
 {k:"V2",t:"Vocabulary and listening: food words and cooking verbs",p:62,aims:["name foods and group them","use cooking verbs: boil, chop, cut, fold, fry, mix, roll","complete a process from listening"],
 en:`Grouping words (meat, vegetables, fish, carbohydrates) is a proven memory technique. Then the **cooking verbs** – these are also the verbs you need for describing a process (IELTS Writing Task 1).
+
 - **chop** = cut into small pieces · **cut** = divide with a knife · **mix** = put together · **roll** = make flat with a rolling pin, or into a ball · **fold** = bend one part over another · **boil** = cook in very hot water · **fry** = cook in hot oil.`,
 fa:`گروه‌بندی لغت (گوشت، سبزی، ماهی، کربوهیدرات) یک روش ثابت‌شده برای حفظ کردن است. بعد **فعل‌های آشپزی** – همان فعل‌هایی که برای توصیف فرآیند (Writing Task 1 آیلتس) لازم داری.
+
 - **chop** = خرد کردن ریز · **cut** = بریدن با چاقو · **mix** = مخلوط کردن · **roll** = با وردنه پهن کردن یا گلوله کردن · **fold** = تا کردن · **boil** = جوشاندن · **fry** = سرخ کردن.`,
 steps:[
 {ex:"10",p:62,t:"Food words",en:`Match nine food words to pictures. Notice: **spring onion** (green onion), **garlic**, **flour** (white powder for bread – sounds like *flower*!), **salmon** (the l is silent: /ˈsæmən/).`,fa:`نه لغت غذا را به تصویرها وصل کن. دقت کن: **spring onion** (پیازچه)، **garlic** (سیر)، **flour** (آرد – تلفظش مثل flower!)، **salmon** (ماهی آزاد، l تلفظ نمی‌شود).`,ans:`1 flour · 2 spring onions · 3 garlic · 4 rice · 5 pasta · 6 lamb · 7 salmon · 8 carrot · 9 onion.`},
@@ -1027,20 +1091,24 @@ steps:[
 ]},
 {k:"G",t:"Grammar: countable and uncountable nouns",p:64,aims:["use a/an, some and any","use a lot of, much and many"],
 en:`**Countable** nouns can be counted: *an apple, two apples*. **Uncountable** nouns can't: *rice, water, milk, flour, meat, salt* (no plural, no a/an).
+
 | | countable singular | countable plural | uncountable |
 |---|---|---|---|
 | + | **a** cabbage / **an** onion | **some** potatoes | **some** milk |
 | − / ? | – | **any** onions? | **any** milk? |
 | big amount | – | **a lot of** sweets / **many** (?/−) | **a lot of** ice cream / **much** (?/−) |
+
 - **How many** carrots? (countable) · **How much** water? (uncountable)
 - In offers and requests use **some** even in questions: *Would you like **some** tea?*
 - **a lot of** works everywhere; **much/many** mainly in questions and negatives.`,
 fa:`اسم‌های **قابل شمارش** شمرده می‌شوند: an apple، two apples. اسم‌های **غیرقابل شمارش** نه: rice، water، milk، flour، meat، salt (جمع ندارند، a/an نمی‌گیرند).
+
 | | قابل شمارش مفرد | قابل شمارش جمع | غیرقابل شمارش |
 |---|---|---|---|
 | + | **a** cabbage / **an** onion | **some** potatoes | **some** milk |
 | − / ? | – | **any** onions? | **any** milk? |
 | مقدار زیاد | – | **a lot of** sweets / **many** (?/−) | **a lot of** ice cream / **much** (?/−) |
+
 - **How many** carrots? (قابل شمارش) · **How much** water? (غیرقابل شمارش)
 - در تعارف و درخواست حتی در سؤال **some** می‌آید: Would you like **some** tea?
 - **a lot of** همه جا کار می‌کند؛ **much/many** بیشتر در سؤال و منفی.`,
@@ -1112,10 +1180,12 @@ steps:[
 {ex:"04",p:72,t:"Places or transport?",en:`Put 16 words into two columns: places in a city and travel/transport. Some fit both (e.g. *car park*). New words: **motorway** (big fast road), **coach** (long-distance bus), **platform** (where you wait for a train), **the underground** (metro).`,fa:`۱۶ کلمه را در دو ستون بگذار: مکان‌های شهر و سفر/حمل‌ونقل. بعضی به هر دو می‌خورند (مثل car park). لغت‌های تازه: **motorway** (آزادراه)، **coach** (اتوبوس بین‌شهری)، **platform** (سکوی قطار)، **the underground** (مترو).`,ans:`Places: square, car park, post office, police station, library, sports centre, restaurant, cafe, shopping centre, department store · Transport: car park, motorbike, coach, platform, motorway, ticket, the underground.`},
 {ex:"05",p:72,t:"Words from the signs",en:`Read seven short texts and add the blue words to your table.`,fa:`هفت متن کوتاه را بخوان و کلمه‌های آبی را به جدولت اضافه کن.`,ans:`Places: supermarket, park, town centre, station, museum, castle, theatre · Transport: parking, bus, trains, flight, boat trip, bicycles, walk, by car.`},
 {ex:"06",p:73,t:"What does each text say? (A, B or C)",en:`Seven questions. For each text ask: **who** wrote it, **to whom**, and **why** (to invite, warn, suggest, inform)? Then find the option with the same purpose.
+
 - Q1: free for a time, then you pay → which option says that?
 - Q2: the message has details of time and place, but its **purpose** is an invitation.
 - Q3: *delayed* = late, not closed.
 - Q6: the last sentence of the notice offers help from staff.`,fa:`هفت سؤال. برای هر متن بپرس: **چه کسی** نوشته، **برای چه کسی**، و **چرا** (دعوت، هشدار، پیشنهاد، اطلاع)؟ بعد گزینه‌ای با همان هدف را پیدا کن.
+
 - سؤال ۱: مدتی مجانی، بعد پولی ← کدام گزینه همین را می‌گوید؟
 - سؤال ۲: پیام جزئیات زمان و مکان دارد ولی **هدفش** دعوت است.
 - سؤال ۳: delayed = با تأخیر، نه بسته.
@@ -1144,6 +1214,7 @@ en:`| adjective | comparative | superlative |
 | two syllables + y: easy | eas**ier** | the eas**iest** |
 | long: expensive | **more** expensive | **the most** expensive |
 | good / bad / far | better / worse / further | the best / the worst / the furthest |
+
 - Comparative compares **two** things: *Trains are faster **than** buses.*
 - Superlative = number one in a group: *It's **the** oldest library **in** the world.* / *one of **the** busiest stations*.
 - *more* + noun = a bigger number: *more students than any other city*.`,
@@ -1154,6 +1225,7 @@ fa:`| صفت | تفضیلی | عالی |
 | دوهجایی + y: easy | eas**ier** | the eas**iest** |
 | بلند: expensive | **more** expensive | **the most** expensive |
 | good / bad / far | better / worse / further | the best / the worst / the furthest |
+
 - تفضیلی **دو** چیز را مقایسه می‌کند: Trains are faster **than** buses.
 - عالی = اولِ یک گروه: It's **the** oldest library **in** the world. / one of **the** busiest stations.
 - more + اسم = تعداد بیشتر: more students than any other city.`,
@@ -1220,6 +1292,7 @@ en:`| | present ability | past ability |
 | + | I **can** cook. | I **could** swim when I was five. |
 | − | I **can't** (cannot) drive. | I **couldn't** read until I was seven. |
 | ? | **Can** you read a map? | **Could** you play sport at school? |
+
 - After can/could: **base verb**, no *to*, no -s: *She can swim* (not *She cans swim* / *can to swim*).
 - Questions: just move can/could to the front – no *do*: *Can you…?* (not *Do you can…?*).`,
 fa:`| | توانایی حال | توانایی گذشته |
@@ -1227,6 +1300,7 @@ fa:`| | توانایی حال | توانایی گذشته |
 | + | I **can** cook. | I **could** swim when I was five. |
 | − | I **can't** (cannot) drive. | I **couldn't** read until I was seven. |
 | ? | **Can** you read a map? | **Could** you play sport at school? |
+
 - بعد از can/could: **شکل ساده‌ی فعل**، بدون to، بدون -s: She can swim (نه She cans swim / can to swim).
 - سؤال: فقط can/could را جلو بیاور – بدون do: Can you…? (نه Do you can…?).`,
 steps:[
@@ -1263,12 +1337,14 @@ steps:[
 {ex:"14",p:85,t:"Skim in two minutes",en:`Read the article once quickly: why is a summer job good, and how many types of job are described? Count the headings.`,fa:`مقاله را یک بار سریع بخوان: چرا کار تابستانی خوب است و چند نوع کار توصیف شده؟ عنوان‌ها را بشمار.`,ans:`1 You earn money, get work experience and learn new skills (it helps you find a job later). · 2 Five.`},
 {ex:"15",p:87,t:"The strategy, with an example",en:`Read the worked example. The statement says it is *difficult* for young people to find a job; the text says *many teenagers think* it's difficult, but *that's not the case at all*. The key's printed answer is C (Not Given), with the note that she says it's not the case. Think about this carefully: many teachers would mark this **False**, because the writer's view is the opposite. Follow the book here, but notice how close True/False/Not Given decisions can be – always ask **whose opinion** the statement is about.`,fa:`مثال حل‌شده را بخوان. جمله می‌گوید پیدا کردن کار برای جوان‌ها *سخت* است؛ متن می‌گوید *خیلی از نوجوان‌ها فکر می‌کنند* سخت است ولی *اصلاً این‌طور نیست*. جواب چاپی کتاب C (Not Given) است. دقت کن: خیلی از معلم‌ها این را **False** می‌دانند چون نظر نویسنده برعکس است. اینجا طبق کتاب برو، ولی ببین تصمیم‌ها چقدر می‌توانند نزدیک باشند – همیشه بپرس جمله درباره‌ی **نظر چه کسی** است.`,ans:`Book's answer: **C**.`},
 {ex:"16",p:87,t:"True, False or Not Given",en:`Eight statements. Watch the strong words:
+
 - Q2 *don't get paid very much* – is pay amount mentioned?
 - Q3 *need to have a car* vs "a car would be very useful, but if you don't…"
 - Q5 *shouldn't talk to other staff* vs "speak to customers and other staff".
 - Q6 *only need a certificate* vs a test, a certificate **and** a training course.
 - Q7 *evenings or weekends* – the text says long hours on some days, but which times?
 - Q8 *offer jobs* vs "probably won't find a job… but training programmes".`,fa:`هشت جمله. به کلمه‌های قوی دقت کن:
+
 - سؤال ۲: don't get paid very much – مقدار حقوق گفته شده؟
 - سؤال ۳: need to have a car در مقابل «ماشین خیلی مفید است ولی اگر نداری…»
 - سؤال ۵: shouldn't talk to other staff در مقابل «با مشتری و کارکنان صحبت می‌کنند».
@@ -1333,10 +1409,12 @@ steps:[
 ]},
 {k:"G",t:"Grammar 1: should / shouldn't",p:97,aims:["give advice with should / shouldn't","form questions with should"],
 en:`**should** = a good idea / advice for · **shouldn't** = a bad idea / advice against.
+
 - Same form for everyone (no -s): *He **should** sleep more.*
 - Followed by the **base verb**: *should **go*** (not *should to go*).
 - Question: ***Should** I take a break?* – move *should* to the front.`,
 fa:`**should** = فکر خوب / توصیه به انجام · **shouldn't** = فکر بد / توصیه به انجام ندادن.
+
 - برای همه یک شکل (بدون -s): He **should** sleep more.
 - بعدش **شکل ساده‌ی فعل**: should **go** (نه should to go).
 - سؤال: **Should** I take a break? – should را جلو بیاور.`,
@@ -1370,10 +1448,12 @@ steps:[
 en:`- **have to** = it's necessary / a rule: *We **have to** wear a uniform.* (he/she/it: **has to**)
 - **don't have to** = it's **not necessary** – you can choose: *We **don't have to** do it tonight.* (he/she/it: **doesn't have to**)
 - Question: ***Do** you **have to** play sport at school?*
+
 ⚠️ *don't have to* is NOT the same as *mustn't*: *You don't have to come* = it's your choice; *You mustn't come* = it's forbidden.`,
 fa:`- **have to** = لازم است / قانون است: We **have to** wear a uniform. (he/she/it: **has to**)
 - **don't have to** = **لازم نیست** – انتخاب با توست: We **don't have to** do it tonight. (he/she/it: **doesn't have to**)
 - سؤال: **Do** you **have to** play sport at school?
+
 ⚠️ don't have to با mustn't فرق دارد: You don't have to come = انتخاب با توست؛ You mustn't come = ممنوع است.`,
 steps:[
 {ex:"18",p:100,t:"Choose the correct form",en:`Five sentences. Ask: is it a rule/necessity, or a choice? And check the subject (he → has to).`,fa:`پنج جمله. بپرس: قانون/ضرورت است یا انتخاب؟ و فاعل را چک کن (he ← has to).`,ans:`1 have to · 2 don't have to · 3 Do you have to · 4 has to · 5 don't have to.`}
@@ -1404,6 +1484,7 @@ U.push({n:9,t:"Language",fa:"زبان",skills:[
 {k:"V",t:"Lead-in · Vocabulary and speaking: learning and communicating",p:104,aims:["talk about ways of learning English","use verbs + prepositions for communication (talk to, chat about, communicate by)"],
 en:`A very personal topic for you: **learning languages**. IELTS often asks "How did you learn English?", "Is English important in your country?".
 Communication verbs need the right **preposition**:
+
 - **talk to / with** someone · **talk about** something
 - **chat with** someone · **chat about** something
 - **communicate with** someone · **communicate by** email / phone
@@ -1411,6 +1492,7 @@ Communication verbs need the right **preposition**:
 - **hold a conversation with** someone`,
 fa:`یک موضوع خیلی شخصی برای تو: **یادگیری زبان**. آیلتس اغلب می‌پرسد «انگلیسی را چطور یاد گرفتی؟»، «انگلیسی در کشورت مهم است؟».
 فعل‌های ارتباطی **حرف اضافه‌ی درست** می‌خواهند:
+
 - **talk to / with** someone · **talk about** something
 - **chat with** someone · **chat about** something
 - **communicate with** someone · **communicate by** email / phone
@@ -1425,16 +1507,20 @@ steps:[
 ]},
 {k:"G",t:"Grammar: going to for future plans",p:105,aims:["talk and ask about plans with be going to","place time expressions correctly"],
 en:`**be going to + verb** = a plan you have already decided.
+
 - + *I**'m going to** learn five new phrases.*
 - − *We **aren't going to** talk about school.*
 - ? ***Are** you **going to** move to Canada? / Where **is** he **going to** study?*
+
 Time expressions (*tonight, this afternoon, next week, at the weekend*) usually go at the **end**.
 Don't forget **be**: *I going to…* ✗ → *I'm going to…* ✓. And don't drop **to**: *She is going buy…* ✗.
 *gonna* is fine in casual speech, but **never** in writing or formal English.`,
 fa:`**be going to + فعل** = برنامه‌ای که از قبل تصمیمش را گرفته‌ای.
+
 - + I**'m going to** learn five new phrases.
 - − We **aren't going to** talk about school.
 - ? **Are** you **going to** move to Canada? / Where **is** he **going to** study?
+
 عبارت‌های زمانی (tonight، this afternoon، next week، at the weekend) معمولاً **آخر** جمله می‌آیند.
 **be** را فراموش نکن: I going to… ✗ ← I'm going to… ✓. و **to** را نینداز: She is going buy… ✗.
 gonna در صحبت خودمانی اشکال ندارد ولی در نوشتن و انگلیسی رسمی **هرگز**.`,
@@ -1553,18 +1639,22 @@ steps:[
 en:`**will + verb (no *to*)** for predictions: *People **will be** richer. Phones **won't look** the same. **Will** they **work** the same? What **will** smartphones **look** like?*
 Compare: **going to** = a plan already decided · **will** = a prediction or opinion about the future (often with *I think*, *probably*, *definitely*). Word order: *will **definitely** need* but ***probably** won't*.
 **Describing changes** – essential for Writing Task 1:
+
 | up | down |
 | rise – rose – a rise | fall – fell – a fall |
 | increase – increased – an increase | decrease – decreased – a decrease |
 | go up – went up | go down – went down |
+
 Prepositions: **from** 38% **to** 62% · rose **by** 24% (the difference) · finished **at/on** 86% · an increase **of** 24%.`,
 fa:`**will + فعل (بدون to)** برای پیش‌بینی: People **will be** richer. Phones **won't look** the same. **Will** they **work** the same? What **will** smartphones **look** like?
 مقایسه: **going to** = برنامه‌ی از قبل تصمیم‌گرفته · **will** = پیش‌بینی یا نظر درباره‌ی آینده (اغلب با I think، probably، definitely). ترتیب: will **definitely** need ولی **probably** won't.
 **توصیف تغییرات** – ضروری برای Writing Task 1:
+
 | بالا رفتن | پایین آمدن |
 | rise – rose – a rise | fall – fell – a fall |
 | increase – increased – an increase | decrease – decreased – a decrease |
 | go up – went up | go down – went down |
+
 حروف اضافه: **from** 38% **to** 62% · rose **by** 24% (مقدار تفاوت) · finished **at/on** 86% · an increase **of** 24%.`,
 steps:[
 {ex:"10",p:118,t:"Complete the will tables",en:`Listen again to Part 2 and complete statements, negatives and questions in three tables.`,fa:`دوباره بخش ۲ را گوش بده و جمله‌های مثبت، منفی و سؤال را در سه جدول کامل کن.`,ans:`1 People · 2 will · 3 be · 4 They · 5 won't · 6 look · 7 Will · 8 they · 9 look · 10 What · 11 will · 12 smartphones · 13 look.`},
@@ -1636,5 +1726,1007 @@ fa:`کتاب Foundation **۱۰ یونیت** دارد و هر کدام دربار
 این سطح پایه را می‌سازد: زمان‌های ساده، لغت‌های روزمره، ایمیل و توصیف کوتاه و اولین نوع سؤال‌های آیلتس. ریتم خوب: روزی یک قسمت، یعنی تقریباً هفته‌ای یک یونیت. لغت‌ها را در تب **لغت** مرور کن و بعد از یونیت ۵ و ۱۰ یک **آزمون** بده (کمی ساده‌تر از آزمون واقعی‌اند).`}}
 ;
 B.units=U;
+B.vocab={desc:"Words from Mindset for IELTS Foundation, unit by unit, with Persian meaning, pronunciation, definition, collocations and a new example sentence. Words already in your other packs are linked, not repeated.",w:"alarm clock|noun|ساعت زنگ‌دار|I set my alarm clock for six because my first class starts at seven thirty.|/əˈlɑːm klɒk/|a clock that makes a noise to wake you up at a time you choose|||set the alarm clock; the alarm clock goes off|alarm (n, v)|alarm clocks||Unit 1 · Vocabulary\nhousehold chores|noun|کارهای خانه|We share the household chores, so nobody has to do everything.|/ˈhaʊshəʊld tʃɔːz/|regular jobs you do at home, such as cleaning and washing|housework||do the household chores; share the chores|chore (n)|||Unit 1 · Vocabulary\nspare time|noun|وقت آزاد|In my spare time I like reading and playing football with friends.|/ˌspeə ˈtaɪm/|time when you are not working or studying|free time; leisure time||in your spare time; have little spare time||||Unit 1 · Speaking\nweekday|noun|روز کاری هفته (غیر تعطیل)|On weekdays I get up early, but at the weekend I sleep until ten.|/ˈwiːkdeɪ/|any day of the week except the weekend days|working day|weekend|on weekdays; every weekday|weekdays (adv)|weekdays||Unit 1 · Reading\nearly bird|noun|سحرخیز|My sister is an early bird; she's always awake before the sun comes up.|/ˈɜːli bɜːd/|a person who likes getting up early in the morning||night owl|be an early bird||early birds|informal|Unit 1 · Speaking\nnight owl|noun|شب‌بیدار، کسی که دیر می‌خوابد|I'm a night owl, so I usually study best after ten in the evening.|/ˈnaɪt aʊl/|a person who likes staying awake late at night||early bird|be a night owl||night owls|informal|Unit 1 · Speaking\nschedule|noun, verb|برنامه‌ی زمانی؛ زمان‌بندی کردن|My schedule is very busy this week, but I'm free on Friday.|/ˈʃedjuːl/ (UK), /ˈskedʒuːl/ (US)|a plan that lists when things will happen; to plan something for a certain time|timetable; plan||a busy schedule; on schedule; behind schedule; schedule a meeting|scheduled (adj)|scheduled, scheduling||Unit 1 · Reading\ndetached house|noun|خانه‌ی ویلایی جدا (بدون دیوار مشترک)|They live in a large detached house with a garden all around it.|/dɪˌtætʃt ˈhaʊs/|a house that is not joined to any other building|||live in a detached house|detached (adj)|||Unit 2 · Vocabulary\nsemi-detached house|noun|خانه‌ی دوقلو (یک دیوار مشترک)|We live in a semi-detached house, so we share one wall with our neighbours.|/ˌsemi dɪˌtætʃt ˈhaʊs/|a house joined to one other house on one side|||a three-bedroom semi-detached house||||Unit 2 · Vocabulary\nterraced house|noun|خانه‌ی ردیفی|Our street is a long row of narrow terraced houses built a hundred years ago.|/ˌterəst ˈhaʊs/|one of a row of houses joined together on both sides|row house (US)||a Victorian terraced house||||Unit 2 · Vocabulary\nblock of flats|noun|ساختمان آپارتمانی|My grandparents live on the fifth floor of a block of flats near the park.|/ˌblɒk əv ˈflæts/|a large building divided into many separate homes|apartment building (US)||live in a block of flats; a high-rise block of flats|flat (n)|blocks of flats||Unit 2 · Vocabulary\nlandlord|noun|صاحب‌خانه (کسی که خانه اجاره می‌دهد)|Our landlord fixed the heating the same day we called him.|/ˈlændlɔːd/|a person who owns a house or flat and rents it to other people|owner|tenant|contact the landlord; a good landlord|landlady (n)|landlords||Unit 2 · Listening\nrent|noun, verb|اجاره؛ اجاره کردن|Students often rent a flat together because it's cheaper.|/rent/|money you pay regularly to live in a place; to pay to use something that belongs to someone else|hire (v)|buy (v)|pay the rent; rent a flat; the rent is high|rental (n, adj)|rented, renting||Unit 2 · Listening\nfurniture|noun (uncountable)|مبلمان، اثاثیه|We bought some second-hand furniture for our new flat.|/ˈfɜːnɪtʃə(r)/|things such as chairs, tables and beds that you put in a room|||a piece of furniture; modern furniture|furnished (adj)||uncountable: a piece of furniture, not a furniture|Unit 2 · Vocabulary\nwardrobe|noun|کمد لباس|There isn't enough space in my wardrobe for all my winter clothes.|/ˈwɔːdrəʊb/|a tall cupboard where you hang your clothes|closet (US)||a built-in wardrobe||wardrobes||Unit 2 · Vocabulary\ndownstairs|adverb, adjective|طبقه‌ی پایین|The kitchen and living room are downstairs, and the bedrooms are upstairs.|/ˌdaʊnˈsteəz/|on or to a lower floor of a building||upstairs|go downstairs; the downstairs bathroom||||Unit 2 · Speaking\nmove house|phrase|اسباب‌کشی کردن|We moved house three times when I was a child.|/ˌmuːv ˈhaʊs/|to leave your home and go to live in a different one|relocate||move house regularly|move (n)|moved, moving||Unit 2 · Reading\nshare a flat|phrase|هم‌خانه بودن|I share a flat with two other students from my course.|/ˌʃeər ə ˈflæt/|to live in the same flat as other people and use it together|||share a flat with someone|flatmate (n)|||Unit 2 · Listening\nlocated|adjective|واقع شده|The hotel is located in the city centre, close to the station.|/ləʊˈkeɪtɪd/|in a particular place|situated||be located in / near / next to|location (n); locate (v)|||Unit 2 · Writing\nboard game|noun|بازی رومیزی (مثل شطرنج)|On rainy evenings our family plays board games like chess and Monopoly.|/ˈbɔːd ɡeɪm/|a game played by moving pieces on a board|||play a board game||board games||Unit 3 · Vocabulary\nart gallery|noun|نگارخانه، گالری هنری|There's a new exhibition of local painters at the art gallery.|/ˈɑːt ˌɡæləri/|a building where people can look at paintings and other art|gallery||visit an art gallery||art galleries||Unit 3 · Reading\nphotography|noun|عکاسی|She took up photography and now takes amazing pictures of birds.|/fəˈtɒɡrəfi/|the activity or job of taking photographs|||take up photography; a photography course|photographer (n); photograph (n, v); photographic (adj)|||Unit 3 · Speaking\nhiking|noun|پیاده‌روی در طبیعت، کوه‌پیمایی|We go hiking in the mountains every spring.|/ˈhaɪkɪŋ/|walking a long way in the countryside for pleasure|trekking||go hiking; hiking boots|hike (v, n); hiker (n)|||Unit 3 · Vocabulary\noutdoor activities|noun|فعالیت‌های فضای باز|The camp offers lots of outdoor activities such as climbing and kayaking.|/ˌaʊtdɔːr ækˈtɪvətiz/|things you do outside, not in a building||indoor activities|take part in outdoor activities|outdoors (adv)|||Unit 3 · Listening\nlive music|noun|موسیقی زنده|The café has live music every Thursday night.|/ˌlaɪv ˈmjuːzɪk/|music played by musicians in front of an audience, not recorded||recorded music|listen to live music; a live music venue||||Unit 3 · Listening\nsightseeing|noun|گشت‌وگذار و دیدن جاهای دیدنی|We spent the first day sightseeing in the old part of the city.|/ˈsaɪtsiːɪŋ/|visiting interesting places as a tourist|||go sightseeing; a sightseeing tour|sightseer (n)|||Unit 4 · Vocabulary\ncampsite|noun|محل کمپ|The campsite had clean showers and a small shop.|/ˈkæmpsaɪt/|a place where people on holiday can stay in tents|camping site||stay at a campsite|camp (v, n); camping (n)|campsites||Unit 4 · Listening\nboarding pass|noun|کارت پرواز|Please have your passport and boarding pass ready at the gate.|/ˈbɔːdɪŋ pɑːs/|a card you must show before you get on a plane|||show your boarding pass; print a boarding pass|board (v)|boarding passes||Unit 4 · Vocabulary\ndelay|noun, verb|تأخیر؛ به تأخیر انداختن|Our flight had a three-hour delay because of the snow.|/dɪˈleɪ/|a situation when something happens later than planned; to make something late|hold-up||a long delay; without delay; be delayed by|delayed (adj)|delayed, delaying||Unit 4 · Listening\npackage holiday|noun|تور مسافرتی (پرواز و هتل با هم)|A package holiday is easy because the flight and hotel are booked together.|/ˈpækɪdʒ ˌhɒlədeɪ/|a holiday where a company arranges your travel and hotel for one price|package tour||book a package holiday||package holidays||Unit 4 · Reading\nbook a room|phrase|اتاق رزرو کردن|I booked a room with a sea view for three nights.|/ˌbʊk ə ˈruːm/|to arrange to stay in a hotel room on a certain date|reserve a room|cancel a booking|book a double / single room|booking (n)|booked, booking||Unit 4 · Listening\nbackpacker|noun|کوله‌گرد، مسافر کم‌خرج|The hostel is full of young backpackers travelling around the world.|/ˈbækpækə(r)/|a person who travels cheaply carrying a bag on their back|||a budget backpacker|backpack (n, v); backpacking (n)|backpackers||Unit 4 · Reading\ndairy|noun, adjective|لبنیات؛ لبنی|Milk, cheese and yoghurt are all dairy products.|/ˈdeəri/|milk and food made from milk|||dairy products; dairy-free||||Unit 5 · Vocabulary\nsnack|noun, verb|میان‌وعده؛ میان‌وعده خوردن|I usually have a healthy snack, like an apple, between classes.|/snæk/|a small amount of food eaten between meals|||a quick snack; a healthy snack; snack on fruit|snacking (n)|snacks; snacked||Unit 5 · Reading\ndessert|noun|دسر|We had ice cream for dessert.|/dɪˈzɜːt/|sweet food eaten at the end of a meal|pudding (UK)||for dessert; a dessert menu||desserts|don't confuse with desert (/ˈdezət/ = بیابان)|Unit 5 · Vocabulary\nboil|verb|جوشاندن، آب‌پز کردن|Boil the eggs for about eight minutes.|/bɔɪl/|to heat a liquid until it bubbles; to cook food in very hot water|||boil water; boil an egg; boiled potatoes|boiling (adj); boiled (adj)|boiled, boiling||Unit 5 · Vocabulary\nfry|verb|سرخ کردن|My mother fries the onions before she adds the meat.|/fraɪ/|to cook food in hot oil|||fry an egg; fried chicken; deep-fry|fried (adj); frying pan (n)|fried, frying||Unit 5 · Vocabulary\nbake|verb|پختن در فر|My dad bakes fresh bread every Friday.|/beɪk/|to cook food such as bread or cakes in an oven|||bake a cake; freshly baked bread|baker (n); bakery (n); baked (adj)|baked, baking||Unit 5 · Vocabulary\nfizzy drink|noun|نوشابه‌ی گازدار|Fizzy drinks contain a lot of sugar, so I try not to have them.|/ˌfɪzi ˈdrɪŋk/|a sweet drink with bubbles of gas in it|soft drink; soda (US)||cut down on fizzy drinks|fizz (n)|fizzy drinks||Unit 5 · Reading\nhome-made|adjective|خانگی، دست‌ساز|Nothing tastes better than my grandmother's home-made jam.|/ˌhəʊm ˈmeɪd/|made at home, not bought from a shop||shop-bought|home-made food / bread / cake||||Unit 5 · Speaking\ntraffic jam|noun|راه‌بندان، ترافیک سنگین|I was stuck in a traffic jam for an hour this morning.|/ˈtræfɪk dʒæm/|a long line of vehicles that cannot move or move very slowly|congestion||be stuck in a traffic jam; cause a traffic jam||traffic jams||Unit 6 · Vocabulary\nrush hour|noun|ساعت شلوغی رفت‌وآمد|Avoid driving into the city during rush hour.|/ˈrʌʃ aʊə(r)/|the busy time when most people are travelling to or from work|peak time||during rush hour; rush-hour traffic||||Unit 6 · Listening\nfare|noun|کرایه (اتوبوس، قطار، تاکسی)|The bus fare went up again this year.|/feə(r)/|the money you pay to travel on a bus, train, plane or taxi|ticket price||a bus fare; a train fare; pay the fare||fares|don't confuse with fair (= عادلانه)|Unit 6 · Listening\ncar park|noun|پارکینگ|The supermarket has a large free car park.|/ˈkɑː pɑːk/|an area or building where you can leave your car|parking lot (US)||a multi-storey car park; an underground car park||car parks||Unit 6 · Vocabulary\ntown hall|noun|ساختمان شهرداری|The concert will take place in front of the town hall.|/ˌtaʊn ˈhɔːl/|a building where the local government of a town works|||opposite the town hall||town halls||Unit 6 · Listening\npetrol station|noun|پمپ بنزین|Turn right at the petrol station and the school is on your left.|/ˈpetrəl ˌsteɪʃn/|a place where you buy fuel for your car|gas station (US)||stop at a petrol station|petrol (n)|petrol stations||Unit 6 · Listening\nshift|noun|شیفت کاری|Nurses often work long night shifts.|/ʃɪft/|a period of work in a place where some people work while others rest|||work the night shift; an eight-hour shift; shift work||shifts||Unit 7 · Reading\nCV|noun|رزومه|Send your CV and a short letter to the manager.|/ˌsiː ˈviː/|a document that describes your education and work experience, used when you apply for a job|résumé (US)||write / update / send your CV|curriculum vitae (full form)|CVs||Unit 7 · Writing\njob interview|noun|مصاحبه‌ی کاری|I was nervous before my first job interview.|/ˈdʒɒb ˌɪntəvjuː/|a formal meeting where an employer asks questions to decide if you are right for a job|||have a job interview; prepare for a job interview|interviewer (n); interviewee (n)|job interviews||Unit 7 · Listening\nwork experience|noun|سابقه‌ی کار|The company prefers applicants with some work experience.|/ˈwɜːk ɪkˌspɪəriəns/|knowledge and skill you get from doing a job; a short time working somewhere to learn about a job|||gain work experience; do work experience||||Unit 7 · Reading\nnurse|noun, verb|پرستار؛ پرستاری کردن|My aunt works as a nurse in the children's hospital.|/nɜːs/|a person whose job is to care for people who are ill or injured, usually in a hospital|||a qualified nurse; a nurse at a hospital|nursing (n)|nurses||Unit 7 · Vocabulary\nwell-paid|adjective|پردرآمد|It's a well-paid job, but you have to work long hours.|/ˌwel ˈpeɪd/|earning a lot of money|highly paid|badly paid; low-paid|a well-paid job||||Unit 7 · Speaking\nsymptom|noun|علامت بیماری|A high temperature is a common symptom of flu.|/ˈsɪmptəm/|a sign that you have an illness|sign||a common symptom; the symptoms of flu; show symptoms|symptomatic (adj)|symptoms||Unit 8 · Vocabulary\nheadache|noun|سردرد|I've had a terrible headache since this morning.|/ˈhedeɪk/|a pain in your head|||have a headache; a bad / terrible headache||headaches||Unit 8 · Vocabulary\nsore throat|noun|گلودرد|I can't sing today because I've got a sore throat.|/ˌsɔː ˈθrəʊt/|a pain in your throat, often when you have a cold|||have a sore throat||||Unit 8 · Vocabulary\nfever|noun|تب|The child had a fever, so his mother took him to the doctor.|/ˈfiːvə(r)/|a high body temperature because you are ill|high temperature||have a fever; a high fever|feverish (adj)|fevers||Unit 8 · Vocabulary\ncough|noun, verb|سرفه؛ سرفه کردن|He's had a bad cough for two weeks.|/kɒf/|to push air out of your throat with a sudden noise; the noise or illness itself|||a dry cough; have a cough; cough loudly||coughed, coughing|pronounced /kɒf/, not /kaʊ/|Unit 8 · Vocabulary\nprescription|noun|نسخه‌ی پزشک|The doctor gave me a prescription for some antibiotics.|/prɪˈskrɪpʃn/|a piece of paper from a doctor that tells you which medicine to get|||write a prescription; a prescription for something; on prescription|prescribe (v)|prescriptions||Unit 8 · Listening\npharmacy|noun|داروخانه|You can get these tablets at any pharmacy.|/ˈfɑːməsi/|a shop or part of a shop where medicines are sold|chemist's (UK); drugstore (US)||go to the pharmacy|pharmacist (n)|pharmacies||Unit 8 · Listening\nkeep fit|phrase|تناسب اندام را حفظ کردن|I go swimming twice a week to keep fit.|/ˌkiːp ˈfɪt/|to stay healthy and strong by doing exercise|stay in shape||keep fit by running; keep-fit classes|fitness (n); fit (adj)|kept fit, keeping fit||Unit 8 · Speaking\nstressed|adjective|دچار استرس|I always feel stressed in the week before exams.|/strest/|worried and nervous because of problems or too much work|anxious; under pressure|relaxed|feel stressed; get stressed (out) about something|stress (n, v); stressful (adj)|||Unit 8 · Reading\nget enough sleep|phrase|به اندازه‌ی کافی خوابیدن|Teenagers who don't get enough sleep find it hard to concentrate.|/ɡet ɪˌnʌf ˈsliːp/|to sleep for as long as your body needs|||get enough sleep at night; not get enough sleep||got, getting||Unit 8 · Reading\ncatch a cold|phrase|سرما خوردن|Wear a coat or you'll catch a cold.|/ˌkætʃ ə ˈkəʊld/|to become ill with a cold|||catch a cold from someone; catch a bad cold||caught, catching||Unit 8 · Speaking\naccent|noun|لهجه|She speaks English with a slight Scottish accent.|/ˈæksent/|the way people from a particular place pronounce a language|||a strong / slight accent; a foreign accent; lose your accent|accented (adj)|accents||Unit 9 · Listening\nmake an effort|phrase|تلاش کردن|If you make an effort to speak every day, you'll improve quickly.|/ˌmeɪk ən ˈefət/|to try hard to do something|try hard||make an effort to do something; make a real / big effort|effortless (adj)|made, making||Unit 9 · Reading\nhold a conversation|phrase|گفتگو کردن (به‌طور کامل)|After a year of study, I could hold a conversation in Spanish.|/ˌhəʊld ə ˌkɒnvəˈseɪʃn/|to talk with someone, understanding and answering them|have a conversation||hold a conversation with someone; hold a conversation in a language|conversational (adj)|held, holding||Unit 9 · Reading\nvocabulary notebook|noun|دفتر لغت|I write every new word, its meaning and an example in my vocabulary notebook.|/vəˈkæbjələri ˌnəʊtbʊk/|a notebook where you keep new words to learn and review|word book||keep a vocabulary notebook||vocabulary notebooks||Unit 9 · Lead-in\nfirstly|adverb|اولاً، اول از همه|Firstly, online dictionaries are quick and easy to use.|/ˈfɜːstli/|used to introduce the first point in a list or argument|first; to begin with|finally|Firstly, … Secondly, … Finally, …|first (adj)|||Unit 9 · Writing\ntablet|noun|تبلت؛ قرص|I read e-books on my tablet. · Take two tablets after meals.|/ˈtæblət/|a small flat computer with a touch screen; a small round piece of medicine|pill (medicine)||a tablet computer; take a tablet||tablets|two meanings: technology and medicine|Unit 10 · Lead-in\nsmartphone|noun|گوشی هوشمند|Most teenagers today have a smartphone.|/ˈsmɑːtfəʊn/|a mobile phone that can connect to the internet and run apps|mobile phone||use a smartphone; smartphone apps||smartphones||Unit 10 · Lead-in\nwebsite|noun|وب‌سایت|There are some excellent websites for practising IELTS listening.|/ˈwebsaɪt/|a set of pages of information on the internet about one subject or organization|site||visit a website; a useful website; on the website||websites|one word: website, not web side / wepsite|Unit 10 · Reading\nattachment|noun|پیوست (ایمیل)|Don't open an attachment from someone you don't know.|/əˈtætʃmənt/|a file that you send with an email|||open / send an attachment; as an attachment|attach (v)|attachments||Unit 10 · Reading\nstream|verb, noun|پخش آنلاین کردن (بدون دانلود)|We stream films at home instead of going to the cinema.|/striːm/|to watch or listen to video or music on the internet without downloading it first|||stream music / films; live stream|streaming (n)|streamed, streaming||Unit 10 · Reading\nbackup|noun|نسخه‌ی پشتیبان|Always make a backup of your important files.|/ˈbækʌp/|a copy of computer files that you keep in case the original is lost|copy||make / create a backup; a backup copy|back up (v)|backups|noun = backup (one word); verb = back up (two words)|Unit 10 · Reading\ncrash|verb, noun|از کار افتادن (کامپیوتر)؛ تصادف|My laptop crashed and I lost two hours of work.|/kræʃ/|(of a computer) to stop working suddenly; (of a vehicle) to hit something|freeze (computer)||the computer crashed; a car crash|crash (n)|crashed, crashing||Unit 10 · Reading\nshut down|phrasal verb|خاموش کردن (کامپیوتر)|Remember to shut down the computer before you leave.|/ˌʃʌt ˈdaʊn/|to turn off a computer correctly; (of a company) to close|turn off; switch off|start up|shut down a computer / laptop|shutdown (n)|shut, shutting||Unit 10 · Reading\nfeature|noun|ویژگی|The new model has some useful features, like a better camera.|/ˈfiːtʃə(r)/|an important or interesting part of something|characteristic||a useful / key feature; new features|feature (v)|features||Unit 10 · Listening\nlatest model|noun|جدیدترین مدل|He always wants the latest model of every phone.|/ˌleɪtɪst ˈmɒdl/|the newest version of a product that you can buy|newest version|old model|buy the latest model||latest models||Unit 10 · Listening\nout of date|adjective|قدیمی، از رده خارج|This map is out of date – the new road isn't on it.|/ˌaʊt əv ˈdeɪt/|old and no longer useful or modern|old-fashioned; outdated|up to date; modern|go out of date; an out-of-date phone||||Unit 10 · Listening\nswipe|verb|کشیدن انگشت روی صفحه|Swipe left to see the next photo.|/swaɪp/|to move your finger quickly across a touch screen|||swipe left / right; swipe the screen|swipe (n)|swiped, swiping||Unit 10 · Listening\ncharger|noun|شارژر|I forgot my phone charger, so my battery died.|/ˈtʃɑːdʒə(r)/|a device that puts electricity into a battery|||a phone charger; plug in the charger|charge (v, n)|chargers||Unit 10 · Listening\nlandline|noun|تلفن ثابت|Not many young people use a landline any more.|/ˈlændlaɪn/|a phone connected by a wire, not a mobile|landline telephone|mobile phone|call someone's landline||landlines||Unit 10 · Lead-in\ngo online|phrase|آنلاین شدن، وارد اینترنت شدن|I go online every evening to check my emails.|/ˌɡəʊ ɒnˈlaɪn/|to connect to the internet|log on||go online to do something|online (adj, adv)|went, going||Unit 10 · Reading",links:"Unit 1 · Vocabulary|commute\nUnit 1 · Vocabulary|get on with\nUnit 1 · Vocabulary|lifestyle\nUnit 1 · Vocabulary|hang out\nUnit 1 · Vocabulary|daily routine\nUnit 1 · Vocabulary|housework\nUnit 1 · Vocabulary|nap\nUnit 2 · Vocabulary|cottage\nUnit 2 · Vocabulary|balcony\nUnit 2 · Vocabulary|tenant\nUnit 2 · Vocabulary|neighbourhood\nUnit 2 · Vocabulary|spacious\nUnit 2 · Vocabulary|cosy\nUnit 2 · Vocabulary|suburb\nUnit 3 · Vocabulary|leisure\nUnit 3 · Vocabulary|exhibition\nUnit 3 · Vocabulary|take up\nUnit 3 · Vocabulary|entertainment\nUnit 3 · Vocabulary|documentary\nUnit 3 · Vocabulary|join a club\nUnit 3 · Vocabulary|relaxing\nUnit 4 · Vocabulary|destination\nUnit 4 · Vocabulary|souvenir\nUnit 4 · Vocabulary|accommodation\nUnit 4 · Vocabulary|hostel\nUnit 4 · Vocabulary|luggage\nUnit 4 · Vocabulary|itinerary\nUnit 4 · Vocabulary|check in\nUnit 4 · Vocabulary|abroad\nUnit 4 · Vocabulary|tourist attraction\nUnit 5 · Vocabulary|ingredient\nUnit 5 · Vocabulary|recipe\nUnit 5 · Vocabulary|vegetarian\nUnit 5 · Vocabulary|portion\nUnit 5 · Vocabulary|takeaway\nUnit 5 · Vocabulary|spicy\nUnit 5 · Vocabulary|balanced diet\nUnit 5 · Vocabulary|fast food\nUnit 6 · Vocabulary|pedestrian\nUnit 6 · Vocabulary|roundabout\nUnit 6 · Vocabulary|traffic lights\nUnit 6 · Vocabulary|platform\nUnit 6 · Vocabulary|return ticket\nUnit 6 · Vocabulary|pavement\nUnit 6 · Vocabulary|crossroads\nUnit 6 · Vocabulary|public transport\nUnit 6 · Vocabulary|opposite\nUnit 6 · Vocabulary|turn left\nUnit 6 · Vocabulary|go straight on\nUnit 7 · Vocabulary|employee\nUnit 7 · Vocabulary|employer\nUnit 7 · Vocabulary|salary\nUnit 7 · Vocabulary|part-time\nUnit 7 · Vocabulary|full-time\nUnit 7 · Vocabulary|apply for\nUnit 7 · Vocabulary|qualification\nUnit 7 · Vocabulary|colleague\nUnit 7 · Vocabulary|career\nUnit 7 · Vocabulary|deadline\nUnit 8 · Vocabulary|appointment\nUnit 8 · Vocabulary|patient\nUnit 8 · Vocabulary|painkiller\nUnit 8 · Vocabulary|healthy\nUnit 9 · Vocabulary|fluent\nUnit 9 · Vocabulary|native speaker\nUnit 9 · Vocabulary|mother tongue\nUnit 9 · Vocabulary|bilingual\nUnit 9 · Vocabulary|pronunciation\nUnit 9 · Vocabulary|make progress\nUnit 9 · Vocabulary|look up\nUnit 9 · Vocabulary|furthermore\nUnit 9 · Vocabulary|to sum up\nUnit 9 · Vocabulary|on the other hand\nUnit 10 · Vocabulary|device\nUnit 10 · Vocabulary|network\nUnit 10 · Vocabulary|download\nUnit 10 · Vocabulary|laptop (computer)"};
+B.grammar=[
+{id:"g1",g:"Present tenses",t:"Present simple: positive, negative, questions and the -s ending",where:"Unit 1 Grammar, Unit 2 Grammar, Unit 1 Writing",
+en:`**Use** the present simple for **habits, routines and facts**: *I **get up** at seven. Water **boils** at 100°C.*
+**Form**
+
+| | I / you / we / they | he / she / it |
+|---|---|---|
+| + | I **work** | she **works** |
+| − | I **don't work** | she **doesn't work** |
+| ? | **Do** you **work**? | **Does** she **work**? |
+| short answers | Yes, I do. / No, I don't. | Yes, she does. / No, she doesn't. |
+
+**After *doesn't / does*, the verb has NO -s**: *She doesn't **like*** (not ~~likes~~). *Does he **play**?*
+**Spelling of -s**: most verbs + **s** (*works*) · -s, -sh, -ch, -x, -o + **es** (*watches, goes, does*) · consonant + y → **ies** (*study → studies*) · *have → **has***.
+Wh- questions: **Wh- + do/does + subject + verb**: *Where **does** your sister **live**? What time **do** you **finish**?*`,
+fa:`**کاربرد**: حال ساده برای **عادت‌ها، کارهای روزانه و حقیقت‌ها**: I **get up** at seven. Water **boils** at 100°C.
+**ساختار** (جدول متن انگلیسی را ببین): برای he / she / it فعل **-s** می‌گیرد؛ منفی با **don't / doesn't**؛ سؤال با **Do / Does**.
+**بعد از doesn't / does فعل -s نمی‌گیرد**: She doesn't **like** (نه likes). Does he **play**?
+**املای -s**: بیشتر فعل‌ها + **s** (works) · فعل‌های مختوم به -s، -sh، -ch، -x، -o + **es** (watches، goes، does) · بی‌صدا + y ← **ies** (study ← studies) · have ← **has**.
+سؤال با کلمه‌ی پرسشی: **Wh- + do/does + فاعل + فعل**: Where **does** your sister **live**?`,
+ex:[["My father **drives** to work every day.","پدرم هر روز با ماشین سر کار می‌رود."],["We **don't eat** meat on Fridays.","جمعه‌ها گوشت نمی‌خوریم."],["**Does** your brother **study** at university?","برادرت دانشگاه درس می‌خواند؟"],["She **watches** TV after dinner.","او بعد از شام تلویزیون تماشا می‌کند."],["The library **opens** at nine and **closes** at six.","کتابخانه ساعت نه باز و ساعت شش بسته می‌شود."],["What time **do** you usually **go** to bed?","معمولاً ساعت چند می‌خوابی؟"],["My cousin **has** two children.","دخترخاله‌ام دو بچه دارد."],["He **doesn't have** a car, so he **takes** the bus.","ماشین ندارد، برای همین با اتوبوس می‌رود."]],
+qi:"Write the correct present simple form.",
+q:[{q:"My mother ___ (teach) English at a secondary school.",a:"teaches",why:"-ch + es."},{q:"We ___ (not / live) in the city centre.",a:"don't live|do not live"},{q:"___ your sister work at the weekend?",a:"does",why:"he/she/it → does."},{q:"He ___ (study) every evening.",a:"studies",why:"consonant + y → ies."},{q:"She doesn't ___ (want) to move house.",a:"want",why:"No -s after doesn't."},{q:"Where ___ your parents live?",a:"do"},{q:"My brother ___ (go) to the gym three times a week.",a:"goes"},{q:"Choose: The train (leave / leaves) at 8.15.",o:["leave","leaves"],a:"B",why:"The train = it."},{q:"Choose: (Do / Does) they have a garden?",o:["Do","Does"],a:"A"},{q:"Short answer: 'Does Ali like football?' – 'Yes, he ___.'",a:"does"}]},
+
+{id:"g2",g:"Present tenses",t:"Adverbs of frequency and their position",where:"Unit 1 Grammar, Unit 2 Reading and grammar",
+en:`**always** 100% → **usually** → **often** → **sometimes** → **rarely / hardly ever** → **never** 0%
+**Position**
+
+- **before** the main verb: *I **usually** have breakfast at home.*
+- **after** *be*: *She **is always** busy.*
+- between auxiliary and verb: *I **don't often** go out. **Do** you **ever** cook?*
+- *sometimes* and *usually* can also start a sentence: ***Sometimes** I walk to school.*
+
+**Expressions of frequency** go at the **end**: *once a week, twice a month, three times a year, every day, on Mondays*.
+*ever* is used in questions: *Do you **ever** eat fast food?* – *never* already is negative: *I **never** eat…* (not ~~I don't never~~).`,
+fa:`**always** ۱۰۰٪ ← **usually** ← **often** ← **sometimes** ← **rarely / hardly ever** ← **never** ۰٪
+**جایگاه**
+
+- **قبل** از فعل اصلی: I **usually** have breakfast at home.
+- **بعد** از be: She **is always** busy.
+- بین فعل کمکی و فعل اصلی: I **don't often** go out. Do you **ever** cook?
+- sometimes و usually می‌توانند اول جمله هم بیایند.
+
+**عبارت‌های تکرار** **آخر** جمله می‌آیند: once a week، twice a month، every day، on Mondays.
+ever در سؤال می‌آید؛ never خودش منفی است: I **never** eat… (نه I don't never).`,
+ex:[["I **always** brush my teeth before bed.","همیشه قبل از خواب مسواک می‌زنم."],["My father **is usually** home by six.","پدرم معمولاً تا ساعت شش خانه است."],["We **sometimes** eat out on Thursdays.","گاهی پنجشنبه‌ها بیرون غذا می‌خوریم."],["She **hardly ever** watches TV.","تقریباً هیچ‌وقت تلویزیون نگاه نمی‌کند."],["I go swimming **twice a week**.","هفته‌ای دو بار شنا می‌روم."],["**Do** you **ever** get up late?","اصلاً پیش می‌آید دیر بیدار شوی؟"],["He **is never** late for class.","او هیچ‌وقت دیر سر کلاس نمی‌آید."],["They **don't often** visit us.","زیاد به ما سر نمی‌زنند."]],
+qi:"Put the adverb in the right place – write the full sentence or the missing word.",
+q:[{q:"(always) I have tea in the morning. → I ___ have tea in the morning.",a:"always"},{q:"(often) She is tired after work. → She is ___ tired after work.",a:"often",why:"After be."},{q:"Choose: (I never / I don't never) drink coffee.",o:["I never","I don't never"],a:"A"},{q:"Choose: We go (once a week to the cinema / to the cinema once a week).",o:["once a week to the cinema","to the cinema once a week"],a:"B",why:"Frequency expressions at the end."},{q:"Choose: (Do you ever / Do ever you) cook dinner?",o:["Do you ever","Do ever you"],a:"A"},{q:"Choose: He (usually is / is usually) at home on Sundays.",o:["usually is","is usually"],a:"B"},{q:"Which is closest to 0%?",o:["sometimes","rarely","often"],a:"B"},{q:"Choose: I (sometimes go / go sometimes) running.",o:["sometimes go","go sometimes"],a:"A"},{q:"Complete: I visit my grandmother ___ a month. (2 times)",a:"twice"},{q:"Choose: They (don't usually / usually don't) work on Fridays. (both possible – which is more common?)",o:["don't usually","usually don't"],a:"A",why:"Both are correct; adverb after the auxiliary is more common."}]},
+
+{id:"g3",g:"Present tenses",t:"Present simple vs present continuous",where:"Unit 3 Grammar, Unit 3 Speaking",
+en:`**Present simple** = habits, routines, permanent facts: *I **play** tennis on Saturdays.*
+**Present continuous** (*am / is / are + -ing*) = happening **now** or **around now**, temporary: *I'**m playing** tennis right now. This month I'**m learning** to swim.*
+Time words help: simple → *every day, usually, on Mondays*; continuous → *now, at the moment, today, this week, Look!, Listen!*
+**-ing spelling**: *make → making* (drop e) · *swim → swimming, run → running* (double the consonant after one short vowel) · *lie → lying*.
+**State verbs** are not normally continuous: *like, love, hate, want, need, know, understand, believe, own*: *I **want** a coffee* (not ~~am wanting~~).
+In IELTS Writing Task 1 and 2, the continuous describes **trends**: *More people **are working** from home.*`,
+fa:`**حال ساده** = عادت، کار روزمره، حقیقت ثابت: I **play** tennis on Saturdays.
+**حال استمراری** (am / is / are + -ing) = در حال انجام **همین حالا** یا **این روزها**، موقت: I'**m playing** tennis right now. This month I'**m learning** to swim.
+کلمه‌های زمانی کمک می‌کنند: ساده ← every day، usually، on Mondays؛ استمراری ← now، at the moment، today، this week، Look!، Listen!
+**املای -ing**: make ← making (e حذف) · swim ← swimming، run ← running (حرف آخر تکرار بعد از یک مصوت کوتاه) · lie ← lying.
+**فعل‌های حالت** معمولاً استمراری نمی‌شوند: like، love، hate، want، need، know، understand، believe، own.
+در Writing آیلتس، استمراری **روند** را نشان می‌دهد: More people **are working** from home.`,
+ex:[["My sister **plays** the guitar.","خواهرم گیتار می‌زند (به‌طور کلی)."],["Listen! She**'s playing** the guitar.","گوش کن! دارد گیتار می‌زند."],["I usually **walk** to school, but today I**'m taking** the bus.","معمولاً پیاده می‌روم، ولی امروز با اتوبوس می‌روم."],["We**'re staying** with my aunt this week.","این هفته پیش خاله‌ام می‌مانیم."],["He **doesn't understand** the question.","سؤال را نمی‌فهمد (فعل حالت)."],["What **are** you **doing**? – I**'m reading**.","چه کار می‌کنی؟ – دارم می‌خوانم."],["The number of cyclists **is increasing**.","تعداد دوچرخه‌سوارها دارد زیاد می‌شود (روند)."],["They **swim** every morning before work.","هر صبح قبل از کار شنا می‌کنند."]],
+qi:"Present simple or present continuous?",
+q:[{q:"Look! It ___ (snow).",a:"'s snowing|is snowing"},{q:"I ___ (go) to the gym every Tuesday.",a:"go"},{q:"She can't talk now – she ___ (have) a shower.",a:"'s having|is having"},{q:"Choose: I (know / am knowing) the answer.",o:["know","am knowing"],a:"A"},{q:"Choose: This week we (study / are studying) for a test.",o:["study","are studying"],a:"B"},{q:"Choose: My father (works / is working) in a bank. It's his job.",o:["works","is working"],a:"A"},{q:"-ing form of 'run':",a:"running"},{q:"-ing form of 'write':",a:"writing"},{q:"___ you ___ (enjoy) the film? (asked during the film)",a:"Are / enjoying|are enjoying"},{q:"Choose: More young people (live / are living) alone these days.",o:["live","are living"],a:"B",why:"A trend."}]},
+
+{id:"g4",g:"Past",t:"Past simple: regular and irregular verbs, negatives and questions",where:"Unit 4 Grammar, Unit 4 Writing and Speaking",
+en:`**Use**: finished actions at a finished time: *Last summer we **went** to Shiraz. I **visited** my cousins yesterday.*
+**Regular** verbs + **-ed**: *walk → walked, live → lived, stop → stopped, study → studied*.
+**Pronunciation of -ed**: /t/ *walked*, /d/ *played*, /ɪd/ only after t or d: *wanted, needed*.
+**Irregular** verbs must be learned: *go – went, see – saw, have – had, eat – ate, take – took, buy – bought, get – got, make – made, come – came, be – was/were*.
+**Negative & questions use *did* + base verb**: *I **didn't go**. **Did** you **see** it? Where **did** you **stay**?* (not ~~didn't went~~, ~~did you saw~~)
+**be**: *I/he/she **was**, you/we/they **were**; wasn't / weren't; **Was** it good?*
+Time words: *yesterday, last week, two days ago, in 2019, when I was a child*.`,
+fa:`**کاربرد**: کار تمام‌شده در زمان تمام‌شده: Last summer we **went** to Shiraz.
+فعل‌های **باقاعده** + **-ed**: walk ← walked، live ← lived، stop ← stopped، study ← studied.
+**تلفظ -ed**: /t/ walked، /d/ played، /ɪd/ فقط بعد از t یا d: wanted، needed.
+فعل‌های **بی‌قاعده** را باید حفظ کرد: go – went، see – saw، have – had، eat – ate، take – took، buy – bought، get – got، make – made، come – came، be – was/were.
+**منفی و سؤال با did + شکل ساده‌ی فعل**: I **didn't go**. **Did** you **see** it? (نه didn't went، نه did you saw)
+**be**: I/he/she **was**، you/we/they **were**.
+کلمه‌های زمانی: yesterday، last week، two days ago، in 2019، when I was a child.`,
+ex:[["We **stayed** in a small hotel near the beach.","در هتل کوچکی نزدیک ساحل ماندیم."],["I **didn't take** many photos.","زیاد عکس نگرفتم."],["**Did** you **enjoy** the trip?","از سفر لذت بردی؟"],["The weather **was** terrible on the first day.","روز اول هوا افتضاح بود."],["They **flew** to Istanbul two years ago.","دو سال پیش به استانبول پرواز کردند."],["Where **did** you **buy** that bag?","آن کیف را از کجا خریدی؟"],["We **were** tired, so we **went** to bed early.","خسته بودیم، برای همین زود خوابیدیم."],["She **studied** French when she **was** at school.","وقتی مدرسه بود فرانسه خواند."]],
+qi:"Write the past simple form.",
+q:[{q:"Last year we ___ (go) to Mashhad.",a:"went"},{q:"I ___ (not / see) him yesterday.",a:"didn't see|did not see"},{q:"___ you ___ (have) a good time? (two words, e.g. 'Did / have')",a:"Did / have|did have"},{q:"The film ___ (be) very long.",a:"was"},{q:"They ___ (stop) at a small café.",a:"stopped",why:"Double p."},{q:"She ___ (study) all night.",a:"studied"},{q:"Choose: Did you (buy / bought) a souvenir?",o:["buy","bought"],a:"A"},{q:"Choose: We (was / were) at the airport at six.",o:["was","were"],a:"B"},{q:"Which -ed sounds /ɪd/?",o:["walked","played","visited"],a:"C"},{q:"Past of 'take':",a:"took"}]},
+
+{id:"g5",g:"Nouns",t:"Countable and uncountable nouns: some, any, much, many, a lot of",where:"Unit 5 Grammar, Unit 5 Reading and Writing",
+en:`**Countable** nouns have a plural: *an apple – two apples, a potato – potatoes*.
+**Uncountable** nouns have no plural and no *a/an*: *water, rice, bread, milk, money, information, advice, furniture, homework, traffic*.
+To count them use a container/unit: *a **bottle** of water, a **loaf** of bread, a **piece** of advice, a **kilo** of rice*.
+
+| | countable | uncountable |
+|---|---|---|
+| + | **some** eggs, **a lot of** eggs | **some** milk, **a lot of** milk |
+| − / ? | **any** eggs, **many** eggs | **any** milk, **much** milk |
+| question | **How many** eggs? | **How much** milk? |
+| small amount | **a few** eggs | **a little** milk |
+
+*some* in offers/requests: *Would you like **some** tea?*
+Verbs: uncountable = singular: *The information **is** useful.* (not ~~are~~)`,
+fa:`اسم‌های **قابل‌شمارش** جمع دارند: an apple – two apples.
+اسم‌های **غیرقابل‌شمارش** جمع و a/an ندارند: water، rice، bread، milk، money، information، advice (نصیحت)، furniture، homework، traffic.
+برای شمردن‌شان از ظرف یا واحد استفاده کن: a **bottle** of water، a **loaf** of bread (یک قرص نان)، a **piece** of advice، a **kilo** of rice.
+جدول متن انگلیسی: some / any / many / much / a lot of / a few / a little.
+خلاصه: **many / a few / How many** برای قابل‌شمارش؛ **much / a little / How much** برای غیرقابل‌شمارش؛ **some / any / a lot of** برای هر دو.
+some در تعارف: Would you like **some** tea?
+فعل برای غیرقابل‌شمارش مفرد است: The information **is** useful.`,
+ex:[["We need **some** eggs and **a little** butter.","چند تخم‌مرغ و کمی کره لازم داریم."],["There **isn't much** milk in the fridge.","شیر زیادی در یخچال نیست."],["**How many** people came to the party?","چند نفر به مهمانی آمدند؟"],["**How much** sugar do you take?","چقدر شکر می‌ریزی؟"],["She gave me **a piece of advice**.","یک نصیحت به من کرد."],["There **are a lot of** restaurants in this street.","در این خیابان رستوران زیاد است."],["I've got **a few** friends in Tabriz.","چند تا دوست در تبریز دارم."],["Is there **any** bread left?","نانی مانده؟"]],
+qi:"Choose or write the correct word.",
+q:[{q:"How ___ water do you drink a day?",a:"much"},{q:"How ___ apples are there?",a:"many"},{q:"Choose: Can I have (an / some) information?",o:["an","some"],a:"B"},{q:"Choose: There aren't (some / any) tomatoes.",o:["some","any"],a:"B"},{q:"Choose: The furniture (is / are) new.",o:["is","are"],a:"A"},{q:"Choose: I need (a few / a little) help.",o:["a few","a little"],a:"B"},{q:"Choose: She has (a few / a little) cousins in Canada.",o:["a few","a little"],a:"A"},{q:"a ___ of bread",o:["loaf","glass","bar"],a:"A"},{q:"Choose: Would you like (some / any) cake?",o:["some","any"],a:"A",why:"Offer."},{q:"Is 'traffic' countable or uncountable?",o:["countable","uncountable"],a:"B"}]},
+
+{id:"g6",g:"Comparing",t:"Comparatives and superlatives",where:"Unit 6 Grammar, Unit 6 Writing and Speaking",
+en:`| adjective | comparative | superlative |
+|---|---|---|
+| short: *cheap* | cheap**er** (than) | the cheap**est** |
+| ends in -e: *safe* | safe**r** | the safe**st** |
+| one vowel + consonant: *big* | bi**gger** | the bi**ggest** |
+| -y: *busy* | bus**ier** | the bus**iest** |
+| long: *expensive* | **more** expensive | **the most** expensive |
+| irregular | good → **better** → **the best** · bad → **worse** → **the worst** · far → **further** → **the furthest** |
+
+Use **than** after the comparative: *The train is **faster than** the bus.*
+Use **the** + superlative, often with *in / of*: *It's **the oldest** building **in** the city.*
+Equal: **as … as**: *The bus is **as cheap as** the metro.* · Not equal: *not as fast as*.
+Make it stronger: ***much / a lot / far** cheaper*; weaker: ***a bit / slightly** cheaper*.`,
+fa:`جدول متن انگلیسی: صفت کوتاه + er / est؛ صفت بلند more / the most؛ y ← ier / iest؛ تکرار حرف آخر (big ← bigger)؛ بی‌قاعده‌ها good – better – the best، bad – worse – the worst، far – further – the furthest.
+بعد از تفضیلی **than**: The train is **faster than** the bus.
+عالی با **the**، اغلب با in / of: It's **the oldest** building **in** the city.
+برابر: **as … as**: The bus is **as cheap as** the metro. · نابرابر: not as fast as.
+قوی‌ترش کن: **much / a lot / far** cheaper؛ ضعیف‌تر: **a bit / slightly** cheaper.`,
+ex:[["The metro is **quicker than** the bus.","مترو از اتوبوس سریع‌تر است."],["This is **the busiest** street in town.","این شلوغ‌ترین خیابان شهر است."],["Taxis are **more expensive than** buses.","تاکسی از اتوبوس گران‌تر است."],["My new flat is **much bigger** than my old one.","آپارتمان جدیدم خیلی بزرگ‌تر از قبلی است."],["Cycling is **the best** way to get around.","دوچرخه بهترین راه رفت‌وآمد است."],["The traffic is **worse** today.","ترافیک امروز بدتر است."],["The village is **not as noisy as** the city.","روستا به شلوغی شهر نیست."],["It's **the most beautiful** park I've ever seen.","زیباترین پارکی است که دیده‌ام."]],
+qi:"Write the comparative or superlative.",
+q:[{q:"A plane is ___ (fast) than a train.",a:"faster"},{q:"Tehran is ___ (big) city in Iran.",a:"the biggest"},{q:"This hotel is ___ (expensive) than that one.",a:"more expensive"},{q:"Today is ___ (hot) day of the year.",a:"the hottest"},{q:"My English is ___ (good) than last year.",a:"better"},{q:"The bus is ___ (cheap) way to travel.",a:"the cheapest"},{q:"Choose: The city is (more busy / busier) at night.",o:["more busy","busier"],a:"B"},{q:"Choose: The train is as fast (as / than) the car.",o:["as","than"],a:"A"},{q:"Comparative of 'bad':",a:"worse"},{q:"Choose: It's (the most / the more) interesting museum in the city.",o:["the most","the more"],a:"A"}]},
+
+{id:"g7",g:"Modals",t:"can / can't / could / couldn't for ability",where:"Unit 7 Grammar, Unit 7 Speaking and Writing",
+en:`**can / can't + base verb** = ability **now**: *I **can** swim. She **can't** drive.*
+**could / couldn't + base verb** = ability **in the past**: *I **could** read when I was four. He **couldn't** come yesterday.*
+
+- Same form for all persons: *he **can*** (not ~~cans~~), and no *to*: *can **speak*** (not ~~can to speak~~).
+- Questions: ***Can** you **use** a computer? **Could** you **swim** when you were a child?*
+- Short answers: *Yes, I can. / No, I can't.*
+
+**can** is also used for permission and requests: ***Can** I sit here? **Could** you help me?* (*could* = more polite).
+Pronunciation: *can* is weak /kən/ in sentences, but **can't** /kɑːnt/ is strong – listen for the vowel in Listening!
+For future ability or after other verbs use **be able to**: *I'd like to **be able to** speak French.*`,
+fa:`**can / can't + فعل ساده** = توانایی **الان**: I **can** swim. She **can't** drive.
+**could / couldn't + فعل ساده** = توانایی **در گذشته**: I **could** read when I was four.
+
+- برای همه‌ی اشخاص یکسان: he **can** (نه cans)، و بدون to: can **speak**.
+- سؤال: **Can** you **use** a computer? **Could** you **swim** when you were a child?
+- جواب کوتاه: Yes, I can. / No, I can't.
+
+**can** برای اجازه و درخواست هم هست: **Can** I sit here? **Could** you help me? (could مؤدبانه‌تر).
+تلفظ: can در جمله ضعیف /kən/ است ولی **can't** /kɑːnt/ قوی – در Listening به مصوت دقت کن!
+برای آینده یا بعد از فعل‌های دیگر **be able to**: I'd like to **be able to** speak French.`,
+ex:[["I **can** speak three languages.","سه زبان بلدم."],["My grandfather **can't** use a smartphone.","پدربزرگم نمی‌تواند با گوشی هوشمند کار کند."],["**Can** you **cook**? – Yes, I **can**.","آشپزی بلدی؟ – بله."],["When I was ten, I **could** run very fast.","وقتی ده سالم بود خیلی سریع می‌دویدم."],["We **couldn't** find a hotel, so we slept in the car.","هتل پیدا نکردیم، برای همین در ماشین خوابیدیم."],["**Could** you **open** the window, please?","می‌شود لطفاً پنجره را باز کنید؟"],["She **can play** the piano really well.","پیانو را خیلی خوب می‌زند."],["I hope to **be able to** work abroad one day.","امیدوارم روزی بتوانم خارج کار کنم."]],
+qi:"Choose or complete with can, can't, could or couldn't.",
+q:[{q:"I ___ ride a bike when I was five, but now I can.",a:"couldn't|could not"},{q:"Choose: She (can speaks / can speak) Arabic.",o:["can speaks","can speak"],a:"B"},{q:"Choose: I can (to drive / drive).",o:["to drive","drive"],a:"B"},{q:"___ you swim? – Yes, I can.",a:"can"},{q:"Yesterday I was ill, so I ___ go to work.",a:"couldn't|could not"},{q:"Choose the more polite request: ___ you help me with this bag?",o:["Can","Could"],a:"B"},{q:"Choose: My brother (cans / can) play chess.",o:["cans","can"],a:"B"},{q:"Short answer: 'Can your sister drive?' – 'No, she ___.'",a:"can't|cannot"},{q:"Future: I'd love to ___ ___ ___ speak Japanese. (3 words)",a:"be able to"},{q:"Choose: When he was young he (can / could) play football all day.",o:["can","could"],a:"B"}]},
+
+{id:"g8",g:"Modals",t:"should / shouldn't for advice",where:"Unit 8 Grammar 1, Unit 8 Writing",
+en:`**should / shouldn't + base verb** = advice, what is a good or bad idea: *You **should** drink more water. You **shouldn't** stay up so late.*
+
+- Same form for all persons, no *to*: *He **should see** a doctor.* (not ~~shoulds~~, ~~should to see~~)
+- Questions: ***Should** I **take** a painkiller? What **should** I **do**?*
+- Softer: *I think you **should**… / I don't think you **should**…* (not ~~I think you shouldn't~~ – more natural to make *think* negative).
+
+Other ways to give advice: *Why don't you…? · You could… · It's a good idea to… · If I were you, I'd…*
+Useful in Writing (emails giving advice) and Speaking Part 3 (*People **should** do more exercise.*).`,
+fa:`**should / shouldn't + فعل ساده** = نصیحت، کاری که خوب یا بد است: You **should** drink more water. You **shouldn't** stay up so late.
+
+- برای همه‌ی اشخاص یکسان، بدون to: He **should see** a doctor.
+- سؤال: **Should** I **take** a painkiller? What **should** I **do**?
+- نرم‌تر: I think you **should**… / I don't think you **should**… (طبیعی‌تر است think را منفی کنی).
+
+راه‌های دیگر نصیحت: Why don't you…? · You could… · It's a good idea to… · If I were you, I'd…
+در Writing (ایمیل نصیحت) و Speaking بخش ۳ مفید است.`,
+ex:[["You **should** get more sleep before the exam.","قبل از امتحان باید بیشتر بخوابی."],["You **shouldn't** eat so much sugar.","نباید این‌قدر شکر بخوری."],["**Should** I call the doctor?","به دکتر زنگ بزنم؟"],["I don't think you **should** go to work today.","فکر نمی‌کنم امروز باید سر کار بروی."],["**Why don't you** try yoga?","چرا یوگا امتحان نمی‌کنی؟"],["**If I were you, I'd** take a few days off.","جای تو بودم چند روز مرخصی می‌گرفتم."],["Children **should** play outside more.","بچه‌ها باید بیشتر بیرون بازی کنند."],["What **should** I **do** about my headache?","برای سردردم چه کار کنم؟"]],
+qi:"Give advice with should or shouldn't.",
+q:[{q:"I'm always tired. – You ___ go to bed earlier.",a:"should"},{q:"My tooth hurts. – You ___ see a dentist.",a:"should"},{q:"You ___ smoke – it's bad for you.",a:"shouldn't|should not"},{q:"Choose: He should (to rest / rest).",o:["to rest","rest"],a:"B"},{q:"Choose: (Should I / I should) take this medicine with food? (question)",o:["Should I","I should"],a:"A"},{q:"Choose the most natural: ",o:["I think you shouldn't worry.","I don't think you should worry."],a:"B"},{q:"Complete: ___ don't you go for a walk?",a:"why"},{q:"Complete: If I ___ you, I'd see a doctor.",a:"were"},{q:"You ___ drink coffee late at night if you want to sleep well.",a:"shouldn't|should not"},{q:"Choose: She (shoulds / should) eat more vegetables.",o:["shoulds","should"],a:"B"}]},
+
+{id:"g9",g:"Modals",t:"have to / don't have to (and must) for obligation",where:"Unit 8 Grammar 2",
+en:`**have to / has to + base verb** = it is necessary (a rule or a fact): *Nurses **have to** work at night. She **has to** wear a uniform.*
+**don't / doesn't have to** = it is **not necessary** (you can choose): *You **don't have to** pay – it's free.*
+⚠ **don't have to ≠ mustn't**: **mustn't** = it is **not allowed**: *You **mustn't** smoke here.* · *You **don't have to** come* = it's OK if you don't.
+Questions: ***Do** you **have to** wear a uniform? What time **does** he **have to** start?*
+Past: **had to / didn't have to**: *I **had to** wait an hour.*
+**must** = strong obligation, often the speaker's own feeling or written rules: *I **must** call my mum. Passengers **must** show their tickets.*`,
+fa:`**have to / has to + فعل ساده** = لازم است (قانون یا واقعیت): Nurses **have to** work at night. She **has to** wear a uniform.
+**don't / doesn't have to** = **لازم نیست** (اختیاری است): You **don't have to** pay – it's free.
+⚠ **don't have to ≠ mustn't**: **mustn't** = **ممنوع است**: You **mustn't** smoke here. · You **don't have to** come = اگر نیایی اشکالی ندارد.
+سؤال: **Do** you **have to** wear a uniform?
+گذشته: **had to / didn't have to**: I **had to** wait an hour.
+**must** = اجبار قوی، اغلب احساس خود گوینده یا قانون نوشته‌شده: I **must** call my mum.`,
+ex:[["Doctors **have to** study for many years.","پزشک‌ها باید سال‌ها درس بخوانند."],["You **don't have to** bring food – lunch is included.","لازم نیست غذا بیاوری – ناهار حساب شده."],["**Does** she **have to** work on Fridays?","او مجبور است جمعه‌ها کار کند؟"],["You **mustn't** use your phone in the exam.","در امتحان استفاده از گوشی ممنوع است."],["I **had to** take the bus because my car broke down.","مجبور شدم با اتوبوس بروم چون ماشینم خراب شد."],["We **didn't have to** wait long.","لازم نشد زیاد منتظر بمانیم."],["Patients **must** turn off their phones.","بیماران باید گوشی‌شان را خاموش کنند."],["He **has to** get up at five for his job.","برای کارش باید ساعت پنج بیدار شود."]],
+qi:"have to, has to, don't have to, doesn't have to or mustn't?",
+q:[{q:"It's a free museum. You ___ pay.",a:"don't have to|do not have to"},{q:"My father is a pilot. He ___ travel a lot.",a:"has to"},{q:"You ___ cross the road when the light is red. It's dangerous.",a:"mustn't|must not"},{q:"Choose: Students (don't have to / mustn't) wear a uniform – they can wear what they like.",o:["don't have to","mustn't"],a:"A"},{q:"Choose: ___ you have to work tomorrow?",o:["Do","Are"],a:"A"},{q:"Past: Yesterday I ___ ___ stay late at work. (2 words)",a:"had to"},{q:"She ___ cook – her husband does it. (3 words)",a:"doesn't have to|does not have to"},{q:"Choose: You (mustn't / don't have to) touch the paintings.",o:["mustn't","don't have to"],a:"A"},{q:"Choose: He (have to / has to) take his medicine twice a day.",o:["have to","has to"],a:"B"},{q:"Past negative: We ___ buy tickets – they were free. (3 words)",a:"didn't have to|did not have to"}]},
+
+{id:"g10",g:"Future",t:"be going to for plans and intentions",where:"Unit 9 Grammar, Unit 9 Speaking and Writing",
+en:`**am / is / are + going to + base verb** = a plan you have already decided: *I'**m going to** study medicine. We'**re going to** visit Isfahan next month.*
+
+- Negative: *She **isn't going to** move.* · Question: ***Are** you **going to** take the test? Where **is** he **going to** live?*
+- Don't forget **be** and **to**: ~~I going to~~, ~~She is going buy~~.
+- With *go*, say *I'm going to go* or just *I'm going*: both fine.
+
+Also: a **prediction from evidence you can see**: *Look at those clouds – it'**s going to** rain.*
+Time words at the end: *tonight, tomorrow, next week, this summer, in two years*.`,
+fa:`**am / is / are + going to + فعل ساده** = برنامه‌ای که از قبل تصمیم گرفته‌ای: I'**m going to** study medicine.
+
+- منفی: She **isn't going to** move. · سؤال: **Are** you **going to** take the test?
+- be و to را جا نینداز: ~~I going to~~، ~~She is going buy~~.
+- با go می‌توانی بگویی I'm going to go یا فقط I'm going.
+
+همچنین: **پیش‌بینی بر اساس نشانه‌ای که می‌بینی**: Look at those clouds – it'**s going to** rain.
+کلمه‌های زمان آخر جمله: tonight، tomorrow، next week، this summer، in two years.`,
+ex:[["I**'m going to** learn ten new words every day.","قصد دارم هر روز ده کلمه‌ی جدید یاد بگیرم."],["We**'re not going to** stay at a hotel.","قرار نیست هتل بمانیم."],["**Are** you **going to** take the IELTS test this year?","امسال آزمون آیلتس می‌دهی؟"],["What **is** she **going to** study at university?","در دانشگاه چه می‌خواهد بخواند؟"],["He**'s going to** buy a new laptop next week.","هفته‌ی بعد لپ‌تاپ جدید می‌خرد."],["Look at the sky – it**'s going to** rain.","آسمان را ببین – می‌خواهد باران ببارد."],["They**'re going to** get married in the summer.","تابستان ازدواج می‌کنند."],["I**'m not going to** watch TV tonight; I need to study.","امشب تلویزیون نگاه نمی‌کنم؛ باید درس بخوانم."]],
+qi:"Complete with the correct form of be going to.",
+q:[{q:"I ___ visit my grandparents at the weekend. (3 words)",a:"'m going to|am going to"},{q:"She ___ move to Canada. (negative, 3 words)",a:"isn't going to|is not going to"},{q:"___ you going to buy a car?",a:"are"},{q:"Choose: He (going to / is going to) study abroad.",o:["going to","is going to"],a:"B"},{q:"Choose: We are going (start / to start) a new project.",o:["start","to start"],a:"B"},{q:"Look at that boy! He ___ fall! (3 words)",a:"'s going to|is going to"},{q:"Where ___ they going to stay?",a:"are"},{q:"Choose the correct question: ",o:["When you are going to call?","When are you going to call?"],a:"B"},{q:"Choose: I'm (gonna / going to) apply for the course. (formal email)",o:["gonna","going to"],a:"B"},{q:"Choose: Tonight I (am going to / going to) cook pasta.",o:["am going to","going to"],a:"A"}]},
+
+{id:"g11",g:"Future",t:"will / won't for predictions (and will vs going to)",where:"Unit 10 Grammar and vocabulary, Unit 10 Speaking",
+en:`**will / won't + base verb** = a **prediction** or opinion about the future: *In 2050 most cars **will be** electric. People **won't need** cash.*
+Often with *I think / I don't think / probably / definitely / maybe*:
+
+- *I think it **will** rain.* · *I **don't think** it **will** rain* (more natural than ~~I think it won't~~).
+- Word order: *It **will probably** rise.* but *It **probably won't** rise.*
+
+**Questions**: ***Will** robots **do** our jobs? What **will** phones **look** like?*
+**will** also for **sudden decisions and offers**: *The phone's ringing – I'**ll** get it! I'**ll** help you.*
+**will vs going to**: *going to* = a plan decided **before** (*I'm going to buy a phone – I've saved the money*); *will* = a prediction, or a decision made **now** (*OK, I'll buy this one*).
+In Writing Task 1 for future years: *The figure **will reach** 86% in 2025.*`,
+fa:`**will / won't + فعل ساده** = **پیش‌بینی** یا نظر درباره‌ی آینده: In 2050 most cars **will be** electric.
+اغلب با I think / I don't think / probably / definitely / maybe:
+
+- I think it **will** rain. · I **don't think** it **will** rain (طبیعی‌تر از I think it won't).
+- ترتیب: It **will probably** rise. ولی It **probably won't** rise.
+
+**سؤال**: **Will** robots **do** our jobs?
+will برای **تصمیم لحظه‌ای و پیشنهاد کمک**: The phone's ringing – I'**ll** get it!
+**will یا going to**: going to = برنامه‌ی **از قبل**؛ will = پیش‌بینی، یا تصمیم **همین لحظه**.
+در Writing Task 1 برای سال‌های آینده: The figure **will reach** 86% in 2025.`,
+ex:[["I think online shopping **will grow** even more.","فکر می‌کنم خرید آنلاین بیشتر هم رشد می‌کند."],["Smartphones **won't be** this expensive in the future.","گوشی‌ها در آینده این‌قدر گران نخواهند بود."],["**Will** people still **read** paper books?","آیا مردم هنوز کتاب کاغذی خواهند خواند؟"],["It **will probably** be sunny tomorrow.","احتمالاً فردا آفتابی است."],["I **don't think** he**'ll** pass.","فکر نمی‌کنم قبول شود."],["Wait, I**'ll** carry that bag for you.","صبر کن، کیف را برایت می‌آورم."],["The number of users **will rise** to 90% by 2030.","تعداد کاربران تا ۲۰۳۰ به ۹۰٪ می‌رسد."],["I**'m going to** visit Japan – I've already booked the flight.","به ژاپن می‌روم – بلیت را رزرو کرده‌ام (برنامه)."]],
+qi:"will, won't or going to?",
+q:[{q:"I think robots ___ do many jobs in the future.",a:"will"},{q:"Prices ___ go down – they always go up! (negative)",a:"won't|will not"},{q:"___ cars fly one day?",a:"will"},{q:"Choose: It's cold. – (I'll / I'm going to) close the window. (decision now)",o:["I'll","I'm going to"],a:"A"},{q:"Choose: I've bought the paint. I (will / am going to) paint my room on Saturday.",o:["will","am going to"],a:"B",why:"Plan already made."},{q:"Choose: It (will probably / probably will) be expensive.",o:["will probably","probably will"],a:"A"},{q:"Choose the most natural: ",o:["I think it won't snow.","I don't think it will snow."],a:"B"},{q:"Choose: Will people (to use / use) cash in 2050?",o:["to use","use"],a:"B"},{q:"Task 1: In 2025 the figure ___ reach 86%.",a:"will"},{q:"The phone's ringing! – Don't worry, I ___ answer it.",a:"'ll|will"}]},
+
+{id:"g12",g:"Writing tools",t:"Describing changes: rise, fall, increase, decrease + from, to, by, of",where:"Unit 10 Grammar and vocabulary, Unit 10 Writing",
+en:`Your first Writing Task 1 toolkit.
+
+| direction | verb (past) | noun |
+|---|---|---|
+| ↗ | rise (**rose**), increase (increased), go up (**went up**), grow (**grew**) | a rise, an increase, growth |
+| ↘ | fall (**fell**), decrease (decreased), go down (**went down**), drop (dropped) | a fall, a decrease, a drop |
+| → | stay the same, remain stable | — |
+
+**Prepositions**
+
+- *rose **from** 38% **to** 62%* (start and end)
+- *rose **by** 24%* (the size of the change)
+- *an increase **of** 24%* (after the noun)
+- *finished **at / on** 86%*, *reached 86%*
+- *between 2010 and 2015*, *in 2020*, *by 2025* (= not later than)
+
+Describe with **verb + adverb** or **adjective + noun**: *rose **sharply** / a **sharp** rise · fell **slightly** / a **slight** fall*.
+Tenses: past years → past simple; future years → **will**.`,
+fa:`اولین جعبه‌ابزار Writing Task 1. (جدول متن انگلیسی را ببین.)
+↗ rise (rose)، increase، go up (went up)، grow (grew) / اسم: a rise، an increase، growth
+↘ fall (fell)، decrease، go down (went down)، drop / اسم: a fall، a decrease، a drop
+→ stay the same، remain stable
+**حروف اضافه**
+
+- rose **from** 38% **to** 62% (شروع و پایان)
+- rose **by** 24% (مقدار تغییر)
+- an increase **of** 24% (بعد از اسم)
+- finished **at / on** 86%، reached 86%
+- between 2010 and 2015، in 2020، by 2025 (= تا آن زمان)
+
+**فعل + قید** یا **صفت + اسم**: rose **sharply** / a **sharp** rise · fell **slightly** / a **slight** fall.
+زمان: سال‌های گذشته ← گذشته‌ی ساده؛ سال‌های آینده ← **will**.`,
+ex:[["The price of bread **rose from** 20 **to** 30 cents.","قیمت نان از ۲۰ به ۳۰ سنت رسید."],["Sales **fell by** 10% in 2021.","فروش در ۲۰۲۱ ده درصد کاهش یافت."],["There was **an increase of** 15% in visitors.","تعداد بازدیدکننده‌ها ۱۵٪ افزایش یافت."],["The number of cars **went up sharply** between 2000 and 2010.","تعداد ماشین‌ها بین ۲۰۰۰ و ۲۰۱۰ به‌شدت بالا رفت."],["There was **a slight fall** in 2015.","در ۲۰۱۵ کاهش کمی بود."],["The figure **remained stable** at 40%.","رقم در ۴۰٪ ثابت ماند."],["It **will reach** 80% **by** 2030.","تا ۲۰۳۰ به ۸۰٪ می‌رسد."],["Car use **decreased**, while bicycle use **increased**.","استفاده از ماشین کم شد، در حالی که دوچرخه زیاد شد."]],
+qi:"Choose the correct word or preposition.",
+q:[{q:"Past of 'rise':",a:"rose"},{q:"Past of 'fall':",a:"fell"},{q:"It went up ___ 20% to 35%.",a:"from"},{q:"It rose ___ 15% (the change was 15 points).",a:"by"},{q:"There was a decrease ___ 5%.",a:"of"},{q:"Choose: The number (rised / rose) quickly.",o:["rised","rose"],a:"B"},{q:"Choose: There was a (sharp / sharply) rise.",o:["sharp","sharply"],a:"A",why:"Adjective before a noun."},{q:"Choose: Sales fell (slight / slightly).",o:["slight","slightly"],a:"B",why:"Adverb after a verb."},{q:"Future: In 2030 the figure ___ rise to 90%.",a:"will"},{q:"Noun of 'grow':",a:"growth"}]}
+];
+B.teach=[
+{id:"t0",g:"Start here",t:"How Foundation prepares you for IELTS (and a study plan)",where:"Whole book: 10 units on everyday topics; each unit has Vocabulary, Grammar, Reading, Listening, Speaking, Writing and a Review; Answer key and Listening scripts at the back",
+en:`**Foundation** is the first step: about **A2 → B1** (IELTS band **3.5–4.5**). It builds the grammar and everyday vocabulary you need, and introduces the IELTS question types in a very simple form. Then Level 1 (band ~5.5), Level 2 and Level 3 make them harder.
+
+**What each unit trains**
+
+| Unit | Grammar | Main exam skills |
+|---|---|---|
+| 1 Daily life | present simple, frequency | MCQ, matching, describing routine |
+| 2 House and home | present simple +/−/? | note taking, short answers, informal email |
+| 3 Hobbies | present simple vs continuous | MCQ listening, True/False/Not Given |
+| 4 Travel | past simple | matching people, interview, Part 2 experience |
+| 5 Food | countable / uncountable | TFNG, process, sentence completion |
+| 6 Transport and town | comparatives, superlatives | signs, map labelling, 100-word email |
+| 7 Jobs and study | can / could | note completion, TFNG, job email |
+| 8 Health | should, have to | opinion essay MCQ, picture description |
+| 9 Language | going to | sentence completion, advantages/disadvantages essay |
+| 10 Technology | will, describing changes | paraphrase, diagram, first line graph |
+
+**How to use this section of the app**
+1. Do each unit's **Class** in order with your PDF open – the page of the book appears beside each step.
+2. After a unit: learn its **words** (Vocabulary tab), do the matching **Grammar** lesson and its exercises.
+3. Read the **Lessons** here for the skill you met, then do the **Drills**.
+4. After units 5 and 10, try the **mock tests** (they are easier than real IELTS but use the same format).
+
+**A realistic plan**: one unit per week, 45–60 minutes a day – Day 1–2 class, Day 3 words + grammar, Day 4 skills lesson + drills, Day 5 review section, Day 6 speak/write, Day 7 rest or review cards. 10 weeks for the whole book.`,
+fa:`**Foundation** اولین قدم است: حدود **A2 ← B1** (نمره‌ی آیلتس **۳٫۵ تا ۴٫۵**). گرامر و لغت روزمره‌ای که لازم داری را می‌سازد و نوع سؤال‌های آیلتس را خیلی ساده معرفی می‌کند. بعد Level 1 (حدود ۵٫۵)، Level 2 و Level 3 آن‌ها را سخت‌تر می‌کنند.
+
+جدول متن انگلیسی نشان می‌دهد هر یونیت چه گرامر و چه مهارتی را تمرین می‌دهد.
+
+**روش استفاده از این بخش برنامه**
+۱. **کلاس** هر یونیت را به ترتیب با PDF باز انجام بده – صفحه‌ی کتاب کنار هر مرحله می‌آید.
+۲. بعد از هر یونیت: **لغت‌هایش** (تب لغت)، درس **گرامر** مربوط و تمرین‌هایش.
+۳. **درس‌های** این قسمت را برای مهارتی که دیدی بخوان، بعد **تمرین‌های سریع** را انجام بده.
+۴. بعد از یونیت ۵ و ۱۰، **آزمون‌های شبیه‌سازی** را امتحان کن (از آیلتس واقعی آسان‌ترند ولی همان قالب را دارند).
+
+**برنامه‌ی واقع‌بینانه**: هفته‌ای یک یونیت، روزی ۴۵ تا ۶۰ دقیقه – روز ۱–۲ کلاس، روز ۳ لغت + گرامر، روز ۴ درس مهارت + تمرین، روز ۵ بخش مرور، روز ۶ صحبت/نوشتن، روز ۷ استراحت یا مرور کارت‌ها. کل کتاب ۱۰ هفته.`,
+q:[{q:"About which IELTS band is Foundation for?",o:["3.5–4.5","5.5–6","7+"],a:"A"},{q:"Which grammar is in Unit 4?",o:["past simple","will","should"],a:"A"},{q:"How many units are in the book?",a:"10|ten"},{q:"Which unit has the first line graph?",o:["Unit 1","Unit 6","Unit 10"],a:"C"}]},
+
+{id:"t1",g:"Reading",t:"Paraphrase: the secret of IELTS Reading and Listening",where:"Unit 10 Reading (paraphrased sentences), Unit 9 Reading, Unit 5 Reading",
+en:`The questions almost **never use the same words** as the text. They **paraphrase** – say the same meaning in other words. If you look only for the same words, you'll miss answers or fall into traps.
+
+**Five common types of paraphrase**
+
+| type | text | question |
+|---|---|---|
+| synonym | *a **large** number* | *a **big** number* |
+| opposite + not | *it is **not difficult*** | *it is **easy*** |
+| word family | ***popular** with tourists* | *has **popularity** among tourists* |
+| general ↔ specific | *apples, oranges and bananas* | *fruit* |
+| different grammar | *They **built** it in 1990.* | *It **was built** in 1990.* |
+
+**How to practise**
+1. In every reading text, underline 3 key words in each question.
+2. Before you search, think of **2 possible synonyms** for each one (*children → kids, young people*).
+3. After checking answers, write in your notebook: *text word = question word*.
+This one habit raises Reading **and** Listening scores faster than anything else.`,
+fa:`سؤال‌ها تقریباً **هیچ‌وقت همان کلمه‌های متن را به کار نمی‌برند**. آن‌ها **Paraphrase** می‌کنند – همان معنی را با کلمه‌های دیگر می‌گویند. اگر فقط دنبال همان کلمه‌ها بگردی، جواب را از دست می‌دهی یا در تله می‌افتی.
+
+**پنج نوع رایج پارافریز** (جدول متن انگلیسی): مترادف، متضاد + not، خانواده‌ی کلمه، کلی ↔ جزئی، گرامر متفاوت (معلوم/مجهول).
+
+**روش تمرین**
+۱. در هر متن، ۳ کلمه‌ی کلیدی هر سؤال را زیرش خط بکش.
+۲. قبل از جستجو برای هر کدام **۲ مترادف احتمالی** فکر کن (children ← kids، young people).
+۳. بعد از چک کردن جواب‌ها در دفترت بنویس: کلمه‌ی متن = کلمه‌ی سؤال.
+همین یک عادت نمره‌ی Reading **و** Listening را از هر چیز دیگری سریع‌تر بالا می‌برد.`,
+q:[{q:"Text: 'The work is not hard.' Which question words mean the same?",o:["The work is easy.","The work is long.","The work is important."],a:"A"},{q:"'They opened the shop in 2010' → 'The shop ___ opened in 2010.'",a:"was"},{q:"Which is a general word for 'buses, trains and taxis'?",o:["transport","traffic","travel"],a:"A"},{q:"Do IELTS questions usually copy the exact words of the text? (yes/no)",a:"no"}]},
+
+{id:"t2",g:"Reading",t:"True / False / Not Given – and how distraction works",where:"Unit 3 Reading (use of distraction), Unit 5 and Unit 7 Reading",
+en:`**TRUE** = the text says the same thing (maybe in other words).
+**FALSE** = the text says the **opposite** or something different.
+**NOT GIVEN** = the text doesn't tell us – we can't know.
+
+**Distraction**: the text often mentions the **same topic** but with a different detail – a different number, person, day, or *some* instead of *all*. Writers do this on purpose.
+
+**Step by step**
+1. Underline the key words in the statement, especially **numbers, names, and "small" words**: *all, some, only, always, never, more, first*.
+2. Find the part of the text about that topic (questions follow the text order).
+3. Compare **every** part of the statement. One wrong detail → FALSE. Part not mentioned → NOT GIVEN.
+
+**Example (my own)**
+Text: *The café opens every day except Monday. Most customers are students.*
+
+- *The café is closed on Mondays.* → **TRUE**
+- *All the customers are students.* → **FALSE** (most ≠ all)
+- *The café sells cheap food.* → **NOT GIVEN** (prices not mentioned)
+
+Don't use your own knowledge – only the text.`,
+fa:`**TRUE** = متن همان را می‌گوید (شاید با کلمه‌های دیگر).
+**FALSE** = متن **برعکس** یا چیز متفاوتی می‌گوید.
+**NOT GIVEN** = متن به ما نمی‌گوید – نمی‌توانیم بدانیم.
+
+**Distraction (حواس‌پرتی)**: متن اغلب **همان موضوع** را با جزئیات متفاوت می‌آورد – عدد، آدم یا روز دیگر، یا some به‌جای all. نویسنده عمداً این کار را می‌کند.
+
+**قدم به قدم**
+۱. کلمه‌های کلیدی جمله را زیرش خط بکش، مخصوصاً **عدد، اسم و کلمه‌های «کوچک»**: all، some، only، always، never، more، first.
+۲. قسمت متن درباره‌ی آن موضوع را پیدا کن (سؤال‌ها ترتیب متن را دارند).
+۳. **همه‌ی** قسمت‌های جمله را مقایسه کن. یک جزء غلط ← FALSE. قسمتی که گفته نشده ← NOT GIVEN.
+
+مثال (از من) در متن انگلیسی هست. از دانسته‌های خودت استفاده نکن – فقط متن.`,
+q:[{q:"Text: 'Most visitors come by car.' Statement: 'All visitors come by car.'",o:["TRUE","FALSE","NOT GIVEN"],a:"B"},{q:"Text: 'The pool opens at 6 a.m.' Statement: 'The pool is free.'",o:["TRUE","FALSE","NOT GIVEN"],a:"C"},{q:"Text: 'It isn't expensive.' Statement: 'It is cheap.'",o:["TRUE","FALSE","NOT GIVEN"],a:"A"},{q:"Can you use your own knowledge to answer? (yes/no)",a:"no"}]},
+
+{id:"t3",g:"Reading",t:"Completion tasks and word limits; matching people to descriptions",where:"Unit 1 Reading 2, Unit 5 Reading 2, Unit 9 Reading, Unit 4 Reading",
+en:`**Sentence / note completion**
+1. Read the instruction: *NO MORE THAN TWO WORDS*, *ONE to THREE words*, *ONE WORD AND/OR A NUMBER*. Over the limit = wrong.
+2. Predict the **type** of word: noun? number? adjective? *She works as a ___* → a job (noun).
+3. Find the paraphrase in the text and **copy** the words exactly – correct spelling, singular/plural as in the text.
+4. Check that the finished sentence is **grammatical**.
+Hyphenated words count as one (*part-time*); numbers can be written as digits (*15*).
+
+**Matching people to descriptions** (Unit 4)
+
+- Read all the descriptions first and underline key needs (*wants a quiet place*, *travelling with children*).
+- Then read each person's text and look for **all** the details, not just one word.
+- Usually some descriptions are extra – don't force a match.`,
+fa:`**کامل کردن جمله / یادداشت**
+۱. دستور را بخوان: NO MORE THAN TWO WORDS، ONE to THREE words، ONE WORD AND/OR A NUMBER. بیشتر از حد = غلط.
+۲. **نوع** کلمه را حدس بزن: اسم؟ عدد؟ صفت؟ She works as a ___ ← یک شغل (اسم).
+۳. هم‌معنی را در متن پیدا کن و کلمه‌ها را **دقیقاً کپی کن** – املای درست، مفرد/جمع مثل متن.
+۴. چک کن جمله‌ی کامل‌شده **از نظر گرامری درست** باشد.
+کلمه‌ی خط‌تیره‌دار یک کلمه حساب می‌شود (part-time)؛ عدد را می‌شود با رقم نوشت (15).
+
+**تطبیق آدم‌ها با توضیحات** (یونیت ۴)
+
+- اول همه‌ی توضیحات را بخوان و نیازهای کلیدی را زیرش خط بکش (wants a quiet place، travelling with children).
+- بعد متن هر نفر را بخوان و دنبال **همه‌ی** جزئیات باش، نه فقط یک کلمه.
+- معمولاً بعضی توضیحات اضافه‌اند – به‌زور جور نکن.`,
+q:[{q:"Limit: NO MORE THAN TWO WORDS. Is 'a very old house' OK?",o:["yes","no"],a:"B"},{q:"'part-time' counts as how many words?",a:"1|one"},{q:"'The museum is open on ___' – what type of word?",o:["a day","an adjective","a verb"],a:"A"},{q:"In matching tasks, must every description be used?",o:["always","not always"],a:"B"}]},
+
+{id:"t4",g:"Listening",t:"Listening: numbers, spelling and form / note completion",where:"Unit 1, 6, 7 and 10 Listening; Unit 2 Listening 2",
+en:`Many easy marks in Listening Section 1 are **numbers, names and spellings**. Train them until they're automatic.
+
+**Letters**: know the alphabet sounds, especially *A/E/I, G/J, B/V/P, M/N, W (double-u), Y*. Names are often spelled: *"That's S-M-I-T-H."* Double letters: *"double L"*.
+**Numbers**: *13 thirTEEN* vs *30 THIRty* (stress); *0 = "oh"* in phone numbers; prices *£4.50 = four pounds fifty*; dates *the 3rd of May*.
+**Corrections**: speakers change their mind – *"It's on Tuesday… oh no, sorry, Wednesday."* The **last** answer counts.
+
+**Before you listen**
+
+- Read the form and guess the answer type for each gap (*phone number, day, price*).
+- Notice the word limit.
+
+**While you listen**: write fast, even badly; correct spelling at the end.
+**After**: check plural *-s*, capital letters are not required but spelling is.`,
+fa:`خیلی از نمره‌های آسان Listening بخش ۱ **عدد، اسم و هجی** است. آن‌قدر تمرین کن تا خودکار شوند.
+
+**حروف**: صدای حروف را بلد باش، مخصوصاً A/E/I، G/J، B/V/P، M/N، W (دابل‌یو)، Y. اسم‌ها اغلب هجی می‌شوند: That's S-M-I-T-H. حروف تکراری: double L.
+**عددها**: 13 thirTEEN با 30 THIRty (تکیه)؛ صفر در شماره تلفن = oh؛ قیمت £4.50 = four pounds fifty؛ تاریخ the 3rd of May.
+**اصلاح**: گوینده نظرش را عوض می‌کند – It's on Tuesday… oh no, sorry, Wednesday. جواب **آخر** حساب است.
+
+**قبل از گوش دادن**: فرم را بخوان و نوع جواب هر جای خالی را حدس بزن؛ به حد کلمه دقت کن.
+**حین گوش دادن**: سریع بنویس، حتی بد؛ املا را آخر درست کن.
+**بعد**: s جمع را چک کن؛ حرف بزرگ لازم نیست ولی املا لازم است.`,
+q:[{q:"Which number has stress on the second part: 'thir-TEEN' or 'THIR-ty'?",o:["13","30"],a:"A"},{q:"Speaker: 'Monday – no, sorry, Friday.' Answer?",a:"friday"},{q:"How do we usually say 0 in a phone number?",o:["oh","nothing","zeros"],a:"A"},{q:"Does wrong spelling lose the mark?",o:["yes","no"],a:"A"}]},
+
+{id:"t5",g:"Listening",t:"Listening: multiple choice, matching and maps",where:"Unit 3 Listening (MCQ), Unit 1 and 5 Listening (matching), Unit 6 Listening (map)",
+en:`**Multiple choice**: you'll often hear **all three options** mentioned – two are distractors. Listen for words that cancel an option: *but, actually, not any more, instead, I'd prefer*. Underline the **difference** between the options before you listen.
+
+**Matching** (e.g. people → reasons): read the list of options first; the questions are in order, the options are not. Some options aren't used.
+
+**Maps and directions** – learn this language:
+
+| on the left / right | opposite | next to | between … and … |
+|---|---|---|---|
+| go straight on | turn left / right | at the corner | at the end of the road |
+| past the bank | across the road | in front of / behind | at the roundabout / traffic lights |
+
+Before listening, find **where you start** and the north arrow; name the buildings already labelled. Follow the speaker with your pencil.`,
+fa:`**چندگزینه‌ای**: اغلب **هر سه گزینه** را می‌شنوی – دو تا تله‌اند. به کلمه‌هایی که گزینه‌ای را رد می‌کنند گوش بده: but، actually، not any more، instead، I'd prefer. قبل از گوش دادن **تفاوت** گزینه‌ها را زیرش خط بکش.
+
+**تطبیق** (مثلاً آدم‌ها ← دلیل‌ها): اول لیست گزینه‌ها را بخوان؛ سؤال‌ها ترتیب دارند، گزینه‌ها نه. بعضی گزینه‌ها استفاده نمی‌شوند.
+
+**نقشه و آدرس** – این زبان را یاد بگیر (جدول متن انگلیسی): on the left/right، opposite (روبه‌رو)، next to، between، go straight on، turn left/right، at the corner، past the bank (از کنار بانک رد شو)، across the road، in front of / behind، at the roundabout / traffic lights.
+قبل از گوش دادن **نقطه‌ی شروع** و فلش شمال را پیدا کن؛ ساختمان‌های برچسب‌دار را نام ببر. با مداد دنبال گوینده برو.`,
+q:[{q:"In MCQ listening, do you usually hear only the correct option?",o:["yes","no"],a:"B"},{q:"'The bank is ___ the café' (on the other side of the road, facing it).",a:"opposite"},{q:"Which word often cancels an earlier idea?",o:["actually","also","and"],a:"A"},{q:"In matching, are the options in order?",o:["yes","no"],a:"B"}]},
+
+{id:"t6",g:"Writing",t:"Writing emails: informal and semi-formal",where:"Unit 2, 3, 4, 6, 7 and 8 Writing",
+en:`Foundation gives you a lot of email practice – the best way to learn clear paragraphs.
+
+**Structure**
+1. **Greeting**: informal *Hi Sam, / Dear Sam,* · formal *Dear Sir or Madam, / Dear Ms Khan,*
+2. **Opening line – why you're writing**: *Thanks for your email. / I'm writing to apply for…*
+3. **Body – one paragraph per point** in the task. Cover **every** bullet point.
+4. **Closing line**: *Write soon! / I look forward to hearing from you.*
+5. **Sign-off**: informal *Best wishes, / See you soon,* · formal *Yours faithfully* (Dear Sir/Madam) / *Yours sincerely* (with a name).
+
+**Informal vs formal**
+
+| informal | formal |
+|---|---|
+| contractions: *I'm, can't* | full forms: *I am, cannot* |
+| *Thanks for…* | *Thank you for…* |
+| *Can you…?* | *Could you possibly…? / I would be grateful if…* |
+| *I want to…* | *I would like to…* |
+
+**Checklist before you finish**: all points answered? word count OK (e.g. about 100)? paragraphs? tenses correct? greeting and sign-off match?`,
+fa:`Foundation تمرین ایمیل زیادی دارد – بهترین راه برای یاد گرفتن پاراگراف‌نویسی روشن.
+
+**ساختار**
+۱. **سلام**: دوستانه Hi Sam / Dear Sam · رسمی Dear Sir or Madam / Dear Ms Khan
+۲. **جمله‌ی اول – چرا می‌نویسی**: Thanks for your email. / I'm writing to apply for…
+۳. **بدنه – یک پاراگراف برای هر نکته**ی تمرین. **همه‌ی** بولت‌ها را پوشش بده.
+۴. **جمله‌ی پایانی**: Write soon! / I look forward to hearing from you.
+۵. **امضا**: دوستانه Best wishes / See you soon · رسمی Yours faithfully (برای Dear Sir/Madam) / Yours sincerely (وقتی اسم را می‌دانی).
+
+**دوستانه یا رسمی** (جدول متن انگلیسی): مخفف‌ها در دوستانه؛ شکل کامل در رسمی؛ Thanks ← Thank you؛ Can you ← Could you possibly / I would be grateful if؛ I want ← I would like.
+
+**چک‌لیست**: همه‌ی نکته‌ها جواب داده شد؟ تعداد کلمه درست؟ پاراگراف؟ زمان‌ها درست؟ سلام و امضا با هم جورند؟`,
+q:[{q:"You start 'Dear Sir or Madam'. How do you finish?",o:["Yours faithfully","Yours sincerely","Love"],a:"A"},{q:"Which is more formal?",o:["I want to know…","I would like to know…"],a:"B"},{q:"Should you answer every bullet point in the task?",o:["yes","no"],a:"A"},{q:"Are contractions (I'm, don't) normal in an informal email?",o:["yes","no"],a:"A"}]},
+
+{id:"t7",g:"Writing Task 1",t:"Describing a graph: your first Task 1",where:"Unit 10 Writing, Unit 10 Grammar and vocabulary",
+en:`In Academic Writing Task 1 you describe a chart in **at least 150 words** (20 minutes). At Foundation level, learn the basic shape:
+
+1. **Introduction** – paraphrase the title: *The graph **shows** the percentage of people who owned four devices **between** 2010 **and** 2025.*
+2. **Overview** – the 1–2 **main trends**: *Overall, smartphone ownership rose the most, while laptops stayed fairly stable.*
+3. **Details** – 2 paragraphs with numbers: group lines that are similar.
+
+**Language** (see Grammar g12): *rose / increased / went up · fell / decreased / went down · from … to … · by … · reached · remained stable*.
+**Tense**: past years → past simple; future → *will* / *is expected to*.
+**Don't**: give your opinion, explain *why*, or list every number. **Do**: choose the biggest changes, highest and lowest points, and compare.
+
+Mini example (my own, different data): *Overall, the number of bus passengers fell, while cycling became more popular. Bus use dropped from 60% in 2000 to 35% in 2020. In contrast, the percentage of cyclists rose from 5% to 20%.*`,
+fa:`در Writing Task 1 آکادمیک یک نمودار را در **حداقل ۱۵۰ کلمه** (۲۰ دقیقه) توصیف می‌کنی. در سطح Foundation شکل پایه را یاد بگیر:
+
+۱. **مقدمه** – عنوان را با کلمه‌های خودت بگو: The graph **shows** the percentage of … **between** 2010 **and** 2025.
+۲. **Overview (نمای کلی)** – ۱–۲ **روند اصلی**: Overall, smartphone ownership rose the most, while laptops stayed fairly stable.
+۳. **جزئیات** – ۲ پاراگراف با عدد: خط‌های مشابه را با هم بگو.
+
+**زبان** (درس گرامر g12): rose / increased / went up · fell / decreased / went down · from … to … · by … · reached · remained stable.
+**زمان**: سال‌های گذشته ← گذشته‌ی ساده؛ آینده ← will / is expected to.
+**نکن**: نظر دادن، توضیح *چرا*، یا لیست کردن همه‌ی عددها. **بکن**: بزرگ‌ترین تغییرها، بالاترین و پایین‌ترین نقطه‌ها، و مقایسه.
+نمونه‌ی کوچک (از من، با داده‌ی متفاوت) در متن انگلیسی هست.`,
+q:[{q:"Minimum words for Task 1?",a:"150"},{q:"Should you explain why the numbers changed?",o:["yes","no"],a:"B"},{q:"What is the 'overview'?",o:["the main trends","every number","your opinion"],a:"A"},{q:"Data for 2030 (future): which form?",o:["rose","will rise","is rising"],a:"B"}]},
+
+{id:"t8",g:"Writing Task 2",t:"A short essay: advantages and disadvantages, opinion",where:"Unit 9 Writing, Unit 8 Reading (opinion essay)",
+en:`Task 2 is an essay of **at least 250 words** (40 minutes). Foundation introduces two common types:
+**Advantages and disadvantages** (Unit 9) and **opinion** (*Do you agree?*, Unit 8).
+
+**Four-paragraph plan**
+1. **Introduction** (2 sentences): paraphrase the topic + say what you'll do / your opinion.
+2. **Body 1**: advantages (or reason 1) – *Firstly… For example… Furthermore…*
+3. **Body 2**: disadvantages (or reason 2) – *On the other hand… However… Additionally…*
+4. **Conclusion** (1–2 sentences): *To sum up / In conclusion, …* + your view.
+
+**Each body paragraph** = **point → explanation → example**.
+*Firstly, online dictionaries are very fast. Students can find a word in seconds, so they don't lose time in class. For instance, …*
+
+**Linking words** organise ideas (Coherence & Cohesion = 25% of the score), but don't use one in every sentence.
+**Plan for 5 minutes** before writing – a simple list of 2 ideas each side is enough.`,
+fa:`Task 2 مقاله‌ای **حداقل ۲۵۰ کلمه‌ای** است (۴۰ دقیقه). Foundation دو نوع رایج را معرفی می‌کند:
+**مزایا و معایب** (یونیت ۹) و **نظر** (Do you agree?، یونیت ۸).
+
+**طرح چهار پاراگرافی**
+۱. **مقدمه** (۲ جمله): موضوع را با کلمه‌های خودت بگو + بگو چه می‌کنی / نظرت.
+۲. **بدنه ۱**: مزایا (یا دلیل ۱) – Firstly… For example… Furthermore…
+۳. **بدنه ۲**: معایب (یا دلیل ۲) – On the other hand… However… Additionally…
+۴. **نتیجه** (۱–۲ جمله): To sum up / In conclusion + نظرت.
+
+**هر پاراگراف بدنه** = **نکته ← توضیح ← مثال**.
+**کلمه‌های ربط** ایده‌ها را مرتب می‌کنند (Coherence & Cohesion = ۲۵٪ نمره)، ولی در هر جمله یکی نگذار.
+**۵ دقیقه برنامه‌ریزی کن** – یک لیست ساده با ۲ ایده برای هر طرف کافی است.`,
+q:[{q:"Minimum words for Task 2?",a:"250"},{q:"Body paragraph order?",o:["point → explanation → example","example → conclusion → point"],a:"A"},{q:"Which linker introduces a different, opposite idea?",o:["Furthermore","On the other hand","Firstly"],a:"B"},{q:"How long should you plan?",o:["about 5 minutes","20 minutes","no planning"],a:"A"}]},
+
+{id:"t9",g:"Speaking",t:"Speaking Part 1: give longer answers (reasons, detail, examples)",where:"Unit 1, 2, 4, 5, 6 Speaking",
+en:`Part 1 (4–5 minutes): simple questions about you – home, study, work, hobbies, food, transport. A one-word answer shows nothing. Aim for **2–3 sentences**.
+
+**The A-R-E method**
+
+- **A**nswer: *Yes, I really enjoy cooking.*
+- **R**eason: *because it helps me relax after work.*
+- **E**xample / extra detail: *Last weekend, for example, I made a traditional soup for my family.*
+
+**Useful starters**: *Well, … · Actually, … · To be honest, … · It depends. · I'd say …*
+**Show range**: use different tenses (*I used to…, I'm learning…, I'm going to…*) and frequency (*usually, once a week*).
+**Don't** memorise long answers – examiners notice. Practise the method on many questions instead.
+
+Practice questions: *Do you live in a house or a flat? · What do you do in your free time? · How do you usually travel to work or school? · What's your favourite food?*`,
+fa:`بخش ۱ (۴–۵ دقیقه): سؤال‌های ساده درباره‌ی خودت – خانه، درس، کار، سرگرمی، غذا، رفت‌وآمد. جواب یک‌کلمه‌ای هیچ چیزی نشان نمی‌دهد. هدف **۲–۳ جمله** است.
+
+**روش A-R-E**
+
+- **جواب (Answer)**: Yes, I really enjoy cooking.
+- **دلیل (Reason)**: because it helps me relax after work.
+- **مثال / جزئیات (Example)**: Last weekend, for example, I made a traditional soup for my family.
+
+**شروع‌های مفید**: Well… · Actually… · To be honest… · It depends. · I'd say…
+**تنوع نشان بده**: زمان‌های مختلف (I used to…، I'm learning…، I'm going to…) و تکرار (usually، once a week).
+جواب طولانی **حفظ نکن** – ممتحن می‌فهمد. به‌جایش روش را روی سؤال‌های زیاد تمرین کن.
+سؤال‌های تمرینی در متن انگلیسی هست.`,
+q:[{q:"What does R stand for in A-R-E?",a:"reason"},{q:"How long should a Part 1 answer usually be?",o:["one word","2–3 sentences","2 minutes"],a:"B"},{q:"Is it a good idea to memorise long answers?",o:["yes","no"],a:"B"},{q:"Which is a natural starter?",o:["To be honest, …","In conclusion, …"],a:"A"}]},
+
+{id:"t10",g:"Speaking",t:"Speaking Part 2: the long turn – and describing a picture",where:"Unit 4 Speaking 2, Unit 5 Speaking 2, Unit 9 and 10 Speaking, Unit 8 Speaking (picture)",
+en:`In Part 2 you get a **task card**, **1 minute to prepare** and speak for **1–2 minutes**.
+
+**Use the minute well**: write 4–6 **key words**, one for each bullet point, plus one extra idea or feeling. Don't write sentences.
+**Structure your talk**: follow the bullets in order and finish with the last one (usually *why* / *how you felt*) – it gives you the most to say.
+**Signposting**: *I'd like to talk about… · First of all… · As for… · Another thing is… · The main reason… · So, that's why…*
+**Tenses**: a past experience → past simple (*we went, it was*); a future wish → *going to / would like to / will*.
+If you finish early, add **details**: who, where, when, feelings, a comparison.
+
+**Describing a picture** (Unit 8): general → specific.
+*In this picture, I can see… · In the foreground / background… · On the left / right… · It looks like… · They seem to be…* (present continuous for actions: *A man is running*).`,
+fa:`در بخش ۲ یک **کارت** می‌گیری، **۱ دقیقه آماده‌سازی** و **۱–۲ دقیقه** صحبت.
+
+**از یک دقیقه خوب استفاده کن**: ۴–۶ **کلمه‌ی کلیدی** بنویس، برای هر بولت یکی، به‌علاوه‌ی یک ایده یا احساس اضافه. جمله ننویس.
+**ساختار**: بولت‌ها را به ترتیب برو و با آخری تمام کن (معمولاً *چرا* / *چه حسی داشتی*) – بیشترین حرف را برایت دارد.
+**نشانه‌گذاری**: I'd like to talk about… · First of all… · As for… · Another thing is… · The main reason… · So, that's why…
+**زمان‌ها**: تجربه‌ی گذشته ← گذشته‌ی ساده؛ آرزوی آینده ← going to / would like to / will.
+اگر زود تمام کردی **جزئیات** اضافه کن: کی، کجا، چه وقت، احساس، مقایسه.
+
+**توصیف تصویر** (یونیت ۸): از کلی به جزئی. In this picture, I can see… · In the foreground / background… · On the left / right… · It looks like… · They seem to be… (حال استمراری برای کارها: A man is running).`,
+q:[{q:"How long is the preparation time in Part 2?",o:["1 minute","3 minutes","no time"],a:"A"},{q:"What should you write when preparing?",o:["key words","full sentences"],a:"A"},{q:"Picture description: which tense for actions you see?",o:["present continuous","past simple"],a:"A"},{q:"How long should you speak?",o:["1–2 minutes","5 minutes","20 seconds"],a:"A"}]},
+
+{id:"t11",g:"Vocabulary",t:"How to learn vocabulary that you can really use",where:"Unit 9 Lead-in and Reading (collocations, vocabulary notebook), every unit's Vocabulary",
+en:`Knowing a word's meaning is not enough – in IELTS you must **use** it correctly. Learn each word with:
+1. **Meaning** (in English *and* Persian) and **pronunciation** (stress!).
+2. **Word class** and **family**: *health (n) – healthy (adj) – healthily (adv)*.
+3. **Collocations** – the words it goes with: *make progress*, *do homework*, *take a photo*, *heavy traffic*, *catch a cold*.
+4. **Your own example sentence** about **your** life – that's what makes it stick.
+
+**Make vs do vs take vs have** (very common mistakes)
+
+| make | do | take | have |
+|---|---|---|---|
+| a mistake, progress, an effort, a noise, dinner | homework, exercise, the housework, a course | a photo, a test, a bus, a break | breakfast, fun, a shower, a good time |
+
+**Review with spacing**: see a new word after 1 day, 3 days, 1 week, 1 month. This app's cards do this for you – a few minutes every day beats one long session a week.
+**Topic groups**: learn words in sets (home, food, transport…) because IELTS questions come by topic.`,
+fa:`دانستن معنی کافی نیست – در آیلتس باید کلمه را درست **به کار ببری**. هر کلمه را با این‌ها یاد بگیر:
+۱. **معنی** (انگلیسی و فارسی) و **تلفظ** (تکیه!).
+۲. **نوع کلمه** و **خانواده**: health – healthy – healthily.
+۳. **Collocation** – کلمه‌هایی که با آن می‌آیند: make progress، do homework، take a photo، heavy traffic، catch a cold.
+۴. **جمله‌ی مثال خودت** درباره‌ی **زندگی خودت** – همین باعث می‌شود در ذهنت بماند.
+
+**make / do / take / have** (اشتباه‌های خیلی رایج) – جدول متن انگلیسی را ببین.
+
+**مرور با فاصله**: کلمه‌ی جدید را بعد از ۱ روز، ۳ روز، ۱ هفته، ۱ ماه ببین. کارت‌های این برنامه همین کار را برایت می‌کنند – هر روز چند دقیقه بهتر از هفته‌ای یک جلسه‌ی طولانی است.
+**گروه موضوعی**: کلمه‌ها را دسته‌ای یاد بگیر (خانه، غذا، حمل‌ونقل…) چون سؤال‌های آیلتس موضوعی‌اند.`,
+q:[{q:"___ a mistake",o:["make","do","take"],a:"A"},{q:"___ your homework",o:["make","do","have"],a:"B"},{q:"___ a photo",o:["make","do","take"],a:"C"},{q:"___ fun",o:["have","do","take"],a:"A"}]}
+];
+B.drills=[
+{id:"d1",g:"Reading",t:"Paraphrase match – same meaning, different words",en:"Choose the phrase that means the same as the text. This is the most important skill for IELTS Reading and Listening.",q:[
+{q:"Text: 'The test is not difficult.'",o:["The test is easy.","The test is long.","The test is new."],a:"A"},
+{q:"Text: 'a large number of visitors'",o:["a few visitors","lots of visitors","no visitors"],a:"B"},
+{q:"Text: 'It opens every day except Sunday.'",o:["It is closed on Sundays.","It opens only on Sundays.","It is open seven days a week."],a:"A"},
+{q:"Text: 'buses, trains and the metro'",o:["public transport","traffic","private cars"],a:"A"},
+{q:"Text: 'They built the bridge in 1990.'",o:["The bridge was built in 1990.","The bridge was repaired in 1990.","They will build a bridge."],a:"A"},
+{q:"Text: 'She doesn't have much free time.'",o:["She is very busy.","She is bored.","She has lots of hobbies."],a:"A"},
+{q:"Text: 'The price went up.'",o:["The price fell.","The price increased.","The price stayed the same."],a:"B"},
+{q:"Text: 'most of the students'",o:["all the students","the majority of the students","a few students"],a:"B"},
+{q:"Text: 'He gave up smoking.'",o:["He started smoking.","He stopped smoking.","He smokes a lot."],a:"B"},
+{q:"Text: 'The hotel is near the beach.'",o:["The hotel is close to the sea.","The hotel is far from the sea.","The hotel has a pool."],a:"A"},
+{q:"Text: 'It wasn't cheap.'",o:["It was quite expensive.","It was free.","It was good value."],a:"A"},
+{q:"Text: 'children under twelve'",o:["young kids","teenagers","adults"],a:"A"}]},
+{id:"d2",g:"Reading",t:"TRUE / FALSE / NOT GIVEN – twelve short decisions",en:"Read the short text and the statement. Answer using only the text.",q:[
+{q:"Text: 'The library opens at 8 a.m. on weekdays.' — 'The library opens at 8 on Mondays.'",o:["TRUE","FALSE","NOT GIVEN"],a:"A",why:"Monday is a weekday."},
+{q:"Text: 'Some students walk to school.' — 'All students walk to school.'",o:["TRUE","FALSE","NOT GIVEN"],a:"B"},
+{q:"Text: 'The café sells sandwiches and soup.' — 'The café's sandwiches are cheap.'",o:["TRUE","FALSE","NOT GIVEN"],a:"C"},
+{q:"Text: 'Ali has lived in Shiraz since 2015.' — 'Ali still lives in Shiraz.'",o:["TRUE","FALSE","NOT GIVEN"],a:"A"},
+{q:"Text: 'The trip takes about two hours by train.' — 'The train journey is shorter than one hour.'",o:["TRUE","FALSE","NOT GIVEN"],a:"B"},
+{q:"Text: 'Tickets can be bought online.' — 'You can only buy tickets at the station.'",o:["TRUE","FALSE","NOT GIVEN"],a:"B"},
+{q:"Text: 'Maria speaks Spanish and English.' — 'Maria is learning French.'",o:["TRUE","FALSE","NOT GIVEN"],a:"C"},
+{q:"Text: 'The festival is held every summer.' — 'The festival happens once a year.'",o:["TRUE","FALSE","NOT GIVEN"],a:"A"},
+{q:"Text: 'Few people use the old bridge now.' — 'The old bridge is very busy.'",o:["TRUE","FALSE","NOT GIVEN"],a:"B"},
+{q:"Text: 'The museum was opened by the mayor.' — 'The museum is popular with tourists.'",o:["TRUE","FALSE","NOT GIVEN"],a:"C"},
+{q:"Text: 'You don't have to book a table.' — 'Booking is necessary.'",o:["TRUE","FALSE","NOT GIVEN"],a:"B"},
+{q:"Text: 'The flat has two bedrooms and a small balcony.' — 'The flat has outdoor space.'",o:["TRUE","FALSE","NOT GIVEN"],a:"A"}]},
+{id:"d3",g:"Reading",t:"Completion: word type and word limit",en:"Write the answer from the mini-text. Check the word limit!",q:[
+{q:"Text: 'Our sports centre has a large indoor pool.' — The centre has a large ___. (NO MORE THAN TWO WORDS)",a:"indoor pool"},
+{q:"Text: 'The course lasts six weeks.' — The course is ___ weeks long. (ONE NUMBER)",a:"6|six"},
+{q:"Text: 'She works as a nurse at the city hospital.' — Her job: ___ (ONE WORD)",a:"nurse"},
+{q:"Text: 'The main ingredients are rice and lamb.' — The dish is mainly made of rice and ___. (ONE WORD)",a:"lamb"},
+{q:"Text: 'Visitors should wear comfortable shoes.' — Wear ___ shoes. (ONE WORD)",a:"comfortable"},
+{q:"Text: 'The market is held in the old town square.' — Location: the old ___ (NO MORE THAN TWO WORDS)",a:"town square"},
+{q:"Text: 'Breakfast is served from 7 to 10.' — Breakfast finishes at ___. (ONE NUMBER)",a:"10"},
+{q:"Text: 'Bring a packed lunch and a waterproof jacket.' — Bring a waterproof ___. (ONE WORD)",a:"jacket"},
+{q:"Limit 'NO MORE THAN TWO WORDS'. Is 'a beautiful old garden' acceptable?",o:["yes","no"],a:"B"},
+{q:"Text: 'Students get a 20% discount.' — Students pay ___% less. (ONE NUMBER)",a:"20"}]},
+{id:"d4",g:"Listening",t:"Listening: numbers, letters and corrections",en:"Each item is a short piece of a script. Write the final, correct answer.",q:[
+{q:"'It costs fifteen pounds – no, sorry, fifty.' Price: £___",a:"50"},
+{q:"'My name's Kate Brown – that's B-R-O-W-N.' Surname:",a:"Brown"},
+{q:"'The bus leaves at quarter to nine.' Time:",a:"8.45|8:45|quarter to nine"},
+{q:"'My phone number is oh-nine-one-two, double three, five.' Number:",a:"0912335|0912 335|091 2335"},
+{q:"'We're meeting on Thursday… actually, let's say Friday.' Day:",a:"Friday"},
+{q:"'The room number is forty, not fourteen.' Room:",a:"40"},
+{q:"'The street is Hill Road – that's double L.' Street:",a:"Hill Road"},
+{q:"'Adults pay eight pounds, and children pay half.' Children pay £___",a:"4"},
+{q:"'The course starts on the third of March.' Date:",a:"3 March|3rd March|March 3|3rd of March"},
+{q:"'Bring a notebook. You don't need a dictionary.' What do you NOT need?",a:"dictionary|a dictionary"}]},
+{id:"d5",g:"Listening",t:"Directions and places in town",en:"Follow the directions in your head (or draw them).",q:[
+{q:"'The bank is on the other side of the road, facing the post office.' The bank is ___ the post office.",o:["next to","opposite","behind"],a:"B"},
+{q:"'Go straight on, then take the first left. It's on your right.' How many turns?",o:["one","two","none"],a:"A"},
+{q:"'The café is between the bookshop and the chemist.' What is next to the café?",o:["the bookshop and the chemist","the bank","the park"],a:"A"},
+{q:"You're walking north. You turn right. Which direction are you walking now?",o:["east","west","south"],a:"A"},
+{q:"'Go past the cinema and it's at the end of the road.' Is it before or after the cinema?",o:["before","after"],a:"B"},
+{q:"'The car park is behind the supermarket.' From the street, can you see the car park first?",o:["yes","no"],a:"B"},
+{q:"'Turn left at the traffic lights.' What do you look for?",o:["a roundabout","traffic lights","a bridge"],a:"B"},
+{q:"'It's on the corner of King Street and Park Road.' The place is ___",o:["where two roads meet","in the middle of a road","outside the town"],a:"A"}]},
+{id:"d6",g:"Grammar",t:"Grammar mix – tenses and forms of the whole book",en:"Choose the correct form. Each item practises one grammar lesson from Foundation.",q:[
+{q:"She ___ to work by bus every day.",o:["go","goes","is going"],a:"B"},
+{q:"Look! The children ___ in the garden.",o:["play","are playing","played"],a:"B"},
+{q:"We ___ to Kish Island last summer.",o:["go","went","are going"],a:"B"},
+{q:"___ you see the match yesterday?",o:["Do","Did","Were"],a:"B"},
+{q:"How ___ money do you need?",o:["many","much","few"],a:"B"},
+{q:"This phone is ___ than my old one.",o:["more cheap","cheaper","cheapest"],a:"B"},
+{q:"It's ___ restaurant in town.",o:["the best","the better","best"],a:"A"},
+{q:"When I was five, I ___ swim.",o:["can't","couldn't","don't"],a:"B"},
+{q:"You look tired. You ___ go to bed early.",o:["should","shouldn't","have"],a:"A"},
+{q:"It's free – you ___ pay.",o:["mustn't","don't have to","have to"],a:"B"},
+{q:"I've bought the tickets. We ___ see the film tonight.",o:["will","are going to","going to"],a:"B"},
+{q:"I think cars ___ drive themselves in the future.",o:["will","are","going"],a:"A"},
+{q:"He ___ usually late.",o:["is","does","has"],a:"A"},
+{q:"There isn't ___ bread left.",o:["some","any","many"],a:"B"}]},
+{id:"d7",g:"Writing",t:"Writing tools: emails, essays and graphs",en:"Choose the best word or phrase for the writing task.",q:[
+{q:"Formal email opening to an unknown person:",o:["Hi there!","Dear Sir or Madam,","Hey,"],a:"B"},
+{q:"End an email that began 'Dear Sir or Madam':",o:["Yours faithfully","Yours sincerely","See you!"],a:"A"},
+{q:"More formal request:",o:["Can you send me…?","I would be grateful if you could send me…"],a:"B"},
+{q:"Add another point in an essay:",o:["Furthermore,","However,","To sum up,"],a:"A"},
+{q:"Introduce an opposite idea:",o:["Additionally,","On the other hand,","Firstly,"],a:"B"},
+{q:"Start the conclusion:",o:["To sum up,","For example,","Secondly,"],a:"A"},
+{q:"Graph: 20% → 35%. 'It rose ___ 15%.'",o:["by","to","of"],a:"A"},
+{q:"Graph: 20% → 35%. 'It rose from 20% ___ 35%.'",o:["by","to","on"],a:"B"},
+{q:"Graph: 'There was a ___ fall in 2015.' (small)",o:["slight","slightly","sharp"],a:"A"},
+{q:"Past of 'rise':",o:["rised","rose","risen"],a:"B"},
+{q:"Task 1: should you give your opinion?",o:["yes","no"],a:"B"},
+{q:"Informal email to a friend: which closing?",o:["Write soon!","I look forward to your reply, Yours faithfully"],a:"A"}]},
+{id:"d8",g:"Speaking",t:"Speaking toolkit: longer answers, Part 2 signposts and pictures",en:"Choose the best option for a natural, high-scoring answer.",q:[
+{q:"Q: 'Do you like cooking?' Best answer:",o:["Yes.","Yes, I do, because it relaxes me. Last week I made pizza for my friends.","Cooking is an activity."],a:"B"},
+{q:"A natural way to start a Part 1 answer:",o:["Well, …","Firstly, in conclusion…","Dear examiner,"],a:"A"},
+{q:"Part 2: what do you write in the preparation minute?",o:["key words","a full answer"],a:"A"},
+{q:"Introduce your Part 2 topic:",o:["I'd like to talk about…","To sum up…"],a:"A"},
+{q:"Picture: 'In the ___, there are some mountains.' (far part of the picture)",o:["foreground","background","front"],a:"B"},
+{q:"Picture: actions you can see → which tense?",o:["A man is riding a bike.","A man rode a bike."],a:"A"},
+{q:"You don't know a word. Best strategy:",o:["stop speaking","explain it in other words","speak Persian"],a:"B"},
+{q:"Show you are thinking (fluency):",o:["Let me think…","…(silence for 10 seconds)"],a:"A"},
+{q:"Describing a past holiday → tense:",o:["past simple","present continuous"],a:"A"},
+{q:"Talking about future plans → form:",o:["I'm going to…","I went…"],a:"A"}]}
+];
+B.mocks=[];
+B.mocks.push({id:"m1",t:"Mock Test 1 (Foundation)",
+L:{parts:[
+{t:"Part 1 · Questions 1–10",ctx:"You will hear a student phoning an agency about a flat to rent.",
+script:[["Agent","Good morning, City Homes. How can I help?"],["Student","Hello. I'm calling about the flat on your website – the one on Park Street."],["Agent","Ah yes, the two-bedroom flat. It's still available. Are you looking for yourself?"],["Student","For me and a friend. We're both students at the university."],["Agent","OK. Well, it's on the third floor, and there's a lift, so that's easy. The rent is six hundred and fifty pounds a month."],["Student","Is that for the whole flat?"],["Agent","Yes, for the whole flat, so three hundred and twenty-five each. Water is included, but you pay for electricity yourselves."],["Student","Right. Is there any furniture?"],["Agent","Yes, it's furnished. There are beds, wardrobes, a sofa and a table. There isn't a washing machine, I'm afraid, but there's a laundry on the ground floor of the building."],["Student","That's fine. And is it near the university?"],["Agent","About fifteen minutes on foot, or five minutes by bus. The bus stop is just opposite the building."],["Student","Great. Could I come and see it?"],["Agent","Of course. Are you free on Wednesday?"],["Student","Wednesday's difficult – I have classes all day. What about Thursday?"],["Agent","Thursday is fine. Shall we say four o'clock?"],["Student","Could we make it half past four? My last class finishes at four."],["Agent","No problem, four thirty. Can I have your name?"],["Student","It's Lena Marsh. M-A-R-S-H."],["Agent","And a phone number?"],["Student","Oh-seven-nine-five-two, four-one-eight, three-three-six."],["Agent","Thank you. When you come, please bring some identification, like a passport or a student card."],["Student","OK. Is there anything else I should know?"],["Agent","Just that if you decide to take it, we ask for a deposit of one month's rent. And the earliest you can move in is the first of September."],["Student","Perfect. See you on Thursday."]],
+g:[{k:"gap",ins:"Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",title:"Flat to rent – Park Street",text:"Number of bedrooms: [[1]]\nFloor: [[2]]\nRent per month (whole flat): £[[3]]\nIncluded in the rent: [[4]]\nNo washing machine – use the [[5]] downstairs\nTo the university: 15 minutes on foot or 5 minutes by [[6]]\nViewing: [[7]] at [[8]] pm\nName: Lena [[9]]\nBring: a passport or a student [[10]]",
+items:[{n:1,a:"2|two"},{n:2,a:"third|3rd|3",why:"'on the third floor'."},{n:3,a:"650",why:"£325 is the price each."},{n:4,a:"water",why:"Electricity is NOT included."},{n:5,a:"laundry"},{n:6,a:"bus"},{n:7,a:"Thursday",why:"Wednesday is difficult for her."},{n:8,a:"4.30|4:30|half past four",why:"Four o'clock was changed."},{n:9,a:"Marsh"},{n:10,a:"card"}]}]},
+{t:"Part 2 · Questions 11–20",ctx:"You will hear a guide talking to new members at a sports centre.",
+script:[["Guide","Hello everyone, and welcome to Riverside Sports Centre. I'm Tom, and I'll tell you a bit about the centre before you start."],["Guide","The centre opened in 1998, but last year we spent six months making it bigger. We added a second swimming pool and a new climbing wall, which has been very popular."],["Guide","Opening times: we're open from six in the morning until ten at night on weekdays. At weekends we open later, at eight, and close at six in the evening."],["Guide","Your membership card lets you use the gym and the pools at any time. For classes, you need to book. Most people book on our app, but you can also book at reception. Please don't phone to book – the lines are very busy."],["Guide","Now, some rules. In the gym, you must bring a towel. And in the pool area, please don't bring glass bottles. Plastic bottles are fine."],["Guide","Let me tell you where things are. When you come in the main entrance, reception is in front of you. The café is on your left, next to the entrance, and it has a nice view of the big pool. The changing rooms are on the right of reception. The gym is upstairs, on the first floor, and the climbing wall is at the back of the building, behind the small pool. The studio for yoga and dance classes is also on the first floor, next to the gym. And the children's play area is on the ground floor, just past the café."],["Guide","Finally, a special offer. This month, if you bring a friend, they can use the centre free for one day. And if they join, you'll both get a free T-shirt."]],
+g:[{k:"mc",ins:"Choose the correct letter, A, B or C.",items:[{n:11,q:"What did the centre add last year?",o:["a café and a gym","a pool and a climbing wall","a children's play area"],a:"B"},{n:12,q:"At weekends, the centre closes at",o:["6 pm.","8 pm.","10 pm."],a:"A",why:"8 is the weekend opening time; 10 pm is weekdays."},{n:13,q:"Members can book classes",o:["by phone or on the app.","only at reception.","on the app or at reception."],a:"C",why:"'Please don't phone to book'."},{n:14,q:"In the gym, members must",o:["bring a towel.","wear a T-shirt.","bring a plastic bottle."],a:"A"},{n:15,q:"What is the special offer this month?",o:["a free T-shirt for every member","a free day for a friend","a cheaper membership"],a:"B",why:"The T-shirt is only if the friend joins."}]},
+{k:"match",ins:"Where are these places in the sports centre? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 16–20.",opts:[["A","in front of the main entrance"],["B","on the left of the entrance"],["C","on the right of reception"],["D","on the first floor"],["E","behind the small pool"],["F","past the café"],["G","in the basement"]],
+items:[{n:16,q:"café",a:"B"},{n:17,q:"changing rooms",a:"C"},{n:18,q:"climbing wall",a:"E"},{n:19,q:"studio",a:"D",why:"Next to the gym, on the first floor."},{n:20,q:"children's play area",a:"F"}]}]},
+{t:"Part 3 · Questions 21–30",ctx:"You will hear two students, Amir and Sophie, talking about a class project on eating habits.",
+script:[["Sophie","Hi Amir. Shall we plan our project on students' eating habits?"],["Amir","Sure. I think we should do a survey. We could ask about fifty students."],["Sophie","Fifty is a lot. Maybe thirty? We only have two weeks."],["Amir","OK, thirty. Should we do it online or on paper?"],["Sophie","Online is quicker. And it's easier to count the answers."],["Amir","Agreed. What questions shall we ask?"],["Sophie","Well, how often they eat breakfast, how many times a week they cook, and how much fast food they eat."],["Amir","And maybe how much money they spend on food each week."],["Sophie","Good idea. Our teacher said we should also include a question about drinks."],["Amir","Right. So, five questions. Now, who does what? I'm happy to write the questions."],["Sophie","OK, and I'll make the online form. Then we both send it to our friends."],["Amir","And the results? I'm not very good with charts."],["Sophie","I can make the charts. Can you write the report?"],["Amir","Fine. How long does the report have to be?"],["Sophie","Not more than a thousand words. And we have to give a short talk too – five minutes."],["Amir","Five minutes is fine. Shall we both speak?"],["Sophie","Yes, I'll start with the method and you can present the results."],["Amir","And what do you think we'll find?"],["Sophie","I think most students skip breakfast. Lots of my friends never eat in the morning."],["Amir","Really? I think the biggest problem is fizzy drinks. Everyone drinks them."],["Sophie","Maybe. Let's see. When's the deadline?"],["Amir","The report is due on the twelfth of May, and the talks are the week after."]],
+g:[{k:"mc",ins:"Choose the correct letter, A, B or C.",items:[{n:21,q:"How many students will they ask?",o:["30","50","12"],a:"A",why:"Fifty was changed to thirty."},{n:22,q:"Why do they choose an online survey?",o:["It's cheaper.","It's quicker and easier to count.","Their teacher wants it."],a:"B"},{n:23,q:"How many questions will the survey have?",o:["three","four","five"],a:"C"},{n:24,q:"What is the maximum length of the report?",o:["500 words","1,000 words","5 minutes"],a:"B"},{n:25,q:"What does Amir think the biggest problem is?",o:["skipping breakfast","fast food","fizzy drinks"],a:"C",why:"Skipping breakfast is Sophie's idea."}]},
+{k:"match",ins:"Who will do each task? Write A if Amir will do it, B if Sophie will do it, or C if they will do it together.",opts:[["A","Amir"],["B","Sophie"],["C","both"]],
+items:[{n:26,q:"write the questions",a:"A"},{n:27,q:"make the online form",a:"B"},{n:28,q:"send the survey",a:"C",why:"'we both send it'."},{n:29,q:"make the charts",a:"B"},{n:30,q:"present the results",a:"A",why:"Sophie starts with the method."}]}]},
+{t:"Part 4 · Questions 31–40",ctx:"You will hear part of a talk about how chocolate is made.",
+script:[["Speaker","Today I'm going to talk about one of the world's favourite foods: chocolate. Chocolate comes from the seeds of the cacao tree. These trees only grow in hot, wet places near the equator. Today, about seventy per cent of the world's cacao comes from West Africa, mainly from Côte d'Ivoire and Ghana."],["Speaker","The process starts on the farm. The cacao fruit is called a pod, and it is about the size of a small football. Farmers cut the pods from the trees by hand – machines can't do this job because the trees are too delicate. Inside each pod there are between thirty and fifty seeds, which we call beans."],["Speaker","Next, the beans are put in boxes and covered with banana leaves for about a week. This step is called fermentation, and it's very important for the flavour. Then the beans are dried in the sun for five to seven days."],["Speaker","After that, the dried beans are sent to factories, often in Europe or North America. In the factory, the beans are roasted, a bit like coffee. Then the shells are removed, and the inside of the bean is crushed into a thick brown paste."],["Speaker","To make chocolate, sugar is added to the paste, and for milk chocolate, milk powder too. The mixture is mixed for many hours to make it smooth. Finally, it is heated and cooled carefully, then poured into moulds to make bars."],["Speaker","One problem in the industry is that cacao farmers often earn very little. A farmer may receive only about six per cent of the price of a chocolate bar. That's why some companies now pay farmers a fairer price."]],
+g:[{k:"gap",ins:"Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",title:"How chocolate is made",text:"Where cacao grows\n• in hot, wet places near the equator\n• about [[31]]% comes from West Africa\nOn the farm\n• pods are cut by [[32]]\n• each pod has 30–50 seeds, called [[33]]\n• beans are covered with banana [[34]] for about a week (fermentation – important for the [[35]])\n• beans are dried in the [[36]]\nIn the factory\n• beans are [[37]], then the shells are removed\n• the inside is crushed into a [[38]]\n• sugar is added (and milk powder for milk chocolate)\n• the mixture is poured into [[39]]\nProblem: farmers get only about [[40]]% of the price of a bar",
+items:[{n:31,a:"70|seventy"},{n:32,a:"hand"},{n:33,a:"beans"},{n:34,a:"leaves"},{n:35,a:"flavour|flavor"},{n:36,a:"sun"},{n:37,a:"roasted"},{n:38,a:"paste"},{n:39,a:"moulds|molds"},{n:40,a:"6|six"}]}]}
+]},
+R:{parts:[
+{t:"Reading Passage 1 · Questions 1–13",sub:"You should spend about 20 minutes on Questions 1–13.",title:"The bicycle: two hundred years of cycling",
+text:["The first machine that looked a little like a bicycle was built in Germany in 1817. It had two wheels and a seat, but no pedals. The rider sat on it and pushed the ground with his feet. People called it a 'running machine', and for a short time it was popular with rich young men in Europe. However, it was heavy and uncomfortable, and many towns did not allow it on the pavements.","Pedals arrived about fifty years later, in the 1860s, in France. They were fixed to the front wheel. To go faster, makers made the front wheel bigger and bigger. The result was the famous 'penny-farthing', with a huge front wheel and a tiny back wheel. It was fast, but it was also dangerous: if the rider hit a stone, he could easily fall off the top.","The modern bicycle appeared in England in the 1880s. It had two wheels of the same size and a chain that connected the pedals to the back wheel. A few years later, air-filled rubber tyres made cycling much more comfortable. Bicycles were now safe and fairly cheap, and they changed daily life. Workers could live further from their factories, and many women enjoyed a new kind of freedom, because they could travel alone.","In the twentieth century, cars became the main way to travel in many countries, and cycling became less common. But in recent years, it has become popular again. In cities like Amsterdam and Copenhagen, more people now go to work by bike than by car. Cities around the world are building cycle lanes, and electric bikes are making it easier for older people to cycle up hills.","Experts say cycling has many benefits. It is good for the heart, it does not cause air pollution, and it can be quicker than driving in heavy traffic. Some people worry about safety on busy roads, but studies show that when more people cycle, the roads become safer for everyone, because drivers become more careful."],
+g:[{k:"tf",ins:"Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, NOT GIVEN if there is no information on this.",
+items:[{n:1,q:"The first 'running machine' had pedals.",a:"FALSE",why:"'but no pedals'."},{n:2,q:"Some towns did not let people ride the running machine on the pavement.",a:"TRUE"},{n:3,q:"The running machine was cheap to buy.",a:"NOT GIVEN",why:"Popular with rich young men, but the price isn't given."},{n:4,q:"The penny-farthing had a big front wheel.",a:"TRUE"},{n:5,q:"The penny-farthing was slower than earlier bicycles.",a:"FALSE",why:"'It was fast'."},{n:6,q:"The modern bicycle was first made in France.",a:"FALSE",why:"England."},{n:7,q:"Bicycles helped some women to travel on their own.",a:"TRUE",why:"'they could travel alone'."}]},
+{k:"gap",ins:"Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",text:"8 On the modern bicycle, a [[8]] joined the pedals to the back wheel.\n9 Cycling became more comfortable because of air-filled rubber [[9]].\n10 Thanks to bicycles, workers could live further from their [[10]].\n11 In Amsterdam, more people go to work by bike than by [[11]].\n12 Electric bikes help older people to cycle up [[12]].\n13 When more people cycle, drivers become more [[13]].",
+items:[{n:8,a:"chain"},{n:9,a:"tyres"},{n:10,a:"factories"},{n:11,a:"car"},{n:12,a:"hills"},{n:13,a:"careful"}]}]},
+{t:"Reading Passage 2 · Questions 14–26",sub:"You should spend about 20 minutes on Questions 14–26.",title:"Working from home",
+text:[["A","For most of history, people worked at or near their homes. Farmers worked on their land, and craftspeople made shoes or furniture in a room of their house. It was only in the nineteenth century, with the growth of factories and offices, that most people started to travel to a different place to work every day."],["B","Today, technology is changing this again. With a laptop and a good internet connection, many office workers can do their jobs from anywhere. Before 2020, about five per cent of workers in the UK worked mainly from home. During the COVID-19 pandemic, that number rose to almost half."],["C","Many people enjoy working from home. They don't have to commute, so they save time and money. A worker who spends an hour on a train each way gets back ten hours a week. Parents say it is easier to take their children to school, and some people feel they can concentrate better without the noise of a busy office."],["D","However, there are also disadvantages. Some workers feel lonely, especially if they live alone. Others find it hard to stop working, because their office is also their living room. Managers sometimes worry that they cannot see what their staff are doing, and young workers can miss the chance to learn from more experienced colleagues."],["E","Because of this, many companies now use a 'hybrid' model. Staff work in the office on some days – often two or three a week – and at home on the others. The office becomes a place for meetings, training and teamwork, while quiet tasks are done at home."],["F","Experts say working from home will not suit everyone. Doctors, shop assistants and builders cannot do their jobs from a kitchen table. But for many office workers, the question is no longer whether they can work from home, but how often."]],
+g:[{k:"match",ins:"Reading Passage 2 has six paragraphs, A–F. Which paragraph contains the following information? Write the correct letter, A–F.",opts:[["A",""],["B",""],["C",""],["D",""],["E",""],["F",""]],
+items:[{n:14,q:"jobs that cannot be done from home",a:"F"},{n:15,q:"how working life was before factories",a:"A"},{n:16,q:"numbers of people working from home before and during the pandemic",a:"B"},{n:17,q:"problems that home workers can have",a:"D"},{n:18,q:"a mix of office days and home days",a:"E"},{n:19,q:"an example of the time a worker can save",a:"C"}]},
+{k:"mc",ins:"Choose the correct letter, A, B or C.",items:[{n:20,q:"When did most people start travelling to work?",o:["in the nineteenth century","before farming","in 2020"],a:"A"},{n:21,q:"During the pandemic, about how many UK workers worked mainly from home?",o:["5 per cent","half","ten per cent"],a:"B",why:"'almost half'."},{n:22,q:"Why do some young workers find working from home difficult?",o:["They feel too tired.","They can't learn from experienced colleagues.","Their managers are not friendly."],a:"B"}]},
+{k:"gap",ins:"Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",text:"In the hybrid model, staff spend two or three days a week in the office. The office is used for meetings, [[23]] and teamwork, and [[24]] tasks are done at home. Some home workers feel [[25]], while others find it hard to stop working because their office is also their living [[26]].",
+items:[{n:23,a:"training"},{n:24,a:"quiet"},{n:25,a:"lonely"},{n:26,a:"room"}]}]},
+{t:"Reading Passage 3 · Questions 27–40",sub:"You should spend about 20 minutes on Questions 27–40.",title:"Is it too late to learn a language?",
+text:["Many adults believe that only children can learn a new language well. 'I'm too old,' they say. 'My brain isn't like a child's any more.' It is true that young children are very good at copying sounds, and those who start early often have a better accent. But research shows that adults have some important advantages too.","First, adults already know how one language works. They understand ideas like verbs, tenses and questions, so they can learn grammar rules faster than children. In one study, adults who studied Spanish for six months learned more than children who studied for the same time. Only after several years did the children catch up.","Second, adults are often more motivated. A child learns a language because school says so. An adult may learn because they want a better job, want to travel, or want to talk to a partner's family. This kind of personal reason helps people to keep going when learning becomes difficult.","Third, adults have better study skills. They can plan their time, use dictionaries and apps, and find the information they need. Many successful adult learners use a vocabulary notebook and review new words regularly.","However, adults also face problems. They are busy with work and family, so they may have little free time. They are also more afraid of making mistakes. Children happily speak with many errors, while adults often stay quiet because they feel embarrassed. Teachers say this fear is one of the biggest barriers to progress.","So, what is the best advice? Experts agree on a few points: practise a little every day rather than a lot once a week; speak as much as possible, even with mistakes; and choose materials you enjoy, such as films, songs or books. Most importantly, don't believe that you are too old. Many people have learned a new language at fifty, sixty or even older."],
+g:[{k:"mc",ins:"Choose the correct letter, A, B or C.",items:[{n:27,q:"What is one advantage of starting a language as a young child?",o:["a better accent","faster grammar learning","more motivation"],a:"A"},{n:28,q:"In the study, after six months,",o:["the children had learned more.","the adults had learned more.","both groups were the same."],a:"B"},{n:29,q:"According to the writer, why do many children learn a language?",o:["to get a better job","because of school","to travel"],a:"B"},{n:30,q:"Teachers say that one of the biggest barriers for adults is",o:["fear of mistakes.","bad memory.","expensive classes."],a:"A"}]},
+{k:"yn",ins:"Do the following statements agree with the views of the writer in Reading Passage 3? Write YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, NOT GIVEN if it is impossible to say what the writer thinks about this.",
+items:[{n:31,q:"Only children can learn a new language well.",a:"NO",why:"The writer argues adults have advantages."},{n:32,q:"A personal reason for learning helps people to continue.",a:"YES"},{n:33,q:"Language apps are better than teachers.",a:"NOT GIVEN"},{n:34,q:"It is better to practise a little every day.",a:"YES"},{n:35,q:"People over sixty should not try to learn a language.",a:"NO",why:"'Many people have learned a new language at fifty, sixty or even older'."}]},
+{k:"gap",ins:"Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",text:"36 Adults can learn grammar rules faster because they already understand how one [[36]] works.\n37 Many successful adult learners keep a [[37]] and review words regularly.\n38 Adults often have little [[38]] because of work and family.\n39 Adults often stay quiet because they feel [[39]].\n40 Learners should choose materials they [[40]], such as films or songs.",
+items:[{n:36,a:"language"},{n:37,a:"vocabulary notebook"},{n:38,a:"free time"},{n:39,a:"embarrassed"},{n:40,a:"enjoy"}]}]}
+]},
+W:{t1:{prompt:"**WRITING TASK 1** — You should spend about 20 minutes on this task.\n\nThe bar chart below shows how students at one college travelled to classes in 2010 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+chart:{type:"bar",title:"How students travelled to college (% of students)",unit:"%",x:["Car","Bus","Bicycle","Walking"],max:50,series:[{n:"2010",v:[40,35,10,15]},{n:"2020",v:[20,40,25,15]}]},
+model:"The bar chart shows the percentage of students at a college who used four different ways to travel to classes in 2010 and 2020.\n\nOverall, the car became much less popular over the ten years, while cycling and the bus became more popular. The number of students who walked did not change.\n\nIn 2010, the car was the most common way to travel, at 40 per cent. However, by 2020 this figure had fallen by half, to 20 per cent. The bus was used by 35 per cent of students in 2010, and this rose slightly to 40 per cent in 2020, so it became the most popular way to get to college.\n\nThe biggest increase was in cycling. Only 10 per cent of students cycled in 2010, but this went up to 25 per cent in 2020. Walking stayed the same at 15 per cent in both years.\n\nIn summary, students moved from cars to buses and bicycles during this period.\n\n(162 words)",
+note:"**Why this works**: introduction paraphrases the title; the overview gives the main trends (car down, bike and bus up, walking stable) without numbers; details use *fell by half, rose slightly to, went up to, stayed the same*. Past tense because both years are in the past."},
+t2:{prompt:"**WRITING TASK 2** — You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nMany people now work from home for some or all of the week.\n\nWhat are the advantages and disadvantages of working from home?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+model:"In recent years, more and more people have started to work from home, at least for part of the week. This is possible because of computers and the internet. In this essay, I will discuss the main advantages and disadvantages of this way of working.\n\nThere are several clear advantages. Firstly, people who work at home do not have to commute. This saves both time and money, and it also means fewer cars on the roads, so there is less traffic and pollution. Secondly, many workers say they can organise their day better. For example, a parent can take their children to school and then start work, which is very difficult with a fixed office timetable. Furthermore, some people find a quiet room at home is a better place to concentrate than a noisy office.\n\nOn the other hand, working from home has some disadvantages. The biggest one is that workers can feel lonely, because they do not see their colleagues every day. In addition, it can be hard to stop working when your office is also your living room, so some people work too many hours. Finally, young employees may learn more slowly, because they cannot easily ask experienced colleagues for help.\n\nTo sum up, working from home saves time and gives people more freedom, but it can also be lonely and make it hard to separate work and free time. In my opinion, the best solution is a mix of both: a few days at home and a few days in the office.\n\n(255 words)",
+note:"**Why this works**: four clear paragraphs; each body paragraph has 3 points with reasons or an example; linkers *Firstly, Secondly, Furthermore, On the other hand, In addition, Finally, To sum up*; a clear opinion in the conclusion."}},
+S:{p1:{topic:"Topic: Your daily routine",q:["What time do you usually get up?","What do you usually do in the evening?","Is your routine different at the weekend?","Would you like to change anything about your daily routine?"],
+model:"**Q: What time do you usually get up?** — On weekdays I get up quite early, at about half past six, because I start work at eight. I'm not really an early bird, so I always need a strong cup of tea first!\n\n**Q: Is your routine different at the weekend?** — Yes, very different. I usually sleep until nine or ten, and then I have a big breakfast with my family. In the afternoon I often meet friends or go for a walk in the park."},
+p2:{card:"**Describe a place in your town where you like to spend time.**\n\nYou should say:\n- where it is\n- what it looks like\n- what you do there\n\nand explain why you like spending time there.",follow:["Do you go there alone or with other people?"],
+model:"I'd like to talk about a small park near my home. It's about ten minutes' walk from my flat, next to the main library.\n\nIt isn't very big, but it's really green. There are lots of old trees, a small lake with ducks, and some wooden benches. In the middle there's a children's play area, so it's quite lively in the afternoon.\n\nI usually go there in the early evening, after work. Sometimes I just walk around the lake, and sometimes I sit on a bench and read a book or listen to music. At the weekend I often meet a friend there and we have a coffee from the little café at the gate.\n\nThe main reason I like it is that it's very peaceful. My job is quite stressful, and the city is noisy, so this park is like a small escape. Even twenty minutes there makes me feel more relaxed. Also, it changes with the seasons – in autumn the leaves are beautiful – so it never feels boring."},
+p3:{topic:"Discussion: parks and public places",q:["Why are parks important in cities?","Do people use parks more or less than in the past?","What can cities do to make public places better?","Should cities build more parks or more housing?"],
+model:"**Q: Why are parks important in cities?** — I think they're important for both health and happiness. People can do exercise there for free, and children have a safe place to play. Also, trees make the air cleaner, which is really important in big, polluted cities.\n\n**Q: What can cities do to make public places better?** — Well, they could keep them cleaner, for a start, and add more benches and lights so that people feel safe in the evening. They could also organise free events, like concerts, to bring people together."}}
+});
+B.mocks.push({id:"m2",t:"Mock Test 2 (Foundation)",
+L:{parts:[
+{t:"Part 1 · Questions 1–10",ctx:"You will hear a woman booking a holiday at a travel agency.",
+script:[["Agent","Good afternoon, Sunway Travel. How can I help?"],["Woman","Hi. I'd like to book a holiday for my family in July."],["Agent","Lovely. Where would you like to go?"],["Woman","We were thinking of Spain, but my husband prefers Greece, so… Greece, please."],["Agent","Greece is beautiful in July. How many people?"],["Woman","Two adults and two children. The children are eight and eleven."],["Agent","And how long would you like to stay?"],["Woman","Ten days. Maybe from the fourteenth of July?"],["Agent","Let me check… Yes, there's a flight on the fourteenth. You'd come back on the twenty-fourth."],["Woman","Great. What kind of hotel do you have?"],["Agent","There's a family hotel near the beach called the Blue Bay. It has two swimming pools and a kids' club."],["Woman","That sounds good. Is breakfast included?"],["Agent","Breakfast and dinner are included. Lunch you pay for yourselves."],["Woman","Fine. And the price?"],["Agent","For the four of you, with flights, it comes to two thousand eight hundred pounds."],["Woman","OK. Can I pay a deposit now?"],["Agent","Yes, the deposit is three hundred pounds, and you pay the rest six weeks before you travel. Can I take your name?"],["Woman","Helen Ward. That's W-A-R-D."],["Agent","And your email address?"],["Woman","It's helen dot ward at quickmail dot com."],["Agent","Thank you. One more thing – would you like travel insurance?"],["Woman","No, thanks. We already have it through my husband's bank."],["Agent","No problem. I'll send all the details by email today."]],
+g:[{k:"gap",ins:"Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",title:"Sunway Travel – Booking form",text:"Destination: [[1]]\nNumber of people: 2 adults, [[2]] children\nDeparture date: [[3]] July\nReturn date: 24 July\nHotel name: the Blue [[4]]\nHotel facilities: two pools and a kids' [[5]]\nMeals included: breakfast and [[6]]\nTotal price: £[[7]]\nDeposit: £[[8]]\nCustomer name: Helen [[9]]\nTravel insurance: not needed – already has it through a [[10]]",
+items:[{n:1,a:"Greece",why:"Spain was the first idea."},{n:2,a:"2|two"},{n:3,a:"14|14th|fourteenth"},{n:4,a:"Bay"},{n:5,a:"club"},{n:6,a:"dinner",why:"Lunch is not included."},{n:7,a:"2800|2,800"},{n:8,a:"300"},{n:9,a:"Ward"},{n:10,a:"bank"}]}]},
+{t:"Part 2 · Questions 11–20",ctx:"You will hear a radio presenter talking about a food festival in the town.",
+script:[["Presenter","Good morning! This weekend is the tenth Greenfield Food Festival, and this year it's bigger than ever. It takes place in Castle Park, not in the market square as in past years, because the square is closed for repairs."],["Presenter","The festival opens on Saturday at ten a.m. and finishes on Sunday at five p.m. Entry is free for children under twelve. Adults pay five pounds, but if you buy your ticket online before Friday, it's only three pounds fifty."],["Presenter","There will be more than eighty food stalls, with dishes from over thirty countries. The most popular area every year is the street food area, and this year it has a new section for vegetarian and vegan food."],["Presenter","For the first time, there will be free cooking classes for teenagers on Saturday afternoon. You don't need to book – just go to the big white tent next to the lake."],["Presenter","On Sunday, the famous chef Marco Bell will give a talk at twelve o'clock about cooking with local vegetables. Seats are limited, so get there early."],["Presenter","Some practical information. There is no parking at the park, so please come by bus or bike. Extra buses will run every ten minutes from the train station. And please bring your own bag or box for any food you want to take home – the festival is trying to reduce plastic. Finally, dogs are welcome, but they must be kept on a lead."]],
+g:[{k:"mc",ins:"Choose the correct letter, A, B or C.",items:[{n:11,q:"Where is the festival this year?",o:["in the market square","in Castle Park","next to the train station"],a:"B"},{n:12,q:"Why has the place changed?",o:["The square is being repaired.","The park is bigger.","There were complaints."],a:"A"},{n:13,q:"How much is an adult ticket bought online before Friday?",o:["£5.00","£3.50","free"],a:"B"},{n:14,q:"What is new in the street food area?",o:["food from thirty countries","a vegetarian and vegan section","cheaper prices"],a:"B"},{n:15,q:"The cooking classes for teenagers",o:["must be booked online.","are on Sunday morning.","are free."],a:"C"}]},
+{k:"gap",ins:"Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",title:"Festival information",text:"Chef's talk: Sunday at [[16]] o'clock, about cooking with local [[17]]\nParking: none – come by bus or [[18]]\nExtra buses: every [[19]] minutes from the train station\nBring your own bag or [[20]] for food to take home",
+items:[{n:16,a:"12|twelve"},{n:17,a:"vegetables"},{n:18,a:"bike|bicycle"},{n:19,a:"10|ten"},{n:20,a:"box"}]}]},
+{t:"Part 3 · Questions 21–30",ctx:"You will hear a student, Kate, talking to her tutor about her first term at college.",
+script:[["Tutor","Come in, Kate. So, how's your first term going?"],["Kate","Mostly well, thanks. I really like my classes, especially history."],["Tutor","Good. And the reading list? Some students find it very long."],["Kate","It is long, but the books are interesting. My problem is time. I work in a café three evenings a week."],["Tutor","I see. How many hours is that?"],["Kate","About twelve hours a week."],["Tutor","That's quite a lot. Have you thought about working at the weekend instead?"],["Kate","I asked, but they need me in the evenings. Maybe next term."],["Tutor","OK. What about your essays? Your first essay was good, but it was late."],["Kate","Yes, sorry. I didn't plan it well. I started writing two days before the deadline."],["Tutor","A good idea is to make a plan in the first week. Write the introduction early, then add to it."],["Kate","That makes sense. I'll try that for the next one."],["Tutor","And how do you study? At home, or in the library?"],["Kate","At home, but my flatmates are quite noisy."],["Tutor","The library has silent rooms on the second floor. They're open until eleven at night."],["Kate","Really? I didn't know that. That would be perfect after work."],["Tutor","Also, have you joined any clubs? It's a good way to meet people."],["Kate","Not yet. I wanted to join the photography club, but it meets on Tuesday evenings, when I work."],["Tutor","There's a film club on Sundays. Maybe that's better?"],["Kate","Oh, I love films. I'll go this Sunday."],["Tutor","Great. Let's meet again in four weeks to see how things are going."]],
+g:[{k:"mc",ins:"Choose the correct letter, A, B or C.",items:[{n:21,q:"Which subject does Kate like most?",o:["history","English","film"],a:"A"},{n:22,q:"What is Kate's main problem?",o:["The books are boring.","She doesn't have enough time.","She doesn't like her tutor."],a:"B"},{n:23,q:"How many hours does Kate work each week?",o:["3","12","20"],a:"B",why:"Three is the number of evenings."},{n:24,q:"Why was her first essay late?",o:["She was ill.","She didn't plan it well.","She lost her notes."],a:"B"},{n:25,q:"What does the tutor suggest for essays?",o:["make a plan in the first week","write the conclusion first","ask a friend for help"],a:"A"}]},
+{k:"gap",ins:"Complete the sentences below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",text:"26 Kate studies at home, but her [[26]] are noisy.\n27 The library's silent rooms are on the [[27]] floor.\n28 The silent rooms are open until [[28]] at night.\n29 Kate can't join the photography club because it meets on [[29]] evenings.\n30 The tutor and Kate will meet again in [[30]] weeks.",
+items:[{n:26,a:"flatmates"},{n:27,a:"second|2nd"},{n:28,a:"11|eleven"},{n:29,a:"Tuesday"},{n:30,a:"4|four"}]}]},
+{t:"Part 4 · Questions 31–40",ctx:"You will hear part of a lecture about honey bees.",
+script:[["Lecturer","Today we're looking at a very small but very important animal: the honey bee. Honey bees live in large groups called colonies. One colony can have up to sixty thousand bees, but only one queen."],["Lecturer","The queen's job is to lay eggs – up to two thousand a day in summer. The male bees, called drones, do not work. Their only job is to mate with a queen. All the other bees are female workers, and they do everything else: they clean the hive, look after the young bees, make honey and protect the colony."],["Lecturer","Worker bees live for about six weeks in summer. In their first weeks, they work inside the hive. After that, they fly out to collect nectar and pollen from flowers. A worker bee can fly up to five kilometres from the hive."],["Lecturer","How do bees tell each other where the flowers are? They use a kind of dance. When a bee finds good flowers, she goes back to the hive and moves in a special pattern. The direction of the dance shows the direction of the flowers, and the length of the dance shows the distance."],["Lecturer","Bees are very important for people. When they visit flowers, they carry pollen from one plant to another, and this helps plants to make fruit and seeds. About one third of the food we eat depends on bees and other insects, for example apples, strawberries and almonds."],["Lecturer","Sadly, bee numbers are falling in many countries. The main causes are chemicals used on farms, disease, and the loss of wild flowers. People can help by planting flowers in their gardens and by buying honey from local beekeepers."]],
+g:[{k:"gap",ins:"Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",title:"Honey bees",text:"The colony\n• up to [[31]] bees, but one queen\n• queen: lays up to 2,000 eggs a day in [[32]]\n• drones (male): do not [[33]]\n• workers (female): clean the hive, make honey and [[34]] the colony\nWorker bees\n• live about six [[35]] in summer\n• can fly up to [[36]] km from the hive\n• use a [[37]] to show where flowers are – its length shows the [[38]]\nWhy bees matter\n• about one [[39]] of our food depends on insects\nProblems\n• farm chemicals, disease, and the loss of wild [[40]]",
+items:[{n:31,a:"60000|60,000|sixty thousand"},{n:32,a:"summer"},{n:33,a:"work"},{n:34,a:"protect"},{n:35,a:"weeks"},{n:36,a:"5|five"},{n:37,a:"dance"},{n:38,a:"distance"},{n:39,a:"third"},{n:40,a:"flowers"}]}]}
+]},
+R:{parts:[
+{t:"Reading Passage 1 · Questions 1–13",sub:"You should spend about 20 minutes on Questions 1–13.",title:"The tiny house movement",
+text:["In many countries, houses are getting bigger. In the United States, the average new home is now more than twice the size it was in the 1950s. But a growing number of people are choosing to live in very small homes – often less than twenty square metres. They call this the 'tiny house movement'.","Tiny houses are usually built on wheels, so owners can move them from place to place. Inside, every centimetre is used. Beds are often in a loft above the kitchen, stairs have drawers inside them, and tables fold away into the wall. Some tiny houses have solar panels on the roof, so they produce their own electricity.","Why do people choose to live like this? The most common reason is money. A tiny house can cost less than a tenth of the price of a normal house, so many owners do not need to borrow money from a bank. They also spend much less on heating and electricity. Other people want a simpler life with fewer things. 'When you only have room for what you really need,' says one owner, 'you stop buying things you don't need.'","Tiny houses also have disadvantages. In many towns, it is not legal to live in one all year, and finding land to park the house can be difficult. Families with children often find them too small, and sharing such a small space can cause arguments. Some owners also say that guests can't stay the night.","Despite these problems, the movement is growing. There are now tiny house festivals, television programmes and even villages where all the homes are tiny. For some people, a tiny house is a first step: they live in one for a few years, save money, and then buy a bigger home."],
+g:[{k:"tf",ins:"Do the following statements agree with the information given in Reading Passage 1? Write TRUE, FALSE or NOT GIVEN.",
+items:[{n:1,q:"New homes in the USA are smaller than in the 1950s.",a:"FALSE",why:"'more than twice the size'."},{n:2,q:"Tiny houses are often less than twenty square metres.",a:"TRUE"},{n:3,q:"Most tiny houses cannot be moved.",a:"FALSE",why:"'usually built on wheels'."},{n:4,q:"All tiny houses have solar panels.",a:"FALSE",why:"'Some tiny houses'."},{n:5,q:"Tiny house owners spend less on energy.",a:"TRUE"},{n:6,q:"Tiny houses are most popular in Europe.",a:"NOT GIVEN"},{n:7,q:"Some people later move to a bigger home.",a:"TRUE"}]},
+{k:"gap",ins:"Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",title:"Tiny houses",text:"Inside: beds in a [[8]] above the kitchen; drawers inside the [[9]]; tables that fold into the wall\nMain reason for choosing one: [[10]]\nAnother reason: a [[11]] life with fewer things\nProblems: not always [[12]] to live in one all year; difficult to find [[13]] to park",
+items:[{n:8,a:"loft"},{n:9,a:"stairs"},{n:10,a:"money"},{n:11,a:"simpler"},{n:12,a:"legal"},{n:13,a:"land"}]}]},
+{t:"Reading Passage 2 · Questions 14–26",sub:"You should spend about 20 minutes on Questions 14–26.",title:"Summer jobs for students",
+text:[["A","Every summer, millions of students around the world take a holiday job. Some work in shops or restaurants, others pick fruit on farms, and some travel abroad to work in hotels or summer camps. For many, it is their first experience of paid work."],["B","The main reason most students work in the summer is money. University is expensive, and a few months of full-time work can pay for books, travel or rent. Some students also save money for a big trip after they finish their studies."],["C","But a summer job gives more than money. Students learn skills that are useful for their future careers: how to work in a team, how to talk to customers and how to manage their time. Employers say they are more interested in these skills than in exam results alone."],["D","Working abroad can be especially valuable. A student who works in a hotel in another country improves their language skills and learns about a different culture. However, it is important to check the company carefully. Some agencies charge high fees, and the job is not always what was promised."],["E","Not all summer jobs are easy. Fruit picking can mean long days in hot weather, and restaurant work often finishes late at night. Many jobs pay only the minimum wage. Students should also make sure they have time to rest before the next academic year."],["F","For students who cannot find paid work, volunteering is another option. Helping at a charity, a hospital or an animal centre does not pay, but it gives similar experience and looks good on a CV."]],
+g:[{k:"match",ins:"Reading Passage 2 has six paragraphs, A–F. Choose the correct heading for each paragraph from the list of headings below.",opts:[["i","Learning more than you earn"],["ii","A popular summer activity"],["iii","Experience without pay"],["iv","The difficult side of summer work"],["v","Why students need money"],["vi","Jobs in another country"],["vii","How to write a CV"]],
+items:[{n:14,q:"Paragraph A",a:"ii"},{n:15,q:"Paragraph B",a:"v"},{n:16,q:"Paragraph C",a:"i"},{n:17,q:"Paragraph D",a:"vi"},{n:18,q:"Paragraph E",a:"iv"},{n:19,q:"Paragraph F",a:"iii"}]},
+{k:"gap",ins:"Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",text:"20 For many students, a summer job is their first experience of [[20]].\n21 Some students save money for a [[21]] after their studies.\n22 Employers are interested in skills, not only in [[22]].\n23 Working abroad helps students improve their [[23]].\n24 Some agencies charge high [[24]].\n25 Many summer jobs pay only the [[25]].\n26 Volunteering looks good on a [[26]].",
+items:[{n:20,a:"paid work"},{n:21,a:"big trip"},{n:22,a:"exam results"},{n:23,a:"language skills"},{n:24,a:"fees"},{n:25,a:"minimum wage"},{n:26,a:"CV"}]}]},
+{t:"Reading Passage 3 · Questions 27–40",sub:"You should spend about 20 minutes on Questions 27–40.",title:"Why do we need sleep?",
+text:["Humans spend about a third of their lives asleep. For a long time, scientists did not fully understand why. Today, research has given us some clear answers, and it shows that sleep is not a waste of time – it is one of the most important things we do.","One job of sleep is to help the body recover. During deep sleep, the body repairs muscles and other tissues, and it produces hormones that help children grow. This is one reason why babies and teenagers need more sleep than adults.","Sleep is also important for the brain. When we learn something new, the brain stores it first as a short-term memory. During sleep, the brain moves this information into long-term memory. In one experiment, students who slept after learning a list of words remembered more of them the next day than students who stayed awake.","Scientists have also found that the brain 'cleans' itself during sleep. Waste products build up in the brain during the day, and they are removed more quickly at night. Some researchers believe this may help to protect against certain illnesses in old age, although more studies are needed.","Not getting enough sleep has clear effects. After one bad night, most people find it harder to concentrate and are more easily annoyed. After many weeks of poor sleep, the risks are more serious: people are more likely to put on weight, catch colds and have accidents.","Many people today sleep less than they need. Long working hours, stress and late-night screen use are common causes. The advice from experts is simple: try to sleep seven to nine hours, keep a regular bedtime, and treat sleep as seriously as food and exercise."],
+g:[{k:"mc",ins:"Choose the correct letter, A, B or C.",items:[{n:27,q:"What does the writer say about sleep in the first paragraph?",o:["It is a waste of time.","It is very important.","Scientists still know nothing about it."],a:"B"},{n:28,q:"Why do teenagers need more sleep than adults?",o:["They study more.","Their bodies are growing.","They go to bed later."],a:"B",why:"Hormones that help children grow."},{n:29,q:"In the experiment, the students who slept",o:["learned the words faster.","remembered more words.","forgot more words."],a:"B"},{n:30,q:"What happens to waste products in the brain at night?",o:["They are removed faster.","They build up more.","They become memories."],a:"A"}]},
+{k:"yn",ins:"Do the following statements agree with the views of the writer in Reading Passage 3? Write YES, NO or NOT GIVEN.",
+items:[{n:31,q:"Sleep is a waste of time.",a:"NO"},{n:32,q:"We know for certain that sleep protects against illnesses in old age.",a:"NO",why:"'more studies are needed'."},{n:33,q:"Coffee is the main cause of poor sleep.",a:"NOT GIVEN"},{n:34,q:"Sleep should be treated as seriously as food and exercise.",a:"YES"}]},
+{k:"gap",ins:"Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",text:"During deep sleep, the body repairs [[35]]. The brain moves new information from short-term to long-term [[36]]. After one bad night, people find it hard to [[37]]. After weeks of poor sleep, people may put on [[38]] and have more [[39]]. Common causes of poor sleep include long working hours, [[40]] and using screens late at night.",
+items:[{n:35,a:"muscles|tissues"},{n:36,a:"memory"},{n:37,a:"concentrate"},{n:38,a:"weight"},{n:39,a:"accidents|colds"},{n:40,a:"stress"}]}]}
+]},
+W:{t1:{prompt:"**WRITING TASK 1** — You should spend about 20 minutes on this task.\n\nThe pie charts below show how a typical family in one country spent its money in 2000 and in 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+chart:{type:"pie",title:"Family spending (%)",pies:[{t:"2000",parts:[["Housing",30],["Food",30],["Transport",15],["Entertainment",10],["Other",15]]},{t:"2020",parts:[["Housing",40],["Food",20],["Transport",15],["Entertainment",15],["Other",10]]}]},
+model:"The two pie charts compare how a typical family in one country spent its money in 2000 and in 2020.\n\nOverall, housing became the biggest cost for families, while the share of money spent on food went down. Spending on transport did not change, and the other categories changed only a little.\n\nIn 2000, families spent the same amount on housing and food, at 30 per cent each. By 2020, however, housing had risen to 40 per cent, which was double the figure for food. Food fell by a third, from 30 per cent to 20 per cent.\n\nThe other categories were smaller. Transport stayed the same at 15 per cent in both years. Entertainment increased slightly, from 10 to 15 per cent, while other costs decreased from 15 to 10 per cent.\n\nIn summary, by 2020 families were spending a much larger share of their money on housing and a smaller share on food than twenty years earlier.\n\n(159 words)",
+note:"**Why this works**: pie charts show **shares** (per cent of the total), so use *share, proportion, the same amount, double*. The overview names the two biggest changes. Similar small categories are grouped in one paragraph."},
+t2:{prompt:"**WRITING TASK 2** — You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nSome people think that students should have a part-time job while they are studying.\n\nDo you agree or disagree?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+model:"Many students today have a part-time job while they are at school or university. Some people believe this is a good idea, while others think students should only study. In my opinion, a part-time job can be very useful, as long as it does not take too much time.\n\nFirstly, a job helps students to learn skills that they cannot learn in a classroom. For example, a student who works in a café learns how to talk to customers, how to work in a team and how to stay calm when it is busy. These skills are important for any future career, and employers often look for them.\n\nSecondly, working teaches young people the value of money. When students earn their own money, they understand how hard it is to earn it, and they often spend it more carefully. A job can also pay for books or travel, so students do not have to ask their parents for everything.\n\nHowever, I agree that there is a risk. Studying is a full-time activity, and if a student works too many hours, they may be too tired to study, and their marks may go down. For this reason, I think students should work no more than ten or twelve hours a week, and preferably at the weekend or during the holidays.\n\nTo sum up, I agree that students should have a part-time job, because it teaches useful skills and responsibility. However, studying must always come first, so the number of working hours should be limited.\n\n(253 words)",
+note:"**Why this works**: the opinion is clear in the introduction and conclusion; two reasons with examples; one paragraph accepts the other side and limits the opinion (*However, I agree that there is a risk…*) – this makes the argument stronger."}},
+S:{p1:{topic:"Topic: Food and cooking",q:["What kind of food do you like?","Do you often cook at home?","Did you eat different food when you were a child?","Do you prefer eating at home or in restaurants?"],
+model:"**Q: Do you often cook at home?** — Yes, I cook about four times a week. Nothing special – usually rice with some vegetables or chicken. I'm trying to learn more dishes, so at the weekend I sometimes follow a recipe online.\n\n**Q: Did you eat different food when you were a child?** — A little. My grandmother lived with us, so we ate a lot of traditional home-made food. Now I eat more fast food than before, especially when I'm busy, which isn't great."},
+p2:{card:"**Describe a trip you enjoyed.**\n\nYou should say:\n- where you went\n- who you went with\n- what you did there\n\nand explain why you enjoyed it.",follow:["Would you like to go there again?"],
+model:"I'm going to talk about a trip I took to the north of my country two summers ago. We went to a small village in the mountains, about five hours by car from my city.\n\nI went with three of my best friends from university. We rented a little wooden cottage for four nights. It was quite basic, but it had an amazing view of the forest.\n\nEvery day we went hiking. On the second day we climbed to a waterfall, which took about three hours, and we had a picnic there. In the evenings we cooked dinner together, played board games and talked until very late. One night we also went to a local market and tried some traditional food.\n\nI enjoyed it for two main reasons. First, the nature was beautiful, and the air was so fresh after the city. Second, it was the last holiday with my friends before we all started working, so it felt really special. We still talk about it and look at the photos."},
+p3:{topic:"Discussion: travel and holidays",q:["Why do people like to travel?","Is it better to travel alone or with others?","How has tourism changed in your country?","Can tourism cause problems for local people?"],
+model:"**Q: Is it better to travel alone or with others?** — It depends on the person. Travelling with friends is more fun and often cheaper, because you can share rooms and food. But travelling alone gives you more freedom, and you meet more local people because you have to talk to them.\n\n**Q: Can tourism cause problems for local people?** — Yes, sometimes. In very popular places, prices for houses and food can go up, and the streets get very crowded. However, tourism also brings jobs, so I think it needs good planning rather than stopping it."}}
+});
+B.mocks.push({id:"m3",t:"Mock Test 3 (Foundation)",
+L:{parts:[
+{t:"Part 1 · Questions 1–10",ctx:"You will hear a man joining an evening class at a college.",
+script:[["Receptionist","Good evening, Northfield College. How can I help?"],["Man","Hi. I'd like to join an evening class. I saw you have a photography course."],["Receptionist","Yes, we have two: Photography for Beginners and Digital Photography. Which one?"],["Man","Beginners, I think. I've just bought my first camera."],["Receptionist","OK. That course is on Tuesday evenings, from six thirty to eight thirty. It starts on the fifth of October and runs for ten weeks."],["Man","Ten weeks, good. How much is it?"],["Receptionist","It's one hundred and twenty pounds. If you're over sixty or a student, it's ninety."],["Man","I'm neither, unfortunately, so one twenty. Can I pay by card?"],["Receptionist","Yes, of course. Can I have your full name?"],["Man","Peter Collins. C-O-L-L-I-N-S."],["Receptionist","And your date of birth?"],["Man","The twenty-second of June, nineteen eighty-eight."],["Receptionist","And your address?"],["Man","Fifteen Station Road, Northfield."],["Receptionist","Thanks. A mobile number?"],["Man","Oh-seven-seven-three-four, five-five-oh, two-one-nine."],["Receptionist","Great. Now, you need to bring your own camera. A phone camera is fine for the first two weeks, but after that you'll need a real camera."],["Man","No problem, I have one."],["Receptionist","The class is in Room 21, in the Arts Building. That's the building with the red door, next to the car park."],["Man","Room 21. And who's the teacher?"],["Receptionist","Her name is Jane Price. She's a professional photographer. She also organises a trip to the coast at the end of the course, but you pay extra for that – about fifteen pounds for the bus."],["Man","Sounds great. Thank you."]],
+g:[{k:"gap",ins:"Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",title:"Northfield College – Enrolment",text:"Course: Photography for [[1]]\nDay: [[2]]\nStart date: 5 October\nLength: [[3]] weeks\nFee: £[[4]]\nName: Peter [[5]]\nDate of birth: 22 [[6]] 1988\nAddress: [[7]] Station Road\nBring: own [[8]]\nRoom: 21, Arts Building (red door, next to the [[9]])\nEnd-of-course trip: to the coast; extra cost about £[[10]]",
+items:[{n:1,a:"Beginners"},{n:2,a:"Tuesday"},{n:3,a:"10|ten"},{n:4,a:"120",why:"£90 is for students and over-60s."},{n:5,a:"Collins"},{n:6,a:"June"},{n:7,a:"15|fifteen"},{n:8,a:"camera"},{n:9,a:"car park"},{n:10,a:"15|fifteen"}]}]},
+{t:"Part 2 · Questions 11–20",ctx:"You will hear a guide giving information to tourists at the start of a walking tour of an old town.",
+script:[["Guide","Good morning, everyone, and welcome to Oldbridge. My name's Anna, and our walking tour today will take about two hours. We'll finish at the river at around twelve o'clock."],["Guide","Before we start, a few things. Please stay together, because the streets in the old town are narrow and busy. If you get lost, just phone the number on your ticket. And please be careful on the stone streets – they can be slippery after rain."],["Guide","Our first stop is the town hall, just opposite us. It was built in 1580, and it's the oldest building in the town. You can go inside for free on weekdays."],["Guide","After that, we'll walk down Market Street to the cathedral. The cathedral is famous for its colourful windows. We'll spend about twenty minutes inside. Please don't take photos with a flash."],["Guide","Then we'll visit the old market. It's open every day except Monday, and it's the best place to buy local cheese and bread. We'll stop there for a fifteen-minute break, so you can have a coffee."],["Guide","Our next stop is the castle. Unfortunately, the castle itself is closed this month for repairs, but we'll walk around the walls and enjoy the view of the town."],["Guide","Finally, we'll go down to the river and see the bridge that gave the town its name. It's eight hundred years old. From there, you can take a boat trip – boats leave every half hour, and tickets cost seven pounds. That's not included in your tour ticket."]],
+g:[{k:"mc",ins:"Choose the correct letter, A, B or C.",items:[{n:11,q:"How long is the walking tour?",o:["one hour","two hours","half a day"],a:"B"},{n:12,q:"What should people do if they get lost?",o:["wait at the river","go back to the town hall","phone the number on the ticket"],a:"C"},{n:13,q:"The town hall",o:["is free to enter on weekdays.","was built in 1850.","is closed for repairs."],a:"A",why:"1580, not 1850; the castle is closed."},{n:14,q:"What are visitors asked not to do in the cathedral?",o:["speak loudly","use a flash","stay longer than 20 minutes"],a:"B"},{n:15,q:"The boat trip",o:["is included in the tour ticket.","leaves every hour.","costs £7."],a:"C"}]},
+{k:"match",ins:"What can visitors do at each place? Choose FIVE answers from the box and write the correct letter, A–G, next to Questions 16–20.",opts:[["A","see colourful windows"],["B","buy cheese and bread"],["C","walk around the walls"],["D","see the oldest building"],["E","see an 800-year-old bridge"],["F","have lunch in a restaurant"],["G","visit a museum"]],
+items:[{n:16,q:"town hall",a:"D"},{n:17,q:"cathedral",a:"A"},{n:18,q:"old market",a:"B"},{n:19,q:"castle",a:"C"},{n:20,q:"river",a:"E"}]}]},
+{t:"Part 3 · Questions 21–30",ctx:"You will hear two students, Omar and Lucy, planning a presentation about transport in their city.",
+script:[["Lucy","OK, Omar, we need to choose a topic for our presentation on transport."],["Omar","How about the new bike-sharing scheme? It started last year."],["Lucy","Good idea. Lots of students use it. What should we include?"],["Omar","First, how it works. You use an app to find a bike, and you pay by the minute."],["Lucy","Right, and then how many people use it. I read that there are about three thousand bikes now."],["Omar","Yes, and more than fifteen thousand people used them last month."],["Lucy","We should also talk about the problems. Some people leave the bikes in the wrong places."],["Omar","And some bikes get damaged. Maybe we can interview the manager of the scheme?"],["Lucy","I tried to email her, but she's on holiday. Let's interview some users instead – maybe ten students."],["Omar","OK. Where should we interview them?"],["Lucy","Outside the library. Lots of bikes are parked there."],["Omar","Good. What about pictures? We need some for the slides."],["Lucy","I'll take some photos on Friday. You could make a map of where the bike stations are."],["Omar","Fine. How long is the presentation?"],["Lucy","Ten minutes, and then five minutes for questions."],["Omar","Should we use videos?"],["Lucy","I'd prefer not to. Last time the video didn't work. Let's just use slides and photos."],["Omar","OK. When shall we practise?"],["Lucy","How about Wednesday afternoon? The presentation is on Thursday morning."],["Omar","Perfect. Wednesday at three, in the study room."]],
+g:[{k:"mc",ins:"Choose the correct letter, A, B or C.",items:[{n:21,q:"What is the topic of their presentation?",o:["the city's buses","a bike-sharing scheme","a new train line"],a:"B"},{n:22,q:"How do people pay for the bikes?",o:["by the minute","by the day","with a monthly card"],a:"A"},{n:23,q:"How many bikes are there now?",o:["3,000","10,000","15,000"],a:"A",why:"15,000 is the number of users last month."},{n:24,q:"Why won't they interview the manager?",o:["She refused.","She's on holiday.","She's too busy."],a:"B"},{n:25,q:"Why doesn't Lucy want to use videos?",o:["They take too long to make.","A video didn't work last time.","The teacher doesn't allow them."],a:"B"}]},
+{k:"gap",ins:"Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",title:"Presentation plan",text:"Problems to mention: bikes left in the wrong places; some bikes get [[26]]\nInterviews: about ten students, outside the [[27]]\nLucy: take photos on [[28]]\nOmar: make a [[29]] of the bike stations\nPractice: Wednesday at [[30]] pm, in the study room",
+items:[{n:26,a:"damaged"},{n:27,a:"library"},{n:28,a:"Friday"},{n:29,a:"map"},{n:30,a:"3|three"}]}]},
+{t:"Part 4 · Questions 31–40",ctx:"You will hear part of a talk about recycling.",
+script:[["Speaker","Good afternoon. Today's talk is about recycling – what happens to the things we put in our recycling bins, and how we can do it better."],["Speaker","Let's start with paper. Paper is one of the easiest materials to recycle. At the recycling centre, it is mixed with water to make a kind of soup called pulp. The pulp is cleaned and dried to make new paper. However, paper can only be recycled about five to seven times, because the fibres become too short."],["Speaker","Glass is different. It can be recycled again and again without becoming weaker. The glass is broken into small pieces, melted at very high temperatures, and made into new bottles and jars. Recycling glass uses much less energy than making new glass from sand."],["Speaker","Plastic is more difficult. There are many different types of plastic, and they must be separated before they can be recycled. In many countries, less than ten per cent of plastic is actually recycled. Much of it is burned or ends up in the sea."],["Speaker","Metal cans, especially aluminium ones, are very valuable. A used can may be recycled and back on a supermarket shelf in only sixty days."],["Speaker","So how can you help? First, always wash food containers before you put them in the bin – dirty items can spoil a whole load. Second, don't put plastic bags in your recycling bin; take them back to the supermarket. And most importantly, remember that recycling is good, but using less is better. Carry a reusable bottle and a shopping bag, and you will produce much less waste."]],
+g:[{k:"gap",ins:"Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",title:"Recycling",text:"Paper\n• mixed with water to make [[31]]\n• can be recycled only 5–7 times – the fibres become too [[32]]\nGlass\n• can be recycled again and again without getting [[33]]\n• broken, [[34]] and made into new bottles\n• uses less [[35]] than making glass from sand\nPlastic\n• many types – must be [[36]] first\n• less than [[37]]% is recycled in many countries\nMetal\n• a can may be back in the shop in [[38]] days\nAdvice\n• [[39]] food containers before recycling\n• take plastic [[40]] back to the supermarket",
+items:[{n:31,a:"pulp"},{n:32,a:"short"},{n:33,a:"weaker"},{n:34,a:"melted"},{n:35,a:"energy"},{n:36,a:"separated"},{n:37,a:"10|ten"},{n:38,a:"60|sixty"},{n:39,a:"wash"},{n:40,a:"bags"}]}]}
+]},
+R:{parts:[
+{t:"Reading Passage 1 · Questions 1–13",sub:"You should spend about 20 minutes on Questions 1–13.",title:"Street food",
+text:["In almost every city in the world, you can buy food in the street. In Bangkok, people sit on small plastic chairs and eat noodle soup at the side of the road. In Mexico City, there are tacos on every corner, and in Istanbul, sellers offer grilled fish sandwiches next to the water. Street food is fast, cheap and often delicious.","Street food is not new. In ancient Rome, many poor people lived in small flats without kitchens, so they bought cooked food from street sellers. In the nineteenth century, workers in London ate hot potatoes and fried fish from carts on their way to the factories.","Today, about 2.5 billion people eat street food every day, according to the United Nations. For many families in poorer countries, it is an important source of cheap meals. It also gives jobs to millions of people, especially women, who can start a small business without much money.","Some people worry that street food is not safe. Sellers may not have clean water, and food can stay in the hot sun for hours. In some cities, the government now gives training to sellers and checks their stalls. In Singapore, for example, street food sellers were moved into special 'hawker centres', which are clean and have running water. Some hawker stalls there have even won international food prizes.","Street food has also become fashionable. In cities like London and New York, food trucks sell everything from Korean barbecue to vegan burgers, and young people share photos of their meals online. Prices, however, are often much higher than in traditional street markets."],
+g:[{k:"tf",ins:"Do the following statements agree with the information given in Reading Passage 1? Write TRUE, FALSE or NOT GIVEN.",
+items:[{n:1,q:"Street food is usually expensive.",a:"FALSE",why:"'fast, cheap'."},{n:2,q:"In ancient Rome, some people had no kitchen at home.",a:"TRUE"},{n:3,q:"London workers in the 1800s bought food from carts.",a:"TRUE"},{n:4,q:"Most street food sellers are men.",a:"NOT GIVEN",why:"It says it gives jobs 'especially' to women, but not that most are women or men."},{n:5,q:"All street food is unsafe.",a:"FALSE",why:"'Some people worry' – and there are clean hawker centres."},{n:6,q:"Hawker centres in Singapore have running water.",a:"TRUE"},{n:7,q:"Food trucks in London are cheaper than traditional markets.",a:"FALSE",why:"'often much higher'."}]},
+{k:"gap",ins:"Complete the sentences below. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage for each answer.",text:"8 In Bangkok, people eat [[8]] at the side of the road.\n9 About [[9]] billion people eat street food every day.\n10 Women can start a small [[10]] without much money.\n11 Sellers may not have [[11]].\n12 Some cities give [[12]] to sellers.\n13 Young people share [[13]] of street food online.",
+items:[{n:8,a:"noodle soup"},{n:9,a:"2.5"},{n:10,a:"business"},{n:11,a:"clean water"},{n:12,a:"training"},{n:13,a:"photos"}]}]},
+{t:"Reading Passage 2 · Questions 14–26",sub:"You should spend about 20 minutes on Questions 14–26.",title:"Teenagers and smartphones",
+text:[["A","Most teenagers in rich countries now own a smartphone. In the UK, around ninety per cent of fifteen-year-olds have one, and many get their first phone at the age of eleven, when they start secondary school."],["B","Parents often give children a phone for safety. They want to be able to call their children and know where they are. Teenagers, on the other hand, mainly use their phones to chat with friends, watch videos and play games."],["C","Phones can be useful for school work. Students can search for information, use dictionary apps and share notes with classmates. Some teachers use online quizzes in class, and students do them on their phones."],["D","However, many experts are worried about the time teenagers spend on screens. A recent survey found that the average teenager uses their phone for more than four hours a day. Some studies suggest that heavy phone use can cause poor sleep and make it harder to concentrate."],["E","Because of this, some countries have banned phones in schools. In France, students under fifteen are not allowed to use phones during the school day. Teachers say pupils now talk to each other more at break time. Other schools let students bring phones but ask them to keep them in their bags."],["F","Experts say the best approach is to teach young people to use phones sensibly. Families can agree on simple rules, for example no phones at dinner or in the bedroom at night. Parents should also set a good example – many teenagers say their parents use their phones too much as well."]],
+g:[{k:"match",ins:"Reading Passage 2 has six paragraphs, A–F. Which paragraph contains the following information? Write the correct letter, A–F.",opts:[["A",""],["B",""],["C",""],["D",""],["E",""],["F",""]],
+items:[{n:14,q:"a country where phones are not allowed in schools",a:"E"},{n:15,q:"how phones can help students learn",a:"C"},{n:16,q:"the age when many children get their first phone",a:"A"},{n:17,q:"possible health effects of using a phone a lot",a:"D"},{n:18,q:"why parents give children phones",a:"B"},{n:19,q:"examples of family rules",a:"F"}]},
+{k:"mc",ins:"Choose the correct letter, A, B or C.",items:[{n:20,q:"What do teenagers mainly use their phones for?",o:["school work","talking to parents","chatting, videos and games"],a:"C"},{n:21,q:"How long does the average teenager use a phone each day?",o:["less than two hours","about two hours","more than four hours"],a:"C"},{n:22,q:"What change have teachers in France noticed?",o:["Pupils get better marks.","Pupils talk to each other more.","Pupils sleep better."],a:"B"}]},
+{k:"gap",ins:"Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",text:"Some schools allow phones but students must keep them in their [[23]]. Experts think young people should learn to use phones [[24]]. For example, a family might agree on no phones at [[25]]. Parents should set a good [[26]].",
+items:[{n:23,a:"bags"},{n:24,a:"sensibly"},{n:25,a:"dinner"},{n:26,a:"example"}]}]},
+{t:"Reading Passage 3 · Questions 27–40",sub:"You should spend about 20 minutes on Questions 27–40.",title:"The power of walking",
+text:["Walking is the simplest kind of exercise. It needs no special clothes, no gym and no training. Yet many people in modern cities walk very little. They drive to work, sit at a desk all day and drive home again. Doctors say this lack of movement is one of the biggest health problems of our time.","Research shows that regular walking has many benefits. People who walk for thirty minutes a day, five days a week, have a lower risk of heart disease. Walking also helps to control weight, makes bones stronger and can improve sleep. In one study, older adults who walked three times a week had better memory after a year than those who did not.","Walking is also good for the mind. A walk in a park or in the countryside can reduce stress and improve mood. Some companies now hold 'walking meetings', where colleagues talk while they walk instead of sitting in an office. They say people have more ideas and the meetings are shorter.","Many people use a phone or a watch to count their steps. A common goal is ten thousand steps a day. Interestingly, this number did not come from science. It was first used in Japan in the 1960s to sell a step counter. Recent studies suggest that even seven thousand steps a day brings most of the health benefits.","Cities can do a lot to encourage walking. Wide pavements, safe road crossings, trees and benches all make people more likely to walk. Some cities have closed streets to cars so that people can walk freely. In these areas, local shops often do better business, because walkers stop and look in windows more than drivers do.","The message from experts is clear: you don't need to run a marathon to be healthy. Walking a little more every day – to the shops, up the stairs, or around the park after dinner – can make a real difference."],
+g:[{k:"mc",ins:"Choose the correct letter, A, B or C.",items:[{n:27,q:"According to doctors, a big health problem today is",o:["too much exercise.","not moving enough.","walking in cities."],a:"B"},{n:28,q:"In the study, older adults who walked three times a week",o:["lost weight.","had better memory.","slept less."],a:"B"},{n:29,q:"What is said about walking meetings?",o:["They are longer.","People have more ideas.","They are only for managers."],a:"B"},{n:30,q:"Where did the goal of 10,000 steps come from?",o:["a scientific study","an advertisement for a product","a doctor in Europe"],a:"B",why:"'to sell a step counter'."}]},
+{k:"yn",ins:"Do the following statements agree with the views of the writer in Reading Passage 3? Write YES, NO or NOT GIVEN.",
+items:[{n:31,q:"You need special equipment to walk for exercise.",a:"NO"},{n:32,q:"Seven thousand steps a day may be enough for good health.",a:"YES"},{n:33,q:"Walking is better exercise than swimming.",a:"NOT GIVEN"},{n:34,q:"People must run long distances to be healthy.",a:"NO"}]},
+{k:"gap",ins:"Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",text:"35 Walking for thirty minutes a day lowers the risk of [[35]].\n36 Walking can make [[36]] stronger.\n37 A walk in a park can reduce [[37]].\n38 Wide pavements and safe road [[38]] encourage walking.\n39 In car-free streets, local shops often do better [[39]].\n40 Walkers look in [[40]] more than drivers.",
+items:[{n:35,a:"heart disease"},{n:36,a:"bones"},{n:37,a:"stress"},{n:38,a:"crossings"},{n:39,a:"business"},{n:40,a:"windows"}]}]}
+]},
+W:{t1:{prompt:"**WRITING TASK 1** — You should spend about 20 minutes on this task.\n\nThe table below shows the number of visitors (in thousands) to four places in a city in 2015 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+chart:{type:"table",title:"Visitors to four places in a city (thousands)",head:["Place","2015","2020"],rows:[["Zoo","300","250"],["City park","500","700"],["Science museum","200","350"],["Castle","400","400"]]},
+model:"The table shows how many people visited four places in a city in 2015 and 2020. The numbers are in thousands.\n\nOverall, the city park was the most popular place in both years, and it also had the biggest increase. The zoo was the only place where visitor numbers fell.\n\nIn 2015, the park had 500,000 visitors, and this rose to 700,000 in 2020, an increase of 200,000. The science museum also became more popular: its visitors went up from 200,000 to 350,000, so it grew by 150,000.\n\nIn contrast, the number of people who went to the zoo decreased from 300,000 to 250,000. The castle had exactly the same number of visitors in both years, 400,000, so it stayed in second place. However, by 2020 it was much closer to the science museum than it had been five years earlier.\n\nIn short, outdoor and science attractions grew, while the zoo became less popular and the castle did not change.\n\n(160 words)",
+note:"**Why this works**: a table has many numbers – the overview chooses the most important: the most popular place, the biggest rise, the only fall. Numbers are written as 500,000 because the table says 'thousands'. *In contrast* links the two groups."},
+t2:{prompt:"**WRITING TASK 2** — You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nSome people think that cars should not be allowed in city centres.\n\nTo what extent do you agree or disagree?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+model:"In many cities, the centre is full of cars, noise and pollution. For this reason, some people believe that cars should be banned from city centres completely. I mostly agree with this idea, although I think there should be some exceptions.\n\nThe main reason I agree is health. Cars produce air pollution, which causes breathing problems, especially for children and older people. If there were no cars in the centre, the air would be cleaner and people would walk or cycle more, which is also good exercise. For example, several European cities have closed central streets to cars, and people there say the area is quieter and more pleasant.\n\nSecondly, a car-free centre is safer and better for business. Without traffic, pedestrians can cross the street without danger, and families can relax. Shops and cafés often do better, because people stay longer and walk past more windows.\n\nHowever, a complete ban could cause problems. Some people cannot walk far, for example disabled or elderly people, and shops need deliveries. Therefore, I believe cities should allow some vehicles, such as taxis for disabled people, delivery vans in the early morning and emergency vehicles at all times. Cities also need good public transport, such as frequent buses and safe bike lanes, so that people can still reach the centre easily and cheaply.\n\nIn conclusion, I agree that most cars should not be allowed in city centres, because this makes them healthier, safer and more pleasant. However, there must be exceptions and good buses or trains for people who need them.\n\n(258 words)",
+note:"**Why this works**: *To what extent* allows a partly-agree answer – stated clearly in the introduction and kept the same in the conclusion. Each paragraph has one main idea, a reason and an example. The third paragraph shows the limits of the opinion."}},
+S:{p1:{topic:"Topic: Transport",q:["How do you usually travel around your town?","Is public transport good where you live?","Do you like travelling by car?","Did you use the same transport when you were a child?"],
+model:"**Q: How do you usually travel around your town?** — Mostly by bus, because it's cheap and the bus stop is right outside my building. If I'm in a hurry, I sometimes take a taxi, but that's quite expensive.\n\n**Q: Is public transport good where you live?** — It's OK, but not perfect. The buses are frequent, but in rush hour they're really crowded and slow because of the traffic jams. I think the city needs more metro lines."},
+p2:{card:"**Describe a useful object that you own.**\n\nYou should say:\n- what it is\n- when and where you got it\n- how you use it\n\nand explain why it is useful for you.",follow:["Would you lend it to a friend?"],
+model:"I'm going to talk about my laptop, which is probably the most useful thing I own.\n\nI got it about two years ago, when I started university. My parents gave me some money for my birthday, and I added my own savings and bought it in a big electronics shop in the city centre. It's quite light and thin, with a silver case.\n\nI use it every day. I write my assignments on it, attend online classes, and of course I use it to practise English – I watch videos, do listening tests and keep my vocabulary notebook on it. In the evening, I sometimes stream films or chat with my cousins who live abroad.\n\nIt's useful for me because it lets me study anywhere – at home, in the library or in a café. Before I had it, I had to use the computers at the university, and I often had to wait. Now I can organise my time much better. The only problem is that the battery doesn't last very long any more, so I always carry my charger."},
+p3:{topic:"Discussion: technology in daily life",q:["What technology do people use most in your country?","Has technology made life easier or more stressful?","Should children use computers at school?","What technology do you think we will use in the future?"],
+model:"**Q: Has technology made life easier or more stressful?** — Both, really. It's easier in many ways – we can pay bills, shop and study online, which saves a lot of time. But it can also be stressful, because people feel they must answer messages all the time, even at night.\n\n**Q: What technology do you think we will use in the future?** — I think cars will drive themselves, and we'll probably talk to computers more than we type. Maybe smart glasses will replace phones, although I'm not sure people will want to wear them all day."}}
+});
+B.mocks.push({id:"m4",t:"Mock Test 4 (Foundation)",
+L:{parts:[
+{t:"Part 1 · Questions 1–10",ctx:"You will hear a woman reporting a lost bag at a railway station.",
+script:[["Officer","Lost property office. How can I help you?"],["Woman","Hello. I left my bag on a train this morning."],["Officer","I'm sorry to hear that. Which train was it?"],["Woman","The eight fifteen from Hilltown. I got off here at nine o'clock."],["Officer","OK. Can you describe the bag?"],["Woman","It's a black backpack – quite small. It has a red stripe on the front."],["Officer","And what was inside?"],["Woman","My laptop, a blue notebook and an umbrella. Oh, and my keys – no, wait, the keys are in my pocket. Sorry."],["Officer","No problem. Laptop, notebook, umbrella. Was there anything with your name on it?"],["Woman","Yes, the notebook has my name inside."],["Officer","Good. Where were you sitting?"],["Woman","In the second carriage, near the door. I put the bag on the shelf above my seat."],["Officer","Right. Nothing has come in yet, but trains are checked at the end of the line. Can I have your name?"],["Woman","Sara Hughes. H-U-G-H-E-S."],["Officer","And a contact number?"],["Woman","Oh-seven-nine-oh-one, two-two-six, four-eight-five."],["Officer","If we find it, we'll call you. You'll need to come here to collect it, and bring some photo ID, like a driving licence."],["Woman","What time are you open?"],["Officer","Monday to Saturday, from seven a.m. to seven p.m. We're closed on Sundays."],["Woman","And is there a charge?"],["Officer","There's a small fee of three pounds when you collect an item."],["Woman","OK. Thank you very much."]],
+g:[{k:"gap",ins:"Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",title:"Lost property report",text:"Train: the [[1]] from Hilltown\nType of bag: small black [[2]] with a red stripe\nContents: laptop, blue [[3]], [[4]]\nSeat: [[5]] carriage, near the door\nBag was on the [[6]] above the seat\nName: Sara [[7]]\nTo collect: bring photo ID, e.g. a driving [[8]]\nClosed on: [[9]]\nFee: £[[10]]",
+items:[{n:1,a:"8.15|8:15|eight fifteen"},{n:2,a:"backpack"},{n:3,a:"notebook"},{n:4,a:"umbrella",why:"The keys are in her pocket."},{n:5,a:"second|2nd"},{n:6,a:"shelf"},{n:7,a:"Hughes"},{n:8,a:"licence|license"},{n:9,a:"Sunday|Sundays"},{n:10,a:"3|three"}]}]},
+{t:"Part 2 · Questions 11–20",ctx:"You will hear a manager talking to new staff on their first day at a supermarket.",
+script:[["Manager","Good morning, everyone, and welcome to FreshMart. I'm Diane, the store manager. Today is your first day, so I'll explain how things work."],["Manager","First, your hours. Most of you will work in shifts. The morning shift is from six until two, and the afternoon shift is from two until ten. Your timetable is sent to you every Friday by text message, for the following week."],["Manager","You'll each get two uniforms – a green shirt and a cap. Please wash them yourself and wear them every day. You don't need to wear the cap if you work at the checkout."],["Manager","Break times: on an eight-hour shift, you get a thirty-minute break for lunch and two short breaks of ten minutes. The staff room is upstairs, and there's a fridge and a microwave you can use. Please don't eat on the shop floor."],["Manager","Now, a few things about safety. If you see something on the floor, like spilled milk, clean it up immediately or call a colleague. Never block the fire exits with boxes. And when you lift heavy boxes, bend your knees, not your back."],["Manager","Finally, training. This week you'll spend two days with an experienced colleague. On Wednesday there's a training session about the checkout machines, and on Thursday about food safety. If you have any questions, ask your team leader. Their names are on the board in the staff room."]],
+g:[{k:"mc",ins:"Choose the correct letter, A, B or C.",items:[{n:11,q:"When does the afternoon shift finish?",o:["2 pm","6 pm","10 pm"],a:"C"},{n:12,q:"How do staff get their timetable?",o:["by email","by text message","on the board"],a:"B",why:"The board has team leaders' names."},{n:13,q:"Who doesn't need to wear the cap?",o:["staff at the checkout","staff on the morning shift","team leaders"],a:"A"},{n:14,q:"How long is the lunch break on an eight-hour shift?",o:["10 minutes","20 minutes","30 minutes"],a:"C"},{n:15,q:"Where can staff eat?",o:["on the shop floor","in the staff room","outside the store"],a:"B"}]},
+{k:"gap",ins:"Complete the notes below. Write ONE WORD ONLY for each answer.",title:"Safety and training",text:"• clean up anything on the [[16]] immediately\n• never block the fire [[17]]\n• lift heavy boxes with your [[18]], not your back\n• Wednesday training: checkout [[19]]\n• Thursday training: food [[20]]",
+items:[{n:16,a:"floor"},{n:17,a:"exits"},{n:18,a:"knees"},{n:19,a:"machines"},{n:20,a:"safety"}]}]},
+{t:"Part 3 · Questions 21–30",ctx:"You will hear a student, Jack, talking to a careers adviser about a job interview.",
+script:[["Adviser","Hi Jack. You said you have a job interview next week?"],["Jack","Yes, at a hotel. It's a part-time job at the reception desk."],["Adviser","Great. Have you looked at the hotel's website?"],["Jack","Not yet. Should I?"],["Adviser","Definitely. Find out how big it is and what kind of guests stay there. They will probably ask why you want to work for them."],["Jack","OK. I'm a bit nervous about the questions."],["Adviser","That's normal. Common questions are: tell us about yourself, why do you want this job, and what are your strengths. Prepare an answer for each one and practise saying it out loud."],["Jack","What should I say about my strengths?"],["Adviser","Think about the job. Receptionists need to be friendly and organised. Have you done anything like that?"],["Jack","Well, I helped at my school's open day. I welcomed parents and answered their questions."],["Adviser","Perfect – that's a good example of being friendly and communicating well."],["Jack","And what should I wear?"],["Adviser","Something smart. You don't need a suit, but no jeans or trainers."],["Jack","OK. What if they ask about my weaknesses?"],["Adviser","Be honest, but show you're improving. For example, you could say you're not very confident speaking on the phone, but you're practising."],["Jack","That's true, actually. Should I ask them questions too?"],["Adviser","Yes, always ask one or two. For example, ask about training, or what a typical day is like. Don't ask about the pay in the first interview."],["Jack","Got it. And how early should I arrive?"],["Adviser","About ten minutes before. Not too early, and never late. Check the journey the day before."]],
+g:[{k:"mc",ins:"Choose the correct letter, A, B or C.",items:[{n:21,q:"What job is Jack applying for?",o:["hotel receptionist","hotel manager","waiter"],a:"A"},{n:22,q:"Why should Jack look at the website?",o:["to find the pay","to learn about the hotel","to see the interview time"],a:"B"},{n:23,q:"What example does Jack give of his strengths?",o:["working in a shop","helping at a school open day","answering phones"],a:"B"},{n:24,q:"What should Jack wear?",o:["a suit","jeans and trainers","something smart"],a:"C"},{n:25,q:"What weakness could Jack mention?",o:["speaking on the phone","being late","using computers"],a:"A"}]},
+{k:"gap",ins:"Complete the notes below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",title:"Interview tips",text:"• prepare answers and practise saying them [[26]]\n• receptionists must be friendly and [[27]]\n• ask about training or a [[28]]\n• don't ask about the [[29]] in the first interview\n• arrive about [[30]] minutes early",
+items:[{n:26,a:"out loud|aloud"},{n:27,a:"organised|organized"},{n:28,a:"typical day"},{n:29,a:"pay"},{n:30,a:"10|ten"}]}]},
+{t:"Part 4 · Questions 31–40",ctx:"You will hear part of a talk about community gardens in cities.",
+script:[["Speaker","Today I'm going to talk about community gardens – places in cities where local people grow vegetables, fruit and flowers together."],["Speaker","Community gardens are often built on land that nobody is using, for example an empty space between buildings, or even the roof of a car park. The land is usually owned by the city, and a group of neighbours asks permission to use it."],["Speaker","How do they work? Usually, the garden is divided into small areas called plots. Each family or person looks after one plot, and they pay a small amount each year – in our city it's about twenty pounds. The money is used to buy tools and seeds that everyone shares."],["Speaker","There are many benefits. First, people can eat fresh vegetables that they grew themselves, which is good for their health and saves money. Second, gardening is good exercise, and many people say it helps them to feel less stressed."],["Speaker","But perhaps the most important benefit is social. In big cities, many people don't know their neighbours. In a community garden, people of different ages and from different countries work side by side. Older gardeners teach younger ones, and people share recipes and seeds from home."],["Speaker","Gardens also help nature. They give homes to birds and insects, especially bees, and plants help to keep the city cooler in summer."],["Speaker","Of course, there are some challenges. The biggest one is water – gardens need a lot in summer. Some gardens collect rainwater from roofs. Another problem is that some people take a plot and then don't look after it, so many gardens now have a waiting list and simple rules."]],
+g:[{k:"gap",ins:"Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",title:"Community gardens",text:"Where\n• on unused land, e.g. between buildings or on the [[31]] of a car park\n• land usually owned by the [[32]]\nHow they work\n• garden divided into [[33]]\n• yearly cost: about £[[34]]\n• money pays for shared tools and [[35]]\nBenefits\n• fresh vegetables – healthy and saves [[36]]\n• exercise; less [[37]]\n• social: older gardeners [[38]] younger ones\n• homes for birds and insects\nChallenges\n• [[39]] – some gardens collect rain\n• unused plots – many gardens have a waiting [[40]]",
+items:[{n:31,a:"roof"},{n:32,a:"city"},{n:33,a:"plots"},{n:34,a:"20|twenty"},{n:35,a:"seeds"},{n:36,a:"money"},{n:37,a:"stress|stressed"},{n:38,a:"teach"},{n:39,a:"water"},{n:40,a:"list"}]}]}
+]},
+R:{parts:[
+{t:"Reading Passage 1 · Questions 1–13",sub:"You should spend about 20 minutes on Questions 1–13.",title:"A day in the life of a hospital nurse",
+text:["Maria Lopez is a nurse in the children's ward of a large city hospital. She has worked there for seven years. 'People think nurses just give medicine,' she says, 'but the job is much more than that.'","Maria works in shifts of twelve hours. This week she is on the day shift, which starts at seven in the morning. The first thing she does is a meeting with the night nurses, who tell her about each patient: who slept badly, who has a fever and who is going home today.","Then she starts her round. She checks each child's temperature and blood pressure, gives them their medicine and writes everything on the computer. 'Writing notes takes a lot of time,' she says, 'but it is very important, because the next nurse must know exactly what happened.'","A big part of her job is talking to parents. Many of them are worried and tired. 'I explain what the doctors are doing in simple words, and I try to make them feel calm,' she says. She also plays with the children, because it helps them to feel less afraid.","The job is not easy. Maria is on her feet almost all day, and she often has no time for a proper lunch break. Working at night and at weekends can be difficult for her family life. The pay, she says, could be better.","So why does she do it? 'When a child who was very ill leaves the hospital with a big smile, I know my work is worth it,' Maria says. Her advice for young people who want to become nurses: 'You need to be patient, kind and good at working in a team. And you need comfortable shoes!'"],
+g:[{k:"tf",ins:"Do the following statements agree with the information given in Reading Passage 1? Write TRUE, FALSE or NOT GIVEN.",
+items:[{n:1,q:"Maria has worked in the children's ward for seven years.",a:"TRUE"},{n:2,q:"Maria's shifts are eight hours long.",a:"FALSE",why:"Twelve hours."},{n:3,q:"Maria starts her day with a meeting.",a:"TRUE"},{n:4,q:"Maria thinks writing notes is not important.",a:"FALSE"},{n:5,q:"Most parents are angry with the nurses.",a:"NOT GIVEN",why:"They are worried and tired; anger isn't mentioned."},{n:6,q:"Maria always has a long lunch break.",a:"FALSE"},{n:7,q:"Maria wants to become a doctor.",a:"NOT GIVEN"}]},
+{k:"gap",ins:"Complete the sentences below. Choose ONE WORD ONLY from the passage for each answer.",text:"8 The night nurses tell Maria which children have a [[8]].\n9 Maria writes all the information on the [[9]].\n10 She explains the doctors' work in [[10]] words.\n11 Playing with the children helps them feel less [[11]].\n12 Maria thinks the [[12]] could be better.\n13 Nurses need to be good at working in a [[13]].",
+items:[{n:8,a:"fever"},{n:9,a:"computer"},{n:10,a:"simple"},{n:11,a:"afraid"},{n:12,a:"pay"},{n:13,a:"team"}]}]},
+{t:"Reading Passage 2 · Questions 14–26",sub:"You should spend about 20 minutes on Questions 14–26.",title:"Learning to cook online",
+text:[["A","Twenty years ago, if you wanted to learn to cook, you asked a family member, bought a cookbook or went to a class. Today, millions of people learn from short videos on their phones."],["B","Cooking videos are very popular. Some cooking channels have more than ten million followers, and the most popular recipe videos have been watched hundreds of millions of times. Many of the best-known online cooks are not professional chefs – they are ordinary people who film themselves in their home kitchens."],["C","Videos have several advantages over books. You can see exactly how thick a sauce should be, or how to cut an onion quickly. You can stop the video, go back and watch a difficult step again. And most videos are free."],["D","However, not all online recipes are good. Some videos are made to look exciting rather than to teach, and the food may not taste as good as it looks. Professional chefs also say that some videos give wrong information about food safety, such as how long to cook chicken."],["E","Online cooking has also changed what people eat. Dishes from other countries have become popular around the world after appearing in viral videos. A simple pasta dish from one country, for example, can suddenly appear on dinner tables everywhere."],["F","Cooking teachers say videos are a good start, but practice is the most important thing. 'Watch the video once, then turn it off and try,' says one teacher. 'You learn more from your own mistakes than from watching someone else.'"]],
+g:[{k:"match",ins:"Reading Passage 2 has six paragraphs, A–F. Choose the correct heading for each paragraph from the list of headings below.",opts:[["i","Problems with some videos"],["ii","How people learned in the past"],["iii","Why videos are better than books"],["iv","Food from around the world"],["v","Learning by doing"],["vi","Ordinary people become famous cooks"],["vii","How to become a chef"]],
+items:[{n:14,q:"Paragraph A",a:"ii"},{n:15,q:"Paragraph B",a:"vi"},{n:16,q:"Paragraph C",a:"iii"},{n:17,q:"Paragraph D",a:"i"},{n:18,q:"Paragraph E",a:"iv"},{n:19,q:"Paragraph F",a:"v"}]},
+{k:"mc",ins:"Choose the correct letter, A, B or C.",items:[{n:20,q:"Many well-known online cooks are",o:["professional chefs.","ordinary people.","cooking teachers."],a:"B"},{n:21,q:"One advantage of videos is that you can",o:["ask the cook questions.","watch a step again.","buy the ingredients online."],a:"B"},{n:22,q:"Professional chefs worry that some videos",o:["are too long.","give wrong information about food safety.","are too expensive."],a:"B"}]},
+{k:"gap",ins:"Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",text:"Some cooking videos are made to look [[23]] rather than to teach. After appearing in [[24]] videos, dishes from other countries can become popular. Teachers say the most important thing is [[25]], and that you learn more from your own [[26]].",
+items:[{n:23,a:"exciting"},{n:24,a:"viral"},{n:25,a:"practice"},{n:26,a:"mistakes"}]}]},
+{t:"Reading Passage 3 · Questions 27–40",sub:"You should spend about 20 minutes on Questions 27–40.",title:"Early birds and night owls",
+text:["Some people jump out of bed at six in the morning, full of energy. Others can hardly open their eyes before nine but feel wide awake at midnight. Scientists call these different patterns 'chronotypes'. People who like mornings are often called 'early birds', and those who prefer evenings are 'night owls'.","Our chronotype is controlled by a kind of clock inside the body. This clock tells us when to feel sleepy and when to feel awake. Research suggests that it is partly decided by our genes, so it can run in families. If your parents are night owls, there is a good chance that you are too.","Age also plays a part. Young children are usually early birds – as many parents know! During the teenage years, the body clock moves later, so many teenagers find it hard to fall asleep before eleven and hard to get up for school. Then, as people get older, they slowly become early birds again.","Modern life is mostly organised for early birds. Schools and offices usually start at eight or nine in the morning. As a result, night owls often do not get enough sleep during the week and try to sleep late at the weekend. Some scientists call this 'social jet lag', because it is like flying to a different time zone every weekend.","Because of this, some schools have tried starting the day later. In several studies, when schools started an hour later, students slept more, arrived on time more often and were less tired in class. Some companies also let employees choose their own working hours, as long as they finish their work.","Is one chronotype better than the other? Not really. Early birds may find it easier to fit into a normal working day, but night owls are not lazy – their bodies simply work on a different timetable. The best advice is to know your own body clock and, where possible, to plan important tasks for the time of day when you feel most awake."],
+g:[{k:"mc",ins:"Choose the correct letter, A, B or C.",items:[{n:27,q:"What is a 'chronotype'?",o:["a type of alarm clock","a person's natural sleep pattern","a sleep illness"],a:"B"},{n:28,q:"According to the passage, chronotype is partly decided by",o:["our genes.","our food.","our job."],a:"A"},{n:29,q:"What happens to many teenagers?",o:["They become early birds.","Their body clock moves later.","They need less sleep."],a:"B"},{n:30,q:"'Social jet lag' happens when people",o:["fly to another country.","sleep at different times at the weekend.","work at night."],a:"B"}]},
+{k:"yn",ins:"Do the following statements agree with the views of the writer in Reading Passage 3? Write YES, NO or NOT GIVEN.",
+items:[{n:31,q:"Night owls are lazy.",a:"NO"},{n:32,q:"Modern life is mostly organised for early birds.",a:"YES"},{n:33,q:"Early birds earn more money than night owls.",a:"NOT GIVEN"},{n:34,q:"People should plan important tasks for when they feel most awake.",a:"YES"}]},
+{k:"gap",ins:"Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",text:"35 A clock inside the body tells us when to feel [[35]] and when to feel awake.\n36 Being a night owl can run in [[36]].\n37 Young children are usually [[37]].\n38 Night owls often try to sleep late at the [[38]].\n39 When schools started later, students were less [[39]] in class.\n40 Some companies let employees choose their own [[40]].",
+items:[{n:35,a:"sleepy"},{n:36,a:"families"},{n:37,a:"early birds"},{n:38,a:"weekend"},{n:39,a:"tired"},{n:40,a:"working hours"}]}]}
+]},
+W:{t1:{prompt:"**WRITING TASK 1** — You should spend about 20 minutes on this task.\n\nThe line graph below shows the percentage of people in one country who bought three types of product online between 2005 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+chart:{type:"svg",svg:"<svg viewBox=\"0 0 360 260\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"11\"><line x1=\"45\" y1=\"210\" x2=\"330\" y2=\"210\" stroke=\"#ddd\"/><text x=\"39\" y=\"214\" text-anchor=\"end\">0</text><line x1=\"45\" y1=\"183\" x2=\"330\" y2=\"183\" stroke=\"#ddd\"/><text x=\"39\" y=\"187\" text-anchor=\"end\">10</text><line x1=\"45\" y1=\"156\" x2=\"330\" y2=\"156\" stroke=\"#ddd\"/><text x=\"39\" y=\"160\" text-anchor=\"end\">20</text><line x1=\"45\" y1=\"129\" x2=\"330\" y2=\"129\" stroke=\"#ddd\"/><text x=\"39\" y=\"133\" text-anchor=\"end\">30</text><line x1=\"45\" y1=\"101\" x2=\"330\" y2=\"101\" stroke=\"#ddd\"/><text x=\"39\" y=\"105\" text-anchor=\"end\">40</text><line x1=\"45\" y1=\"74\" x2=\"330\" y2=\"74\" stroke=\"#ddd\"/><text x=\"39\" y=\"78\" text-anchor=\"end\">50</text><line x1=\"45\" y1=\"47\" x2=\"330\" y2=\"47\" stroke=\"#ddd\"/><text x=\"39\" y=\"51\" text-anchor=\"end\">60</text><line x1=\"45\" y1=\"20\" x2=\"330\" y2=\"20\" stroke=\"#ddd\"/><text x=\"39\" y=\"24\" text-anchor=\"end\">70</text><text x=\"45\" y=\"226\" text-anchor=\"middle\">2005</text><text x=\"140\" y=\"226\" text-anchor=\"middle\">2010</text><text x=\"235\" y=\"226\" text-anchor=\"middle\">2015</text><text x=\"330\" y=\"226\" text-anchor=\"middle\">2020</text><text x=\"12\" y=\"115\" transform=\"rotate(-90 12 115)\" text-anchor=\"middle\">%</text><polyline points=\"45,183 140,142 235,88 330,47\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\"/><circle cx=\"45\" cy=\"183\" r=\"3\" fill=\"#2563eb\"/><circle cx=\"140\" cy=\"142\" r=\"3\" fill=\"#2563eb\"/><circle cx=\"235\" cy=\"88\" r=\"3\" fill=\"#2563eb\"/><circle cx=\"330\" cy=\"47\" r=\"3\" fill=\"#2563eb\"/><rect x=\"60\" y=\"240\" width=\"12\" height=\"4\" fill=\"#2563eb\"/><text x=\"76\" y=\"245\">Clothes</text><polyline points=\"45,196 140,188 235,169 330,115\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2.5\"/><circle cx=\"45\" cy=\"196\" r=\"3\" fill=\"#16a34a\"/><circle cx=\"140\" cy=\"188\" r=\"3\" fill=\"#16a34a\"/><circle cx=\"235\" cy=\"169\" r=\"3\" fill=\"#16a34a\"/><circle cx=\"330\" cy=\"115\" r=\"3\" fill=\"#16a34a\"/><rect x=\"155\" y=\"240\" width=\"12\" height=\"4\" fill=\"#16a34a\"/><text x=\"171\" y=\"245\">Food</text><polyline points=\"45,129 140,101 235,88 330,101\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.5\"/><circle cx=\"45\" cy=\"129\" r=\"3\" fill=\"#dc2626\"/><circle cx=\"140\" cy=\"101\" r=\"3\" fill=\"#dc2626\"/><circle cx=\"235\" cy=\"88\" r=\"3\" fill=\"#dc2626\"/><circle cx=\"330\" cy=\"101\" r=\"3\" fill=\"#dc2626\"/><rect x=\"250\" y=\"240\" width=\"12\" height=\"4\" fill=\"#dc2626\"/><text x=\"266\" y=\"245\">Books</text></svg>",title:"People who bought products online (%), 2005–2020"},
+model:"The line graph shows the percentage of people in one country who bought clothes, food and books online from 2005 to 2020.\n\nOverall, buying clothes and food online became much more popular during this period, while buying books online first rose and then fell slightly. By the end of the period, clothes were the most popular product to buy online.\n\nIn 2005, books were the most common online purchase, at 30 per cent, compared with only 10 per cent for clothes and 5 per cent for food. Book buying increased to 45 per cent in 2015, but then it went down to 40 per cent in 2020.\n\nThe number of people buying clothes online grew very quickly. It rose from 10 per cent to 45 per cent in 2015, and reached 60 per cent in 2020. Online food shopping grew slowly at first, to only 15 per cent in 2015, but then it rose sharply to 35 per cent in the last five years.\n\n(164 words)",
+note:"**Why this works**: the overview gives the general direction of all three lines and the top product at the end. Each body paragraph follows one or two lines from start to end with key numbers. Notice *grew very quickly, rose sharply, at first, in the last five years*."},
+t2:{prompt:"**WRITING TASK 2** — You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nNowadays, many people learn skills such as cooking or languages from online videos instead of taking classes with a teacher.\n\nWhat are the advantages and disadvantages of this?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+model:"Today, it is possible to learn almost anything from videos on the internet, from cooking a simple meal to speaking a new language. As a result, many people now choose online videos instead of classes with a teacher. This essay will look at the advantages and disadvantages of this change.\n\nThe biggest advantage of online videos is that they are usually free or very cheap. Classes can be expensive, so videos allow people with little money to learn new skills. Secondly, videos are flexible. Learners can watch them at any time and in any place, and they can stop and repeat difficult parts as many times as they need. For example, a busy parent can watch a short language lesson on the bus to work.\n\nOn the other hand, there are some important disadvantages. Firstly, there is nobody to correct your mistakes. If you practise a language alone, you may repeat the same error for months without knowing it. Furthermore, it can be difficult to stay motivated. In a class, you have a fixed time and a teacher who expects you to come, but with videos it is easy to stop after a few weeks. Finally, the quality of online videos is not always good, and some of them give wrong information.\n\nTo sum up, online videos are cheap and convenient, but learners may lose the feedback and motivation that a teacher provides. In my view, the best way is to combine the two: use videos for extra practice, but have a teacher for guidance.\n\n(255 words)",
+note:"**Why this works**: balanced body paragraphs (2 advantages, 3 disadvantages), each with a reason, plus one concrete example. The conclusion summarises both sides and gives a practical opinion. Useful phrases: *As a result, allow people to, as many times as they need, without knowing it*."}},
+S:{p1:{topic:"Topic: Work or studies",q:["Do you work or are you a student?","What do you like about your job or studies?","Is there anything you would like to change about it?","What job would you like to do in the future?"],
+model:"**Q: What do you like about your job or studies?** — I'm studying accounting, and what I like most is that it's very practical. Every week we work with real examples from companies, so I can see how I'll use it in a job. Also, my classmates are really friendly.\n\n**Q: What job would you like to do in the future?** — I'd love to work for an international company, maybe in another country. That's one reason I'm learning English – I think it will open a lot of doors for me."},
+p2:{card:"**Describe a person who helped you learn something.**\n\nYou should say:\n- who the person is\n- what they helped you learn\n- how they helped you\n\nand explain how you felt about their help.",follow:["Do you still see this person?"],
+model:"I'd like to talk about my uncle, who taught me how to swim when I was about ten years old.\n\nMy uncle is my mother's younger brother. He's a very calm and patient person, and he has always loved sport, especially swimming. When I was a child, I was really afraid of water – I wouldn't even put my face in the pool.\n\nOne summer, he decided to help me. He took me to a small, quiet pool near his house three times a week. At first, we just played games in the shallow water, so I could get used to it. Then he taught me how to breathe properly and how to float on my back. He never shouted or laughed at me, even when I made mistakes, and he always said something positive.\n\nBy the end of the summer, I could swim a whole length of the pool. I felt so proud of myself, and really grateful to him. Now swimming is one of my favourite ways to keep fit, and I always remember that it started with his help and patience."},
+p3:{topic:"Discussion: learning and teachers",q:["What makes a good teacher?","Is it better to learn alone or in a group?","Will computers replace teachers in the future?","What skills should young people learn outside school?"],
+model:"**Q: What makes a good teacher?** — I think the most important thing is patience. A good teacher explains things in different ways until students understand. They should also be enthusiastic, because if the teacher loves the subject, the students usually enjoy it too.\n\n**Q: Will computers replace teachers in the future?** — I don't think so, at least not completely. Computers will probably do more of the practice and testing, but students still need a person to motivate them and to help with problems that aren't in the book."}}
+});
+B.mocks.push({id:"m5",t:"Mock Test 5 (Foundation)",
+L:{parts:[
+{t:"Part 1 · Questions 1–10",ctx:"You will hear a man registering at a doctors' surgery.",
+script:[["Receptionist","Good morning, Riverside Medical Centre."],["Man","Hello. I've just moved to the area and I'd like to register with a doctor."],["Receptionist","Of course. I'll take some details now. What's your name?"],["Man","David Okafor. That's O-K-A-F-O-R."],["Receptionist","Thank you. And your date of birth?"],["Man","The ninth of March, nineteen ninety-five."],["Receptionist","And your new address?"],["Man","Twenty-seven Mill Lane."],["Receptionist","Is that near the park?"],["Man","Yes, just behind it."],["Receptionist","OK. What's your job?"],["Man","I'm a teacher – I teach maths at the secondary school."],["Receptionist","Do you have any health problems we should know about?"],["Man","I have asthma, but it's not serious. I use an inhaler sometimes."],["Receptionist","Asthma. And are you allergic to any medicine?"],["Man","Not that I know of. No."],["Receptionist","Fine. Now, all new patients have a short health check with the nurse. Can you come on Monday at ten?"],["Man","Monday is difficult because of work. Is there anything on Saturday?"],["Receptionist","We're open on Saturday mornings. How about Saturday at nine fifteen?"],["Man","Perfect."],["Receptionist","Please bring a letter or bill with your new address on it. And if you can, a list of any medicine you take."],["Man","OK. And how do I make appointments in future?"],["Receptionist","The easiest way is online, on our website. You can also phone after eight a.m."]],
+g:[{k:"gap",ins:"Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",title:"New patient registration",text:"Surname: [[1]]\nDate of birth: 9 [[2]] 1995\nAddress: [[3]] Mill Lane (behind the [[4]])\nJob: [[5]] teacher\nHealth problem: [[6]]\nAllergies: none\nHealth check with the [[7]]\nDay and time: [[8]] at 9.15 am\nBring: a letter or [[9]] with new address\nFuture appointments: book on the [[10]] or by phone",
+items:[{n:1,a:"Okafor"},{n:2,a:"March"},{n:3,a:"27|twenty-seven"},{n:4,a:"park"},{n:5,a:"maths|math"},{n:6,a:"asthma"},{n:7,a:"nurse"},{n:8,a:"Saturday",why:"Monday is difficult because of work."},{n:9,a:"bill"},{n:10,a:"website"}]}]},
+{t:"Part 2 · Questions 11–20",ctx:"You will hear a librarian talking about changes at the town library.",
+script:[["Librarian","Hello and thanks for coming. As you know, the library was closed for three months while we made some changes. I'd like to tell you about what's new."],["Librarian","First, our opening hours are longer. We now open at nine instead of ten, and on Thursdays we stay open until eight in the evening."],["Librarian","Membership is still free. And you can now borrow twelve books at a time, not eight like before. You can keep them for three weeks."],["Librarian","Now, the building. When you come in, the information desk is straight ahead. The children's section has moved – it's now on the ground floor, on the right, so parents with buggies don't need to use the lift. On the left of the entrance there's a new café, which is run by local volunteers."],["Librarian","Upstairs, on the first floor, you'll find the adult fiction and the newspapers. We've also created a quiet study room there, next to the stairs, for students. And at the back of the first floor there are twenty new computers, which you can use free for up to two hours a day."],["Librarian","The local history collection, with old photos and maps of the town, is now in the basement."],["Librarian","Finally, events. Every Saturday morning there's a story time for children under five. And on the last Wednesday of each month, we have a book club for adults. This month we're reading a crime novel."]],
+g:[{k:"mc",ins:"Choose the correct letter, A, B or C.",items:[{n:11,q:"How long was the library closed?",o:["one month","three months","six months"],a:"B"},{n:12,q:"What time does the library open now?",o:["8 am","9 am","10 am"],a:"B"},{n:13,q:"How many books can members borrow now?",o:["8","12","20"],a:"B",why:"Eight was before."},{n:14,q:"Why did the children's section move?",o:["to make it bigger","so parents don't need the lift","to be near the café"],a:"B"},{n:15,q:"The book club meets",o:["every Saturday.","on the last Wednesday of the month.","on Thursday evenings."],a:"B"}]},
+{k:"match",ins:"Where are these things in the library? Choose FIVE answers from the box and write the correct letter, A–F, next to Questions 16–20.",opts:[["A","ground floor, on the right"],["B","ground floor, on the left"],["C","first floor, next to the stairs"],["D","first floor, at the back"],["E","basement"],["F","second floor"]],
+items:[{n:16,q:"children's section",a:"A"},{n:17,q:"café",a:"B"},{n:18,q:"quiet study room",a:"C"},{n:19,q:"computers",a:"D"},{n:20,q:"local history collection",a:"E"}]}]},
+{t:"Part 3 · Questions 21–30",ctx:"You will hear two students, Mina and Carlos, talking about a language exchange.",
+script:[["Mina","Carlos, have you heard about the language exchange the college is starting?"],["Carlos","No, what is it?"],["Mina","Students who speak different languages meet and help each other. You speak Spanish, so you could help someone learn Spanish, and they help you with their language."],["Carlos","Sounds good. I want to improve my French. When does it start?"],["Mina","Next month. The meetings are once a week, for one hour – half the time in one language, half in the other."],["Carlos","Where are they?"],["Mina","In the student café. It's more relaxed than a classroom."],["Carlos","How do you find a partner?"],["Mina","You fill in a form online, and the organiser matches you with someone. You say which language you speak and which one you want to learn, and your level."],["Carlos","Is it free?"],["Mina","Yes, completely free. But you have to promise to go to at least six meetings."],["Carlos","That's fair. What do you talk about?"],["Mina","Anything you like, but the organiser gives you a list of topics for the first few weeks – things like hobbies, food and travel."],["Carlos","I'm worried my French is too basic."],["Mina","Don't worry, all levels are welcome. The organiser said beginners should prepare a few questions before each meeting."],["Carlos","Good idea. Are you going to do it?"],["Mina","Yes, I want to practise my English with a native speaker. My grammar is OK, but I need to speak more fluently."],["Carlos","When's the deadline for the form?"],["Mina","The twentieth of this month. Let's do it together tonight."]],
+g:[{k:"mc",ins:"Choose the correct letter, A, B or C.",items:[{n:21,q:"Which language does Carlos want to improve?",o:["Spanish","French","English"],a:"B"},{n:22,q:"How often are the meetings?",o:["once a week","twice a week","once a month"],a:"A"},{n:23,q:"Where are the meetings?",o:["in a classroom","in the library","in the student café"],a:"C"},{n:24,q:"How are partners chosen?",o:["Students choose their own.","The organiser matches them.","The teacher decides in class."],a:"B"},{n:25,q:"What must students promise?",o:["to pay a small fee","to attend at least six meetings","to speak only English"],a:"B"}]},
+{k:"gap",ins:"Complete the sentences below. Write NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",text:"26 Each meeting lasts [[26]].\n27 On the form, students give the languages and their [[27]].\n28 Early topics include hobbies, food and [[28]].\n29 Beginners should prepare a few [[29]] before each meeting.\n30 The deadline for the form is the [[30]] of this month.",
+items:[{n:26,a:"one hour|an hour|1 hour"},{n:27,a:"level"},{n:28,a:"travel"},{n:29,a:"questions"},{n:30,a:"20th|twentieth|20"}]}]},
+{t:"Part 4 · Questions 31–40",ctx:"You will hear part of a talk about how to give a good presentation.",
+script:[["Speaker","Today I want to give you some practical advice about giving presentations – something you'll do many times at college and at work."],["Speaker","Let's start with preparation. The first step is to think about your audience. Who are they, and what do they already know? A talk for experts is very different from a talk for school children."],["Speaker","Next, plan a clear structure. A good presentation has three parts: an introduction, where you say what you will talk about; the main part, with two or three key points; and a conclusion, where you repeat the main message. Don't try to include too much information – three points are easier to remember than ten."],["Speaker","Now, slides. Slides should help you, not replace you. Use pictures and short phrases, not long sentences. A useful rule is no more than six lines of text on one slide. And never read your slides to the audience – they can read faster than you can speak."],["Speaker","Practice is essential. Practise your talk out loud at least three times, and time yourself. Many people speak too fast when they are nervous, so try to slow down and pause between your points."],["Speaker","During the presentation, make eye contact with different people in the room. Stand up straight and use your hands naturally. If you make a mistake, don't apologise many times – just continue. Most people in the audience won't notice."],["Speaker","Finally, prepare for questions at the end. Think about what people might ask. If you don't know the answer, it's fine to say so and offer to find out later."]],
+g:[{k:"gap",ins:"Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",title:"Giving a good presentation",text:"Preparation\n• think about your [[31]] first\n• structure: introduction, main part with 2–3 key [[32]], conclusion\n• the conclusion repeats the main [[33]]\nSlides\n• use [[34]] and short phrases\n• no more than [[35]] lines of text per slide\n• never [[36]] your slides to the audience\nPractice\n• practise out loud at least [[37]] times\n• nervous speakers often talk too [[38]]\nDuring the talk\n• make [[39]] contact with different people\n• after a mistake, just [[40]]",
+items:[{n:31,a:"audience"},{n:32,a:"points"},{n:33,a:"message"},{n:34,a:"pictures"},{n:35,a:"6|six"},{n:36,a:"read"},{n:37,a:"3|three"},{n:38,a:"fast"},{n:39,a:"eye"},{n:40,a:"continue"}]}]}
+]},
+R:{parts:[
+{t:"Reading Passage 1 · Questions 1–13",sub:"You should spend about 20 minutes on Questions 1–13.",title:"The language café",
+text:["Every Tuesday evening, a small café near the university in Valencia becomes a place to learn languages. Around sixty people arrive after work or classes, buy a drink and sit at tables with flags on them: a British flag for English, a French flag for French, a Japanese flag for Japanese, and so on. For the next two hours, they practise speaking with each other.","The idea started five years ago, when a student called Lucía wanted to practise her English but could not afford private lessons. She put a notice on the university website, and twelve people came to the first meeting. Today, the event is so popular that the café owner has added more tables and opens a second room on busy nights.","The rules are simple. Each table has one 'host', usually a native speaker or a very good speaker of that language. After thirty minutes, a bell rings and people can change tables if they want. Nobody is allowed to correct grammar all the time; the aim is to speak, not to be perfect.","Regular visitors say the café has helped them a lot. 'In class I was always too shy to speak,' says Marco, an engineer. 'Here, everyone makes mistakes, so I'm not afraid.' Others come mainly to meet people. Several couples have met there, and many visitors say they now have friends from all over the world.","There are some problems. On busy nights, the café can be very noisy, and it is sometimes hard to hear. Some tables, like Spanish and English, are always full, while others have only two or three people. But the organisers are planning to solve this by starting online meetings for less common languages next year."],
+g:[{k:"tf",ins:"Do the following statements agree with the information given in Reading Passage 1? Write TRUE, FALSE or NOT GIVEN.",
+items:[{n:1,q:"The language café meets every week.",a:"TRUE",why:"'Every Tuesday evening'."},{n:2,q:"Each table has a flag to show the language.",a:"TRUE"},{n:3,q:"Lucía started the café because she was a teacher.",a:"FALSE",why:"She was a student who couldn't afford lessons."},{n:4,q:"More than fifty people came to the first meeting.",a:"FALSE",why:"Twelve."},{n:5,q:"Drinks at the café are cheap.",a:"NOT GIVEN"},{n:6,q:"People must stay at the same table all evening.",a:"FALSE",why:"They can change after the bell."},{n:7,q:"The organisers plan to add online meetings.",a:"TRUE"}]},
+{k:"gap",ins:"Complete the sentences below. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage for each answer.",text:"8 Lucía first put a notice on the [[8]].\n9 On busy nights, the café owner opens a [[9]].\n10 The person in charge of each table is called the [[10]].\n11 A bell rings after [[11]] minutes.\n12 Marco used to be too [[12]] to speak in class.\n13 On busy nights it can be hard to [[13]].",
+items:[{n:8,a:"university website"},{n:9,a:"second room"},{n:10,a:"host"},{n:11,a:"30|thirty"},{n:12,a:"shy"},{n:13,a:"hear"}]}]},
+{t:"Reading Passage 2 · Questions 14–26",sub:"You should spend about 20 minutes on Questions 14–26.",title:"Markets and shopping centres",
+text:[["A","In many towns, there are two very different places to shop. One is the traditional market, with small stalls selling fruit, vegetables, fish and clothes in the open air. The other is the modern shopping centre – a large building with dozens of shops, restaurants and sometimes a cinema."],["B","Markets have a very long history. In many countries, the main square of a town was built as a market place, and some markets have been held on the same day of the week for hundreds of years. For older people especially, the market is also a place to meet friends and catch up on local news."],["C","Shopping centres became popular in the second half of the twentieth century. They offer many advantages: everything is under one roof, so the weather does not matter; there are large car parks; and shops often stay open late. For families, it is easy to spend a whole day there."],["D","However, shopping centres are often built outside town centres, and this can cause problems. When people drive to a centre on the edge of town, small shops in the centre lose customers, and some of them close. Streets that were once busy can become empty."],["E","Recently, markets have become fashionable again. Many people want to buy fresh, local food and to know where it comes from. Farmers' markets, where farmers sell directly to customers, are growing in many cities. Some markets also sell street food and have live music in the evenings."],["F","Meanwhile, some shopping centres are struggling because more people shop online. To attract visitors, they are adding new activities, such as climbing walls, ice rinks and play areas. In the future, experts say, shopping centres may become places for entertainment more than for shopping."]],
+g:[{k:"match",ins:"Reading Passage 2 has six paragraphs, A–F. Which paragraph contains the following information? Write the correct letter, A–F.",opts:[["A",""],["B",""],["C",""],["D",""],["E",""],["F",""]],
+items:[{n:14,q:"the effect of out-of-town shopping centres on small shops",a:"D"},{n:15,q:"why shopping centres are convenient",a:"C"},{n:16,q:"a description of the two kinds of shopping place",a:"A"},{n:17,q:"how shopping centres are changing to bring in visitors",a:"F"},{n:18,q:"the social role of markets for older people",a:"B"},{n:19,q:"a reason why markets are popular again",a:"E"}]},
+{k:"mc",ins:"Choose the correct letter, A, B or C.",items:[{n:20,q:"When did shopping centres become popular?",o:["hundreds of years ago","in the second half of the twentieth century","in the last five years"],a:"B"},{n:21,q:"At farmers' markets, farmers",o:["sell directly to customers.","sell to supermarkets.","only sell meat."],a:"A"},{n:22,q:"Why are some shopping centres struggling?",o:["They are too far away.","More people shop online.","They have no car parks."],a:"B"}]},
+{k:"gap",ins:"Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",text:"In a shopping centre, everything is under one [[23]], so the [[24]] does not matter. Some centres are adding climbing walls, ice [[25]] and play areas. In the future, they may be used mainly for [[26]].",
+items:[{n:23,a:"roof"},{n:24,a:"weather"},{n:25,a:"rinks"},{n:26,a:"entertainment"}]}]},
+{t:"Reading Passage 3 · Questions 27–40",sub:"You should spend about 20 minutes on Questions 27–40.",title:"Should children have homework?",
+text:["Homework is a normal part of school life for most children. But in recent years, many parents and teachers have started to ask whether it is really useful, especially for younger pupils.","Supporters of homework say it helps children to practise what they learned in class. Doing exercises at home helps new information to stay in the memory. Homework can also teach important skills, such as working alone, planning time and meeting deadlines. And it lets parents see what their children are learning at school.","However, critics say that too much homework can be harmful. Children who spend hours on homework every evening have less time to play, do sport or spend time with their families. Some feel stressed and tired, and they start to dislike learning. There is also a problem of fairness: some children have a quiet room and parents who can help them, while others do not.","What does research say? Studies suggest that the effect of homework depends on age. For secondary school students, a moderate amount of homework – about one to two hours a day – seems to improve results. For young children in primary school, however, the benefits are much smaller. A popular rule in some countries is 'ten minutes per year of school': ten minutes for a six-year-old, twenty minutes for a seven-year-old, and so on.","The type of homework also matters. Simply copying or filling in worksheets is less useful than tasks that make children think, such as reading a book, interviewing a family member or doing a small project. Some schools have replaced traditional homework with daily reading, and teachers report that children are more relaxed and read more.","In my view, homework should not be banned, but it should be short, interesting and suitable for the child's age. Quality is more important than quantity."],
+g:[{k:"mc",ins:"Choose the correct letter, A, B or C.",items:[{n:27,q:"According to supporters, homework helps information to",o:["stay in the memory.","become easier.","be forgotten."],a:"A"},{n:28,q:"What problem of fairness is mentioned?",o:["Some children get more homework.","Not all children have the same help at home.","Teachers mark homework differently."],a:"B"},{n:29,q:"Research suggests homework is most useful for",o:["primary school children.","secondary school students.","all ages equally."],a:"B"},{n:30,q:"Using the 'ten minutes' rule, how much homework would an eight-year-old get?",o:["10 minutes","20 minutes","30 minutes"],a:"C",why:"6 → 10, 7 → 20, 8 → 30."}]},
+{k:"yn",ins:"Do the following statements agree with the views of the writer in Reading Passage 3? Write YES, NO or NOT GIVEN.",
+items:[{n:31,q:"Homework should be banned.",a:"NO"},{n:32,q:"Homework should be suitable for the child's age.",a:"YES"},{n:33,q:"Children in private schools get more homework.",a:"NOT GIVEN"},{n:34,q:"The amount of homework is more important than its quality.",a:"NO"}]},
+{k:"gap",ins:"Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",text:"35 Homework can teach children to plan time and meet [[35]].\n36 Too much homework leaves less time to play or do [[36]].\n37 Some children start to dislike [[37]].\n38 For secondary students, about one to two hours a day seems to improve [[38]].\n39 Filling in [[39]] is less useful than tasks that make children think.\n40 Some schools have replaced homework with daily [[40]].",
+items:[{n:35,a:"deadlines"},{n:36,a:"sport"},{n:37,a:"learning"},{n:38,a:"results"},{n:39,a:"worksheets"},{n:40,a:"reading"}]}]}
+]},
+W:{t1:{prompt:"**WRITING TASK 1** — You should spend about 20 minutes on this task.\n\nThe bar chart below shows the average number of hours per week that men and women in one country spent on four activities in 2022.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+chart:{type:"bar",title:"Average hours per week on four activities (2022)",unit:"hours",x:["Housework","Sport","Watching TV","Reading"],max:20,series:[{n:"Men",v:[8,5,15,3]},{n:"Women",v:[16,3,12,5]}]},
+model:"The bar chart compares the average number of hours a week that men and women in one country spent on housework, sport, watching television and reading in 2022.\n\nOverall, women spent much more time on housework than men, while men watched more television and did more sport. Both groups spent the least time on reading.\n\nThe biggest difference was in housework. Women spent 16 hours a week on it, which was twice as much as men, who spent only 8 hours. Television, on the other hand, was the main activity for men, at 15 hours a week, compared with 12 hours for women.\n\nThe figures for sport and reading were much lower. Men did 5 hours of sport a week, while women did only 3 hours. However, women read slightly more than men: 5 hours compared with 3 hours.\n\nIn summary, the main difference between men and women was the time they spent on housework.\n\n(155 words)",
+note:"**Why this works**: the overview gives the main comparisons (housework for women, TV and sport for men, reading lowest) without numbers. Comparison language: *twice as much as, compared with, while, slightly more than, on the other hand*."},
+t2:{prompt:"**WRITING TASK 2** — You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nSome people say that young children should not get any homework from school.\n\nDo you agree or disagree?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+model:"Homework is a normal part of school life in most countries, but some people now believe that young children should not have any homework at all. I partly agree with this view. In my opinion, young children should have very little homework, but not none.\n\nOn the one hand, there are good reasons to limit homework for young children. After six or seven hours at school, children are tired, and they need time to play, do sport and be with their families. Playing is not a waste of time; it helps children to develop social skills and creativity. Furthermore, if homework is too difficult or too long, children may start to see learning as something boring or stressful.\n\nOn the other hand, a small amount of the right kind of homework can be very useful. For example, reading a book with a parent for fifteen minutes every evening improves a child's reading and vocabulary, and it is also a nice time for the family. Simple tasks like this also teach children to be responsible and to do a little work every day, which is an important habit for later life.\n\nIn addition, short homework tasks help parents to see what their children are learning, so they can support them and notice any problems early.\n\nTo sum up, I believe young children should not have long or difficult homework, because they need time to rest and play. However, short and interesting tasks, especially reading, are helpful, so I do not think homework should be stopped completely.\n\n(255 words)",
+note:"**Why this works**: a 'partly agree' position is stated in the introduction and repeated in the conclusion. The essay gives both sides with reasons and a clear example (reading with a parent). Useful phrases: *On the one hand… On the other hand… is not a waste of time… an important habit for later life*."}},
+S:{p1:{topic:"Topic: Health and keeping fit",q:["What do you do to stay healthy?","Do you do any sport?","Did you do more exercise when you were younger?","Is it easy to eat healthy food where you live?"],
+model:"**Q: What do you do to stay healthy?** — I try to walk as much as possible – I usually walk to work, which takes about twenty minutes. I also try to get enough sleep, although that's not always easy when I have a lot of work.\n\n**Q: Did you do more exercise when you were younger?** — Yes, definitely. At school I played football three times a week, and I cycled everywhere. Now I'm much busier, so I don't have as much time for sport, unfortunately."},
+p2:{card:"**Describe a healthy habit you have.**\n\nYou should say:\n- what the habit is\n- when you started it\n- how often you do it\n\nand explain why it is good for you.",follow:["Do your friends have the same habit?"],
+model:"I'd like to talk about a habit I started about a year ago, which is drinking enough water every day.\n\nBefore, I hardly ever drank water. I usually had tea or coffee, and sometimes fizzy drinks, and I often had headaches in the afternoon. One day a doctor told me that I probably wasn't drinking enough water, and that this could be the reason for my headaches.\n\nSo I bought a large reusable bottle – it holds one litre – and I decided to drink two bottles a day. I take it to work with me and keep it on my desk, so I can see it all the time. At first I needed reminders on my phone, but now it's automatic. I also drink a glass of water as soon as I get up in the morning.\n\nIt's good for me in several ways. My headaches have almost stopped, I feel more awake at work, and I drink far fewer fizzy drinks, so I'm eating less sugar too. It's a really simple habit, but it has made a big difference to how I feel."},
+p3:{topic:"Discussion: health in modern life",q:["Are people healthier now than in the past?","Why do some people find it difficult to do exercise?","Should the government do more to help people stay healthy?","How can schools teach children about health?"],
+model:"**Q: Are people healthier now than in the past?** — In some ways yes, in others no. We have better medicine and doctors, so people live longer. But many people sit all day at work and eat more fast food, so problems like weight gain are more common than before.\n\n**Q: Should the government do more to help people stay healthy?** — I think so. For example, it could build more parks and cycle lanes, and make healthy food cheaper. It could also put more information about sugar on food packets, so people can make better choices."}}
+});
 
 (window.ENB_CAM=window.ENB_CAM||{books:[]}).books.push(B);})();

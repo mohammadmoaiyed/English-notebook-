@@ -1785,7 +1785,7 @@ function md(s){
     return '<p>'+ls.map(mdi).join("<br>")+'</p>';
   }).join("");
 }
-function mdi(s){return esc(s).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/(^|[^\w*])\*(?=\S)([^*\n]*?\S)\*(?![\w*])/g,"$1<i>$2</i>").replace(/__(.+?)__/g,"<u>$1</u>")}
+function mdi(s){return esc(s).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/(^|[^\w*])\*(?=\S)([^*\n]*?\S)\*(?![\w*])/g,"$1<i>$2</i>").replace(/__(.+?)__/g,"<u>$1</u>").replace(/~~(.+?)~~/g,"<s>$1</s>")}
 const isFa=s=>/[\u0600-\u06FF]/.test(String(s||""));
 function camRes(id){return D.c.filter(x=>x.ref===id).sort((a,b)=>(b.u||0)-(a.u||0))}
 const LBAND=[[39,9],[37,8.5],[35,8],[32,7.5],[30,7],[26,6.5],[23,6],[18,5.5],[16,5],[13,4.5],[11,4],[8,3.5],[6,3],[4,2.5],[0,0]];
