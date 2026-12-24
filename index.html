@@ -753,9 +753,9 @@ function renderRev(k){
     r.innerHTML=h+minor(k)+'</div>';return;
   }
   const m=s.mode;
-  const back=()=>'<div class="w" style="margin-top:10px">'+esc(w.word)+'</div><div class="pos">'+esc(w.pos)+(w.ipa?' &nbsp; '+esc(w.ipa):'')+'</div>'+pron(w.word,w)+'<div style="text-align:start;margin-top:10px">'+vDetails(w)+'</div>';
+  const back=()=>'<div class="w" style="margin-top:10px">'+esc(w.word)+'</div><div class="pos" dir="ltr">'+esc(w.pos)+(w.ipa?' &nbsp; '+esc(w.ipa):'')+'</div>'+pron(w.word,w)+'<div style="text-align:start;margin-top:10px">'+vDetails(w)+'</div>';
   if(m==="f"){
-    h+='<div class="w">'+esc(w.word)+'</div><div class="pos">'+esc(w.pos)+(w.ipa?' &nbsp; '+esc(w.ipa):'')+'</div>'+pron(w.word,w);
+    h+='<div class="w">'+esc(w.word)+'</div><div class="pos" dir="ltr">'+esc(w.pos)+(w.ipa?' &nbsp; '+esc(w.ipa):'')+'</div>'+pron(w.word,w);
     if(s.shown)h+='<div style="text-align:start;margin-top:14px">'+vDetails(w)+'</div>'+rateBtns(k,w);
     else h+='<p class="sub">معنی و کاربردش را در ذهنت بگو، بعد جواب را ببین.</p><button class="btn" data-a="show" data-k="'+k+'">نمایش جواب</button>';
   }else if(m==="r"){
@@ -1037,7 +1037,7 @@ function delItem(k){
 /* ================= lists ================= */
 const open=new Set();
 function vHead(w){
-  return '<div class="w">'+esc(w.word)+'</div><div class="pos">'+esc(w.pos)+(w.ipa?' &nbsp; '+esc(w.ipa):'')+'</div>'+pron(w.word,w)+
+  return '<div class="w">'+esc(w.word)+'</div><div class="pos" dir="ltr">'+esc(w.pos)+(w.ipa?' &nbsp; '+esc(w.ipa):'')+'</div>'+pron(w.word,w)+
   '<div class="f">'+(w.tag?'<span class="cnt">'+esc(w.tag)+'</span>':'')+(w.reg?'<span class="cnt">'+esc(w.reg)+'</span>':'')+'<span class="cnt">'+esc(stateText(w))+'</span><span class="cnt">مرور: '+(w.rc||0)+(w.rc?' | درست: '+(w.ok||0):'')+'</span>'+(weak(w)?'<span class="cnt" style="color:var(--dn)">ضعیف</span>':'')+'</div>';
 }
 function vDetails(w,sk){let h="";Object.keys(VLB).forEach(k=>{if(w[k]&&k!==sk){const en=(k!=="fa"&&k!=="note");h+='<div class="f"><b>'+VLB[k]+'</b>'+(en?'<span class="v">'+esc(w[k])+'</span>':'<div>'+esc(w[k])+'</div>')+'</div>'}});return h}
@@ -1738,7 +1738,7 @@ function lookShow(){
   const mine=D.v.find(x=>L.cands.includes(lw(x.word)));
   const d=L.data||{};
   e.innerHTML='<div class="k" style="margin:0"><span class="w">'+esc(d.word||L.word)+'</span><button class="btn alt sm" data-a="lookx" aria-label="بستن">✕</button></div>'+
-    ((d.pos||d.ipa)?'<div class="pos">'+esc(d.pos||"")+(d.ipa?' &nbsp; '+esc(d.ipa):'')+'</div>':'')+pron(d.word||L.word,d)+
+    ((d.pos||d.ipa)?'<div class="pos" dir="ltr">'+esc(d.pos||"")+(d.ipa?' &nbsp; '+esc(d.ipa):'')+'</div>':'')+pron(d.word||L.word,d)+
     '<div class="f" style="font-size:17px">'+(mine?esc(mine.fa)+' <span class="cnt">در لغت‌های من</span>':L.busy?'<span class="hint">در حال پیدا کردن معنی…</span>':d.fa?esc(d.fa)+(d.src?' <span class="hint">('+esc(d.src)+')</span>':''):'<span class="hint">'+esc(L.err||"معنی پیدا نشد.")+'</span>')+'</div>'+
     (d.def?'<div class="hint en">'+esc(d.def)+'</div>':'')+
     '<div class="hint en" style="margin-top:6px">«'+esc(L.sent)+'»</div>'+
