@@ -131,7 +131,7 @@ mark{background:color-mix(in srgb,var(--dn) 30%,transparent);color:inherit;borde
 body[data-app=c]{--ac:#c2410c;--acs:#fdeee4;--ac:light-dark(#c2410c,#fb9a64);--acs:light-dark(#fdeee4,#3a2216)}
 .apps button[data-v=c]{grid-column:1/-1;flex-direction:row;justify-content:center;gap:8px;font-weight:bold;background:linear-gradient(90deg,light-dark(#fdeee4,#3a2216),light-dark(#e7f6f3,#123430),light-dark(#efe8fd,#2a2245));color:light-dark(#7a2e0a,#fbd2b8)}
 .apps button[data-v=c].on{background:var(--ac);color:var(--on)}
-.camtabs{overflow-x:auto;flex-wrap:nowrap}.camtabs button{white-space:nowrap}
+.camtabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px}.camtabs button{min-width:0;padding:6px 2px;font-size:13px;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.camtabs button i{display:block;font-style:normal;font-size:17px;margin-bottom:2px}
 .lsn{margin-top:10px;padding:10px 12px;border-radius:12px;background:var(--acs)}
 .lsn .lbl{font-size:12px;font-weight:bold;color:var(--ac);margin-bottom:4px}
 .lsn p{margin:6px 0}.lsn ul{margin:6px 0;padding-inline-start:20px}.lsn h4{margin:8px 0 4px}
@@ -1536,7 +1536,7 @@ const CAM=window.ENB_CAM||{books:[]};
 const CAMB=new Map(CAM.books.map(b=>[b.n,b]));
 const CAMN=[11,12,13,14,15,16,17,18,19,20,21];
 const CAMC={11:"#64748b",12:"#64748b",13:"#64748b",14:"#64748b",15:"#64748b",16:"#64748b",17:"#64748b",18:"#64748b",19:"#c2410c",20:"#0f766e",21:"#7c3aed"};
-const CAMT=[["v","لغت"],["g","گرامر"],["t","تدریس مهارت‌ها"],["d","تمرین"],["m","آزمون شبیه‌ساز"]];
+const CAMT=[["v","لغت","📚"],["g","گرامر","✏️"],["t","تدریس","🎓"],["d","تمرین","🎯"],["m","آزمون","⏱️"]];
 const CSKN={L:"Listening",R:"Reading",W:"Writing",S:"Speaking"};
 let camNav={b:null,t:"v",u:null,o:null};
 let MK=null,MKT=null;
@@ -1575,7 +1575,7 @@ function camRender(){
   }
   const tc=CAMC[b.n];
   let h='<div class="crumb"><button data-a="camgo" data-v="">→ همه‌ی کتاب‌ها</button><span>Cambridge IELTS '+b.n+'</span></div>';
-  h+='<nav class="tabs camtabs" style="--ac:'+tc+'">'+CAMT.map(([k,n])=>'<button class="'+(camNav.t===k?"on":"")+'" data-a="camtab" data-v="'+k+'">'+n+'</button>').join("")+'</nav>';
+  h+='<nav class="tabs camtabs" style="--ac:'+tc+'">'+CAMT.map(([k,n,ic])=>'<button class="'+(camNav.t===k?"on":"")+'" data-a="camtab" data-v="'+k+'"><i>'+ic+'</i>'+n+'</button>').join("")+'</nav>';
   const t=camNav.t;
   if(t==="v")h+=camVocab(b,tc);
   else if(t==="m")h+=camMocks(b,tc);
