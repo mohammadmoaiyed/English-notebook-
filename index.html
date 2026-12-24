@@ -11,10 +11,11 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon-192.png">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem("eng_nb_v2_theme")||"light"}catch(e){}</script>
 <style>
 :root{--bg:#f3f5f9;--card:#fff;--tx:#14213d;--mu:#5b6578;--bd:#d5dbe7;--dn:#b3261e;--ok:#1f7a3c;--ac:#2b4bbd;--acs:#e6ebfb}
-:root{color-scheme:light dark;--bg:light-dark(#f3f5f9,#10141f);--card:light-dark(#fff,#1a2030);--tx:light-dark(#14213d,#e8ecf5);--mu:light-dark(#5b6578,#9aa5bd);--bd:light-dark(#d5dbe7,#2d364d);--dn:light-dark(#b3261e,#f2a09a);--ok:light-dark(#1f7a3c,#7fd69a);--ac:light-dark(#2b4bbd,#8fa8ff);--acs:light-dark(#e6ebfb,#222c4d)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light dark;--bg:light-dark(#f6f7fb,#10141f);--card:light-dark(#fff,#1a2030);--tx:light-dark(#14213d,#e8ecf5);--mu:light-dark(#5b6578,#9aa5bd);--bd:light-dark(#d5dbe7,#2d364d);--dn:light-dark(#b3261e,#f2a09a);--ok:light-dark(#1f7a3c,#7fd69a);--ac:light-dark(#2b4bbd,#8fa8ff);--acs:light-dark(#e6ebfb,#222c4d)}
+:root{--on:light-dark(#fff,#10141f)}:root{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}:root[data-theme=auto]{color-scheme:light dark}
 body[data-app=g]{--ac:#1f7a5c;--acs:#e0f3ec;--ac:light-dark(#1f7a5c,#6fd1ab);--acs:light-dark(#e0f3ec,#16332b)}
 body[data-app=e]{--ac:#b4501a;--acs:#fbeadf;--ac:light-dark(#b4501a,#f0a074);--acs:light-dark(#fbeadf,#3a241a)}
 body[data-app=s]{--ac:#5a43b5;--acs:#ebe7fa;--ac:light-dark(#5a43b5,#b4a2f5);--acs:light-dark(#ebe7fa,#2a2447)}
@@ -29,7 +30,7 @@ h1{font-size:24px;margin:4px 0 2px;line-height:1.3}
 h3{font-size:16px;margin:4px 0 6px}
 .sub{color:var(--mu);margin:0 0 14px;font-size:14px}
 .hint{color:var(--mu);font-size:13px;margin:2px 0 0}
-.sync{font-size:13px;border-radius:10px;padding:8px 12px;margin:6px 0 12px;background:var(--acs);color:var(--tx);border:1px solid var(--bd)}
+.sync{font-size:12px;line-height:1.6;border-radius:10px;padding:8px 12px;margin:6px 0 12px;background:var(--acs);color:var(--tx);border:1px solid var(--bd)}
 .sync.bad{border-color:var(--dn)}
 .apps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-bottom:12px}
 .apps button{padding:10px 2px;border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:12px;font:inherit;font-size:14px;cursor:pointer;min-height:44px}
@@ -125,6 +126,41 @@ nav.tabs.five button{font-size:14px;padding:8px 2px}
 .tk .tx{flex:1}
 .lt{border-inline-start:3px solid var(--dn);padding-inline-start:10px;margin-top:12px}
 mark{background:color-mix(in srgb,var(--dn) 30%,transparent);color:inherit;border-radius:3px}
+
+/* ---- 2026-12 look: light, colourful, tidy ---- */
+body{background:linear-gradient(180deg,var(--acs) 0,var(--bg) 260px) no-repeat,var(--bg)}
+h1{font-size:22px;color:var(--ac);display:flex;align-items:center;gap:8px}
+.apps{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.apps button{display:flex;flex-direction:column;align-items:center;gap:2px;border:0;border-radius:16px;box-shadow:0 1px 3px rgba(20,33,61,.08);padding:8px 2px;font-size:12.5px;line-height:1.3}
+.apps button i{font-style:normal;font-size:20px;line-height:1}
+.apps button.on{color:var(--on)}
+.box{border:0;border-radius:18px;box-shadow:0 1px 3px rgba(20,33,61,.07),0 4px 14px rgba(20,33,61,.05)}
+nav.tabs{background:var(--card);padding:4px;border-radius:14px;box-shadow:0 1px 3px rgba(20,33,61,.07)}
+nav.tabs button{border:0;border-radius:11px}
+nav.tabs button.on{background:var(--ac);color:var(--on)}
+.btn{border-radius:12px;color:var(--on)}
+.btn.alt{color:var(--ac);background:var(--acs);border-color:transparent}
+.btn.red{background:transparent}
+.it{border-top:1px solid color-mix(in srgb,var(--bd) 60%,transparent)}
+.cnt{font-weight:bold}
+/* tiles: packs, units */
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media(min-width:620px){.tiles{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.tile{background:var(--card);border:0;border-radius:16px;padding:12px;text-align:start;font:inherit;color:var(--tx);cursor:pointer;box-shadow:0 1px 3px rgba(20,33,61,.08);border-top:4px solid var(--tc,var(--ac));display:flex;flex-direction:column;gap:4px;min-height:96px}
+.tile b{font-size:15px;line-height:1.4}
+.tile small{color:var(--mu);font-size:12px}
+.tile .bar{height:6px;margin-top:auto}
+.tile .bar i{background:var(--tc,var(--ac))}
+.crumb{display:flex;align-items:center;gap:8px;margin:0 0 10px;flex-wrap:wrap}
+.crumb button{border:0;background:var(--card);color:var(--ac);border-radius:12px;padding:6px 12px;font:inherit;font-size:14px;cursor:pointer;min-height:40px;box-shadow:0 1px 3px rgba(20,33,61,.08)}
+.crumb span{color:var(--mu);font-size:14px}
+.wl{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 4px;border-top:1px solid color-mix(in srgb,var(--bd) 60%,transparent);cursor:pointer}
+.wl:first-child{border-top:0}
+.wl .en{font-weight:bold;font-size:16px}
+.wl .fa{color:var(--mu);font-size:14px;text-align:end}
+.wl.open{background:var(--acs);border-radius:12px}
+.wd2{padding:4px 8px 12px}
+.lvl{display:inline-block;border-radius:8px;padding:0 8px;font-size:12px;font-weight:bold;color:var(--on);background:var(--tc,var(--ac))}
 @media (prefers-reduced-motion:no-preference){.apps button,nav.tabs button{transition:background .15s}}
 </style>
 </head>
@@ -134,14 +170,14 @@ mark{background:color-mix(in srgb,var(--dn) 30%,transparent);color:inherit;borde
 <div id="sync" class="sync"></div>
 
 <nav class="apps" id="apps">
-<button data-a="app" data-v="t" class="on">امروز</button>
-<button data-a="app" data-v="v">لغت‌های من</button>
-<button data-a="app" data-v="p">بسته لغت</button>
-<button data-a="app" data-v="g">گرامر</button>
-<button data-a="app" data-v="x">تمرین</button>
-<button data-a="app" data-v="e">اشتباه‌ها</button>
-<button data-a="app" data-v="s">مطالعه</button>
-<button data-a="app" data-v="o">تنظیمات</button>
+<button data-a="app" data-v="t" class="on"><i aria-hidden="true">📅</i>امروز</button>
+<button data-a="app" data-v="v"><i aria-hidden="true">✍️</i>لغت‌های من</button>
+<button data-a="app" data-v="p"><i aria-hidden="true">📦</i>بسته لغت</button>
+<button data-a="app" data-v="g"><i aria-hidden="true">📘</i>گرامر</button>
+<button data-a="app" data-v="x"><i aria-hidden="true">🎯</i>تمرین</button>
+<button data-a="app" data-v="e"><i aria-hidden="true">⚠️</i>اشتباه‌ها</button>
+<button data-a="app" data-v="s"><i aria-hidden="true">📖</i>مطالعه</button>
+<button data-a="app" data-v="o"><i aria-hidden="true">⚙️</i>تنظیمات</button>
 </nav>
 
 <!-- ============ TODAY ============ -->
@@ -158,11 +194,11 @@ mark{background:color-mix(in srgb,var(--dn) 30%,transparent);color:inherit;borde
 <button id="p-t-st" data-a="tab" data-k="p" data-v="st">آمار</button>
 </nav>
 <div id="p-p-pk">
-<div class="box">
+<details class="box"><summary>تنظیمات مرور بسته‌ها (چند کلمه در روز، نوع مرور)</summary>
 <p class="hint" style="margin-top:0">این‌ها لغت‌های آماده‌اند و جدا از «لغت‌های من» مرور می‌شوند. هر بسته‌ای را که تیک «در مرور روزانه» بزنی، هر روز چند کلمه‌ی تازه از آن وارد مرور می‌شود. کلمه‌ای را که بلدی «بلدم» بزن تا وقتت هدر نرود.</p>
 <div class="k"><span>کلمه‌ی تازه از بسته‌ها در روز</span><input type="number" min="0" style="width:80px" data-set="pk.newDay" data-num="1" aria-label="کلمه تازه از بسته‌ها در روز"></div>
 <div class="k"><span>نوع مرور بسته‌ها</span><select style="width:auto" data-set="pk.mode" aria-label="نوع مرور بسته‌ها"><option value="f">انگلیسی ← فارسی</option><option value="r">فارسی ← انگلیسی</option><option value="t">تایپی</option><option value="a">شنیداری</option><option value="b">جای‌خالی</option><option value="mix">ترکیبی</option></select></div>
-</div>
+</details>
 <input id="p-q" placeholder="جستجو در همه‌ی بسته‌ها (انگلیسی یا فارسی)..." style="margin-bottom:12px" autocomplete="off">
 <div id="p-pk"></div>
 </div>
@@ -312,9 +348,9 @@ mark{background:color-mix(in srgb,var(--dn) 30%,transparent);color:inherit;borde
 <button id="g-t-st" data-a="tab" data-k="g" data-v="st">آمار</button>
 </nav>
 <div id="g-p-rd">
-<div class="box"><p class="hint" style="margin-top:0">مبحث‌های گرامر از پایه تا B2، به‌علاوه‌ی گرامرهای مخصوص آیلتس. ترتیب مبحث‌ها شبیه کتاب‌های Grammar in Use و Grammar for IELTS است، ولی توضیح‌ها و تمرین‌ها مخصوص همین دفتر نوشته شده‌اند. هر مبحث را باز کن، تمرینش را حل کن و با «+ مرور گرامر من» به مرور فاصله‌دار اضافه‌اش کن.</p>
+<div class="box"><p class="hint" style="margin-top:0">مبحث‌های گرامر به انگلیسی و فارسی، با مثال و تمرین. روی هر مبحث بزن تا باز شود.</p>
 <div class="row"><div><label for="gr-f">سطح</label><select id="gr-f"><option value="">همه</option><option>A1</option><option>A2</option><option>B1</option><option>B2</option><option value="ielts">مخصوص آیلتس</option><option value="gfi">کتاب Grammar for IELTS (۲۵ یونیت)</option></select></div><div><label for="gr-q">جستجو</label><input id="gr-q" autocomplete="off" placeholder="مثلاً passive"></div></div>
-<button class="btn alt" data-a="graddall">همه‌ی مبحث‌های این فهرست را به مرور من اضافه کن</button></div>
+<button class="btn alt" id="gr-all" data-a="graddall">همه‌ی مبحث‌های این فهرست را به مرور من اضافه کن</button></div>
 <div id="gr-list"></div>
 </div>
 <div id="g-p-add" class="hide"><div class="box">
@@ -428,6 +464,10 @@ mark{background:color-mix(in srgb,var(--dn) 30%,transparent);color:inherit;borde
 <!-- ============ SETTINGS ============ -->
 <section id="app-o" class="hide set">
 <div class="box">
+<h3>ظاهر</h3>
+<div class="k"><span>رنگ صفحه</span><select id="o-theme"><option value="light">روشن</option><option value="dark">تیره</option><option value="auto">مثل تنظیم گوشی</option></select></div>
+</div>
+<div class="box">
 <h3>زمان‌بندی مرور (مثل Anki)</h3>
 <p class="hint">این تنظیمات برای واژگان و گرامر است. پیش‌فرض‌ها همان پیش‌فرض‌های Anki است.</p>
 <div id="o-srs"></div>
@@ -526,9 +566,9 @@ let syncing=false,again=false,localDirty=false,syncErr="";
 const hm2=t=>{const x=new Date(t);return pad(x.getHours())+":"+pad(x.getMinutes())};
 function syncUI(){
   const s=$("sync");s.classList.toggle("bad",!!(lastErr||syncErr));
-  let t=lastErr||"همه چیز خودکار روی همین دستگاه ذخیره می‌شود و بدون اینترنت هم کار می‌کند.";
-  if(SY.on&&SY.token)t+=syncing?" در حال همگام‌سازی…":syncErr?" "+syncErr:" همگام‌سازی بین دستگاه‌ها روشن است"+(SY.last?" (آخرین بار "+hm2(SY.last)+")":"")+".";
-  else t+=" برای داشتن همین داده‌ها روی گوشی دیگر، در «تنظیمات» همگام‌سازی را روشن کن.";
+  let t=lastErr?lastErr+" ":"💾 ذخیره روی همین گوشی";
+  if(SY.on&&SY.token)t+=syncing?" · در حال همگام‌سازی…":syncErr?" · "+syncErr:" · ☁️ همگام‌سازی روشن"+(SY.last?" ("+hm2(SY.last)+")":"");
+  else t+=" · همگام‌سازی خاموش (در تنظیمات)";
   s.textContent=t;
   const m=$("sy-msg");if(m)m.textContent=SY.on&&SY.token?("روشن است"+(SY.gist?" (فضای ذخیره: Gist "+SY.gist.slice(0,7)+"…)":"")+(SY.last?"؛ آخرین همگام‌سازی "+dkey(SY.last)+" "+hm2(SY.last):"")+(syncErr?"؛ "+syncErr:"")):"خاموش است.";
 }
@@ -1387,10 +1427,12 @@ function toMine(o,silent){
   return w;
 }
 const pkOpen=new Set();
-function pkRow(it,w){
+function pkNotes(it,n){return '<div>'+vDetails(Object.assign({},it,{mine:"",note:""}),"")+'<div class="f"><b>جمله‌ها و یادداشت‌های خودم (فقط در داده‌های خودت)</b><textarea id="pn-ex-'+it.id+'" class="en" rows="2" placeholder="My own sentences">'+esc(n.ex||"")+'</textarea><textarea id="pn-no-'+it.id+'" rows="2" style="margin-top:6px" placeholder="یادداشت من">'+esc(n.note||"")+'</textarea><div style="display:flex;gap:8px;align-items:center;margin-top:6px"><button class="btn alt sm" data-a="pknote" data-v="'+it.id+'">ذخیره‌ی یادداشت</button><span id="pn-ok-'+it.id+'" style="color:var(--mu);font-size:13px"></span></div></div></div>'}
+function pkRow(it,w,bare){
   const s=w?(w.arch?"آرشیو":st(w)==="new"?"در صف یادگیری":stateText(w)):"شروع نشده";
   const n=D.n.find(x=>x.id==="pn-"+it.id)||{},op=pkWOpen.has(it.id);
   const more=PKX.filter(k=>it[k]).length;
+  if(bare)return '<div><div class="pr" style="margin-top:0"><button class="spk" data-a="say" data-acc="uk" data-w="'+esc(it.word)+'">🔊 UK</button><button class="spk" data-a="say" data-acc="us" data-w="'+esc(it.word)+'">🔊 US</button><span class="cnt">'+esc(s)+'</span>'+(it.pos?'<span class="hint">'+esc(it.pos)+'</span>':'')+'</div>'+pkNotes(it,n)+'</div>';
   return '<div class="it" style="display:block"><div><b dir="ltr" class="en" style="display:block">'+esc(it.word)+' <span class="pos" style="display:inline;font-weight:normal">'+esc(it.pos)+'</span>'+(it.ipa?' <span class="hint" style="font-weight:normal">'+esc(it.ipa)+'</span>':'')+'</b><div>'+esc(it.fa)+'</div><div class="hint en">'+esc(it.ex)+'</div><span class="cnt">'+esc(s)+'</span>'+((n.ex||n.note)?'<span class="cnt">یادداشت من ✓</span>':'')+
     '<button class="spk" data-a="say" data-acc="uk" data-w="'+esc(it.word)+'">🔊 UK</button><button class="spk" data-a="say" data-acc="us" data-w="'+esc(it.word)+'">US</button>'+
     '<button class="btn alt sm" style="margin-top:6px" data-a="pkwopen" data-v="'+it.id+'">'+(op?'بستن':'همه‌ی جزئیات و یادداشت من')+'</button></div>'+
@@ -1405,29 +1447,45 @@ function pkNoteSave(id){
   const o=$("pn-ok-"+id);if(o)o.textContent="ذخیره شد ✓";
 }
 const pkU={};
-function pkList(p,cards){
+const PKC={a1:"#2e9d5b",a2:"#1f8a70",b1:"#2b6cb0",b2:"#5a43b5",ac:"#b4501a",pv:"#c0367a",irr:"#8a6d1f",vb:"#0f6f8a",va:"#7a3fa0"};
+let pkNav={p:null,u:null};
+function pkGroups(p){
   const us=[];p.items.forEach(it=>{if(it.unit&&!us.includes(it.unit))us.push(it.unit)});
-  if(us.length<2)return '<div style="margin-top:6px">'+p.items.map(it=>pkRow(it,cards.get(it.id))).join("")+'</div>';
-  const cur=us.includes(pkU[p.id])?pkU[p.id]:us[0],its=p.items.filter(it=>it.unit===cur);
-  return '<div class="f" style="margin-top:8px"><b>یونیت</b><select data-pku="'+p.id+'">'+us.map(u=>'<option'+(u===cur?' selected':'')+' value="'+esc(u)+'">'+esc(u.replace(/^.*· /,""))+' ('+p.items.filter(it=>it.unit===u).length+')</option>').join("")+'</select></div>'+
-    '<div style="margin-top:6px">'+its.map(it=>pkRow(it,cards.get(it.id))).join("")+'</div>';
+  if(us.length>1)return us.map(u=>({k:u,name:u.replace(/^.*· /,""),items:p.items.filter(it=>it.unit===u)}));
+  const g=[],n=20;for(let i=0;i<p.items.length;i+=n){const its=p.items.slice(i,i+n);g.push({k:"g"+i,name:"بخش "+(i/n+1).toLocaleString("fa-IR"),sub:its[0].word.split(" – ")[0]+" … "+its[its.length-1].word.split(" – ")[0],items:its})}
+  return g;
+}
+function pkProg(items,cards){let seen=0;items.forEach(it=>{const w=cards.get(it.id);if(w&&st(w)!=="new")seen++});return seen}
+function pkLine(it,w){
+  if(pkWOpen.has(it.id))return '<div class="wl open" data-a="pkwopen" data-v="'+it.id+'"><span class="en" dir="ltr">'+esc(it.word)+'</span><span class="fa">بستن ▲</span></div><div class="wd2">'+pkRow(it,w)+'</div>';
+  const dot=w?(st(w)==="new"?"🔵":"🟢"):"⚪";
+  return '<div class="wl" data-a="pkwopen" data-v="'+it.id+'"><span class="en" dir="ltr">'+esc(it.word)+'</span><span class="fa">'+esc(it.fa)+' '+dot+'</span></div>';
 }
 function pkRender(){
   const el=$("p-pk");if(!el)return;
   const q=lw($("p-q").value),cards=new Map(D.p.map(w=>[w.id,w]));
   if(q){
     const hits=[];PACKS.forEach(p=>p.items.forEach(it=>{if((it.word+" "+it.fa+" "+(it.syn||"")+" "+(it.unit||"")).toLowerCase().includes(q))hits.push(it)}));
-    el.innerHTML=hits.length?'<div class="box"><p class="hint" style="margin:0">'+hits.length+' مورد</p>'+hits.slice(0,80).map(it=>pkRow(it,cards.get(it.id))).join("")+'</div>':'<div class="empty">پیدا نشد.</div>';return;
+    el.innerHTML=hits.length?'<div class="box"><p class="hint" style="margin:0 0 6px">'+hits.length+' مورد</p>'+hits.slice(0,80).map(it=>pkLine(it,cards.get(it.id))).join("")+'</div>':'<div class="empty">پیدا نشد.</div>';return;
   }
-  el.innerHTML=PACKS.map(p=>{
-    const n=p.items.length;let seen=0,mature=0;
-    p.items.forEach(it=>{const w=cards.get(it.id);if(w&&st(w)!=="new"){seen++;if(st(w)==="review"&&ivlOf(w)>=21)mature++}});
-    const op=pkOpen.has(p.id);
-    return '<div class="box"><div class="k" style="margin:0;align-items:flex-start"><span><b>'+esc(p.name)+'</b> <span class="cnt">'+n+' کلمه</span><br><span class="hint">'+esc(p.desc)+'</span></span><label class="chk" style="white-space:nowrap"><input type="checkbox" data-pkon="'+p.id+'"'+(pkOn(p.id)?' checked':'')+'> در مرور روزانه</label></div>'+
-      '<div class="k"><span>شروع‌شده: '+seen+' از '+n+'</span><span>پخته: '+mature+'</span></div><div class="bar"><i style="width:'+Math.round(seen/n*100)+'%"></i></div>'+
-      '<button class="btn alt sm" style="margin-top:10px" data-a="pkopen" data-v="'+p.id+'">'+(op?'بستن لیست':'دیدن کلمه‌ها')+'</button>'+
-      (op?pkList(p,cards):'')+'</div>';
-  }).join("");
+  const p=PACKS.find(x=>x.id===pkNav.p);
+  if(!p){
+    el.innerHTML='<p class="hint" style="margin:0 0 8px">روی یک بسته بزن تا یونیت‌ها یا بخش‌هایش را ببینی.</p><div class="tiles">'+PACKS.map(p=>{const n=p.items.length,seen=pkProg(p.items,cards);
+      return '<button class="tile" style="--tc:'+(PKC[p.id]||"var(--ac)")+'" data-a="pkgo" data-v="'+p.id+'"><b>'+esc(p.name)+'</b><small>'+n.toLocaleString("fa-IR")+' کلمه'+(pkOn(p.id)?' · ✓ در مرور':'')+'</small><small>شروع‌شده: '+seen.toLocaleString("fa-IR")+'</small><span class="bar"><i style="width:'+Math.round(seen/n*100)+'%"></i></span></button>'}).join("")+'</div>';
+    return;
+  }
+  const gs=pkGroups(p),g=gs.find(x=>x.k===pkNav.u),tc=PKC[p.id]||"var(--ac)";
+  if(!g){
+    const n=p.items.length,seen=pkProg(p.items,cards);
+    el.innerHTML='<div class="crumb"><button data-a="pkgo" data-v="">→ همه‌ی بسته‌ها</button></div>'+
+      '<div class="box" style="border-top:4px solid '+tc+'"><b>'+esc(p.name)+'</b> <span class="cnt">'+n+' کلمه</span><p class="hint">'+esc(p.desc)+'</p>'+
+      '<label class="chk" style="margin-top:8px"><input type="checkbox" data-pkon="'+p.id+'"'+(pkOn(p.id)?' checked':'')+'> این بسته در مرور روزانه باشد</label>'+
+      '<div class="k"><span>شروع‌شده: '+seen+' از '+n+'</span></div><div class="bar"><i style="width:'+Math.round(seen/n*100)+'%;background:'+tc+'"></i></div></div>'+
+      '<div class="tiles">'+gs.map((g,i)=>{const s2=pkProg(g.items,cards);return '<button class="tile" style="--tc:'+tc+'" data-a="pkunit" data-v="'+esc(g.k)+'"><b>'+esc(g.name)+'</b><small>'+(g.sub?'<span dir="ltr">'+esc(g.sub)+'</span> · ':'')+g.items.length.toLocaleString("fa-IR")+' کلمه</small><span class="bar"><i style="width:'+Math.round(s2/g.items.length*100)+'%"></i></span></button>'}).join("")+'</div>';
+    return;
+  }
+  el.innerHTML='<div class="crumb"><button data-a="pkunit" data-v="">→ '+esc(p.name)+'</button><span>'+esc(g.name)+'</span></div>'+
+    '<div class="box" style="border-top:4px solid '+tc+'"><p class="hint" style="margin:0 0 6px">روی هر کلمه بزن تا همه‌ی جزئیات و جای یادداشت خودت باز شود. 🟢 شروع‌شده · 🔵 در صف · ⚪ هنوز نه</p>'+g.items.map(it=>pkLine(it,cards.get(it.id))).join("")+'</div>';
 }
 
 /* ================= today: daily IELTS plan ================= */
@@ -1833,6 +1891,9 @@ document.addEventListener("click",e=>{
     case "pkwopen":{const n=+v;pkWOpen.has(n)?pkWOpen.delete(n):pkWOpen.add(n);pkRender();break}
     case "pknote":pkNoteSave(v);break;
     case "pkopen":pkOpen.has(v)?pkOpen.delete(v):pkOpen.add(v);pkRender();break;
+    case "grlvl":$("gr-f").value=v;$("gr-q").value="";grOpen.clear();grRender();window.scrollTo(0,0);break;
+    case "pkgo":pkNav={p:v||null,u:null};pkWOpen.clear();pkRender();window.scrollTo(0,0);break;
+    case "pkunit":pkNav.u=v||null;pkWOpen.clear();pkRender();window.scrollTo(0,0);break;
     case "tgo":tGo(v);break;
     case "tstart":tStart();break;
     case "tstop":tStop(true);break;
@@ -1876,7 +1937,6 @@ document.addEventListener("input",e=>{
 });
 document.addEventListener("change",e=>{
   const t=e.target;
-  if(t.dataset.pku){pkU[t.dataset.pku]=t.value;pkRender();return}
   if(t.dataset.pkon){SET.pk.on=SET.pk.on||{};SET.pk.on[t.dataset.pkon]=t.checked;saveSet();SES.p=null;pkRender();counts()}
   if(t.dataset.set==="pk.mode"&&SES.p&&SES.p.cur!=null){const w=D.p.find(x=>x.id==SES.p.cur);SES.p.mode=w?pickMode("p",w):"f";SES.p.shown=false;SES.p.bl=null;renderRev("p")}
   if(t.dataset.set==="pk.newDay"){SES.p=null;counts()}
@@ -1914,8 +1974,21 @@ function grToMine(r,silent){
   D.g.unshift(it);write("g",it);if(!silent){counts();toast("به مرور گرامر اضافه شد؛ از تب «مرور» می‌آید.")}return 1;
 }
 function grRender(){
-  const el=$("gr-list");if(!el)return;const L=grFilter();
-  el.innerHTML=L.length?L.map(r=>{const m=grMine(r),op=grOpen.has(r.rid),nt=grNote(r.rid)||{};
+  const el=$("gr-list");if(!el)return;
+  const ga=$("gr-all");if(ga)ga.classList.toggle("hide",!$("gr-f").value&&!lw($("gr-q").value));
+  if(!$("gr-f").value&&!lw($("gr-q").value)){
+    const G=[["A1","A1 مبتدی","#2e9d5b"],["A2","A2 پایه","#1f8a70"],["B1","B1 متوسط","#2b6cb0"],["B2","B2 پیشرفته","#5a43b5"],["ielts","مخصوص آیلتس","#b4501a"],["gfi","کتاب Grammar for IELTS","#c0367a"]];
+    el.innerHTML='<p class="hint" style="margin:0 0 8px">یک سطح یا کتاب را انتخاب کن.</p><div class="tiles">'+G.map(g=>{const L=GRM.filter(r=>g[0]==="ielts"||g[0]==="gfi"?r.grp===g[0]:r.grp==="gen"&&r.lvl===g[0]);const inm=L.filter(r=>grMine(r)).length;
+      return '<button class="tile" style="--tc:'+g[2]+'" data-a="grlvl" data-v="'+g[0]+'"><b>'+g[1]+'</b><small>'+L.length.toLocaleString("fa-IR")+' مبحث · در مرور من: '+inm.toLocaleString("fa-IR")+'</small><span class="bar"><i style="width:'+Math.round(inm/Math.max(1,L.length)*100)+'%"></i></span></button>'}).join("")+'</div>';
+    return;
+  }
+  const L=grFilter();let cl=false;
+  const head=($("gr-f").value?'<div class="crumb"><button data-a="grlvl" data-v="">→ همه‌ی سطح‌ها</button><span>'+L.length+' مبحث</span></div>':'');
+  el.innerHTML=head+(L.length?L.map(r=>{const m=grMine(r),op=grOpen.has(r.rid),nt=grNote(r.rid)||{};
+    if(!op){const h=(cl?'':'<div class="box">')+'<div class="wl" data-a="gropen" data-v="'+r.rid+'"><span class="en" dir="ltr">'+esc(r.topic)+'</span><span class="fa">'+esc(grLvl(r))+(m?' 🟢':'')+'</span></div>';cl=true;return h}
+    const pre=cl?'</div>':'';cl=false;return pre+grBox(r,m,op,nt)}).join("")+(cl?'</div>':''):'<div class="empty">پیدا نشد.</div>');
+}
+function grBox(r,m,op,nt){{
     const rel=r.rel.map(id=>GRM.find(x=>x.rid===id)).filter(Boolean);
     return '<div class="box"><div class="ew" data-a="gropen" data-v="'+r.rid+'">'+(op?"▴":"▾")+' <span dir="ltr">'+esc(r.topic)+'</span></div><div class="f"><span class="cnt">'+esc(grLvl(r))+'</span>'+(r.pts.length?'<span class="cnt">'+r.pts.length+' نکته</span>':'')+(m?'<span class="cnt">در مرور من: '+esc(stateText(m))+'</span>':'')+((nt.ex||nt.note)?'<span class="cnt">یادداشت من ✓</span>':'')+'</div>'+
       (op?(r.en?'<div class="f"><b>English</b><div class="en">'+esc(r.en)+'</div></div>':'')+'<div class="f"><b>'+(r.pts.length?'خلاصه به فارسی':'کاربرد')+'</b><div>'+esc(r.use)+'</div></div>'+
@@ -1924,7 +1997,7 @@ function grRender(){
         (r.q.length?'<div class="f"><b>تمرین</b>'+r.q.map((q,i)=>'<div class="en" style="margin-top:8px">'+(i+1)+'. '+esc(q[0])+'</div><div style="display:flex;gap:6px;margin-top:4px"><input id="gq-'+r.rid+'-'+i+'" class="en" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="جواب"><button class="btn alt sm" data-a="grchk" data-v="'+r.rid+'" data-i="'+i+'">بررسی</button></div><div id="gqr-'+r.rid+'-'+i+'"></div>').join("")+'</div>':'')+
         (rel.length?'<div class="f"><b>مبحث‌های مرتبط در همین بخش</b>'+rel.map(x=>'<button class="btn alt sm" style="margin:4px 0 0 6px" data-a="grgo" data-v="'+x.rid+'"><span dir="ltr">'+esc(x.topic)+'</span></button>').join("")+'</div>':'')+
         '<div class="f"><b>جمله‌ها و یادداشت‌های خودم (فقط در داده‌های خودت ذخیره می‌شود)</b><textarea id="gn-ex-'+r.rid+'" class="en" rows="3" placeholder="My own example sentences">'+esc(nt.ex||"")+'</textarea><textarea id="gn-no-'+r.rid+'" rows="2" style="margin-top:6px" placeholder="یادداشت من">'+esc(nt.note||"")+'</textarea><div style="display:flex;gap:8px;align-items:center;margin-top:6px"><button class="btn alt sm" data-a="grnote" data-v="'+r.rid+'">ذخیره‌ی یادداشت</button><span id="gn-ok-'+r.rid+'" style="color:var(--mu);font-size:13px"></span></div></div>'+
-        (m?'':'<button class="btn" data-a="gradd" data-v="'+r.rid+'">+ مرور گرامر من</button>'):'')+'</div>'}).join(""):'<div class="empty">پیدا نشد.</div>';
+        (m?'':'<button class="btn" data-a="gradd" data-v="'+r.rid+'">+ مرور گرامر من</button>'):'')+'</div>'}
 }
 const nAns=s=>lw(s).replace(/[’]/g,"'").replace(/[.,!?;:"]+/g,"").replace(/\s+/g," ").replace(/^-$/,"");
 function grChk(rid,i){
@@ -2017,6 +2090,8 @@ document.addEventListener("click",e=>{
 });
 document.addEventListener("input",e=>{if(e.target.id==="gr-q")grRender()});
 document.addEventListener("change",e=>{if(e.target.id==="gr-f")grRender()});
+document.addEventListener("change",e=>{if(e.target.id==="o-theme"){try{localStorage.setItem("eng_nb_v2_theme",e.target.value)}catch(_){}document.documentElement.dataset.theme=e.target.value}});
+(()=>{const t=document.getElementById("o-theme");if(t)t.value=document.documentElement.dataset.theme||"light"})();
 document.addEventListener("keydown",e=>{
   if(e.key!=="Enter")return;const t=e.target;
   if(t.id==="ep-in"&&t.tagName==="INPUT"){e.preventDefault();epCheck()}
