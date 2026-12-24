@@ -566,6 +566,7 @@ nav.tabs button.on{background:var(--ac);color:var(--on)}
 <script src="grammar.js"></script>
 <script src="grammar-book.js"></script>
 <script src="cambridge.js"></script>
+<script src="cam/13.js"></script>
 <script src="cam/17.js"></script>
 <script src="cam/19.js"></script>
 <script src="cam/20.js"></script>
@@ -1587,10 +1588,13 @@ function camVocab(b,tc){
   const p=PACKS.find(x=>x.id==="c"+b.n),cards=new Map(D.p.map(w=>[w.id,w])),links=camLinks(b);
   if(!p)return '<div class="empty">لغت‌های این کتاب هنوز اضافه نشده.</div>';
   const gs=camGroups(p);
+  links.forEach(x=>{if(!gs.some(g=>g.k===x.u))gs.push({k:x.u,items:[]})});
+  const gk=k=>{const m=/^Test (\d+) · (.*)$/.exec(k);return m?(+m[1])*10+["Listening","Reading","Writing & Speaking"].indexOf(m[2]):999};
+  gs.sort((a,b)=>gk(a.k)-gk(b.k));
   if(camNav.u==null){
     const n=p.items.length,seen=pkProg(p.items,cards);
     return '<div class="box" style="border-top:4px solid '+tc+'"><p class="hint" style="margin-top:0">'+esc(p.desc)+'</p><label class="chk"><input type="checkbox" data-pkon="'+p.id+'"'+(pkOn(p.id)?' checked':'')+'> لغت‌های تازه‌ی این کتاب در مرور روزانه‌ی «بسته لغت» باشد</label><div class="k"><span>شروع‌شده: '+seen+' از '+n+'</span></div><div class="bar"><i style="width:'+Math.round(seen/n*100)+'%;background:'+tc+'"></i></div></div>'+
-      '<div class="tiles">'+gs.map(g=>{const s2=pkProg(g.items,cards),ln=links.filter(x=>x.u===g.k).length;return '<button class="tile" style="--tc:'+tc+'" data-a="camunit" data-v="'+esc(g.k)+'"><b dir="ltr" style="text-align:start">'+esc(g.k)+'</b><small>'+g.items.length.toLocaleString("fa-IR")+' لغت تازه'+(ln?' + '+ln.toLocaleString("fa-IR")+' از قبل در دفتر':'')+'</small><span class="bar"><i style="width:'+Math.round(s2/g.items.length*100)+'%"></i></span></button>'}).join("")+'</div>';
+      '<div class="tiles">'+gs.map(g=>{const s2=pkProg(g.items,cards),ln=links.filter(x=>x.u===g.k).length;return '<button class="tile" style="--tc:'+tc+'" data-a="camunit" data-v="'+esc(g.k)+'"><b dir="ltr" style="text-align:start">'+esc(g.k)+'</b><small>'+(g.items.length?g.items.length.toLocaleString("fa-IR")+' لغت تازه'+(ln?' + ':''):'')+(ln?ln.toLocaleString("fa-IR")+' از قبل در دفتر':'')+'</small><span class="bar"><i style="width:'+(g.items.length?Math.round(s2/g.items.length*100):100)+'%"></i></span></button>'}).join("")+'</div>';
   }
   const g=gs.find(x=>x.k===camNav.u)||{k:camNav.u,items:[]},ln=links.filter(x=>x.u===g.k);
   return '<div class="crumb"><button data-a="camunit" data-v="">→ همه‌ی بخش‌ها</button><span dir="ltr">'+esc(g.k)+'</span></div>'+
