@@ -597,6 +597,7 @@ nav.tabs button.on{background:var(--ac);color:var(--on)}
 <script src="grammar-book.js"></script>
 <script src="grammar-more.js"></script>
 <script src="cambridge.js"></script>
+<script src="mind/100.js"></script>
 <script src="mind/101.js"></script>
 <script src="cam/11.js"></script><script src="cam/12.js"></script>
 <script src="cam/13.js"></script>
@@ -1582,7 +1583,7 @@ const MINDC={100:"#0e7490",101:"#7c3aed",102:"#c2410c",103:"#be123c"};
 const MINDNM={100:"Foundation",101:"Level 1",102:"Level 2",103:"Level 3"};
 const MINDBAND={100:"زیر ۵",101:"۵٫۵",102:"۶٫۵",103:"۷٫۵"};
 const MINDT=[["u","کلاس","👩‍🏫"],["v","لغت","📚"],["g","گرامر","✏️"],["t","تدریس","🎓"],["d","تمرین","🎯"],["m","آزمون","⏱️"]];
-const MSK={R:["Reading","خواندن","📖"],W:["Writing","نوشتن","✍️"],L:["Listening","شنیدن","🎧"],S:["Speaking","صحبت کردن","🗣️"]};
+const MSK={R:["Reading","خواندن","📖"],W:["Writing","نوشتن","✍️"],L:["Listening","شنیدن","🎧"],S:["Speaking","صحبت کردن","🗣️"],V:["Vocabulary","لغت","📚"],G:["Grammar","گرامر","✏️"],X:["Review","مرور و تمرین یونیت","🔁"]};
 const bkName=b=>b.title||("Cambridge IELTS "+b.n);
 const NAVS={c:camNav,m:{b:null,t:"u",u:null,o:null}};
 const fan=n=>Number(n).toLocaleString("fa-IR");
@@ -1590,7 +1591,7 @@ function mLS(k,d){try{const v=localStorage.getItem(LK+k);return v==null?d:JSON.p
 function mLSset(k,v){try{localStorage.setItem(LK+k,JSON.stringify(v))}catch(e){toast("جا برای ذخیره نیست.")}}
 const mDone=n=>mLS("mdone-"+n,{});
 const mShift=n=>+mLS("mshift-"+n,0)||0;
-const mSec=(b,key)=>{const m=/^(\d+)([RWLS])$/.exec(key||"");if(!m)return null;const u=(b.units||[]).find(x=>x.n===+m[1]);const s=u&&(u.skills||[]).find(x=>x.k===m[2]);return s?{u,s,key}:null};
+const mSec=(b,key)=>{const m=/^(\d+)([A-Z]\d?)$/.exec(key||"");if(!m)return null;const u=(b.units||[]).find(x=>x.n===+m[1]);const s=u&&(u.skills||[]).find(x=>x.k===m[2]);return s?{u,s,key}:null};
 const mSid=(key,s,i)=>key+"-"+(s.id||s.ex||("x"+i));
 const mPage=(b,p)=>fan(p-(b.pdfOff||0));
 function mSecProg(b,u,s){const d=mDone(b.n),st=s.steps||[];return [st.filter((x,i)=>d[mSid(u.n+s.k,x,i)]).length,st.length]}
@@ -1666,12 +1667,12 @@ function mindUnits(b,tc){
   if(b.how)h+='<details class="box"><summary>این کتاب را چطور بخوانم؟ (راهنمای مطالعه)</summary><div class="lsn en" dir="ltr"><div class="lbl">English</div>'+md(b.how.en)+'</div><div class="lsn"><div class="lbl">فارسی</div>'+md(b.how.fa)+'</div></details>';
   (b.units||[]).forEach(u=>{
     h+='<div class="box" style="border-top:4px solid '+tc+'"><h3 style="margin-top:0"><span dir="ltr">Unit '+u.n+' · '+esc(u.t)+'</span> <small class="hint">'+esc(u.fa||"")+'</small></h3>'+
-      (u.skills||[]).map(s=>{const [x,y]=mSecProg(b,u,s),K=MSK[s.k];return '<div class="mskill" data-a="camunit" data-v="'+u.n+s.k+'"><i>'+K[2]+'</i><b><span dir="ltr">'+K[0]+'</span> · '+K[1]+'<br><small class="hint">صفحه‌ی '+mPage(b,s.p)+' کتاب · '+fan(y)+' قدم</small></b><span class="fa">'+(y&&x===y?'✅':fan(x)+'/'+fan(y))+' ›</span></div>'}).join("")+'</div>';
+      (u.skills||[]).map(s=>{const [x,y]=mSecProg(b,u,s),K=MSK[s.k[0]];return '<div class="mskill" data-a="camunit" data-v="'+u.n+s.k+'"><i>'+K[2]+'</i><b><span dir="ltr">'+(s.t?esc(s.t):K[0])+'</span> · '+K[1]+'<br><small class="hint">صفحه‌ی '+mPage(b,s.p)+' کتاب · '+fan(y)+' قدم</small></b><span class="fa">'+(y&&x===y?'✅':fan(x)+'/'+fan(y))+' ›</span></div>'}).join("")+'</div>';
   });
   return h;
 }
 function mindSection(b,sec,tc){
-  const {u,s,key}=sec,K=MSK[s.k],d=mDone(b.n),st=s.steps||[];
+  const {u,s,key}=sec,K=MSK[s.k[0]],d=mDone(b.n),st=s.steps||[];
   let h='<div class="crumb"><button data-a="camunit" data-v="">→ همه‌ی یونیت‌ها</button><span dir="ltr">Unit '+u.n+' · '+K[0]+'</span></div>';
   h+='<div class="box" style="border-top:4px solid '+tc+'"><h3 style="margin-top:0"><span dir="ltr">Unit '+u.n+': '+esc(u.t)+' — '+K[0]+'</span><br><small class="hint">'+esc(u.fa||"")+' · '+K[1]+' · از صفحه‌ی '+mPage(b,s.p)+' کتاب</small></h3>';
   if(s.aims&&s.aims.length)h+='<div class="lsn en" dir="ltr"><div class="lbl">In this unit you will learn how to</div><ul>'+s.aims.map(x=>'<li>'+mdi(x)+'</li>').join("")+'</ul></div>';
@@ -1684,7 +1685,7 @@ function mindSection(b,sec,tc){
 function mindStep(b,sec,i,tc){
   const {u,s,key}=sec,st=s.steps||[],x=st[i];if(!x){camNav.o=null;return mindSection(b,sec,tc)}
   const id=mSid(key,x,i),ok=mDone(b.n)[id],note=mLS("mnote-"+b.n+"-"+id,"");
-  let h='<div class="crumb"><button data-a="camopen" data-v="">→ فهرست درس</button><span dir="ltr">Unit '+u.n+' · '+MSK[s.k][0]+'</span><span class="hint">قدم '+fan(i+1)+' از '+fan(st.length)+'</span></div>';
+  let h='<div class="crumb"><button data-a="camopen" data-v="">→ فهرست درس</button><span dir="ltr">Unit '+u.n+' · '+(s.t?esc(s.t):MSK[s.k[0]][0])+'</span><span class="hint">قدم '+fan(i+1)+' از '+fan(st.length)+'</span></div>';
   h+=mViewer(b,x.p||s.p);
   h+='<div class="box" style="border-top:4px solid '+tc+'"><h3 style="margin-top:0">'+(x.ex?'تمرین '+esc(x.ex)+' · ':'')+'<span dir="'+(isFa(x.t)?"rtl":"ltr")+'">'+esc(x.t||"")+'</span></h3><p class="hint" style="margin-top:0">📍 صفحه‌ی '+mPage(b,x.p||s.p)+' کتاب'+(x.ex?' · تمرین '+esc(x.ex):'')+'</p>';
   if(x.en)h+='<div class="lsn en" dir="ltr"><div class="lbl">Teacher (English)</div>'+md(x.en)+'</div>';
@@ -1784,7 +1785,7 @@ function md(s){
     return '<p>'+ls.map(mdi).join("<br>")+'</p>';
   }).join("");
 }
-function mdi(s){return esc(s).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/__(.+?)__/g,"<u>$1</u>")}
+function mdi(s){return esc(s).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/(^|[^\w*])\*(?=\S)([^*\n]*?\S)\*(?![\w*])/g,"$1<i>$2</i>").replace(/__(.+?)__/g,"<u>$1</u>")}
 const isFa=s=>/[\u0600-\u06FF]/.test(String(s||""));
 function camRes(id){return D.c.filter(x=>x.ref===id).sort((a,b)=>(b.u||0)-(a.u||0))}
 const LBAND=[[39,9],[37,8.5],[35,8],[32,7.5],[30,7],[26,6.5],[23,6],[18,5.5],[16,5],[13,4.5],[11,4],[8,3.5],[6,3],[4,2.5],[0,0]];
