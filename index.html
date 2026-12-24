@@ -596,7 +596,7 @@ async function syncNow(manual){
     const created=await findOrCreate();
     const before=JSON.stringify(snap());
     const remote=created?null:await pull();
-    if(remote)mergeIn(remote);
+    if(remote){mergeIn(remote);pkFill()}
     const after=JSON.stringify(snap());
     if(after!==before){persistAll();setUI();refreshAll()}
     if(!created&&(wasDirty||!remote||after!==before)){
@@ -820,7 +820,7 @@ function stats(k){
 const VF=["word","ipa","pos","fa","def","syn","ant","ex","forms","col","fam","mine","note","tag","reg","auk","aus"];
 const GF=["topic","lvl","formula","use","ex","err","diff","ielts","mine","note"];
 const EF=["wrong","right","type","skill","why"];
-const VLB={ipa:"تلفظ",fa:"معنی",def:"تعریف",syn:"مترادف",ant:"متضاد",ex:"مثال",forms:"شکل‌های دیگر",col:"Collocation",fam:"Word family",mine:"جمله من",note:"نکته"};
+const VLB={ipa:"تلفظ",fa:"معنی",def:"تعریف",syn:"مترادف",ant:"متضاد",ex:"مثال",forms:"شکل‌های دیگر",col:"Collocation",fam:"Word family",reg:"سطح زبان (رسمی/محاوره)",unit:"یونیت کتاب",mine:"جمله من",note:"نکته"};
 const GLB={formula:"فرمول",use:"کاربردها",ex:"مثال‌ها",err:"اشتباه رایج",diff:"تفاوت با ساختار مشابه",ielts:"کاربرد در IELTS",mine:"جمله‌های من",note:"نکته"};
 function grow(e){e.style.height="auto";e.style.height=(e.scrollHeight+4)+"px"}
 function growAll(){document.querySelectorAll("textarea").forEach(e=>{if(e.offsetParent)grow(e)})}
@@ -1348,14 +1348,17 @@ document.addEventListener("keydown",e=>{
 addEventListener("hashchange",()=>{const a=fromHash();if(a!==app)setApp(a)});
 
 /* ================= ready-made word packs ================= */
+const PKX=["ipa","def","syn","ant","col","fam","forms","reg","unit"];
 const ED=window.ENB_DATA||{packs:[],read:[],wprompts:[],speak:{p1:[],p2:[],p3:[]}};
-const PACKS=(ED.packs||[]).map(p=>({id:p.id,name:p.name,desc:p.desc,items:p.w.trim().split("\n").map((l,i)=>{const a=l.split("|");return{id:p.base+i,pk:p.id,word:(a[0]||"").trim(),pos:(a[1]||"").trim(),fa:(a[2]||"").trim(),ex:(a[3]||"").trim()}})}));
+const PACKS=(ED.packs||[]).map(p=>({id:p.id,name:p.name,desc:p.desc,items:p.w.trim().split("\n").map((l,i)=>{const a=l.split("|").map(x=>(x||"").trim()),o={id:p.base+i,pk:p.id,word:a[0]||"",pos:a[1]||"",fa:a[2]||"",ex:a[3]||""};PKX.forEach((k,j)=>{if(a[4+j])o[k]=a[4+j]});return o})}));
+const PKITEM=new Map();PACKS.forEach(p=>p.items.forEach(it=>PKITEM.set(it.id,it)));
+function pkFill(){D.p.forEach(w=>{const it=PKITEM.get(w.id);if(!it)return;PKX.forEach(k=>{if(it[k]&&w[k]==null)w[k]=it[k]});const n=D.n.find(x=>x.id==="pn-"+w.id);if(n){if(w.mine==null&&n.ex)w.mine=n.ex;if(w.note==null&&n.note)w.note=n.note}})}
 const PITEM=new Map(),PIDX=new Map();
 PACKS.forEach(p=>p.items.forEach(x=>{PITEM.set(x.id,x);PIDX.set(x.word.toLowerCase(),x)}));
 const lw=s=>String(s||"").trim().toLowerCase();
 const isV=k=>k==="v"||k==="p";
 const pkOn=id=>!!((SET.pk||{}).on||{})[id];
-function pkMake(it){const w={id:it.id,pk:it.pk,word:it.word,pos:it.pos,fa:it.fa,ex:it.ex,st:"new",due:0};D.p.push(w);return w}
+function pkMake(it){const w={id:it.id,pk:it.pk,word:it.word,pos:it.pos,fa:it.fa,ex:it.ex,st:"new",due:0};PKX.forEach(k=>{if(it[k])w[k]=it[k]});const n=D.n.find(x=>x.id==="pn-"+it.id);if(n){if(n.ex)w.mine=n.ex;if(n.note)w.note=n.note}D.p.push(w);return w}
 function pkMaterialize(){
   const de=dayEnd(),d=doneToday("p"),newLeft=Math.max(0,(+SET.pk.newDay||0)-d[2]);
   let have=D.p.filter(w=>!w.arch&&st(w)==="new"&&(w.due||0)<=de).length,added=0;
@@ -1386,19 +1389,34 @@ function toMine(o,silent){
 const pkOpen=new Set();
 function pkRow(it,w){
   const s=w?(w.arch?"آرشیو":st(w)==="new"?"در صف یادگیری":stateText(w)):"شروع نشده";
-  const mine=D.v.some(x=>lw(x.word)===lw(it.word));
-  return '<div class="it"><div style="flex:1;min-width:190px"><b dir="ltr" class="en" style="display:block">'+esc(it.word)+' <span class="pos" style="display:inline;font-weight:normal">'+esc(it.pos)+'</span></b><div>'+esc(it.fa)+'</div><div class="hint en">'+esc(it.ex)+'</div><span class="cnt">'+esc(s)+'</span></div>'+
-    '<span style="display:flex;gap:4px;flex-wrap:wrap;align-items:center"><button class="spk" data-a="say" data-acc="'+esc(SET.acc)+'" data-w="'+esc(it.word)+'" aria-label="تلفظ">🔊</button>'+
-    (!w||st(w)==="new"?'<button class="btn alt sm" data-a="pkset" data-v="known" data-id="'+it.id+'">بلدم</button>':'')+
-    (!w||(st(w)==="new"&&!w.pri)?'<button class="btn alt sm" data-a="pkset" data-v="learn" data-id="'+it.id+'">امروز یاد بگیرم</button>':'')+
-    (w&&st(w)!=="new"?'<button class="btn alt sm" data-a="pkset" data-v="reset" data-id="'+it.id+'">از اول</button>':'')+
-    (mine?'<span class="cnt">در لغت‌های من</span>':'<button class="btn alt sm" data-a="pk2v" data-id="'+it.id+'">+ لغت‌های من</button>')+'</span></div>';
+  const n=D.n.find(x=>x.id==="pn-"+it.id)||{},op=pkWOpen.has(it.id);
+  const more=PKX.filter(k=>it[k]).length;
+  return '<div class="it" style="display:block"><div><b dir="ltr" class="en" style="display:block">'+esc(it.word)+' <span class="pos" style="display:inline;font-weight:normal">'+esc(it.pos)+'</span>'+(it.ipa?' <span class="hint" style="font-weight:normal">'+esc(it.ipa)+'</span>':'')+'</b><div>'+esc(it.fa)+'</div><div class="hint en">'+esc(it.ex)+'</div><span class="cnt">'+esc(s)+'</span>'+((n.ex||n.note)?'<span class="cnt">یادداشت من ✓</span>':'')+
+    '<button class="spk" data-a="say" data-acc="uk" data-w="'+esc(it.word)+'">🔊 UK</button><button class="spk" data-a="say" data-acc="us" data-w="'+esc(it.word)+'">US</button>'+
+    '<button class="btn alt sm" style="margin-top:6px" data-a="pkwopen" data-v="'+it.id+'">'+(op?'بستن':'همه‌ی جزئیات و یادداشت من')+'</button></div>'+
+    (op?'<div>'+vDetails(Object.assign({},it,{mine:"",note:""}),"")+'<div class="f"><b>جمله‌ها و یادداشت‌های خودم (فقط در داده‌های خودت)</b><textarea id="pn-ex-'+it.id+'" class="en" rows="2" placeholder="My own sentences">'+esc(n.ex||"")+'</textarea><textarea id="pn-no-'+it.id+'" rows="2" style="margin-top:6px" placeholder="یادداشت من">'+esc(n.note||"")+'</textarea><div style="display:flex;gap:8px;align-items:center;margin-top:6px"><button class="btn alt sm" data-a="pknote" data-v="'+it.id+'">ذخیره‌ی یادداشت</button><span id="pn-ok-'+it.id+'" style="color:var(--mu);font-size:13px"></span></div></div></div>':'')+'</div>';
+}
+const pkWOpen=new Set();
+function pkNoteSave(id){
+  id=+id;const a=($("pn-ex-"+id)||{}).value,b=($("pn-no-"+id)||{}).value;if(a==null)return;
+  let it=D.n.find(x=>x.id==="pn-"+id);if(!it){if(!a.trim()&&!b.trim()){toast("چیزی ننوشتی.");return}it={id:"pn-"+id,pid:id};D.n.unshift(it)}
+  it.ex=a.trim();it.note=b.trim();write("n",it);
+  const w=D.p.find(x=>x.id===id);if(w){w.mine=it.ex;w.note=it.note;write("p",w)}
+  const o=$("pn-ok-"+id);if(o)o.textContent="ذخیره شد ✓";
+}
+const pkU={};
+function pkList(p,cards){
+  const us=[];p.items.forEach(it=>{if(it.unit&&!us.includes(it.unit))us.push(it.unit)});
+  if(us.length<2)return '<div style="margin-top:6px">'+p.items.map(it=>pkRow(it,cards.get(it.id))).join("")+'</div>';
+  const cur=us.includes(pkU[p.id])?pkU[p.id]:us[0],its=p.items.filter(it=>it.unit===cur);
+  return '<div class="f" style="margin-top:8px"><b>یونیت</b><select data-pku="'+p.id+'">'+us.map(u=>'<option'+(u===cur?' selected':'')+' value="'+esc(u)+'">'+esc(u.replace(/^.*· /,""))+' ('+p.items.filter(it=>it.unit===u).length+')</option>').join("")+'</select></div>'+
+    '<div style="margin-top:6px">'+its.map(it=>pkRow(it,cards.get(it.id))).join("")+'</div>';
 }
 function pkRender(){
   const el=$("p-pk");if(!el)return;
   const q=lw($("p-q").value),cards=new Map(D.p.map(w=>[w.id,w]));
   if(q){
-    const hits=[];PACKS.forEach(p=>p.items.forEach(it=>{if((it.word+" "+it.fa).toLowerCase().includes(q))hits.push(it)}));
+    const hits=[];PACKS.forEach(p=>p.items.forEach(it=>{if((it.word+" "+it.fa+" "+(it.syn||"")+" "+(it.unit||"")).toLowerCase().includes(q))hits.push(it)}));
     el.innerHTML=hits.length?'<div class="box"><p class="hint" style="margin:0">'+hits.length+' مورد</p>'+hits.slice(0,80).map(it=>pkRow(it,cards.get(it.id))).join("")+'</div>':'<div class="empty">پیدا نشد.</div>';return;
   }
   el.innerHTML=PACKS.map(p=>{
@@ -1408,7 +1426,7 @@ function pkRender(){
     return '<div class="box"><div class="k" style="margin:0;align-items:flex-start"><span><b>'+esc(p.name)+'</b> <span class="cnt">'+n+' کلمه</span><br><span class="hint">'+esc(p.desc)+'</span></span><label class="chk" style="white-space:nowrap"><input type="checkbox" data-pkon="'+p.id+'"'+(pkOn(p.id)?' checked':'')+'> در مرور روزانه</label></div>'+
       '<div class="k"><span>شروع‌شده: '+seen+' از '+n+'</span><span>پخته: '+mature+'</span></div><div class="bar"><i style="width:'+Math.round(seen/n*100)+'%"></i></div>'+
       '<button class="btn alt sm" style="margin-top:10px" data-a="pkopen" data-v="'+p.id+'">'+(op?'بستن لیست':'دیدن کلمه‌ها')+'</button>'+
-      (op?'<div style="margin-top:6px">'+p.items.map(it=>pkRow(it,cards.get(it.id))).join("")+'</div>':'')+'</div>';
+      (op?pkList(p,cards):'')+'</div>';
   }).join("");
 }
 
@@ -1812,6 +1830,8 @@ document.addEventListener("click",e=>{
     case "pkset":pkSet(id,v);if(app==="t")tRender();break;
     case "pk2v":{const it=PITEM.get(+id);if(it){toMine(it);pkRender()}break}
     case "rp2v":{const s=SES.p,w=s&&D.p.find(x=>x.id==s.cur);if(w)toMine(w);break}
+    case "pkwopen":{const n=+v;pkWOpen.has(n)?pkWOpen.delete(n):pkWOpen.add(n);pkRender();break}
+    case "pknote":pkNoteSave(v);break;
     case "pkopen":pkOpen.has(v)?pkOpen.delete(v):pkOpen.add(v);pkRender();break;
     case "tgo":tGo(v);break;
     case "tstart":tStart();break;
@@ -1856,6 +1876,7 @@ document.addEventListener("input",e=>{
 });
 document.addEventListener("change",e=>{
   const t=e.target;
+  if(t.dataset.pku){pkU[t.dataset.pku]=t.value;pkRender();return}
   if(t.dataset.pkon){SET.pk.on=SET.pk.on||{};SET.pk.on[t.dataset.pkon]=t.checked;saveSet();SES.p=null;pkRender();counts()}
   if(t.dataset.set==="pk.mode"&&SES.p&&SES.p.cur!=null){const w=D.p.find(x=>x.id==SES.p.cur);SES.p.mode=w?pickMode("p",w):"f";SES.p.shown=false;SES.p.bl=null;renderRev("p")}
   if(t.dataset.set==="pk.newDay"){SES.p=null;counts()}
@@ -2006,7 +2027,7 @@ document.addEventListener("keydown",e=>{
 $("v-srs").innerHTML=srsHTML("v");$("g-srs").innerHTML=srsHTML("g");
 $("s-d").value=dkey();
 setUI();setApp(fromHash());counts();prevPron();
-localLoad();syncUI();setUI();refreshAll();prevPron();firstEmpty();
+localLoad();pkFill();syncUI();setUI();refreshAll();prevPron();firstEmpty();
 if(SY.on&&SY.token)setTimeout(()=>syncNow(),300);
 document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")syncNow();else if(localDirty)syncNow()});
 addEventListener("online",()=>{syncErr="";syncNow()});
