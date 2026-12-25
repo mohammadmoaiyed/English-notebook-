@@ -11,7 +11,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon-192.png">
-<script>try{document.documentElement.dataset.theme=localStorage.getItem("eng_nb_v2_theme")||"light"}catch(e){}</script>
+<script>try{document.documentElement.dataset.theme=localStorage.getItem("eng_nb_v2_theme")||"light";document.documentElement.dataset.bg=localStorage.getItem("eng_nb_v2_bg")||"on"}catch(e){}</script>
 <style>
 :root{--bg:#f3f5f9;--card:#fff;--tx:#14213d;--mu:#5b6578;--bd:#d5dbe7;--dn:#b3261e;--ok:#1f7a3c;--ac:#2b4bbd;--acs:#e6ebfb}
 :root{color-scheme:light dark;--bg:light-dark(#f6f7fb,#10141f);--card:light-dark(#fff,#1a2030);--tx:light-dark(#14213d,#e8ecf5);--mu:light-dark(#5b6578,#9aa5bd);--bd:light-dark(#d5dbe7,#2d364d);--dn:light-dark(#b3261e,#f2a09a);--ok:light-dark(#1f7a3c,#7fd69a);--ac:light-dark(#2b4bbd,#8fa8ff);--acs:light-dark(#e6ebfb,#222c4d)}
@@ -23,6 +23,12 @@ body[data-app=t]{--ac:#2b4bbd;--acs:#e6ebfb;--ac:light-dark(#2b4bbd,#8fa8ff);--a
 body[data-app=p]{--ac:#0f6f8a;--acs:#dff1f6;--ac:light-dark(#0f6f8a,#72cbe3);--acs:light-dark(#dff1f6,#163440)}
 body[data-app=x]{--ac:#9a3366;--acs:#f8e4ee;--ac:light-dark(#9a3366,#f08fbf);--acs:light-dark(#f8e4ee,#3a1d2c)}
 body[data-app=o]{--ac:#44505f;--acs:#e8ebef;--ac:light-dark(#44505f,#b8c2cf);--acs:light-dark(#e8ebef,#252b35)}
+html[data-bg=on] body{background:#1b1612}
+html[data-bg=on] body::before{content:"";position:fixed;inset:0;z-index:-1;background:#1b1612 url(bg.jpg) center top/cover no-repeat}
+html[data-bg=on] .wrap>h1{color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.8)}
+html[data-bg=on] .box,html[data-bg=on] nav.tabs button:not(.on){background:color-mix(in srgb,var(--card) 88%,transparent);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+html[data-bg=on] .apps button:not(.on),html[data-bg=on] .sync{background:color-mix(in srgb,var(--card) 72%,transparent);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
+html[data-bg=on] .wrap>section>:is(p,h2,h3,.hint,.sub,.empty):not(.box),html[data-bg=on] .wrap>section>div:not(.box)>:is(p,h2,h3,.hint,.sub,.empty){background:color-mix(in srgb,var(--card) 88%,transparent);border-radius:10px;padding:4px 10px}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.7 Tahoma,"Segoe UI",system-ui,sans-serif;overflow-x:clip;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 .wrap{max-width:780px;margin:0 auto;padding:16px}
@@ -542,6 +548,7 @@ nav.tabs button.on{background:var(--ac);color:var(--on)}
 <div class="box">
 <h3>ظاهر</h3>
 <div class="k"><span>رنگ صفحه</span><select id="o-theme"><option value="light">روشن</option><option value="dark">تیره</option><option value="auto">مثل تنظیم گوشی</option></select></div>
+<div class="k"><span>عکس پس‌زمینه</span><select id="o-bg"><option value="on">روشن</option><option value="off">خاموش</option></select></div>
 </div>
 <div class="box">
 <h3>زمان‌بندی مرور (مثل Anki)</h3>
@@ -601,6 +608,7 @@ nav.tabs button.on{background:var(--ac);color:var(--on)}
 <div id="toast" class="hide" role="status" aria-live="polite"></div>
 <div id="xlook" class="hide" role="dialog" aria-label="معنی کلمه"></div>
 <script src="packs.js"></script>
+<script src="packs-fa.js"></script>
 <script src="practice-more.js"></script>
 <script src="grammar.js"></script>
 <script src="grammar-book.js"></script>
@@ -1179,7 +1187,13 @@ function vHead(w){
   return '<div class="w">'+esc(w.word)+'</div><div class="pos" dir="ltr">'+esc(w.pos)+(w.ipa?' &nbsp; '+esc(w.ipa):'')+'</div>'+pron(w.word,w)+
   '<div class="f">'+(w.tag?'<span class="cnt">'+esc(w.tag)+'</span>':'')+(w.reg?'<span class="cnt">'+esc(w.reg)+'</span>':'')+'<span class="cnt">'+esc(stateText(w))+'</span><span class="cnt">مرور: '+(w.rc||0)+(w.rc?' | درست: '+(w.ok||0):'')+'</span>'+(weak(w)?'<span class="cnt" style="color:var(--dn)">ضعیف</span>':'')+'</div>';
 }
-function vDetails(w,sk){let h="";Object.keys(VLB).forEach(k=>{if(w[k]&&k!==sk){const en=(k!=="fa"&&k!=="note");h+='<div class="f"><b>'+VLB[k]+'</b>'+(en?'<span class="v">'+esc(w[k])+'</span>':'<div>'+esc(w[k])+'</div>')+'</div>'}});return h}
+const REGFA=[[/\binformal\b/gi,"محاوره‌ای"],[/\bformal\b/gi,"رسمی"],[/\bliterary\b/gi,"ادبی"],[/\bUS\b/g,"آمریکایی"],[/\bUK\b/g,"بریتانیایی"],[/\bmostly\b/gi,"بیشتر"],[/\balso\b/gi,"همچنین"],[/\bin many uses\b/gi,"در بیشتر کاربردها"],[/\bneutral\b/gi,"خنثی"],[/\bacademic\b/gi,"آکادمیک"]];
+function faOfWord(x){const k=lw(String(x).replace(/\(.*?\)/g,"").replace(/\bsb\b|\bsth\b/g,"").trim());if(!k)return "";let it=(typeof PIDX!=="undefined"&&PIDX.get(k))||(typeof CAMIDX!=="undefined"&&CAMIDX.get(camKey(k)));return it&&it.fa?it.fa:""}
+function faLine(k,w){const M=(window.ENB_PACK_FA||{})[w.id];if(M&&M[k])return M[k];const v=String(w[k]||"");
+  if(k==="reg"){let r=v;REGFA.forEach(([a,b])=>r=r.replace(a,b));return r!==v?r:""}
+  if(k==="syn"||k==="ant"||k==="fam"||k==="forms"){const out=v.split(/[,;]/).map(p=>{const f=faOfWord(p.split("/")[0]);return f?p.trim()+": "+f:""}).filter(Boolean);return out.join(" · ")}
+  return ""}
+function vDetails(w,sk){let h="";Object.keys(VLB).forEach(k=>{if(w[k]&&k!==sk){const en=(k!=="fa"&&k!=="note");const tr=en&&k!=="ipa"&&k!=="unit"?faLine(k,w):"";h+='<div class="f"><b>'+VLB[k]+'</b>'+(en?'<span class="v">'+esc(w[k])+'</span>':'<div>'+esc(w[k])+'</div>')+(tr?'<div dir="rtl" style="color:var(--mu);font-size:14px;margin-top:2px">'+esc(tr)+'</div>':'')+'</div>'}});return h}
 function gHead(w){return '<div class="w" dir="auto">'+esc(w.topic)+'</div><div class="f">'+(w.lvl?'<span class="cnt">'+esc(w.lvl)+'</span>':'')+'<span class="cnt">'+esc(stateText(w))+'</span><span class="cnt">مرور: '+(w.rc||0)+(w.rc?' | درست: '+(w.ok||0):'')+'</span></div>'}
 function gDetails(w,sk){let h="";Object.keys(GLB).forEach(k=>{if(w[k]&&k!==sk)h+='<div class="f"><b>'+GLB[k]+'</b><div dir="auto">'+esc(w[k])+'</div></div>'});return h}
 function stFilter(w,f){if(!f)return true;const s=st(w);if(f==="new")return s==="new";if(f==="learn")return s==="learn"||s==="relearn";if(f==="due")return s!=="new"&&(w.due||0)<=dayEnd();if(f==="young")return s==="review"&&ivlOf(w)<21;if(f==="mature")return s==="review"&&ivlOf(w)>=21;return true}
@@ -2710,8 +2724,8 @@ document.addEventListener("click",e=>{
 });
 document.addEventListener("input",e=>{if(e.target.id==="gr-q")grRender()});
 document.addEventListener("change",e=>{if(e.target.id==="gr-f")grRender()});
-document.addEventListener("change",e=>{if(e.target.id==="o-theme"){try{localStorage.setItem("eng_nb_v2_theme",e.target.value)}catch(_){}document.documentElement.dataset.theme=e.target.value}});
-(()=>{const t=document.getElementById("o-theme");if(t)t.value=document.documentElement.dataset.theme||"light"})();
+document.addEventListener("change",e=>{if(e.target.id==="o-bg"){try{localStorage.setItem("eng_nb_v2_bg",e.target.value)}catch(_){}document.documentElement.dataset.bg=e.target.value}if(e.target.id==="o-theme"){try{localStorage.setItem("eng_nb_v2_theme",e.target.value)}catch(_){}document.documentElement.dataset.theme=e.target.value}});
+(()=>{const t=document.getElementById("o-theme");if(t)t.value=document.documentElement.dataset.theme||"light";const b=document.getElementById("o-bg");if(b)b.value=document.documentElement.dataset.bg||"on"})();
 document.addEventListener("keydown",e=>{
   if(e.key!=="Enter")return;const t=e.target;
   if(t.id==="ep-in"&&t.tagName==="INPUT"){e.preventDefault();epCheck()}
