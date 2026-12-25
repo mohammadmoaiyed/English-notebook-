@@ -134,6 +134,11 @@ body[data-app=c]{--ac:#c2410c;--acs:#fdeee4;--ac:light-dark(#c2410c,#fb9a64);--a
 .apps button[data-v=m]{grid-column:1/-1;flex-direction:row;justify-content:center;gap:8px;font-weight:bold;background:linear-gradient(90deg,light-dark(#efe8fd,#2a2245),light-dark(#e0f2fe,#102a3a));color:light-dark(#4c1d95,#ddd6fe)}
 .apps button[data-v=m].on{background:var(--ac);color:var(--on)}
 .apps button[data-v=b]{grid-column:1/-1;flex-direction:row;justify-content:center;gap:8px}
+.apps button[data-v=gf],.apps button[data-v=vf]{flex-direction:row;justify-content:center;gap:6px;font-weight:bold}
+body[data-sc=gfi]{--ac:#c0367a;--acs:#fbe7f0;--ac:light-dark(#c0367a,#f59ac4);--acs:light-dark(#fbe7f0,#3a1b2b)}
+body[data-sc=vfi]{--ac:#0f6f8a;--acs:#dff1f6;--ac:light-dark(#0f6f8a,#72cbe3);--acs:light-dark(#dff1f6,#163440)}
+.schead{border-top:4px solid var(--ac);background:var(--acs);border-radius:12px;padding:10px 12px;margin:0 0 10px}
+.schead b{font-size:17px}
 .camtabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px}.camtabs button{min-width:0;padding:6px 2px;font-size:13px;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.camtabs button i{display:block;font-style:normal;font-size:17px;margin-bottom:2px}
 .mpv{margin:10px 0;border:1px solid var(--bd);border-radius:12px;background:var(--card);overflow:hidden}
 .mpbar{display:flex;gap:4px;align-items:center;flex-wrap:wrap;padding:6px;background:var(--acs);position:sticky;top:0;z-index:2}
@@ -233,6 +238,8 @@ nav.tabs button.on{background:var(--ac);color:var(--on)}
 <button data-a="app" data-v="o"><i aria-hidden="true">⚙️</i>تنظیمات</button>
 <button data-a="app" data-v="c"><i aria-hidden="true">🏆</i>Cambridge IELTS 11–21</button>
 <button data-a="app" data-v="m"><i aria-hidden="true">🧠</i>Mindset for IELTS</button>
+<button data-a="app" data-v="gf"><i aria-hidden="true">📗</i>Grammar for IELTS</button>
+<button data-a="app" data-v="vf"><i aria-hidden="true">📙</i>Vocabulary for IELTS</button>
 <button data-a="app" data-v="b"><i aria-hidden="true">🗒️</i>دفتر خالی</button>
 </nav>
 
@@ -254,6 +261,7 @@ nav.tabs button.on{background:var(--ac);color:var(--on)}
 
 <!-- ============ WORD PACKS ============ -->
 <section id="app-p" class="hide">
+<div id="p-sc" class="schead hide"></div>
 <p class="sub" id="p-count"></p>
 <nav class="tabs">
 <button id="p-t-pk" class="on" data-a="tab" data-k="p" data-v="pk">بسته‌ها</button>
@@ -406,6 +414,7 @@ nav.tabs button.on{background:var(--ac);color:var(--on)}
 
 <!-- ============ GRAMMAR ============ -->
 <section id="app-g" class="hide">
+<div id="g-sc" class="schead hide"></div>
 <p class="sub" id="g-count"></p>
 <nav class="tabs five">
 <button id="g-t-rd" class="on" data-a="tab" data-k="g" data-v="rd">آماده</button>
@@ -416,7 +425,7 @@ nav.tabs button.on{background:var(--ac);color:var(--on)}
 </nav>
 <div id="g-p-rd">
 <div class="box"><p class="hint" style="margin-top:0">مبحث‌های گرامر به انگلیسی و فارسی، با مثال و تمرین. روی هر مبحث بزن تا باز شود.</p>
-<div class="row"><div><label for="gr-f">سطح</label><select id="gr-f"><option value="">همه</option><option>A1</option><option>A2</option><option>B1</option><option>B2</option><option value="ielts">مخصوص آیلتس</option><option value="gfi">کتاب Grammar for IELTS (۲۵ یونیت)</option></select></div><div><label for="gr-q">جستجو</label><input id="gr-q" autocomplete="off" placeholder="مثلاً passive"></div></div>
+<div class="row"><div><label for="gr-f">سطح</label><select id="gr-f"><option value="">همه</option><option>A1</option><option>A2</option><option>B1</option><option>B2</option><option value="ielts">مخصوص آیلتس</option></select></div><div><label for="gr-q">جستجو</label><input id="gr-q" autocomplete="off" placeholder="مثلاً passive"></div></div>
 <button class="btn alt" id="gr-all" data-a="graddall">همه‌ی مبحث‌های این فهرست را به مرور من اضافه کن</button></div>
 <div id="gr-list"></div>
 </div>
@@ -968,16 +977,25 @@ function setTab(a,t){
 }
 let app="t";
 const HASH={t:"today",v:"vocab",p:"packs",g:"grammar",x:"practice",e:"errors",s:"study",o:"settings",c:"cambridge",m:"mindset",b:"notebook"};
+let SC="";const SCH={gf:"grammar-for-ielts",vf:"vocabulary-for-ielts"};
 function setApp(a){
+  const sc=a==="gf"?"gfi":a==="vf"?"vfi":"";if(sc!==SC){SC=sc;if(a==="gf"){tabs.g="rd";grOpen.clear()}if(a==="vf"||(a==="p"&&!sc))pkNav={p:null,u:null};$("gr-q").value="";$("p-q").value=""}
+  if(a==="gf")a="g";if(a==="vf")a="p";document.body.dataset.sc=SC;
+  $("g-sc").classList.toggle("hide",SC!=="gfi");$("p-sc").classList.toggle("hide",SC!=="vfi");
+  $("g-sc").innerHTML='<b dir="ltr">Grammar for IELTS</b><p class="hint" style="margin:4px 0 0">بخش جدای کتاب Grammar for IELTS (۲۵ یونیت)، با خلاصه‌ی انگلیسی و فارسی، مثال و تمرین. کارت‌هایی که به مرور اضافه می‌کنی در «گرامر ← مرور» می‌آیند.</p>';
+  $("p-sc").innerHTML='<b dir="ltr">Vocabulary for IELTS</b><p class="hint" style="margin:4px 0 0">بخش جدای دو کتاب Vocabulary for IELTS (پایه و Advanced)، یونیت به یونیت. پیشرفت و یادداشت‌هایت همان قبلی است.</p>';
+  const fsel=$("gr-f").closest(".row");if(fsel)fsel.querySelector("div").classList.toggle("hide",SC==="gfi");
+  if(!SC&&a==="g"&&$("gr-f").value==="gfi")$("gr-f").value="";
   if(a!=="x"){try{ttsStop();lookClose()}catch(e){}}if(a!=="c"&&a!=="m"&&MK){clearInterval(MKT)}if(MK&&(a==="c"||a==="m")&&((CAMB.get(MK.b)||{}).series==="m"?"m":"c")!==a){clearInterval(MKT);MK=null}
   app=a;document.body.dataset.app=a;
   for(const k in HASH)$("app-"+k).classList.toggle("hide",k!==a);
-  document.querySelectorAll("#apps button").forEach(b=>b.classList.toggle("on",b.dataset.v===a));
-  if(location.hash!=="#"+HASH[a])history.replaceState(null,"","#"+HASH[a]);
+  const on=SC==="gfi"?"gf":SC==="vfi"?"vf":a;
+  document.querySelectorAll("#apps button").forEach(b=>b.classList.toggle("on",b.dataset.v===on));
+  const hh=SCH[on]||HASH[a];if(location.hash!=="#"+hh)history.replaceState(null,"","#"+hh);
   if(a==="t")tRender();else if(a==="c"||a==="m"){camNav=NAVS[a];camRender()}else if(a==="b")nbRender();else if(a==="x")xTab(xtab);else if(a==="s")sRender();else if(a==="o"){setUI();growAll()}else setTab(a,tabs[a]);
   window.scrollTo(0,0);
 }
-function fromHash(){const h=location.hash.slice(1);for(const k in HASH)if(HASH[k]===h)return k;return"t"}
+function fromHash(){const h=location.hash.slice(1);for(const k in SCH)if(SCH[k]===h)return k;for(const k in HASH)if(HASH[k]===h)return k;return"t"}
 function refresh(k){
   counts();
   if(k==="g"&&tabs.g==="rd"&&app==="g")grRender();
@@ -1466,7 +1484,7 @@ document.addEventListener("keydown",e=>{
   if((e.key===" "||e.key==="Enter")&&!s.shown){e.preventDefault();s.shown=true;renderRev(app)}
   else if(s.shown&&/^[1-4]$/.test(e.key)){e.preventDefault();rate(app,+e.key)}
 });
-addEventListener("hashchange",()=>{const a=fromHash();if(a!==app)setApp(a)});
+addEventListener("hashchange",()=>{const a=fromHash();const cur=SC==="gfi"?"gf":SC==="vfi"?"vf":app;if(a!==cur)setApp(a)});
 
 /* ================= ready-made word packs ================= */
 const PKX=["ipa","def","syn","ant","col","fam","forms","reg","unit"];
@@ -1543,23 +1561,24 @@ function pkLine(it,w){
   const dot=w?(st(w)==="new"?"🔵":"🟢"):"⚪";
   return '<div class="wl" data-a="pkwopen" data-v="'+it.id+'"><span class="en" dir="ltr">'+esc(it.word)+'</span><span class="fa">'+esc(it.fa)+' '+dot+'</span></div>';
 }
+const pkIn=p=>(SC==="vfi")===(p.id==="vb"||p.id==="va");
 function pkRender(){
   const el=$("p-pk");if(!el)return;
   const q=lw($("p-q").value),cards=new Map(D.p.map(w=>[w.id,w]));
   if(q){
-    const hits=[];PACKS.forEach(p=>p.items.forEach(it=>{if((it.word+" "+it.fa+" "+(it.syn||"")+" "+(it.unit||"")).toLowerCase().includes(q))hits.push(it)}));
+    const hits=[];PACKS.filter(pkIn).forEach(p=>p.items.forEach(it=>{if((it.word+" "+it.fa+" "+(it.syn||"")+" "+(it.unit||"")).toLowerCase().includes(q))hits.push(it)}));
     el.innerHTML=hits.length?'<div class="box"><p class="hint" style="margin:0 0 6px">'+hits.length+' مورد</p>'+hits.slice(0,80).map(it=>pkLine(it,cards.get(it.id))).join("")+'</div>':'<div class="empty">پیدا نشد.</div>';return;
   }
   const p=PACKS.find(x=>x.id===pkNav.p);
   if(!p){
-    el.innerHTML='<p class="hint" style="margin:0 0 8px">روی یک بسته بزن تا یونیت‌ها یا بخش‌هایش را ببینی.</p><div class="tiles">'+PACKS.filter(p=>!p.cam).map(p=>{const n=p.items.length,seen=pkProg(p.items,cards);
+    el.innerHTML='<p class="hint" style="margin:0 0 8px">روی یک بسته بزن تا یونیت‌ها یا بخش‌هایش را ببینی.</p><div class="tiles">'+PACKS.filter(p=>!p.cam&&pkIn(p)).map(p=>{const n=p.items.length,seen=pkProg(p.items,cards);
       return '<button class="tile" style="--tc:'+(PKC[p.id]||"var(--ac)")+'" data-a="pkgo" data-v="'+p.id+'"><b>'+esc(p.name)+'</b><small>'+n.toLocaleString("fa-IR")+' کلمه'+(pkOn(p.id)?' · ✓ در مرور':'')+'</small><small>شروع‌شده: '+seen.toLocaleString("fa-IR")+'</small><span class="bar"><i style="width:'+Math.round(seen/n*100)+'%"></i></span></button>'}).join("")+'</div>';
     return;
   }
   const gs=pkGroups(p),g=gs.find(x=>x.k===pkNav.u),tc=PKC[p.id]||"var(--ac)";
   if(!g){
     const n=p.items.length,seen=pkProg(p.items,cards);
-    el.innerHTML='<div class="crumb"><button data-a="pkgo" data-v="">→ همه‌ی بسته‌ها</button></div>'+
+    el.innerHTML='<div class="crumb"><button data-a="pkgo" data-v="">→ '+(SC==="vfi"?'هر دو کتاب':'همه‌ی بسته‌ها')+'</button></div>'+
       '<div class="box" style="border-top:4px solid '+tc+'"><b>'+esc(p.name)+'</b> <span class="cnt">'+n+' کلمه</span><p class="hint">'+esc(p.desc)+'</p>'+
       '<label class="chk" style="margin-top:8px"><input type="checkbox" data-pkon="'+p.id+'"'+(pkOn(p.id)?' checked':'')+'> این بسته در مرور روزانه باشد</label>'+
       '<div class="k"><span>شروع‌شده: '+seen+' از '+n+'</span></div><div class="bar"><i style="width:'+Math.round(seen/n*100)+'%;background:'+tc+'"></i></div></div>'+
@@ -2546,7 +2565,7 @@ function grNoteSave(rid){
 }
 const grOpen=new Set();
 function grMine(r){return D.g.find(x=>x.rid===r.rid)||D.g.find(x=>lw(x.topic)===lw(r.topic))}
-function grFilter(){const f=$("gr-f").value,q=lw($("gr-q").value);return GRM.filter(r=>(!f||(f==="ielts"||f==="gfi"?r.grp===f:r.grp==="gen"&&r.lvl===f))&&(!q||(r.topic+" "+r.formula+" "+r.use+" "+r.en+" "+r.pts.map(p=>p[0]+" "+p[1]).join(" ")).toLowerCase().includes(q)))}
+function grFilter(){const f=SC==="gfi"?"gfi":$("gr-f").value,q=lw($("gr-q").value);return GRM.filter(r=>((SC==="gfi")===(r.grp==="gfi"))&&(!f||(f==="ielts"||f==="gfi"?r.grp===f:r.grp==="gen"&&r.lvl===f))&&(!q||(r.topic+" "+r.formula+" "+r.use+" "+r.en+" "+r.pts.map(p=>p[0]+" "+p[1]).join(" ")).toLowerCase().includes(q)))}
 function grToMine(r,silent){
   if(grMine(r)){if(!silent)toast("این مبحث از قبل در مرور گرامر تو هست.");return 0}
   const nt=grNote(r.rid)||{};
@@ -2555,15 +2574,15 @@ function grToMine(r,silent){
 }
 function grRender(){
   const el=$("gr-list");if(!el)return;
-  const ga=$("gr-all");if(ga)ga.classList.toggle("hide",!$("gr-f").value&&!lw($("gr-q").value));
-  if(!$("gr-f").value&&!lw($("gr-q").value)){
-    const G=[["A1","A1 مبتدی","#2e9d5b"],["A2","A2 پایه","#1f8a70"],["B1","B1 متوسط","#2b6cb0"],["B2","B2 پیشرفته","#5a43b5"],["ielts","مخصوص آیلتس","#b4501a"],["gfi","کتاب Grammar for IELTS","#c0367a"]];
+  const ga=$("gr-all");if(ga)ga.classList.toggle("hide",SC!=="gfi"&&!$("gr-f").value&&!lw($("gr-q").value));
+  if(SC!=="gfi"&&!$("gr-f").value&&!lw($("gr-q").value)){
+    const G=[["A1","A1 مبتدی","#2e9d5b"],["A2","A2 پایه","#1f8a70"],["B1","B1 متوسط","#2b6cb0"],["B2","B2 پیشرفته","#5a43b5"],["ielts","مخصوص آیلتس","#b4501a"]];
     el.innerHTML='<p class="hint" style="margin:0 0 8px">یک سطح یا کتاب را انتخاب کن.</p><div class="tiles">'+G.map(g=>{const L=GRM.filter(r=>g[0]==="ielts"||g[0]==="gfi"?r.grp===g[0]:r.grp==="gen"&&r.lvl===g[0]);const inm=L.filter(r=>grMine(r)).length;
       return '<button class="tile" style="--tc:'+g[2]+'" data-a="grlvl" data-v="'+g[0]+'"><b>'+g[1]+'</b><small>'+L.length.toLocaleString("fa-IR")+' مبحث · در مرور من: '+inm.toLocaleString("fa-IR")+'</small><span class="bar"><i style="width:'+Math.round(inm/Math.max(1,L.length)*100)+'%"></i></span></button>'}).join("")+'</div>';
     return;
   }
   const L=grFilter();let cl=false;
-  const head=($("gr-f").value?'<div class="crumb"><button data-a="grlvl" data-v="">→ همه‌ی سطح‌ها</button><span>'+L.length+' مبحث</span></div>':'');
+  const head=SC==="gfi"?'<div class="crumb"><span>'+L.length+' یونیت</span></div>':($("gr-f").value?'<div class="crumb"><button data-a="grlvl" data-v="">→ همه‌ی سطح‌ها</button><span>'+L.length+' مبحث</span></div>':'');
   el.innerHTML=head+(L.length?L.map(r=>{const m=grMine(r),op=grOpen.has(r.rid),nt=grNote(r.rid)||{};
     if(!op){const h=(cl?'':'<div class="box">')+'<div class="wl" data-a="gropen" data-v="'+r.rid+'"><span class="en" dir="ltr">'+esc(r.topic)+'</span><span class="fa">'+esc(grLvl(r))+(m?' 🟢':'')+'</span></div>';cl=true;return h}
     const pre=cl?'</div>':'';cl=false;return pre+grBox(r,m,op,nt)}).join("")+(cl?'</div>':''):'<div class="empty">پیدا نشد.</div>');
