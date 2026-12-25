@@ -1561,6 +1561,22 @@ function pkLine(it,w){
   const dot=w?(st(w)==="new"?"🔵":"🟢"):"⚪";
   return '<div class="wl" data-a="pkwopen" data-v="'+it.id+'"><span class="en" dir="ltr">'+esc(it.word)+'</span><span class="fa">'+esc(it.fa)+' '+dot+'</span></div>';
 }
+let PKQ=[];
+function pkBase(w){return String(w||"").split(" – ")[0].split(" / ")[0].replace(/\(.*?\)/g,"").trim()}
+function pkQuiz(){
+  const p=PACKS.find(x=>x.id===pkNav.p);if(!p)return;const g=pkGroups(p).find(x=>x.k===pkNav.u);if(!g)return;
+  const pool=g.items.filter(it=>pkBase(it.word));const mix=a=>a.map(x=>[Math.random(),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
+  const others=it=>mix((pool.length>=4?pool:p.items).filter(x=>pkBase(x.word).toLowerCase()!==pkBase(it.word).toLowerCase())).slice(0,3);
+  PKQ=mix(pool).slice(0,10).map((it,i)=>{const w=pkBase(it.word),re=new RegExp("\\b"+w.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"\\w*","i");let q,kind;
+    const ty=[it.ex&&re.test(it.ex)?"gap":null,it.def?"def":null,it.syn?"syn":null,it.fa?"fa":null].filter(Boolean);kind=ty[i%ty.length]||"fa";
+    if(kind==="gap")q='جای خالی:<div class="en" dir="ltr" style="margin-top:2px">'+esc(it.ex.replace(re,"_____"))+'</div>';else if(kind==="def")q='کدام کلمه این تعریف را دارد؟<div class="en" dir="ltr" style="margin-top:2px">'+esc(it.def)+'</div>';else if(kind==="syn")q='مترادف کدام کلمه است؟<div class="en" dir="ltr" style="margin-top:2px">'+esc(it.syn)+'</div>';else q='معادل انگلیسی: <b>'+esc(it.fa)+'</b>';
+    const opts=mix([it].concat(others(it)));return {it,q,opts,ans:opts.indexOf(it),got:null}});
+  pkQRender();
+}
+function pkQRender(){const el=$("pkq");if(!el)return;const done=PKQ.filter(x=>x.got!=null),ok=done.filter(x=>x.got===x.ans).length;
+  el.innerHTML=PKQ.map((x,i)=>'<div class="f" style="margin-top:12px"><div>'+(i+1).toLocaleString("fa-IR")+'. '+x.q+'</div>'+x.opts.map((o,j)=>'<button class="btn alt sm en" style="margin:4px 4px 0 0;'+(x.got!=null?(j===x.ans?'background:#16a34a;color:#fff':j===x.got?'background:#dc2626;color:#fff':''):'')+'" data-a="pkqa" data-v="'+i+'" data-i="'+j+'"'+(x.got!=null?' disabled':'')+'>'+esc(pkBase(o.word))+'</button>').join("")+(x.got!=null?'<div class="hint" style="margin-top:4px"><span class="en" dir="ltr">'+esc(pkBase(x.it.word))+'</span> = '+esc(x.it.fa||"")+(x.it.ex?'<br><span class="en" dir="ltr">'+esc(x.it.ex)+'</span>':'')+'</div>':'')+'</div>').join("")+
+  (done.length===PKQ.length&&PKQ.length?'<div class="box" style="margin-top:12px"><b>نتیجه: '+ok.toLocaleString("fa-IR")+' از '+PKQ.length.toLocaleString("fa-IR")+'</b><p class="hint">کلمه‌هایی که غلط زدی را باز کن، مثالشان را بلند بخوان و یک جمله‌ی خودت بنویس. بعد دوباره تمرین را بزن (سؤال‌ها عوض می‌شوند).</p><button class="btn alt" data-a="pkquiz">تمرین دوباره</button></div>':'')}
+function pkQAns(i,j){const x=PKQ[i];if(!x||x.got!=null)return;x.got=j;pkQRender()}
 const pkIn=p=>(SC==="vfi")===(p.id==="vb"||p.id==="va");
 function pkRender(){
   const el=$("p-pk");if(!el)return;
@@ -1586,6 +1602,8 @@ function pkRender(){
     return;
   }
   el.innerHTML='<div class="crumb"><button data-a="pkunit" data-v="">→ '+esc(p.name)+'</button><span>'+esc(g.name)+'</span></div>'+
+    (SC==="vfi"?'<details class="box" style="border-top:4px solid '+tc+'"><summary><b>روش یادگیری این یونیت (قدم‌به‌قدم)</b></summary><ol style="margin:8px 0 0;padding-inline-start:20px;line-height:1.9"><li><b>دیدن در متن</b>: روی هر کلمه بزن؛ مثال، تلفظ و collocation را بلند بخوان.</li><li><b>یادآوری فعال</b>: معنی را بپوشان و سعی کن کلمه را از حفظ بگویی؛ یادآوری سخت، حافظه را قوی‌تر می‌کند.</li><li><b>جمله‌ی خودت</b>: برای هر کلمه یک جمله درباره‌ی زندگی خودت یا یک موضوع آیلتس بنویس (جای «جمله‌های خودم»).</li><li><b>تمرین یونیت</b>: دکمه‌ی پایین را بزن؛ ۱۰ سؤال از همین یونیت (معنی، تعریف، جای خالی، مترادف).</li><li><b>مرور فاصله‌دار</b>: تیک «این بسته در مرور روزانه باشد» را بزن تا کارت‌ها در روزهای بعد برگردند.</li><li><b>استفاده</b>: در Writing و Speaking همان هفته حداقل ۵ کلمه‌ی یونیت را به کار ببر.</li></ol></details>':'')+
+    '<div class="box"><button class="btn" data-a="pkquiz">🎯 تمرین این یونیت (۱۰ سؤال)</button><div id="pkq"></div></div>'+
     '<div class="box" style="border-top:4px solid '+tc+'"><p class="hint" style="margin:0 0 6px">روی هر کلمه بزن تا همه‌ی جزئیات و جای یادداشت خودت باز شود. 🟢 شروع‌شده · 🔵 در صف · ⚪ هنوز نه</p>'+g.items.map(it=>pkLine(it,cards.get(it.id))).join("")+'</div>';
 }
 
@@ -2492,6 +2510,8 @@ document.addEventListener("click",e=>{
     case "pkopen":pkOpen.has(v)?pkOpen.delete(v):pkOpen.add(v);pkRender();break;
     case "grlvl":$("gr-f").value=v;$("gr-q").value="";grOpen.clear();grRender();window.scrollTo(0,0);break;
     case "pkgo":pkNav={p:v||null,u:null};pkWOpen.clear();pkRender();window.scrollTo(0,0);break;
+    case "pkquiz":pkQuiz();break;
+    case "pkqa":pkQAns(+v,+b.dataset.i);break;
     case "pkunit":pkNav.u=v||null;pkWOpen.clear();pkRender();window.scrollTo(0,0);break;
     case "tgo":tGo(v);break;
     case "tstart":tStart();break;
