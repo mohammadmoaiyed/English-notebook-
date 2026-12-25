@@ -604,7 +604,7 @@ nav.tabs button.on{background:var(--ac);color:var(--on)}
 <script src="practice-more.js"></script>
 <script src="grammar.js"></script>
 <script src="grammar-book.js"></script>
-<script src="grammar-more.js"></script>
+<script src="grammar-more.js"></script><script src="grammar-deep.js"></script>
 <script src="cambridge.js"></script>
 <script src="mind/100.js"></script>
 <script src="mind/101.js"></script>
@@ -2552,7 +2552,8 @@ addEventListener("pagehide",()=>{ttsStop()});
 
 /* ================= ready-made grammar ================= */
 const GEN=window.ENB_GRAMMAR_EN||{};
-const GRM=(window.ENB_GRAMMAR||[]).concat(window.ENB_GRAMMAR_BOOK||[]).map(r=>({rid:r[0],grp:r[1],lvl:r[2],topic:r[3],formula:r[4],use:r[5],ex:r[6],err:r[7],ielts:r[8],q:(r[9]||[]).concat((window.ENB_GRAMMAR_MORE||{})[r[0]]||[]),en:r[10]||GEN[r[0]]||"",pts:r[11]||[],rel:r[12]||[]}));
+const GDP=window.ENB_GRAMMAR_DEEP||{};
+const GRM=(window.ENB_GRAMMAR||[]).concat(window.ENB_GRAMMAR_BOOK||[]).map(r=>{const d=GDP[r[0]]||{};return {rid:r[0],grp:r[1],lvl:r[2],topic:r[3],formula:r[4],use:r[5],ex:(r[6]||"")+(d.ex?"\n"+d.ex:""),err:r[7],ielts:r[8],q:(r[9]||[]).concat((window.ENB_GRAMMAR_MORE||{})[r[0]]||[]).concat(d.q||[]),en:d.en||r[10]||GEN[r[0]]||"",pts:(r[11]&&r[11].length?r[11]:d.pts)||[],rel:r[12]||[]}});
 const grLvl=r=>r.grp==="gfi"?"Grammar for IELTS · یونیت "+r.lvl.slice(1):r.grp==="ielts"?"آیلتس "+r.lvl:r.lvl;
 const grNote=rid=>D.n.find(x=>x.rid===rid);
 function grNoteSave(rid){
