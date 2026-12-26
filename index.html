@@ -612,7 +612,7 @@ nav.tabs button.on{background:var(--ac);color:var(--on)}
 <script src="practice-more.js"></script>
 <script src="grammar.js"></script>
 <script src="grammar-book.js"></script>
-<script src="grammar-more.js"></script><script src="grammar-deep.js"></script>
+<script src="grammar-more.js"></script><script src="grammar-deep.js"></script><script src="grammar-fa.js"></script>
 <script src="cambridge.js"></script>
 <script src="mind/100.js"></script>
 <script src="mind/101.js"></script>
@@ -2626,6 +2626,9 @@ addEventListener("pagehide",()=>{ttsStop()});
 /* ================= ready-made grammar ================= */
 const GEN=window.ENB_GRAMMAR_EN||{};
 const GDP=window.ENB_GRAMMAR_DEEP||{};
+const GFA=window.ENB_GRAMMAR_FA||{en:{},ex:{}};
+const faS='<div dir="rtl" style="color:var(--mu);font-size:14px;margin-top:2px;white-space:normal">';
+function grEx(t,st){return '<div class="v"'+(st?' style="'+st+'"':'')+'>'+String(t||"").split("\n").map(l=>{const f=GFA.ex[l.trim()];return '<div dir="ltr" style="margin-top:4px">'+esc(l)+(f?faS+esc(f)+'</div>':'')+'</div>'}).join("")+'</div>'}
 const GRM=(window.ENB_GRAMMAR||[]).concat(window.ENB_GRAMMAR_BOOK||[]).map(r=>{const d=GDP[r[0]]||{};return {rid:r[0],grp:r[1],lvl:r[2],topic:r[3],formula:r[4],use:r[5],ex:(r[6]||"")+(d.ex?"\n"+d.ex:""),err:r[7],ielts:r[8],q:(r[9]||[]).concat((window.ENB_GRAMMAR_MORE||{})[r[0]]||[]).concat(d.q||[]),en:d.en||r[10]||GEN[r[0]]||"",pts:(r[11]&&r[11].length?r[11]:d.pts)||[],rel:r[12]||[]}});
 const grLvl=r=>r.grp==="gfi"?"Grammar for IELTS · یونیت "+r.lvl.slice(1):r.grp==="ielts"?"آیلتس "+r.lvl:r.lvl;
 const grNote=rid=>D.n.find(x=>x.rid===rid);
@@ -2664,9 +2667,9 @@ function grRender(){
 function grBox(r,m,op,nt){{
     const rel=r.rel.map(id=>GRM.find(x=>x.rid===id)).filter(Boolean);
     return '<div class="box"><div class="ew" data-a="gropen" data-v="'+r.rid+'">'+(op?"▴":"▾")+' <span dir="ltr">'+esc(r.topic)+'</span></div><div class="f"><span class="cnt">'+esc(grLvl(r))+'</span>'+(r.pts.length?'<span class="cnt">'+r.pts.length+' نکته</span>':'')+(m?'<span class="cnt">در مرور من: '+esc(stateText(m))+'</span>':'')+((nt.ex||nt.note)?'<span class="cnt">یادداشت من ✓</span>':'')+'</div>'+
-      (op?(r.en?'<div class="f"><b>English</b><div class="en">'+esc(r.en)+'</div></div>':'')+'<div class="f"><b>'+(r.pts.length?'خلاصه به فارسی':'کاربرد')+'</b><div>'+esc(r.use)+'</div></div>'+
-        (r.pts.length?'<div class="f"><b>همه‌ی نکته‌ها (انگلیسی + فارسی)</b>'+r.pts.map((p,k)=>'<div style="border-top:1px solid var(--bd);margin-top:10px;padding-top:8px"><div class="en"><b style="color:var(--tx);font-size:15px;display:inline">'+(k+1)+'. '+esc(p[0])+'</b></div><div class="en" style="white-space:pre-wrap;margin-top:4px">'+esc(p[1])+'</div><div style="margin-top:4px;white-space:pre-wrap">'+esc(p[2])+'</div><span class="v" style="margin-top:4px;color:var(--ac)">'+esc(p[3])+'</span></div>').join("")+'</div>':'')+
-        '<div class="f"><b>ساختار</b><span class="v">'+esc(r.formula)+'</span></div>'+(r.pts.length?'':'<div class="f"><b>مثال‌ها</b><span class="v">'+esc(r.ex)+'</span></div>')+'<div class="f"><b>اشتباه رایج</b><div dir="auto" style="white-space:pre-wrap">'+esc(r.err)+'</div></div>'+(r.ielts?'<div class="f"><b>نکته‌ی آیلتس</b><div>'+esc(r.ielts)+'</div></div>':'')+
+      (op?(r.en?'<div class="f"><b>English</b><div class="en">'+esc(r.en)+'</div>'+(GFA.en[r.rid]?'<div style="margin-top:8px;border-top:1px dashed var(--bd);padding-top:6px"><b style="font-size:13px">ترجمه‌ی فارسی</b><div>'+esc(GFA.en[r.rid])+'</div></div>':'')+'</div>':'')+'<div class="f"><b>'+(r.pts.length?'خلاصه به فارسی':'کاربرد')+'</b><div>'+esc(r.use)+'</div></div>'+
+        (r.pts.length?'<div class="f"><b>همه‌ی نکته‌ها (انگلیسی + فارسی)</b>'+r.pts.map((p,k)=>'<div style="border-top:1px solid var(--bd);margin-top:10px;padding-top:8px"><div class="en"><b style="color:var(--tx);font-size:15px;display:inline">'+(k+1)+'. '+esc(p[0])+'</b></div><div class="en" style="white-space:pre-wrap;margin-top:4px">'+esc(p[1])+'</div><div style="margin-top:4px;white-space:pre-wrap">'+esc(p[2])+'</div>'+grEx(p[3],'margin-top:4px;color:var(--ac)')+'</div>').join("")+'</div>':'')+
+        '<div class="f"><b>ساختار</b><span class="v">'+esc(r.formula)+'</span></div>'+(r.pts.length?'':'<div class="f"><b>مثال‌ها</b>'+grEx(r.ex)+'</div>')+'<div class="f"><b>اشتباه رایج</b><div dir="auto" style="white-space:pre-wrap">'+esc(r.err)+'</div></div>'+(r.ielts?'<div class="f"><b>نکته‌ی آیلتس</b><div>'+esc(r.ielts)+'</div></div>':'')+
         (r.q.length?'<div class="f"><b>تمرین</b>'+r.q.map((q,i)=>'<div class="en" style="margin-top:8px">'+(i+1)+'. '+esc(q[0])+'</div><div style="display:flex;gap:6px;margin-top:4px"><input id="gq-'+r.rid+'-'+i+'" class="en" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="جواب"><button class="btn alt sm" data-a="grchk" data-v="'+r.rid+'" data-i="'+i+'">بررسی</button></div><div id="gqr-'+r.rid+'-'+i+'"></div>').join("")+'</div>':'')+
         (rel.length?'<div class="f"><b>مبحث‌های مرتبط در همین بخش</b>'+rel.map(x=>'<button class="btn alt sm" style="margin:4px 0 0 6px" data-a="grgo" data-v="'+x.rid+'"><span dir="ltr">'+esc(x.topic)+'</span></button>').join("")+'</div>':'')+
         '<div class="f"><b>جمله‌ها و یادداشت‌های خودم (فقط در داده‌های خودت ذخیره می‌شود)</b><textarea id="gn-ex-'+r.rid+'" class="en" rows="3" placeholder="My own example sentences">'+esc(nt.ex||"")+'</textarea><textarea id="gn-no-'+r.rid+'" rows="2" style="margin-top:6px" placeholder="یادداشت من">'+esc(nt.note||"")+'</textarea><div style="display:flex;gap:8px;align-items:center;margin-top:6px"><button class="btn alt sm" data-a="grnote" data-v="'+r.rid+'">ذخیره‌ی یادداشت</button><span id="gn-ok-'+r.rid+'" style="color:var(--mu);font-size:13px"></span></div></div>'+
