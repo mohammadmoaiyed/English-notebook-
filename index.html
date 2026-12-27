@@ -1552,6 +1552,20 @@ PACKS.forEach(p=>p.items.forEach(x=>{PITEM.set(x.id,x);PIDX.set(x.word.toLowerCa
 const lw=s=>String(s||"").trim().toLowerCase();
 const isV=k=>k==="v"||k==="p";
 const pkOn=id=>!!((SET.pk||{}).on||{})[id];
+const pkRK=(pid,k)=>pid+"|"+k,pkRd=(pid,k)=>((SET.pk||{}).rd||{})[pkRK(pid,k)];
+function pkReadBox(pid,k,items){const r=pkRd(pid,k);
+  return '<div class="box" style="'+(r?'border-top:4px solid #16a34a':'')+'">'+(r?'<b>✓ این یونیت را خواندی ('+new Date(r).toLocaleDateString("fa-IR")+')</b><p class="hint" style="margin:4px 0 8px">لغت‌هایش در «مرور» هستند و طبق برنامه‌ی مرور فاصله‌دار برمی‌گردند.</p><button class="btn alt sm" data-a="pkread" data-v="'+esc(pid)+'" data-i="'+esc(k)+'">برداشتن علامت</button>':'<p class="hint" style="margin:0 0 8px">وقتی لغت‌های این یونیت را خواندی، این دکمه را بزن. علامت می‌خورد و لغت‌هایش از فردا در «مرور» می‌آیند.</p><button class="btn" data-a="pkread" data-v="'+esc(pid)+'" data-i="'+esc(k)+'">✓ این یونیت را خواندم</button>')+'</div>'}
+function pkRead(pid,k){
+  SET.pk=SET.pk||{};SET.pk.rd=SET.pk.rd||{};const key=pkRK(pid,k);
+  if(SET.pk.rd[key]){delete SET.pk.rd[key];saveSet();toast("علامت برداشته شد. کارت‌های مرور همان‌طور می‌مانند.");return}
+  const p=PACKS.find(x=>x.id===pid);if(!p)return;
+  const items=(p.cam?camGroups(p):pkGroups(p)).find(g=>g.k===k);if(!items)return;
+  const ids=new Set(D.p.map(w=>w.id)),t=dayStart()+DAY;let n=0;
+  items.items.forEach(it=>{if(ids.has(it.id)){const w=D.p.find(x=>x.id===it.id);if(w&&st(w)==="new"&&!w.arch){Object.assign(w,{st:"review",step:0,ivl:1,ease:+SET.srs.ease||2.5,due:t});w.u=Date.now();n++}return}
+    const w=pkMake(it);Object.assign(w,{st:"review",step:0,ivl:1,ease:+SET.srs.ease||2.5,due:t});w.u=Date.now();n++});
+  SET.pk.rd[key]=Date.now();saveSet();D.p.sort(byId);localSave("p");dirty();SES.p=null;counts();
+  toast("✓ ثبت شد. "+n.toLocaleString("fa-IR")+" لغت از فردا در مرور می‌آید.");
+}
 function pkMake(it){const w={id:it.id,pk:it.pk,word:it.word,pos:it.pos,fa:it.fa,ex:it.ex,st:"new",due:0};PKX.forEach(k=>{if(it[k])w[k]=it[k]});const n=D.n.find(x=>x.id==="pn-"+it.id);if(n){if(n.ex)w.mine=n.ex;if(n.note)w.note=n.note}D.p.push(w);return w}
 function pkMaterialize(){
   const de=dayEnd(),d=doneToday("p"),newLeft=Math.max(0,(+SET.pk.newDay||0)-d[2]);
@@ -1567,6 +1581,7 @@ function pkSet(id,act){
   const it=PITEM.get(+id);if(!it)return;
   let w=D.p.find(x=>x.id==it.id);
   if(act==="known"){if(!w)w=pkMake(it);Object.assign(w,{st:"review",step:0,ivl:60,ease:+SET.srs.ease||2.5,due:dayStart()+60*DAY,arch:0});toast("«بلدم» ثبت شد؛ ۶۰ روز دیگر یک بار مرور می‌شود.")}
+  else if(act==="read"){if(!w)w=pkMake(it);Object.assign(w,{st:"review",step:0,ivl:1,ease:+SET.srs.ease||2.5,due:dayStart()+DAY,arch:0});toast("✓ خوانده شد؛ از فردا در «مرور» می‌آید.")}
   else if(act==="learn"){if(!w)w=pkMake(it);w.arch=0;w.pri=1;w.due=0;toast("به اول صف یادگیری امروز رفت.")}
   else if(act==="reset"){if(!w)return;for(const k of Object.keys(w))if(!["id","pk","word","pos","fa","ex"].includes(k))delete w[k];w.st="new";w.due=0;toast("این کلمه از اول یاد گرفته می‌شود.")}
   D.p.sort(byId);write("p",w);SES.p=null;counts();pkRender();if(app==="c"||app==="m")camRender();
@@ -1587,8 +1602,9 @@ function pkRow(it,w,bare){
   const n=D.n.find(x=>x.id==="pn-"+it.id)||{},op=pkWOpen.has(it.id);
   const more=PKX.filter(k=>it[k]).length;
   if(bare)return '<div><div class="pr" style="margin-top:0"><button class="spk" data-a="say" data-acc="uk" data-w="'+esc(it.word)+'">🔊 UK</button><button class="spk" data-a="say" data-acc="us" data-w="'+esc(it.word)+'">🔊 US</button><span class="cnt">'+esc(s)+'</span>'+(it.pos?'<span class="hint">'+esc(it.pos)+'</span>':'')+'</div>'+pkNotes(it,n)+'</div>';
-  return '<div class="it" style="display:block"><div><b dir="ltr" class="en" style="display:block">'+esc(it.word)+' <span class="pos" style="display:inline;font-weight:normal">'+esc(it.pos)+'</span>'+(it.ipa?' <span class="hint" style="font-weight:normal">'+esc(it.ipa)+'</span>':'')+'</b><div>'+esc(it.fa)+'</div><div class="hint en">'+esc(it.ex)+'</div><span class="cnt">'+esc(s)+'</span>'+((n.ex||n.note)?'<span class="cnt">یادداشت من ✓</span>':'')+
+  return '<div class="it" style="display:block"><div><b dir="ltr" class="en" style="display:block">'+esc(it.word)+' <span class="pos" style="display:inline;font-weight:normal">'+esc(it.pos)+'</span>'+(it.ipa?' <span class="hint" style="font-weight:normal">'+esc(it.ipa)+'</span>':'')+'</b><div>'+esc(it.fa)+'</div><div class="hint en">'+esc(it.ex)+'</div>'+(it.ex&&faLine("ex",it)?'<div class="hint" dir="rtl">'+esc(faLine("ex",it))+'</div>':'')+'<span class="cnt">'+esc(s)+'</span>'+((n.ex||n.note)?'<span class="cnt">یادداشت من ✓</span>':'')+
     '<button class="spk" data-a="say" data-acc="uk" data-w="'+esc(it.word)+'">🔊 UK</button><button class="spk" data-a="say" data-acc="us" data-w="'+esc(it.word)+'">US</button>'+
+    ((!w||(st(w)==="new"&&!w.arch))?'<button class="btn sm" style="margin-top:6px;margin-inline-end:6px" data-a="pkset" data-id="'+it.id+'" data-v="read">✓ خواندم، برود مرور</button>':'')+
     '<button class="btn alt sm" style="margin-top:6px" data-a="pkwopen" data-v="'+it.id+'">'+(op?'بستن':'همه‌ی جزئیات و یادداشت من')+'</button></div>'+
     (op?'<div>'+vDetails(Object.assign({},it,{mine:"",note:""}),"")+'<div class="f"><b>جمله‌ها و یادداشت‌های خودم (فقط در داده‌های خودت)</b><textarea id="pn-ex-'+it.id+'" class="en" rows="2" placeholder="My own sentences">'+esc(n.ex||"")+'</textarea><textarea id="pn-no-'+it.id+'" rows="2" style="margin-top:6px" placeholder="یادداشت من">'+esc(n.note||"")+'</textarea><div style="display:flex;gap:8px;align-items:center;margin-top:6px"><button class="btn alt sm" data-a="pknote" data-v="'+it.id+'">ذخیره‌ی یادداشت</button><span id="pn-ok-'+it.id+'" style="color:var(--mu);font-size:13px"></span></div></div></div>':'')+'</div>';
 }
@@ -1628,7 +1644,7 @@ function pkQuiz(){
   pkQRender();
 }
 function pkQRender(){const el=$("pkq");if(!el)return;const done=PKQ.filter(x=>x.got!=null),ok=done.filter(x=>x.got===x.ans).length;
-  el.innerHTML=PKQ.map((x,i)=>'<div class="f" style="margin-top:12px"><div>'+(i+1).toLocaleString("fa-IR")+'. '+x.q+'</div>'+x.opts.map((o,j)=>'<button class="btn alt sm en" style="margin:4px 4px 0 0;'+(x.got!=null?(j===x.ans?'background:#16a34a;color:#fff':j===x.got?'background:#dc2626;color:#fff':''):'')+'" data-a="pkqa" data-v="'+i+'" data-i="'+j+'"'+(x.got!=null?' disabled':'')+'>'+esc(pkBase(o.word))+'</button>').join("")+(x.got!=null?'<div class="hint" style="margin-top:4px"><span class="en" dir="ltr">'+esc(pkBase(x.it.word))+'</span> = '+esc(x.it.fa||"")+(x.it.ex?'<br><span class="en" dir="ltr">'+esc(x.it.ex)+'</span>':'')+'</div>':'')+'</div>').join("")+
+  el.innerHTML=PKQ.map((x,i)=>'<div class="f" style="margin-top:12px"><div>'+(i+1).toLocaleString("fa-IR")+'. '+x.q+'</div>'+x.opts.map((o,j)=>'<button class="btn alt sm en" style="margin:4px 4px 0 0;'+(x.got!=null?(j===x.ans?'background:#16a34a;color:#fff':j===x.got?'background:#dc2626;color:#fff':''):'')+'" data-a="pkqa" data-v="'+i+'" data-i="'+j+'"'+(x.got!=null?' disabled':'')+'>'+esc(pkBase(o.word))+'</button>').join("")+(x.got!=null?'<div class="hint" style="margin-top:4px"><span class="en" dir="ltr">'+esc(pkBase(x.it.word))+'</span> = '+esc(x.it.fa||"")+(x.it.ex?'<br><span class="en" dir="ltr">'+esc(x.it.ex)+'</span>'+(faLine("ex",x.it)?'<br>'+esc(faLine("ex",x.it)):''):'')+'</div>':'')+'</div>').join("")+
   (done.length===PKQ.length&&PKQ.length?'<div class="box" style="margin-top:12px"><b>نتیجه: '+ok.toLocaleString("fa-IR")+' از '+PKQ.length.toLocaleString("fa-IR")+'</b><p class="hint">کلمه‌هایی که غلط زدی را باز کن، مثالشان را بلند بخوان و یک جمله‌ی خودت بنویس. بعد دوباره تمرین را بزن (سؤال‌ها عوض می‌شوند).</p><button class="btn alt" data-a="pkquiz">تمرین دوباره</button></div>':'')}
 function pkQAns(i,j){const x=PKQ[i];if(!x||x.got!=null)return;x.got=j;if(j!==x.ans)autoErrDone(autoErr({q:x.q,given:pkBase(x.opts[j].word),right:pkBase(x.it.word)+" = "+(x.it.fa||""),type:"Vocabulary",skill:"Vocabulary quiz"}));pkQRender()}
 const pkIn=p=>(SC==="vfi")===(p.id==="vb"||p.id==="va");
@@ -1650,14 +1666,14 @@ function pkRender(){
     const n=p.items.length,seen=pkProg(p.items,cards);
     el.innerHTML='<div class="crumb"><button data-a="pkgo" data-v="">→ '+(SC==="vfi"?'هر دو کتاب':'همه‌ی بسته‌ها')+'</button></div>'+
       '<div class="box" style="border-top:4px solid '+tc+'"><b>'+esc(p.name)+'</b> <span class="cnt">'+n+' کلمه</span><p class="hint">'+esc(p.desc)+'</p>'+
-      '<label class="chk" style="margin-top:8px"><input type="checkbox" data-pkon="'+p.id+'"'+(pkOn(p.id)?' checked':'')+'> این بسته در مرور روزانه باشد</label>'+
+      '<label class="chk" style="margin-top:8px"><input type="checkbox" data-pkon="'+p.id+'"'+(pkOn(p.id)?' checked':'')+'> هر روز خودکار لغت تازه از این بسته به صف یادگیری اضافه شود (بدون علامت «خواندم»)</label>'+
       '<div class="k"><span>شروع‌شده: '+seen+' از '+n+'</span></div><div class="bar"><i style="width:'+Math.round(seen/n*100)+'%;background:'+tc+'"></i></div></div>'+
-      '<div class="tiles">'+gs.map((g,i)=>{const s2=pkProg(g.items,cards);return '<button class="tile" style="--tc:'+tc+'" data-a="pkunit" data-v="'+esc(g.k)+'"><b>'+esc(g.name)+'</b><small>'+(g.sub?'<span dir="ltr">'+esc(g.sub)+'</span> · ':'')+g.items.length.toLocaleString("fa-IR")+' کلمه</small><span class="bar"><i style="width:'+Math.round(s2/g.items.length*100)+'%"></i></span></button>'}).join("")+'</div>';
+      '<div class="tiles">'+gs.map((g,i)=>{const s2=pkProg(g.items,cards);return '<button class="tile" style="--tc:'+tc+'" data-a="pkunit" data-v="'+esc(g.k)+'"><b>'+esc(g.name)+'</b><small>'+(g.sub?'<span dir="ltr">'+esc(g.sub)+'</span> · ':'')+g.items.length.toLocaleString("fa-IR")+' کلمه'+(pkRd(p.id,g.k)?' · ✓ خوانده شد':'')+'</small><span class="bar"><i style="width:'+Math.round(s2/g.items.length*100)+'%"></i></span></button>'}).join("")+'</div>';
     return;
   }
   el.innerHTML='<div class="crumb"><button data-a="pkunit" data-v="">→ '+esc(p.name)+'</button><span>'+esc(g.name)+'</span></div>'+
     (SC==="vfi"?'<details class="box" style="border-top:4px solid '+tc+'"><summary><b>روش یادگیری این یونیت (قدم‌به‌قدم)</b></summary><ol style="margin:8px 0 0;padding-inline-start:20px;line-height:1.9"><li><b>دیدن در متن</b>: روی هر کلمه بزن؛ مثال، تلفظ و collocation را بلند بخوان.</li><li><b>یادآوری فعال</b>: معنی را بپوشان و سعی کن کلمه را از حفظ بگویی؛ یادآوری سخت، حافظه را قوی‌تر می‌کند.</li><li><b>جمله‌ی خودت</b>: برای هر کلمه یک جمله درباره‌ی زندگی خودت یا یک موضوع آیلتس بنویس (جای «جمله‌های خودم»).</li><li><b>تمرین یونیت</b>: دکمه‌ی پایین را بزن؛ ۱۰ سؤال از همین یونیت (معنی، تعریف، جای خالی، مترادف).</li><li><b>مرور فاصله‌دار</b>: تیک «این بسته در مرور روزانه باشد» را بزن تا کارت‌ها در روزهای بعد برگردند.</li><li><b>استفاده</b>: در Writing و Speaking همان هفته حداقل ۵ کلمه‌ی یونیت را به کار ببر.</li></ol></details>':'')+
-    '<div class="box"><button class="btn" data-a="pkquiz">🎯 تمرین این یونیت (۱۰ سؤال)</button><div id="pkq"></div></div>'+
+    pkReadBox(p.id,g.k)+'<div class="box"><button class="btn" data-a="pkquiz">🎯 تمرین این یونیت (۱۰ سؤال)</button><div id="pkq"></div></div>'+
     '<div class="box" style="border-top:4px solid '+tc+'"><p class="hint" style="margin:0 0 6px">روی هر کلمه بزن تا همه‌ی جزئیات و جای یادداشت خودت باز شود. 🟢 شروع‌شده · 🔵 در صف · ⚪ هنوز نه</p>'+g.items.map(it=>pkLine(it,cards.get(it.id))).join("")+'</div>';
 }
 
@@ -1919,11 +1935,11 @@ function camVocab(b,tc){
   if(camNav.u==null){
     const n=p.items.length,seen=pkProg(p.items,cards);
     return '<div class="box" style="border-top:4px solid '+tc+'"><p class="hint" style="margin-top:0">'+esc(p.desc)+'</p><label class="chk"><input type="checkbox" data-pkon="'+p.id+'"'+(pkOn(p.id)?' checked':'')+'> لغت‌های تازه‌ی این کتاب در مرور روزانه‌ی «بسته لغت» باشد</label><div class="k"><span>شروع‌شده: '+seen+' از '+n+'</span></div><div class="bar"><i style="width:'+Math.round(seen/n*100)+'%;background:'+tc+'"></i></div></div>'+
-      '<div class="tiles">'+gs.map(g=>{const s2=pkProg(g.items,cards),ln=links.filter(x=>x.u===g.k).length;return '<button class="tile" style="--tc:'+tc+'" data-a="camunit" data-v="'+esc(g.k)+'"><b dir="ltr" style="text-align:start">'+esc(g.k)+'</b><small>'+(g.items.length?g.items.length.toLocaleString("fa-IR")+' لغت تازه'+(ln?' + ':''):'')+(ln?ln.toLocaleString("fa-IR")+' از قبل در دفتر':'')+'</small><span class="bar"><i style="width:'+(g.items.length?Math.round(s2/g.items.length*100):100)+'%"></i></span></button>'}).join("")+'</div>';
+      '<div class="tiles">'+gs.map(g=>{const s2=pkProg(g.items,cards),ln=links.filter(x=>x.u===g.k).length;return '<button class="tile" style="--tc:'+tc+'" data-a="camunit" data-v="'+esc(g.k)+'"><b dir="ltr" style="text-align:start">'+esc(g.k)+'</b><small>'+(g.items.length?g.items.length.toLocaleString("fa-IR")+' لغت تازه'+(ln?' + ':''):'')+(ln?ln.toLocaleString("fa-IR")+' از قبل در دفتر':'')+(pkRd(p.id,g.k)?' · ✓ خوانده شد':'')+'</small><span class="bar"><i style="width:'+(g.items.length?Math.round(s2/g.items.length*100):100)+'%"></i></span></button>'}).join("")+'</div>';
   }
   const g=gs.find(x=>x.k===camNav.u)||{k:camNav.u,items:[]},ln=links.filter(x=>x.u===g.k);
   return '<div class="crumb"><button data-a="camunit" data-v="">→ همه‌ی بخش‌ها</button><span dir="ltr">'+esc(g.k)+'</span></div>'+
-    '<div class="box" style="border-top:4px solid '+tc+'"><p class="hint" style="margin:0 0 6px">لغت‌های تازه‌ی این بخش. روی هر کلمه بزن تا همه‌ی جزئیات و جای جمله و یادداشت خودت باز شود. 🟢 شروع‌شده · 🔵 در صف · ⚪ هنوز نه</p>'+g.items.map(it=>pkLine(it,cards.get(it.id))).join("")+'</div>'+
+    (g.items.length?pkReadBox(p.id,g.k):'')+'<div class="box" style="border-top:4px solid '+tc+'"><p class="hint" style="margin:0 0 6px">لغت‌های تازه‌ی این بخش. روی هر کلمه بزن تا همه‌ی جزئیات و جای جمله و یادداشت خودت باز شود. 🟢 شروع‌شده · 🔵 در صف · ⚪ هنوز نه</p>'+g.items.map(it=>pkLine(it,cards.get(it.id))).join("")+'</div>'+
     (ln.length?'<div class="box"><h3 style="margin-top:0">این‌ها هم در این بخش بود و از قبل در دفترت هست</h3><p class="hint" style="margin-top:0">همان کارت قبلی است؛ دوباره مرور نمی‌شود.</p>'+ln.map(x=>{const pk=PACKS.find(q=>q.id===x.it.pk);return pkLine(x.it,cards.get(x.it.id)).replace('</span></div>',' <small class="cnt">'+esc(pk?pk.name:"")+'</small></span></div>')}).join("")+'</div>':'');
 }
 function camGroups(p){const us=[];p.items.forEach(it=>{const u=it.unit||"";if(!us.includes(u))us.push(u)});return us.map(u=>({k:u,items:p.items.filter(it=>(it.unit||"")===u)}))}
@@ -2596,6 +2612,7 @@ document.addEventListener("click",e=>{
     case "grlvl":$("gr-f").value=v;$("gr-q").value="";grOpen.clear();grRender();window.scrollTo(0,0);break;
     case "pkgo":pkNav={p:v||null,u:null};pkWOpen.clear();pkRender();window.scrollTo(0,0);break;
     case "pkquiz":pkQuiz();break;
+    case "pkread":pkRead(v,b.dataset.i);(app==="c"||app==="m")?camRender():pkRender();break;
     case "pkqa":pkQAns(+v,+b.dataset.i);break;
     case "pkunit":pkNav.u=v||null;pkWOpen.clear();pkRender();window.scrollTo(0,0);break;
     case "tgo":tGo(v);break;
@@ -2646,7 +2663,7 @@ document.addEventListener("input",e=>{
 });
 document.addEventListener("change",e=>{
   const t=e.target;
-  if(t.dataset.pkon){SET.pk.on=SET.pk.on||{};SET.pk.on[t.dataset.pkon]=t.checked;saveSet();SES.p=null;pkRender();if(app==="c"||app==="m")camRender();counts()}
+  if(t.dataset.pkon){SET.pk.on=SET.pk.on||{};SET.pk.on[t.dataset.pkon]=t.checked;saveSet();if(!t.checked){const b0=D.p.length;D.p=D.p.filter(w=>!(w.pk===t.dataset.pkon&&st(w)==="new"&&!w.pri&&!w.arch));if(D.p.length!==b0){localSave("p");dirty()}toast("لغت‌هایی که هنوز نخوانده بودی از صف برداشته شد. لغت‌های خوانده‌شده و پیشرفتت سر جایشان هستند.")}SES.p=null;pkRender();if(app==="c"||app==="m")camRender();counts()}
   if(t.dataset.set==="pk.mode"&&SES.p&&SES.p.cur!=null){const w=D.p.find(x=>x.id==SES.p.cur);SES.p.mode=w?pickMode("p",w):"f";SES.p.shown=false;SES.p.bl=null;renderRev("p")}
   if(t.dataset.set==="pk.newDay"){SES.p=null;counts()}
   if(t.dataset.tk!=null)tToggle(+t.dataset.tk,t.checked);
