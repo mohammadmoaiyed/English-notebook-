@@ -1,0 +1,893 @@
+# واحد ۵ | ماژول، فایل و قضیه‌ی بیز | Week 5: Modules, files and Bayes
+
+@@ p12 | py | ماژول‌ها و کتابخانه‌ی استاندارد | Modules and the standard library | 50
+# هدف این درس
+از کدهای آماده استفاده می‌کنی و می‌فهمی کتابخانه‌ها چطور کار می‌کنند.
+
+# import یعنی «بیاور»
+**ماژول** یک فایل پایتون پر از تابع آماده است. سه شکل آوردن:
+
+```py
+import math
+import statistics as st
+from random import seed, randint
+
+print(math.sqrt(81), round(math.pi, 4))
+print(st.median([3, 1, 2]))
+seed(0)
+print(1 <= randint(1, 6) <= 6)
+```
+```out
+9.0 3.1416
+2
+True
+```
+
+- `import math` بعد `math.sqrt`: معلوم است تابع از کجا آمده. بهترین حالت.
+- `as st` اسم کوتاه می‌دهد. در داده‌کاوی همه می‌نویسند `import numpy as np` و `import pandas as pd`.
+- `from math import *` را ننویس؛ معلوم نمی‌شود اسم‌ها از کجا آمده‌اند.
+
+# ماژول‌های پرکاربرد
+| ماژول | برای چه |
+| `math` | جذر، لگاریتم، مثلثات |
+| `random` | عدد تصادفی |
+| `statistics` | آمار پایه |
+| `datetime` | تاریخ و ساعت |
+| `collections` | `Counter` و `defaultdict` |
+| `itertools` | ترکیب و جایگشت |
+| `json`، `csv` | خواندن و نوشتن داده |
+| `pathlib` | مسیر فایل‌ها |
+
+# math
+```py
+import math
+print(math.floor(3.7), math.ceil(3.2))
+print(math.log(math.e), math.log10(1000), math.log2(8))
+print(math.isclose(0.1 + 0.2, 0.3))
+```
+```out
+3 4
+1.0 3.0 3.0
+True
+```
+
+`math.log` لگاریتم طبیعی (پایه‌ی e) است. لگاریتم می‌پرسد «پایه را به چه توانی برسانم تا این عدد شود؟»: `log2(8) = 3` چون `2³ = 8`. در ماشین لرنینگ همه‌جا هست، چون ضرب را به جمع تبدیل می‌کند: `log(a × b) = log a + log b`.
+
+# random
+```py
+import random
+random.seed(7)
+print(len([random.random() for _ in range(3)]))
+print(random.choice(["a", "b", "c"]) in "abc")
+cards = list(range(1, 11))
+random.shuffle(cards)
+print(sorted(cards) == list(range(1, 11)))
+print(len(random.sample(range(100), 5)), len(random.choices([0, 1], k=5)))
+```
+```out
+3
+True
+True
+5 5
+```
+
+`random()` عددی در `[0, 1)`؛ `sample` **بدون** تکرار و `choices` **با** تکرار انتخاب می‌کند. `seed` نتیجه را قابل تکرار می‌کند؛ در کار علمی همیشه بگذارش. برای رمز عبور به‌جای `random` از ماژول `secrets` استفاده کن.
+
+# collections
+```py
+from collections import Counter, defaultdict
+c = Counter("mississippi")
+print(c.most_common(2))
+groups = defaultdict(list)
+for w in ["ant", "bee", "ape"]:
+    groups[w[0]].append(w)
+print(dict(groups))
+```
+```out
+[('i', 4), ('s', 4)]
+{'a': ['ant', 'ape'], 'b': ['bee']}
+```
+
+این همان دو الگوی شمردن و گروه‌بندی توست، آماده.
+
+# datetime
+```py
+from datetime import date, timedelta
+d = date(2026, 12, 27)
+print(d + timedelta(days=30))
+print((date(2027, 10, 1) - d).days)
+print(d.strftime("%d/%m/%Y"))
+```
+```out
+2027-01-26
+278
+27/12/2026
+```
+
+# ماژول خودت
+هر فایل `.py` خودش یک ماژول است. اگر `stats_tools.py` را با تابع `mean` بسازی، در فایل کنارش می‌نویسی `from stats_tools import mean`.
+
+```txt
+# stats_tools.py
+def mean(data):
+    return sum(data) / len(data)
+
+if __name__ == "__main__":
+    print(mean([1, 2, 3]))   # a quick try-out
+```
+
+شرط آخر یعنی «فقط وقتی این فایل را **مستقیم** اجرا کردند». وقتی import شود، اجرا نمی‌شود.
+
+# کتابخانه‌های دیگران
+علاوه بر استاندارد، صدها هزار بسته در PyPI هست که روی کامپیوتر با `pip install نام` نصب می‌شوند. در درس ۱۹ نصبش را قدم‌به‌قدم می‌بینی.
+
+:::tip چطور تابع تازه را بشناسم؟
+`help(math.gcd)` توضیح تابع و `dir(math)` فهرست همه‌ی اسم‌های داخل ماژول را نشان می‌دهد. مرجع رسمی: docs.python.org
+:::
+
+@en
+A **module** is a file of ready-made code. `import math` loads it, and `math.sqrt(81)` uses a function from it. Python's **standard library** already contains tools for mathematics, random numbers, dates, counting and files. `Counter` and `defaultdict` from `collections` do the counting and grouping patterns for you. Call `random.seed()` when you need the same "random" results again. Your own `.py` file is a module too; the code under `if __name__ == "__main__":` runs only when you start that file directly.
+
+@terms
+module | ماژول | /ˈmɒdjuːl/ | a file with reusable Python code
+library | کتابخانه | /ˈlaɪbrəri/ | a collection of modules
+package | بسته | /ˈpækɪdʒ/ | code you can install
+import | وارد کردن | /ɪmˈpɔːt/ | to load a module
+seed | بذر تصادفی | /siːd/ | a start value that makes random results repeatable
+logarithm | لگاریتم | /ˈlɒɡərɪðəm/ | the power needed to get a number
+
+@quiz
+? بعد از `import statistics as st` کدام درست است؟
+- `statistics.mean([1, 2])`
+* `st.mean([1, 2])`
+- `mean([1, 2])`
+! فقط اسم `st` ساخته شده است.
+? `math.log2(32)` چند است؟
+= 5
+~ log2(32)
+! `2⁵ = 32`.
+? `math.ceil(4.1) - math.floor(4.9)` چند است؟
+= 1
+~ ceil(4.1)-floor(4.9)
+! ۵ منهای ۴.
+? برای انتخاب ۵ برنده‌ی **متفاوت** از یک لیست؟
+- `random.choices(names, k=5)`
+* `random.sample(names, 5)`
+- `random.choice(names)`
+! `sample` بدون جایگذاری است.
+? چرا قبل از آزمایش `random.seed(42)` می‌نویسیم؟
+- تا عددها تصادفی‌تر شوند
+* تا هر بار همان نتیجه بیاید
+- تا سریع‌تر شود
+! تکرارپذیری شرط کار علمی است.
+? کد داخل `if __name__ == "__main__":` کی اجرا می‌شود؟
+* وقتی خود فایل مستقیم اجرا شود
+- وقتی فایل import شود
+- همیشه
+! هنگام import، `__name__` اسم ماژول است، نه `"__main__"`.
+
+@code c1 | سه کلمه‌ی پرتکرار
+با `Counter` تابع `top(text, k)` را بنویس که k کلمه‌ی پرتکرار را با تعدادشان (لیستی از تاپل) بدهد. کلمه‌ها کوچک شوند.
+--- start
+from collections import Counter
+
+def top(text, k):
+    return []
+--- test
+t('top("a b a c A b", 2)', [("a", 3), ("b", 2)])
+t('top("x", 5)', [("x", 1)])
+--- hint
+`Counter(text.lower().split()).most_common(k)`
+--- sol
+from collections import Counter
+
+def top(text, k):
+    return Counter(text.lower().split()).most_common(k)
+@code c2 | چند روز مانده؟
+تابع `days_until(y, m, d, today)` تعداد روزها از `today` (یک date) تا آن تاریخ را بدهد. اگر گذشته بود، ۰.
+--- start
+from datetime import date
+
+def days_until(y, m, d, today):
+    return 0
+--- test
+t("days_until(2027, 1, 1, date(2026, 12, 27))", 5)
+t("days_until(2028, 3, 1, date(2028, 2, 28))", 2)
+t("days_until(2020, 1, 1, date(2026, 1, 1))", 0)
+--- hint
+`(date(y, m, d) - today).days` و بعد `max(0, ...)`.
+--- sol
+from datetime import date
+
+def days_until(y, m, d, today):
+    return max(0, (date(y, m, d) - today).days)
+
+@@ p13 | py | فایل‌ها: متن، CSV و JSON | Files: text, CSV and JSON | 60
+# هدف این درس
+داده را از فایل می‌خوانی و نتیجه را ذخیره می‌کنی. بدون فایل، با بسته شدن برنامه همه‌چیز پاک می‌شود.
+
+# نوشتن و خواندن
+```py
+with open("notes.txt", "w", encoding="utf-8") as f:
+    f.write("first line\n")
+    f.write("second line\n")
+
+with open("notes.txt", encoding="utf-8") as f:
+    text = f.read()
+print(text)
+```
+```out
+first line
+second line
+```
+
+- `with` فایل را بعد از بلوک **حتماً می‌بندد**، حتی اگر خطا پیش بیاید. همیشه همین‌طور بنویس.
+- `encoding="utf-8"` برای متن فارسی و آلمانی (ä، ß) لازم است. همیشه بنویسش.
+- `\n` یعنی رفتن به خط بعد. `write` خودش خط بعد نمی‌رود.
+
+| حالت | معنی |
+| `"r"` | خواندن (پیش‌فرض) |
+| `"w"` | نوشتن از نو؛ **محتوای قبلی پاک می‌شود!** |
+| `"a"` | اضافه به آخر |
+
+# خط به خط
+```py
+with open("nums.txt", "w") as f:
+    f.write("10\n20\n\n30\n")
+
+total = 0
+with open("nums.txt") as f:
+    for line in f:
+        line = line.strip()
+        if line:
+            total += int(line)
+print(total)
+```
+```out
+60
+```
+
+`strip` آن `\n` آخر خط را برمی‌دارد، و `if line` خط خالی را رد می‌کند. این روش کل فایل را یکجا در حافظه نمی‌آورد، پس برای فایل چند گیگابایتی هم کار می‌کند.
+
+# CSV: جدول به شکل متن
+```py
+import csv
+with open("students.csv", "w", newline="", encoding="utf-8") as f:
+    w = csv.writer(f)
+    w.writerow(["name", "city", "grade"])
+    w.writerow(["Ada", "Berlin, Mitte", 19])
+    w.writerow(["Alan", "Bonn", 17])
+
+with open("students.csv", encoding="utf-8", newline="") as f:
+    rows = list(csv.DictReader(f))
+print(rows[0])
+print(sum(float(r["grade"]) for r in rows) / len(rows))
+```
+```out
+{'name': 'Ada', 'city': 'Berlin, Mitte', 'grade': '19'}
+18.0
+```
+
+دو نکته:
+- چرا `split(",")` کافی نیست؟ چون «Berlin, Mitte» خودش ویرگول دارد. ماژول `csv` این را درست می‌فهمد.
+- **همه‌چیز متن خوانده می‌شود**: `"19"` نه `19`. خودت تبدیل کن.
+
+# JSON: داده‌ی تودرتو
+زبان مشترک برنامه‌ها در اینترنت؛ تقریباً همه‌ی API ها JSON می‌دهند. شکلش شبیه دیکشنری و لیست پایتون است:
+
+```py
+import json
+data = {"name": "Ada", "skills": ["math", "logic"], "active": True, "boss": None}
+text = json.dumps(data, indent=2, ensure_ascii=False)
+print(text)
+back = json.loads(text)
+print(back["skills"][0], back == data)
+```
+```out
+{
+  "name": "Ada",
+  "skills": [
+    "math",
+    "logic"
+  ],
+  "active": true,
+  "boss": null
+}
+math True
+```
+
+- `dumps` و `loads` با متن کار می‌کنند؛ `dump(data, f)` و `load(f)` با فایل.
+- `True` می‌شود `true` و `None` می‌شود `null`.
+- `ensure_ascii=False` می‌گذارد حرف‌های فارسی خوانا بمانند.
+
+# مسیر فایل با pathlib
+```py
+from pathlib import Path
+p = Path("data") / "raw" / "a.txt"
+p.parent.mkdir(parents=True, exist_ok=True)
+p.write_text("hello", encoding="utf-8")
+print(p.name, p.suffix, p.exists())
+print(p.read_text(encoding="utf-8"))
+```
+```out
+a.txt .txt True
+hello
+```
+
+`/` در ویندوز و لینوکس هر دو درست کار می‌کند.
+
+:::warn در این دفتر
+فایل‌هایی که اینجا می‌سازی در حافظه‌ی موقت پایتون‌اند و با بستن صفحه پاک می‌شوند. روی کامپیوتر، فایل واقعی در پوشه‌ی برنامه ساخته می‌شود.
+:::
+
+@en
+Use `with open(...) as f:` to work with files; it closes the file for you, even after an error. Mode `"w"` deletes the old content, `"a"` adds to the end. Always write `encoding="utf-8"`. For tables saved as text use the `csv` module, and remember that every value you read is a string. **JSON** is the common format for exchanging nested data on the web: `json.loads` turns text into Python objects, and `json.dumps` does the opposite. `pathlib.Path` builds file paths that work on every system.
+
+@terms
+file | فایل | /faɪl/ | data stored under a name
+path | مسیر | /pɑːθ/ | where a file is
+encoding | رمزگذاری نویسه‌ها | /ɪnˈkəʊdɪŋ/ | how letters are stored as bytes
+CSV | جدول متنی با ویرگول | /ˌsiː es ˈviː/ | comma-separated values
+JSON | قالب داده‌ی وب | /ˈdʒeɪsən/ | a text format for nested data
+parse | تجزیه کردن | /pɑːz/ | to turn text into structured data
+
+@quiz
+? فایلی با محتوای مهم را با حالت `"w"` باز می‌کنی. چه می‌شود؟
+* محتوای قبلی فوراً پاک می‌شود
+- به آخرش اضافه می‌شود
+- خطا می‌دهد
+! برای اضافه کردن از `"a"` استفاده کن.
+? فایده‌ی `with` چیست؟
+- سریع‌تر می‌خواند
+* فایل را همیشه می‌بندد
+- فایل را رمز می‌کند
+! حتی اگر وسط کار خطا پیش بیاید.
+? با `csv.DictReader` مقدار `row["age"]` چه نوعی دارد؟
+* `str`
+- `int`
+- بستگی به مقدار دارد
+! CSV نوع داده را ذخیره نمی‌کند.
+? `json.loads('{"a": [1, 2]}')["a"][1]` چند است؟
+= 2
+! اول دیکشنری، بعد لیست، خانه‌ی دوم.
+? در JSON، `None` پایتون چه می‌شود؟
+- `none`
+* `null`
+- `""`
+! و `True` می‌شود `true`.
+
+@code c1 | گزارش از CSV
+متن `raw` داخل فایل `sales.csv` ذخیره می‌شود. فایل را بخوان و دیکشنری `total` را بساز: محصول به جمع فروش (`price × count`).
+--- start
+import csv
+raw = "product,price,count\ntea,2.5,10\ncoffee,3,4\ntea,2.5,2\n"
+with open("sales.csv", "w", encoding="utf-8") as f:
+    f.write(raw)
+
+total = {}
+print(total)
+--- test
+t("total", {"tea": 30.0, "coffee": 12.0})
+if "DictReader" not in src and "reader(" not in src: raise Fail("فایل را با ماژول csv بخوان.")
+--- hint
+`for row in csv.DictReader(f):` بعد `float(row["price"]) * int(row["count"])` و الگوی `total.get(..., 0)`.
+--- sol
+import csv
+raw = "product,price,count\ntea,2.5,10\ncoffee,3,4\ntea,2.5,2\n"
+with open("sales.csv", "w", encoding="utf-8") as f:
+    f.write(raw)
+
+total = {}
+with open("sales.csv", encoding="utf-8", newline="") as f:
+    for row in csv.DictReader(f):
+        amount = float(row["price"]) * int(row["count"])
+        total[row["product"]] = total.get(row["product"], 0) + amount
+print(total)
+@code c2 | پاسخ یک API
+`text` شبیه جوابی است که یک سرویس هواشناسی می‌دهد. `warm` لیست روزهایی با دمای بیشتر از ۲۰ و `mean` میانگین دماست.
+--- start
+import json
+text = '{"city": "Berlin", "days": [{"d": "Mon", "t": 18}, {"d": "Tue", "t": 23}, {"d": "Wed", "t": 25}]}'
+warm = []
+mean = 0
+--- test
+t("warm", ["Tue", "Wed"])
+t("mean", 22.0)
+if "loads" not in src: raise Fail("با json.loads متن را تبدیل کن.")
+--- hint
+`days = json.loads(text)["days"]` و بعد comprehension.
+--- sol
+import json
+text = '{"city": "Berlin", "days": [{"d": "Mon", "t": 18}, {"d": "Tue", "t": 23}, {"d": "Wed", "t": 25}]}'
+days = json.loads(text)["days"]
+warm = [x["d"] for x in days if x["t"] > 20]
+mean = sum(x["t"] for x in days) / len(days)
+print(warm, mean)
+
+@@ s7 | st | احتمال شرطی و استقلال | Conditional probability and independence | 55
+# هدف این درس
+احتمال را با اطلاعات تازه به‌روز می‌کنی. این پایه‌ی قضیه‌ی بیز و تمام پیش‌بینی‌هاست.
+
+# اگر بدانیم B رخ داده...
+`P(A | B)` می‌خوانیم «احتمال A **به شرط** B». یعنی دنیا را به حالت‌هایی که B در آن‌ها رخ داده کوچک کن و بپرس A چه سهمی دارد:
+
+```math
+P(A | B) = P(A and B) / P(B)
+```
+
+تاس انداختم و گفتم «زوج است». احتمال ۲ بودن؟ دنیای تازه `{2,4,6}`، پس `1/3`، نه `1/6`.
+
+# با جدول فکر کن
+۲۰۰ دانشجو:
+
+| | قبول | رد | جمع |
+| تمرین کرده | 90 | 10 | 100 |
+| تمرین نکرده | 40 | 60 | 100 |
+| جمع | 130 | 70 | 200 |
+
+- `P(قبول) = 130/200 = 0.65`
+- `P(قبول | تمرین) = 90/100 = 0.9` (فقط سطر اول)
+- `P(تمرین | قبول) = 90/130 ≈ 0.69` (فقط ستون اول)
+
+:::warn بزرگ‌ترین اشتباه این درس
+`P(A | B)` با `P(B | A)` **یکی نیست**. «اگر باران ببارد زمین خیس است» با احتمال ۱ درست است، ولی «اگر زمین خیس است باران باریده» نه؛ شاید کسی آب پاشیده.
+:::
+
+# قانون ضرب کلی
+از فرمول بالا:
+
+```math
+P(A and B) = P(B) × P(A | B)
+```
+
+از کیسه‌ای با ۵ توپ قرمز و ۳ آبی، دو توپ بدون جایگذاری برمی‌داریم. احتمال هر دو قرمز: `5/8 × 4/7 = 20/56 ≈ 0.357`. دومی به اولی **وابسته** است، چون یک توپ کم شده. همان جواب ترکیب‌ها در درس قبل.
+
+# استقلال با زبان شرطی
+A و B مستقل‌اند اگر `P(A | B) = P(A)`، یعنی دانستن B چیزی عوض نکند. در جدول بالا `P(قبول | تمرین) = 0.9` ولی `P(قبول) = 0.65`، پس وابسته‌اند.
+
+# احتمال کل
+وقتی دنیا به چند حالت تقسیم می‌شود:
+
+```math
+P(A) = P(A | B) P(B) + P(A | not B) P(not B)
+```
+
+کارخانه: ماشین ۱ (۶۰٪ تولید) ۲٪ خراب، ماشین ۲ (۴۰٪ تولید) ۵٪ خراب. کل خرابی: `0.6×0.02 + 0.4×0.05 = 0.012 + 0.020 = 0.032`. یعنی همان میانگین وزن‌دار!
+
+```py
+machines = {"M1": (0.6, 0.02), "M2": (0.4, 0.05)}
+p_bad = sum(share * bad for share, bad in machines.values())
+print(round(p_bad, 4))
+```
+```out
+0.032
+```
+
+# وابستگی یعنی علت؟ نه
+در جدول، تمرین و قبولی به هم ربط دارند، ولی از این داده ثابت نمی‌شود تمرین **علت** است؛ شاید دانشجوهای علاقه‌مندتر هم بیشتر تمرین می‌کنند و هم بهتر قبول می‌شوند. به آن عامل پنهان **مخدوش‌کننده** (confounder) می‌گویند.
+
+# پارادوکس سیمپسون
+دو درمان برای سنگ کلیه (داده‌ی یک مطالعه‌ی واقعی، ۱۹۸۶):
+
+| | درمان A | درمان B |
+| سنگ کوچک | 81/87 (93%) | 234/270 (87%) |
+| سنگ بزرگ | 192/263 (73%) | 55/80 (69%) |
+| کل | 273/350 (78%) | 289/350 (83%) |
+
+A در **هر دو** گروه بهتر است ولی در کل بدتر! چون پزشک‌ها موردهای سخت (سنگ بزرگ) را بیشتر با A درمان کرده بودند. درس: قبل از مقایسه‌ی دو درصد کلی، بپرس گروه‌ها قابل مقایسه‌اند یا نه.
+
+@en
+**P(A | B)** is the probability of A given that B has happened: `P(A and B) / P(B)`. A two-way table makes it easy: look only at the row or column of the condition. Do not mix up P(A | B) and P(B | A); they can be very different. Two events are independent when P(A | B) = P(A). The **law of total probability** is a weighted average over all cases. Finally, a relationship in the data does not prove a cause: a hidden **confounder** may influence both variables.
+
+@terms
+conditional probability | احتمال شرطی | /kənˈdɪʃənl/ | the probability given some information
+given | به شرط | /ˈɡɪvn/ | knowing that something is true
+dependent | وابسته | /dɪˈpendənt/ | one changes the probability of the other
+two-way table | جدول دوطرفه | /ˈtuː weɪ ˈteɪbl/ | counts for two categories
+confounder | عامل مخدوش‌کننده | /kənˈfaʊndə/ | a hidden factor that affects both variables
+cause | علت | /kɔːz/ | something that makes another thing happen
+
+@quiz
+? `P(A and B) = 0.12` و `P(B) = 0.4`. مقدار `P(A | B)`؟
+= 0.3
+~ 0.12/0.4
+! تقسیم اشتراک بر شرط.
+? در جدول درس، `P(رد | تمرین نکرده)` چند است؟
+= 0.6|60%
+~ 60/100
+! فقط سطر دوم: ۶۰ از ۱۰۰.
+? در جدول درس، `P(تمرین نکرده | رد)` چند است؟ (دو رقم)
+= 0.857|0.86|60/70
+~ 60/70
+! فقط ستون «رد»: ۶۰ از ۷۰. ببین چقدر با سؤال قبل فرق دارد.
+? از ۵۲ کارت، دو کارت بدون جایگذاری. احتمال هر دو آس؟ (چهار رقم)
+= 0.00452|0.0045|1/221
+~ 4/52*3/51
+! `4/52 × 3/51`.
+? ۳۰٪ ایمیل‌ها اسپم‌اند. کلمه‌ی free در ۴۰٪ اسپم‌ها و ۵٪ بقیه هست. چه کسری از کل ایمیل‌ها free دارند؟
+= 0.155
+~ 0.3*0.4+0.7*0.05
+! `0.3×0.4 + 0.7×0.05`.
+? شهرهایی با آتش‌نشان بیشتر، خسارت آتش بیشتری دارند. بهترین توضیح؟
+- آتش‌نشان‌ها خسارت می‌زنند
+* اندازه‌ی شهر روی هر دو اثر دارد
+- داده حتماً غلط است
+! اندازه‌ی شهر عامل مخدوش‌کننده است.
+
+@code c1 | احتمال از روی داده
+`rows` هر نفر را به شکل (تمرین کرده؟، قبول شده؟) دارد. تابع `p_pass(rows, practised)` احتمال قبولی به شرط آن مقدار تمرین را بدهد.
+--- start
+rows = [(True, True)] * 9 + [(True, False)] * 1 + [(False, True)] * 4 + [(False, False)] * 6
+
+def p_pass(rows, practised):
+    return 0
+--- test
+t("p_pass(rows, True)", 0.9)
+t("p_pass(rows, False)", 0.4)
+t("p_pass([(True, True), (True, False)], True)", 0.5)
+--- hint
+اول دنیا را کوچک کن: `group = [ok for pr, ok in rows if pr == practised]`. بعد `sum(group) / len(group)` (True یک حساب می‌شود).
+--- sol
+rows = [(True, True)] * 9 + [(True, False)] * 1 + [(False, True)] * 4 + [(False, False)] * 6
+
+def p_pass(rows, practised):
+    group = [ok for pr, ok in rows if pr == practised]
+    return sum(group) / len(group)
+
+print(p_pass(rows, True), p_pass(rows, False))
+@code c2 | احتمال کل
+تابع `total(cases)`: لیستی از `(وزن، احتمال شرطی)` می‌گیرد و احتمال کل را می‌دهد. اگر جمع وزن‌ها ۱ نبود (با `math.isclose`)، `None` برگرداند.
+--- start
+import math
+
+def total(cases):
+    return 0
+--- test
+t("total([(0.6, 0.02), (0.4, 0.05)])", 0.032)
+t("total([(0.1, 1), (0.2, 0.5), (0.7, 0)])", 0.2)
+t("total([(0.5, 0.1), (0.4, 0.1)])", None)
+--- hint
+`math.isclose(sum(w for w, p in cases), 1)`
+--- sol
+import math
+
+def total(cases):
+    if not math.isclose(sum(w for w, p in cases), 1):
+        return None
+    return sum(w * p for w, p in cases)
+
+@@ s8 | st | قضیه‌ی بیز | Bayes' theorem | 60
+# هدف این درس
+یاد می‌گیری از روی نشانه به علت برسی. این قضیه پشت فیلتر اسپم، تشخیص پزشکی و بخش بزرگی از هوش مصنوعی است.
+
+# مسئله
+بیماری‌ای ۱٪ مردم را گرفتار کرده. تست پزشکی:
+- اگر بیمار باشی، ۹۰٪ مواقع مثبت می‌شود (**حساسیت**).
+- اگر سالم باشی، ۵٪ مواقع اشتباهی مثبت می‌شود (**مثبت کاذب**).
+
+تست تو مثبت شده. احتمال این‌که واقعاً بیمار باشی چقدر است؟ قبل از ادامه حدس بزن. بیشتر مردم، حتی خیلی از پزشک‌ها، می‌گویند حدود ۹۰٪.
+
+# راه ساده: ۱۰۰۰۰ نفر را تصور کن
+- ۱٪ بیمارند: ۱۰۰ نفر. از آن‌ها ۹۰ نفر مثبت می‌شوند.
+- ۹۹۰۰ نفر سالم‌اند. ۵٪ آن‌ها، یعنی ۴۹۵ نفر، اشتباهی مثبت می‌شوند.
+- کل مثبت‌ها: `90 + 495 = 585`.
+- بیمارهای واقعی بین مثبت‌ها: `90 / 585 ≈ 0.154`.
+
+فقط **۱۵٪**! چون سالم‌ها خیلی بیشترند، خطای کوچک روی جمعیت بزرگ، از مثبت‌های واقعی جلو می‌زند. نادیده گرفتن آن ۱٪ اولیه، **خطای نرخ پایه** (base rate fallacy) است.
+
+# فرمول
+```math
+P(H | E) = P(E | H) × P(H) / P(E)
+```
+
+```math
+P(E) = P(E | H) P(H) + P(E | not H) P(not H)
+```
+
+| بخش | اسم | در مثال |
+| `H` | فرضیه | بیمار است |
+| `E` | شاهد | تست مثبت شد |
+| `P(H)` | پیشین (prior): باور قبل از شاهد | 0.01 |
+| `P(E given H)` | درست‌نمایی (likelihood) | 0.90 |
+| `P(H given E)` | پسین (posterior): باور بعد از شاهد | 0.154 |
+
+`0.9 × 0.01 / (0.9×0.01 + 0.05×0.99) = 0.009 / 0.0585 ≈ 0.154`.
+
+فرمول از کجا آمد؟ `P(H and E)` را دو جور بنویس: `P(E)P(H|E) = P(H)P(E|H)`. حالا بر `P(E)` تقسیم کن. تمام.
+
+```py
+def bayes(prior, hit, false_alarm):
+    """P(H | E) from P(H), P(E | H) and P(E | not H)."""
+    top = hit * prior
+    return top / (top + false_alarm * (1 - prior))
+
+print(round(bayes(0.01, 0.90, 0.05), 3))
+print(round(bayes(0.30, 0.90, 0.05), 3))
+```
+```out
+0.154
+0.885
+```
+
+با پیشین ۳۰٪ (مثلاً کسی که علامت دارد)، همان تست جواب ۸۹٪ می‌دهد. تست عوض نشد، **پیشین** عوض شد.
+
+# یاد گرفتن قدم‌به‌قدم
+تست دوم هم (مستقل) مثبت شد. پسین قبلی حالا پیشین تازه است:
+
+```py
+def bayes(prior, hit, false_alarm):
+    top = hit * prior
+    return top / (top + false_alarm * (1 - prior))
+
+belief = 0.01
+for i in range(1, 4):
+    belief = bayes(belief, 0.90, 0.05)
+    print(i, round(belief, 3))
+```
+```out
+1 0.154
+2 0.766
+3 0.983
+```
+
+از ۱٪ به ۱۵٪، ۷۷٪ و ۹۸٪. هر شاهد باور را به‌روز می‌کند. این خلاصه‌ی یادگیری بیزی است.
+
+# فیلتر اسپم
+۳۰٪ ایمیل‌ها اسپم‌اند. کلمه‌ی `free` در ۴۰٪ اسپم‌ها و ۵٪ ایمیل‌های عادی هست. ایمیلی `free` دارد:
+
+`0.4×0.3 / (0.4×0.3 + 0.05×0.7) = 0.12 / 0.155 ≈ 0.77`
+
+اگر چند کلمه داشته باشیم، **بیز ساده** (Naive Bayes) فرض می‌کند کلمه‌ها (در هر دسته) مستقل‌اند و احتمال‌ها را ضرب می‌کند. فرض دقیق نیست (برای همین «ساده»)، ولی خیلی وقت‌ها خوب جواب می‌دهد. در پروژه‌ی این واحد خودت می‌سازی‌اش.
+
+@en
+**Bayes' theorem** turns P(evidence | hypothesis) into P(hypothesis | evidence). You start with a **prior** (what you believed before), multiply it by the **likelihood** (how well the hypothesis explains the evidence) and divide by the total probability of the evidence. The result is the **posterior**. If a disease is rare, most positive tests can be false alarms, even when the test is good. Ignoring how rare it is, is called the base rate fallacy. When new evidence arrives, the old posterior becomes the new prior.
+
+@terms
+prior | احتمال پیشین | /ˈpraɪə/ | the belief before seeing the evidence
+likelihood | درست‌نمایی | /ˈlaɪklihʊd/ | probability of the evidence if the hypothesis is true
+posterior | احتمال پسین | /pɒˈstɪəriə/ | the belief after seeing the evidence
+evidence | شاهد | /ˈevɪdəns/ | the information we observed
+false positive | مثبت کاذب | /ˌfɔːls ˈpɒzətɪv/ | a positive result that is wrong
+sensitivity | حساسیت تست | /ˌsensəˈtɪvəti/ | the share of real cases the test finds
+base rate | نرخ پایه | /beɪs reɪt/ | how common something is in general
+
+@quiz
+? در مثال ۱۰۰۰۰ نفری، چند نفر مثبت **کاذب** داریم؟
+= 495
+~ 9900*0.05
+! ۵٪ از ۹۹۰۰ سالم.
+? پیشین ۰٫۲، حساسیت ۰٫۹، مثبت کاذب ۰٫۱. احتمال پسین بعد از مثبت؟ (دو رقم)
+= 0.692|0.69
+~ 0.18/(0.18+0.08)
+! `0.18 / (0.18 + 0.08)`.
+? چرا در بیماری نادر بیشتر مثبت‌ها کاذب‌اند؟
+- چون تست خراب است
+* چون تعداد سالم‌ها خیلی بیشتر است
+- چون حساسیت کم است
+! درصد کوچکی از یک جمعیت بزرگ.
+? ۴۰٪ گوشی‌ها را کارخانه A و ۶۰٪ را B می‌سازد. خرابی A برابر ۳٪ و B برابر ۱٪ است. گوشی خراب است؛ احتمال ساخت A؟ (دو رقم)
+= 0.667|2/3|0.67
+~ 0.012/(0.012+0.006)
+! `0.012 / 0.018`.
+? پسین بعد از شاهد اول، برای شاهد دوم چه نقشی دارد؟
+* پیشین تازه
+- درست‌نمایی
+- شاهد
+! باور قدم‌به‌قدم به‌روز می‌شود.
+? اگر `P(E | H) = P(E | not H)` باشد، دیدن E چه اثری روی باورت دارد؟
+- آن را بیشتر می‌کند
+- آن را کمتر می‌کند
+* هیچ اثری ندارد
+! شاهدی که در هر دو حالت به یک اندازه محتمل است، چیزی نمی‌گوید.
+
+@code c1 | چندین فرضیه
+تابع `posterior(priors, likes)` دو دیکشنری می‌گیرد (فرضیه به پیشین، فرضیه به درست‌نمایی) و دیکشنری پسین‌ها را می‌دهد که جمعشان ۱ است.
+--- start
+def posterior(priors, likes):
+    return priors
+--- test
+t('posterior({"A": 0.4, "B": 0.6}, {"A": 0.03, "B": 0.01})', {"A": 2/3, "B": 1/3})
+t('posterior({"x": 0.5, "y": 0.25, "z": 0.25}, {"x": 0.2, "y": 0.4, "z": 0})', {"x": 0.5, "y": 0.5, "z": 0.0})
+--- hint
+برای هر فرضیه `priors[h] * likes[h]` را حساب کن، بعد همه را بر جمعشان تقسیم کن. (به این تقسیم آخر «نرمال کردن» می‌گویند.)
+--- sol
+def posterior(priors, likes):
+    raw = {h: priors[h] * likes[h] for h in priors}
+    total = sum(raw.values())
+    return {h: v / total for h, v in raw.items()}
+@code c2 | چند تست لازم است؟
+با پیشین ۰٫۰۰۱، حساسیت ۰٫۹۵ و مثبت کاذب ۰٫۰۲، چند تست مثبت مستقل پشت سر هم لازم است تا باور از ۰٫۹۹ بیشتر شود؟ جواب در `tests`.
+--- start
+belief = 0.001
+tests = 0
+print(tests)
+--- test
+t("tests", 3)
+uses("While", "با while حساب کن.")
+--- hint
+`while belief <= 0.99:` بیز را یک بار بزن، شمارنده را زیاد کن.
+--- sol
+belief = 0.001
+tests = 0
+while belief <= 0.99:
+    top = 0.95 * belief
+    belief = top / (top + 0.02 * (1 - belief))
+    tests += 1
+print(tests, belief)
+
+@@ j5 | proj | پروژه‌ی واحد ۵: فیلتر اسپم | Unit project: a spam filter | 75
+# پروژه
+اولین مدل ماشین لرنینگ خودت، از صفر: **Naive Bayes**. از روی پیام‌های برچسب‌دار یاد می‌گیرد و پیام تازه را دسته‌بندی می‌کند.
+
+# ایده
+برای هر دسته (spam و ham) یک امتیاز حساب کن:
+
+```math
+score(c) = P(c) × P(w₁ | c) × P(w₂ | c) × …
+```
+
+دسته‌ای که امتیاز بیشتری دارد برنده است. `P(w | c)` یعنی «چند درصد کلمه‌های دسته‌ی c، کلمه‌ی w هستند».
+
+دو مشکل عملی و راه‌حلشان:
+- **کلمه‌ی ندیده** احتمال ۰ دارد و کل ضرب را صفر می‌کند. راه: به هر شمارش ۱ اضافه کن (هموارسازی لاپلاس): `(count + 1) / (total + V)` که V تعداد کلمه‌های متفاوت کل داده است.
+- ضرب صدها عدد کوچک آن‌قدر کوچک می‌شود که کامپیوتر صفرش می‌کند. راه: لگاریتم بگیر و **جمع** کن. ترتیب امتیازها عوض نمی‌شود.
+
+@code c1 | فیلتر اسپم
+تابع `train(data)` و `predict(model, text)` را کامل کن. `predict` باید `"spam"` یا `"ham"` بدهد.
+--- start
+import math
+from collections import Counter
+
+data = [
+    ("spam", "win free money now"),
+    ("spam", "free prize click now"),
+    ("spam", "win a free phone"),
+    ("ham", "are we meeting now"),
+    ("ham", "send me the report"),
+    ("ham", "the meeting is on monday"),
+    ("ham", "can you call me"),
+]
+
+def train(data):
+    words = {"spam": Counter(), "ham": Counter()}
+    docs = Counter()
+    for label, text in data:
+        docs[label] += 1
+        # add the words of this text to the right counter
+
+    return words, docs
+
+def predict(model, text):
+    words, docs = model
+    return "ham"
+
+model = train(data)
+print(predict(model, "free money"))
+print(predict(model, "call me on monday"))
+--- test
+t('predict(model, "free money")', "spam")
+t('predict(model, "call me on monday")', "ham")
+t('predict(model, "free prize for you")', "spam")
+t('predict(model, "the report is free")', "ham")
+t('model[0]["spam"]["free"]', 3)
+t('predict(train([("ham", "a"), ("spam", "b"), ("spam", "b")]), "zzz")', "spam")
+--- hint
+در train: `words[label].update(text.split())`. در predict: `V = len(set(words["spam"]) | set(words["ham"]))`؛ برای هر دسته امتیاز را از `math.log(docs[c] / sum(docs.values()))` شروع کن و برای هر کلمه `math.log((words[c][w] + 1) / (sum(words[c].values()) + V))` را اضافه کن. بعد دسته‌ی با امتیاز بیشتر.
+--- sol
+import math
+from collections import Counter
+
+data = [
+    ("spam", "win free money now"),
+    ("spam", "free prize click now"),
+    ("spam", "win a free phone"),
+    ("ham", "are we meeting now"),
+    ("ham", "send me the report"),
+    ("ham", "the meeting is on monday"),
+    ("ham", "can you call me"),
+]
+
+def train(data):
+    words = {"spam": Counter(), "ham": Counter()}
+    docs = Counter()
+    for label, text in data:
+        docs[label] += 1
+        words[label].update(text.split())
+    return words, docs
+
+def predict(model, text):
+    words, docs = model
+    v = len(set(words["spam"]) | set(words["ham"]))
+    scores = {}
+    for c in words:
+        score = math.log(docs[c] / sum(docs.values()))
+        total = sum(words[c].values())
+        for w in text.split():
+            score += math.log((words[c][w] + 1) / (total + v))
+        scores[c] = score
+    return max(scores, key=scores.get)
+
+model = train(data)
+print(predict(model, "free money"))
+print(predict(model, "call me on monday"))
+
+@@ t5 | test | آزمون واحد ۵ | Unit test 5 | 30
+@quiz
+? `math.log10(100000)` چند است؟
+= 5
+~ log10(100000)
+! `10⁵`.
+? `Counter("banana")["a"]` چند است؟
+= 3
+! سه بار a.
+? برای اضافه کردن یک خط به آخر فایل لاگ کدام حالت؟
+- `"w"`
+* `"a"`
+- `"r"`
+! `"w"` فایل را پاک می‌کند.
+? چرا `line.split(",")` برای CSV واقعی خطرناک است؟
+- خیلی کند است
+* ممکن است خود مقدارها ویرگول داشته باشند
+- فقط روی عدد کار می‌کند
+! ماژول `csv` کوتیشن‌ها را درست می‌فهمد.
+? `json.loads("[1, 2, 3]")` چه نوعی می‌دهد؟
+- `str`
+* `list`
+- `dict`
+! آرایه‌ی JSON می‌شود لیست پایتون.
+? از ۵۰ نفر، ۲۰ نفر عینکی‌اند که ۵ نفرشان چپ‌دست‌اند. `P(چپ‌دست | عینکی)`؟
+= 0.25|1/4
+~ 5/20
+! فقط بین ۲۰ عینکی.
+? `P(A) = 0.5` و `P(A | B) = 0.5`. درباره‌ی A و B چه می‌گوییم؟
+* مستقل‌اند
+- ناسازگارند
+- یکی علت دیگری است
+! دانستن B احتمال A را عوض نکرد.
+? ۲٪ تراکنش‌ها تقلب است. سیستم ۹۵٪ تقلب‌ها و ۳٪ تراکنش‌های سالم را علامت می‌زند. تراکنشی علامت خورده؛ احتمال تقلب؟ (دو رقم)
+= 0.393|0.39
+~ 0.019/(0.019+0.0294)
+! `0.95×0.02 / (0.95×0.02 + 0.03×0.98)`.
+@code c1 | ذخیره و خواندن
+تابع `save(path, d)` دیکشنری را در فایل JSON بنویسد و `load(path)` آن را برگرداند. اگر فایل نبود `load` دیکشنری خالی بدهد.
+--- start
+import json
+from pathlib import Path
+
+def save(path, d):
+    pass
+
+def load(path):
+    return {}
+--- test
+t('(save("zz_t.json", {"a": [1, "سلام"]}), load("zz_t.json"))[1]', {"a": [1, "سلام"]})
+t('load("no_such_file_1.json")', {})
+--- hint
+`Path(path).exists()` را بررسی کن. برای نوشتن `json.dump(d, f, ensure_ascii=False)` داخل `with open(..., "w", encoding="utf-8")`.
+--- sol
+import json
+from pathlib import Path
+
+def save(path, d):
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(d, f, ensure_ascii=False)
+
+def load(path):
+    if not Path(path).exists():
+        return {}
+    with open(path, encoding="utf-8") as f:
+        return json.load(f)
+@code c2 | بیز
+تابع `bayes(prior, hit, false_alarm)` را از حفظ بنویس.
+--- start
+def bayes(prior, hit, false_alarm):
+    return prior
+--- test
+t("round(bayes(0.01, 0.9, 0.05), 4)", 0.1538)
+t("bayes(0.5, 0.8, 0.8)", 0.5)
+--- hint
+صورت `hit * prior`؛ مخرج صورت به‌علاوه‌ی `false_alarm * (1 - prior)`.
+--- sol
+def bayes(prior, hit, false_alarm):
+    top = hit * prior
+    return top / (top + false_alarm * (1 - prior))

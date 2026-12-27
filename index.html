@@ -227,6 +227,38 @@ nav.tabs button.on{background:var(--ac);color:var(--on)}
 .wd2{padding:4px 8px 12px}
 .lvl{display:inline-block;border-radius:8px;padding:0 8px;font-size:12px;font-weight:bold;color:var(--on);background:var(--tc,var(--ac))}
 @media (prefers-reduced-motion:no-preference){.apps button,nav.tabs button{transition:background .15s}}
+/* ---- Computer section ---- */
+body[data-app=k]{--ac:#3f51b5;--acs:#e8eaf8;--ac:light-dark(#3949ab,#9fb0ff);--acs:light-dark(#e8eaf8,#1f2747)}
+.apps button[data-v=k]{grid-column:1/-1;flex-direction:row;justify-content:center;gap:8px;font-weight:bold;background:linear-gradient(90deg,light-dark(#e3f2fd,#10283c),light-dark(#e8eaf8,#1f2747));color:light-dark(#1a237e,#c9d3ff)}
+.apps button[data-v=k].on{background:var(--ac);color:var(--on)}
+#k-main h2{font-size:20px;margin:6px 0;line-height:1.5}#k-main h4{font-size:17px;margin:20px 0 6px;color:var(--ac)}#k-main .hint{margin:4px 0}
+.klesson{line-height:1.95}.klesson ul,.kc ul{padding-inline-start:20px;margin:8px 0}.klesson li{margin:4px 0}
+#k-main code{font:14px/1.5 ui-monospace,Menlo,Consolas,"Roboto Mono",monospace;background:var(--acs);border-radius:5px;padding:1px 5px;unicode-bidi:isolate;overflow-wrap:anywhere}
+.kcode,.kout pre,.kta{font:14px/1.65 ui-monospace,Menlo,Consolas,"Roboto Mono",monospace;text-align:left;tab-size:4}
+.kcode{margin:0;padding:12px;overflow-x:auto;white-space:pre;background:light-dark(#f4f6fc,#121829);border-radius:12px;border:1px solid var(--bd)}
+.kplain{margin:10px 0}.kcode i{font-style:normal}
+.hk{color:light-dark(#8e24aa,#d59bf0)}.hs{color:light-dark(#1b7a3d,#8fdca6)}.hc{color:light-dark(#66708a,#8d98b3)}.hn{color:light-dark(#b3470b,#ffb27d)}.hb{color:light-dark(#1558b0,#8ec1ff)}
+.kx{margin:12px 0}.kout{margin-top:6px;border-inline-start:3px solid var(--ok);padding:4px 10px;background:color-mix(in srgb,var(--ok) 7%,transparent);border-radius:8px}
+.kout small{color:var(--mu)}.kout pre{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;max-height:420px;overflow:auto}
+.kbar{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap}.kbar button{min-height:42px;padding:6px 14px;border-radius:10px;border:1px solid var(--bd);background:var(--card);color:var(--ac);font:inherit;font-size:14px;cursor:pointer}
+.kbar button.main{background:var(--ac);color:var(--on);border-color:var(--ac)}
+.kkeys{display:flex;gap:4px;overflow-x:auto;padding:6px 0}.kkeys button{flex:none;min-width:38px;min-height:38px;border:1px solid var(--bd);background:var(--card);color:var(--tx);border-radius:8px;font:16px ui-monospace,monospace;cursor:pointer}
+.kta{width:100%;white-space:pre;overflow-x:auto;overflow-y:hidden;border-radius:12px;font-size:16px;resize:none}
+.kin label{margin-top:8px}.kins{font-family:ui-monospace,monospace}.kres{margin-top:8px}
+.kmath{margin:12px 0;padding:10px 12px;text-align:center;overflow-x:auto;white-space:nowrap;font:17px/1.8 Cambria,"Times New Roman",serif;background:var(--acs);border-radius:12px}
+.knote{margin:14px 0;padding:10px 14px;border-radius:12px;background:var(--acs);border-inline-start:4px solid var(--ac)}.knote.warn{background:color-mix(in srgb,#d97706 12%,transparent);border-color:#d97706}.knote p{margin:4px 0}
+.ktb{overflow-x:auto;margin:10px 0}.ktb td,.ktb th{padding:6px 10px}
+.kopt{text-align:start;padding:9px 12px;border-radius:10px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);font:inherit;cursor:pointer;min-height:44px}.kopt[dir=ltr]{text-align:left}.kopt:disabled{cursor:default;opacity:1}
+.kopt.sel{border-color:var(--ac);background:var(--acs)}.kopt.good{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 14%,transparent)}.kopt.bad{border-color:var(--dn);background:color-mix(in srgb,var(--dn) 12%,transparent)}
+.ktype{display:flex;gap:8px;margin-top:6px}.ktype input{max-width:220px}.ktype .btn{min-height:44px}
+.kterm{padding:10px 0;border-top:1px solid color-mix(in srgb,var(--bd) 60%,transparent)}.kterm>div:first-child{text-align:left}.kterm small{color:var(--mu)}
+.kwait{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--mu);flex-wrap:wrap}.kspin{width:18px;height:18px;border-radius:50%;border:3px solid var(--acs);border-top-color:var(--ac);animation:kspin 1s linear infinite}@keyframes kspin{to{transform:rotate(360deg)}}
+.kfig{margin:14px 0}.kfig figcaption{font-size:13px;color:var(--mu);text-align:center;margin-bottom:4px}.kfig svg{width:100%;max-width:480px;display:block;margin:auto}.kfig text{font-size:10px;fill:var(--mu)}.kfig circle{fill:var(--ac);stroke:var(--card);stroke-width:2}.kgrid{stroke:var(--bd);stroke-width:.7}.kline{fill:none;stroke:var(--ac);stroke-width:2}.kshade{fill:var(--ac);opacity:.25}
+.khb{display:grid;grid-template-columns:56px 1fr 48px;gap:8px;align-items:center;font-size:13px;margin:4px 0}.khb span{text-align:right;color:var(--mu)}.khb b{height:16px}.khb i{display:block;height:100%;background:var(--ac);border-radius:0 4px 4px 0;min-width:1px}.khb em{font-style:normal}
+.kscr{background:#0f1526;color:#e6e9f5;border-radius:12px;padding:12px;max-height:340px;overflow:auto;text-align:left}.kscr pre,.ktl b,.ktin{font:14px/1.6 ui-monospace,Menlo,Consolas,"Roboto Mono",monospace}.kscr pre{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}.kscr .hk{color:#8fdca6;font-weight:normal}
+.ktl{display:flex;gap:8px;align-items:baseline}.ktl b{white-space:nowrap;max-width:55%;overflow:hidden;text-overflow:ellipsis}.ktl .ktin{flex:1;min-width:0;width:auto;margin:0;padding:4px 0;border:0;border-radius:0;background:transparent;color:#fff;font-size:16px;outline:0;box-shadow:none;text-align:left}.kscr:focus-within{outline:2px solid var(--ac)}.ksh b{font-weight:600}
+#k-main .crumb span{background:var(--card);color:var(--tx);border-radius:10px;padding:6px 12px}
+.kon{border-top:4px solid var(--ac)}
 </style>
 </head>
 <body data-app="t">
@@ -247,6 +279,7 @@ nav.tabs button.on{background:var(--ac);color:var(--on)}
 <button data-a="app" data-v="gf"><i aria-hidden="true">📗</i>Grammar for IELTS</button>
 <button data-a="app" data-v="vf"><i aria-hidden="true">📙</i>Vocabulary for IELTS</button>
 <button data-a="app" data-v="b"><i aria-hidden="true">🗒️</i>دفتر خالی</button>
+<button data-a="app" data-v="k"><i aria-hidden="true">💻</i>کامپیوتر: هوش مصنوعی و کلاد</button>
 </nav>
 
 <!-- ============ CAMBRIDGE ============ -->
@@ -255,6 +288,9 @@ nav.tabs button.on{background:var(--ac);color:var(--on)}
 </section>
 <section id="app-m" class="hide">
 <div id="m-main"></div>
+</section>
+<section id="app-k" class="hide">
+<div id="k-main"></div>
 </section>
 <section id="app-b" class="hide">
 <div id="b-main"></div>
@@ -984,7 +1020,7 @@ function setTab(a,t){
   if(t==="pr")epRender();
 }
 let app="t";
-const HASH={t:"today",v:"vocab",p:"packs",g:"grammar",x:"practice",e:"errors",s:"study",o:"settings",c:"cambridge",m:"mindset",b:"notebook"};
+const HASH={t:"today",v:"vocab",p:"packs",g:"grammar",x:"practice",e:"errors",s:"study",o:"settings",c:"cambridge",m:"mindset",b:"notebook",k:"computer"};
 let SC="";const SCH={gf:"grammar-for-ielts",vf:"vocabulary-for-ielts"};
 function setApp(a){
   if(a==="s")a="t";
@@ -996,12 +1032,13 @@ function setApp(a){
   const fsel=$("gr-f").closest(".row");if(fsel)fsel.querySelector("div").classList.toggle("hide",SC==="gfi");
   if(!SC&&a==="g"&&$("gr-f").value==="gfi")$("gr-f").value="";
   if(a!=="x"){try{ttsStop();lookClose()}catch(e){}}if(a!=="c"&&a!=="m"&&MK){clearInterval(MKT)}if(MK&&(a==="c"||a==="m")&&((CAMB.get(MK.b)||{}).series==="m"?"m":"c")!==a){clearInterval(MKT);MK=null}
+  if(app==="k"&&a!=="k"&&window.ENB_COMP)ENB_COMP.leave();
   app=a;document.body.dataset.app=a;
   for(const k in HASH)$("app-"+k).classList.toggle("hide",k!==a);
   const on=SC==="gfi"?"gf":SC==="vfi"?"vf":a;
   document.querySelectorAll("#apps button").forEach(b=>b.classList.toggle("on",b.dataset.v===on));
   const hh=SCH[on]||HASH[a];if(location.hash!=="#"+hh)history.replaceState(null,"","#"+hh);
-  if(a==="t"){tRender();sRender()}else if(a==="c"||a==="m"){camNav=NAVS[a];camRender()}else if(a==="b")nbRender();else if(a==="x")xTab(xtab);else if(a==="s")sRender();else if(a==="o"){setUI();growAll()}else setTab(a,tabs[a]);
+  if(a==="t"){tRender();sRender()}else if(a==="c"||a==="m"){camNav=NAVS[a];camRender()}else if(a==="b")nbRender();else if(a==="k"){if(window.ENB_COMP)ENB_COMP.render()}else if(a==="x")xTab(xtab);else if(a==="s")sRender();else if(a==="o"){setUI();growAll()}else setTab(a,tabs[a]);
   window.scrollTo(0,0);
 }
 function fromHash(){const h=location.hash.slice(1);for(const k in SCH)if(SCH[k]===h)return k;for(const k in HASH)if(HASH[k]===h)return k;return"t"}
@@ -2786,7 +2823,10 @@ addEventListener("online",()=>{syncErr="";syncNow()});
 setInterval(()=>{if(document.visibilityState==="visible")syncNow()},120000);
 try{if(navigator.storage&&navigator.storage.persist)navigator.storage.persist()}catch(e){}
 if("serviceWorker" in navigator&&location.protocol==="https:")navigator.serviceWorker.register("sw.js").catch(()=>{});
+/* bridge for comp/ui.js (computer section) */
+window.ENB={$,esc,toast,D,LK,write,removeItem,saveSet,saveFile,today:()=>dkey(),isOpen:()=>app==="k",getSet:()=>SET,speak:t=>speakText(t).catch(()=>toast("خواندن در این مرورگر کار نمی‌کند."))};
 }
 </script>
+<script src="comp/ui.js"></script>
 </body>
 </html>

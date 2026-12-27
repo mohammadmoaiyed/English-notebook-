@@ -1,0 +1,936 @@
+# واحد ۹ | ساختمان داده و الگوریتم | Data structures and algorithms
+
+@@ d1 | alg | پشته، صف و لیست پیوندی | Stacks, queues and linked lists | 60
+# هدف این درس
+برای هر مسئله «ظرف» درست داده را انتخاب می‌کنی. در بیشتر مصاحبه‌های فنی و درس‌های سال اول علوم کامپیوتر همین‌ها را می‌پرسند.
+
+# پشته (stack): آخرین ورودی، اولین خروجی
+مثل دسته‌ی بشقاب: فقط از بالا برمی‌داری. به این **LIFO** می‌گویند. لیست پایتون خودش پشته‌ی خوبی است:
+
+```py
+stack = []
+stack.append("page1")
+stack.append("page2")
+stack.append("page3")
+print(stack.pop())
+print(stack[-1])
+```
+```out
+page3
+page2
+```
+
+کاربردها: دکمه‌ی Back مرورگر، Undo، بررسی پرانتزها، و خود پایتون که صدا زدن تابع‌ها را در یک پشته نگه می‌دارد (برای همین بازگشت بی‌پایان خطای «stack overflow» یا `RecursionError` می‌دهد).
+
+# صف (queue): اولین ورودی، اولین خروجی
+مثل صف نانوایی، **FIFO**. برداشتن از اول لیست (`a.pop(0)`) کند است، چون همه‌ی خانه‌ها باید جابه‌جا شوند: O(n). ابزار درست `deque` است که از هر دو سر O(1) کار می‌کند:
+
+```py
+from collections import deque
+q = deque(["Ada", "Alan"])
+q.append("Grace")
+print(q.popleft())
+q.appendleft("VIP")
+print(list(q))
+last3 = deque(maxlen=3)
+for x in range(6):
+    last3.append(x)
+print(list(last3))
+```
+```out
+Ada
+['VIP', 'Alan', 'Grace']
+[3, 4, 5]
+```
+
+کاربردها: کارهای چاپگر، پیام‌های بین سرویس‌ها در کلاد، و جست‌وجوی سطح‌به‌سطح که دو درس بعد می‌بینی.
+
+# لیست پیوندی (linked list)
+هر عضو (گره) مقدار خودش و **آدرس گره‌ی بعدی** را دارد. مثل بازی گنج: هر کاغذ جای کاغذ بعدی را می‌گوید.
+
+```py
+class Node:
+    def __init__(self, value, next=None):
+        self.value = value
+        self.next = next
+
+head = Node(1, Node(2, Node(3)))
+head = Node(0, head)
+node = head
+while node:
+    print(node.value, end=" -> ")
+    node = node.next
+print("None")
+```
+```out
+0 -> 1 -> 2 -> 3 -> None
+```
+
+| کار | لیست پایتون | لیست پیوندی |
+| خواندن خانه‌ی i | O(1) | O(n) |
+| اضافه به اول | O(n) | O(1) |
+| اضافه به آخر | O(1) | O(1) با نگه داشتن گره‌ی آخر |
+
+در کار روزمره خودت لیست پیوندی نمی‌نویسی، ولی فهمیدنش برای درخت و گراف (همین گره و پیوند) و برای مصاحبه لازم است.
+
+# معکوس کردن لیست پیوندی
+معروف‌ترین سؤال مصاحبه. سه اسم نگه دار: قبلی، فعلی، بعدی.
+
+```py
+class Node:
+    def __init__(self, value, next=None):
+        self.value = value
+        self.next = next
+
+def reverse(head):
+    before = None
+    while head:
+        after = head.next
+        head.next = before
+        before = head
+        head = after
+    return before
+
+node = reverse(Node(1, Node(2, Node(3))))
+while node:
+    print(node.value)
+    node = node.next
+```
+```out
+3
+2
+1
+```
+
+روی کاغذ سه گره بکش و هر خط را دنبال کن. تا نکشی، نمی‌فهمی؛ همه همین‌طورند.
+
+@en
+A **stack** is last in, first out: think of a pile of plates. A Python list works well as a stack with `append` and `pop`. A **queue** is first in, first out; use `collections.deque`, because removing the first item of a list is slow. A **linked list** is a chain of nodes, where each node stores a value and a reference to the next node. Adding at the front is fast, but reaching the i-th item means walking through the chain.
+
+@terms
+data structure | ساختمان داده | /ˈdeɪtə ˈstrʌktʃə/ | a way to organise data
+stack | پشته | /stæk/ | last in, first out
+queue | صف | /kjuː/ | first in, first out
+node | گره | /nəʊd/ | one element of a linked structure
+linked list | لیست پیوندی | /ˌlɪŋkt ˈlɪst/ | nodes connected in a chain
+pointer | اشاره‌گر | /ˈpɔɪntə/ | a reference to another object
+
+@quiz
+? در پشته‌ای به ترتیب A، B، C گذاشتیم. اولین `pop` چه می‌دهد؟
+= C
+! آخرین ورودی، اولین خروجی.
+? در صفی به ترتیب A، B، C گذاشتیم. اولین `popleft` چه می‌دهد؟
+= A
+! اولین ورودی، اولین خروجی.
+? چرا برای صف از `deque` استفاده می‌کنیم؟
+- حافظه‌ی کمتری می‌گیرد
+* برداشتن از اول آن O(1) است
+- خودش مرتب می‌کند
+! `list.pop(0)` همه‌ی خانه‌ها را جابه‌جا می‌کند.
+? دکمه‌ی Undo کدام ساختار است؟
+* پشته
+- صف
+- مجموعه
+! آخرین کار، اول برمی‌گردد.
+? رسیدن به عضو ۵۰۰ام لیست پیوندی چه هزینه‌ای دارد؟
+- O(1)
+* O(n)
+- O(log n)
+! باید از اول قدم به قدم برویم.
+
+@code c1 | Undo
+تابع `edit(actions)`: لیستی از متن‌ها می‌گیرد. هر متن به آخر سند اضافه می‌شود؛ ولی `"undo"` آخرین اضافه‌شده را برمی‌دارد (اگر چیزی بود). متن نهایی را برگردان (چسبیده به هم).
+--- start
+def edit(actions):
+    return "".join(actions)
+--- test
+t('edit(["a", "b", "undo", "c"])', "ac")
+t('edit(["undo", "x"])', "x")
+t('edit(["a", "b", "undo", "undo", "undo"])', "")
+--- hint
+یک لیست به‌عنوان پشته. برای undo اول بررسی کن `if stack:` و بعد `stack.pop()`.
+--- sol
+def edit(actions):
+    stack = []
+    for a in actions:
+        if a == "undo":
+            if stack:
+                stack.pop()
+        else:
+            stack.append(a)
+    return "".join(stack)
+@code c2 | لیست پیوندی خودت
+کلاس `Chain`: `add_first(x)` در O(1)، `to_list()` و `reverse()` (همان گره‌ها را برعکس کند).
+--- start
+class Node:
+    def __init__(self, value, next=None):
+        self.value = value
+        self.next = next
+
+class Chain:
+    def __init__(self):
+        self.head = None
+--- test
+exec("c = Chain()\nfor x in (3, 2, 1): c.add_first(x)", ns)
+t("c.to_list()", [1, 2, 3])
+exec("c.reverse()", ns)
+t("c.to_list()", [3, 2, 1])
+exec("e = Chain()\ne.reverse()", ns)
+t("e.to_list()", [])
+--- hint
+`add_first`: `self.head = Node(x, self.head)`. در reverse همان حلقه‌ی درس، و آخر سر `self.head = before`.
+--- sol
+class Node:
+    def __init__(self, value, next=None):
+        self.value = value
+        self.next = next
+
+class Chain:
+    def __init__(self):
+        self.head = None
+
+    def add_first(self, x):
+        self.head = Node(x, self.head)
+
+    def to_list(self):
+        out, node = [], self.head
+        while node:
+            out.append(node.value)
+            node = node.next
+        return out
+
+    def reverse(self):
+        before, node = None, self.head
+        while node:
+            after = node.next
+            node.next = before
+            before, node = node, after
+        self.head = before
+
+@@ d2 | alg | مرتب‌سازی، تقسیم و حل، و هیپ | Sorting, divide and conquer, heaps | 60
+# هدف این درس
+ایده‌ی «تقسیم کن و حل کن» را یاد می‌گیری و صف اولویت را می‌شناسی.
+
+# تقسیم و حل
+مسئله‌ی بزرگ را به چند مسئله‌ی کوچکِ **همان شکل** تقسیم کن، هر کدام را (بازگشتی) حل کن، بعد جواب‌ها را ترکیب کن.
+
+# مرتب‌سازی ادغامی (merge sort)
+```py
+def merge_sort(a):
+    if len(a) <= 1:
+        return a
+    mid = len(a) // 2
+    left, right = merge_sort(a[:mid]), merge_sort(a[mid:])
+    out, i, j = [], 0, 0
+    while i < len(left) and j < len(right):
+        if left[i] <= right[j]:
+            out.append(left[i])
+            i += 1
+        else:
+            out.append(right[j])
+            j += 1
+    return out + left[i:] + right[j:]
+
+print(merge_sort([5, 2, 9, 1, 5, 6]))
+```
+```out
+[1, 2, 5, 5, 6, 9]
+```
+
+چرا O(n log n)؟ لیست را حدود `log₂ n` بار می‌شود نصف کرد، و در هر سطح، ادغام همه‌ی تکه‌ها با هم n قدم است.
+
+# مرتب‌سازی سریع (quicksort)
+```py
+def quick_sort(a):
+    if len(a) <= 1:
+        return a
+    pivot = a[len(a) // 2]
+    small = [x for x in a if x < pivot]
+    same = [x for x in a if x == pivot]
+    big = [x for x in a if x > pivot]
+    return quick_sort(small) + same + quick_sort(big)
+
+print(quick_sort([5, 2, 9, 1, 5, 6]))
+```
+```out
+[1, 2, 5, 5, 6, 9]
+```
+
+یک عدد (محور) انتخاب کن، کوچک‌ترها چپ، بزرگ‌ترها راست، و همین کار را برای هر طرف تکرار کن. به‌طور متوسط O(n log n)، ولی اگر محور همیشه بد انتخاب شود O(n²).
+
+| روش | متوسط | بدترین | ترتیب مساوی‌ها حفظ می‌شود؟ |
+| انتخابی | O(n²) | O(n²) | نه |
+| ادغامی | O(n log n) | O(n log n) | بله |
+| سریع | O(n log n) | O(n²) | معمولاً نه |
+| `sorted` پایتون | O(n log n) | O(n log n) | بله |
+
+به حفظ ترتیب مساوی‌ها **پایدار** (stable) بودن می‌گویند. فایده‌اش: اول بر اساس اسم مرتب کن، بعد بر اساس نمره؛ در نمره‌های مساوی، ترتیب اسم می‌ماند.
+
+# هیپ (heap): همیشه کوچک‌ترین دم دست
+سؤال: از یک میلیون عدد، ۱۰ تای بزرگ‌تر را بده. مرتب کردن همه لازم نیست. **هیپ** ساختاری است که کوچک‌ترین عضو همیشه خانه‌ی اولش است؛ اضافه و برداشتن O(log n):
+
+```py
+import heapq
+h = []
+for x in [5, 1, 8, 3]:
+    heapq.heappush(h, x)
+print(h[0])
+print(heapq.heappop(h), heapq.heappop(h))
+print(heapq.nlargest(2, [5, 1, 8, 3]))
+```
+```out
+1
+1 3
+[8, 5]
+```
+
+# صف اولویت (priority queue)
+در اورژانس، بدحال‌ترین نفر اول می‌رود، نه اولین نفر. تاپل `(اولویت، کار)` در هیپ بگذار:
+
+```py
+import heapq
+tasks = []
+heapq.heappush(tasks, (2, "write report"))
+heapq.heappush(tasks, (1, "fix server"))
+heapq.heappush(tasks, (3, "clean desk"))
+while tasks:
+    print(heapq.heappop(tasks))
+```
+```out
+(1, 'fix server')
+(2, 'write report')
+(3, 'clean desk')
+```
+
+Kubernetes، سیستم‌عامل و مسیریابی همه از همین ایده استفاده می‌کنند. برای **بزرگ‌ترین** اول، عدد را منفی کن: `(-priority, name)`.
+
+@en
+**Divide and conquer** splits a problem into smaller problems of the same kind, solves them and combines the results. **Merge sort** always needs O(n log n) steps. **Quicksort** is also O(n log n) on average, but O(n²) in the worst case. A sort is **stable** if equal items keep their original order; Python's `sorted` is stable. A **heap** always keeps the smallest item at the front, and adding or removing takes O(log n). It is the usual way to build a **priority queue**, where the most urgent item leaves first.
+
+@terms
+divide and conquer | تقسیم و حل | /dɪˈvaɪd ən ˈkɒŋkə/ | split, solve, combine
+merge | ادغام | /mɜːdʒ/ | to join two parts into one
+pivot | محور | /ˈpɪvət/ | the value used to split the data in quicksort
+stable | پایدار | /ˈsteɪbl/ | keeps the order of equal items
+heap | هیپ | /hiːp/ | a structure with the smallest item on top
+priority queue | صف اولویت | /praɪˈɒrəti kjuː/ | the most important item leaves first
+
+@quiz
+? چرا merge sort به `log n` سطح می‌رسد؟
+- چون هر بار یک عضو کم می‌شود
+* چون هر بار اندازه نصف می‌شود
+- چون لگاریتم می‌گیریم
+! ۱۰۲۴ عضو با ۱۰ بار نصف شدن به ۱ می‌رسد.
+? بدترین حالت quicksort؟
+- O(n log n)
+* O(n²)
+- O(n)
+! وقتی محور همیشه کوچک‌ترین یا بزرگ‌ترین باشد.
+? بعد از `heappush` عددهای ۷، ۲، ۹، ۴ مقدار `h[0]`؟
+= 2
+! کوچک‌ترین همیشه اول است.
+? مرتب‌سازی «پایدار» یعنی چه؟
+* عضوهای مساوی ترتیب قبلی‌شان را حفظ می‌کنند
+- همیشه یک‌اندازه طول می‌کشد
+- خطا نمی‌دهد
+! مثل `sorted` پایتون.
+? از ۱۰ میلیون عدد فقط ۵ تای بزرگ‌تر را می‌خواهیم. بهتر؟
+- مرتب کردن همه
+* `heapq.nlargest(5, data)`
+- پنج بار `max` و حذف
+! فقط ۵ عضو در حافظه نگه می‌دارد.
+
+@code c1 | اورژانس
+تابع `order(patients)`: لیستی از `(اسم، شدت)`، شدت ۱ تا ۱۰ (۱۰ بدحال‌ترین). لیست اسم‌ها به ترتیب ویزیت؛ شدت مساوی، هر کس زودتر آمده. با `heapq`.
+--- start
+import heapq
+
+def order(patients):
+    return [name for name, s in patients]
+--- test
+t('order([("Ada", 3), ("Bob", 9), ("Cem", 9), ("Dan", 5)])', ["Bob", "Cem", "Dan", "Ada"])
+t("order([])", [])
+if "heappush" not in src and "heapify" not in src: raise Fail("با heapq بنویس.")
+--- hint
+تاپل `(-s, i, name)` که i شماره‌ی آمدن است؛ i هم مساوی‌ها را مرتب می‌کند.
+--- sol
+import heapq
+
+def order(patients):
+    h = []
+    for i, (name, s) in enumerate(patients):
+        heapq.heappush(h, (-s, i, name))
+    return [heapq.heappop(h)[2] for _ in range(len(h))]
+@code c2 | توان سریع
+تابع `power(x, n)` (n صحیح و نامنفی) با تقسیم و حل: `xⁿ = (xⁿᐟ²)²`. باید O(log n) باشد؛ بدون `**` و `pow`.
+--- start
+def power(x, n):
+    result = 1
+    for _ in range(n):
+        result *= x
+    return result
+--- test
+if "**" in src or "pow(" in src: raise Fail("بدون ** و pow.")
+t("power(2, 10)", 1024)
+t("power(3, 0)", 1)
+t("power(1.0000001, 10**9) > 1", True) if "for " not in src else (_ for _ in ()).throw(Fail("این O(n) است؛ با نصف کردن n بنویس."))
+t("power(5, 3)", 125)
+--- hint
+`if n == 0: return 1`، بعد `half = power(x, n // 2)`. اگر n زوج بود `half * half`، وگرنه یک x هم ضرب کن.
+--- sol
+def power(x, n):
+    if n == 0:
+        return 1
+    half = power(x, n // 2)
+    return half * half if n % 2 == 0 else half * half * x
+
+@@ d3 | alg | درخت، گراف، BFS و DFS | Trees, graphs, BFS and DFS | 70
+# هدف این درس
+داده‌هایی را که به هم وصل‌اند مدل می‌کنی و در آن‌ها جست‌وجو می‌کنی.
+
+# درخت
+یک **ریشه** که به چند **فرزند** وصل است و هر فرزند هم فرزندهای خودش. پوشه‌های کامپیوتر، صفحه‌ی HTML و «درخت تصمیم» گام ۴ همه درخت‌اند. گره‌ی بدون فرزند را **برگ** می‌گویند.
+
+# درخت جست‌وجوی دودویی (BST)
+هر گره حداکثر دو فرزند؛ همه‌ی چپی‌ها **کوچک‌تر**، همه‌ی راستی‌ها **بزرگ‌تر**. پس در هر قدم نصف درخت کنار می‌رود، مثل جست‌وجوی دودویی:
+
+```py
+class Tree:
+    def __init__(self, value):
+        self.value, self.left, self.right = value, None, None
+
+    def add(self, x):
+        side = "left" if x < self.value else "right"
+        child = getattr(self, side)
+        if child:
+            child.add(x)
+        else:
+            setattr(self, side, Tree(x))
+
+    def __contains__(self, x):
+        if x == self.value:
+            return True
+        child = self.left if x < self.value else self.right
+        return child is not None and x in child
+
+    def __iter__(self):
+        if self.left:
+            yield from self.left
+        yield self.value
+        if self.right:
+            yield from self.right
+
+t = Tree(5)
+for x in [2, 8, 1, 3, 9]:
+    t.add(x)
+print(list(t), 3 in t, 7 in t)
+```
+```out
+[1, 2, 3, 5, 8, 9] True False
+```
+
+چپ، خود گره، راست: عددها مرتب بیرون می‌آیند. اگر داده از اول مرتب وارد شود، درخت یک زنجیر بلند می‌شود و جست‌وجو O(n)؛ درخت‌های «متوازن» خودشان را درست می‌کنند. ایندکس دیتابیس‌ها (گام ۳) از همین خانواده است.
+
+# گراف
+**گره**ها و **یال**هایی که وصلشان می‌کنند، بدون ریشه و شاید با دور. شبکه‌ی دوستی، نقشه‌ی مترو، اینترنت. در پایتون: دیکشنری از گره به همسایه‌هایش:
+
+```txt
+A --- B --- D
+|     |
+C --- E --- F
+```
+
+# BFS: سطح به سطح، با صف
+اول همه‌ی همسایه‌ها، بعد همسایه‌ی همسایه‌ها. مثل موج آب. در گراف بدون وزن، **کوتاه‌ترین مسیر** را می‌دهد:
+
+```py
+from collections import deque
+
+graph = {"A": ["B", "C"], "B": ["A", "D", "E"], "C": ["A", "E"],
+         "D": ["B"], "E": ["B", "C", "F"], "F": ["E"]}
+
+def shortest(graph, start, goal):
+    queue = deque([[start]])
+    seen = {start}
+    while queue:
+        path = queue.popleft()
+        if path[-1] == goal:
+            return path
+        for n in graph[path[-1]]:
+            if n not in seen:
+                seen.add(n)
+                queue.append(path + [n])
+    return None
+
+print(shortest(graph, "A", "F"))
+```
+```out
+['A', 'B', 'E', 'F']
+```
+
+`seen` حیاتی است: بدون آن در دورها تا ابد می‌چرخی.
+
+# DFS: تا ته برو، بعد برگرد
+با پشته یا بازگشت. برای «آیا راهی هست؟»، پیدا کردن دور، و گشتن همه‌ی حالت‌ها:
+
+```py
+graph = {"A": ["B", "C"], "B": ["A", "D", "E"], "C": ["A", "E"],
+         "D": ["B"], "E": ["B", "C", "F"], "F": ["E"]}
+
+def dfs(graph, node, seen=None):
+    seen = seen or []
+    seen.append(node)
+    for n in graph[node]:
+        if n not in seen:
+            dfs(graph, n, seen)
+    return seen
+
+print(dfs(graph, "A"))
+```
+```out
+['A', 'B', 'D', 'E', 'C', 'F']
+```
+
+| | BFS | DFS |
+| ساختار | صف | پشته یا بازگشت |
+| کوتاه‌ترین مسیر (بدون وزن) | بله | نه لزوماً |
+| هزینه | O(V + E) | O(V + E) |
+
+V تعداد گره‌ها و E تعداد یال‌هاست.
+
+# وقتی یال‌ها وزن دارند
+اگر هر راه زمان متفاوتی دارد، **دایکسترا**: به‌جای صف معمولی، صف اولویت. همیشه نزدیک‌ترین گره‌ی کشف‌شده را ادامه بده:
+
+```py
+import heapq
+roads = {"Home": {"Park": 4, "Shop": 1}, "Shop": {"Park": 2, "Uni": 7},
+         "Park": {"Uni": 3}, "Uni": {}}
+
+def dijkstra(graph, start):
+    best = {}
+    h = [(0, start)]
+    while h:
+        d, node = heapq.heappop(h)
+        if node in best:
+            continue
+        best[node] = d
+        for n, w in graph[node].items():
+            heapq.heappush(h, (d + w, n))
+    return best
+
+print(dijkstra(roads, "Home"))
+```
+```out
+{'Home': 0, 'Shop': 1, 'Park': 3, 'Uni': 6}
+```
+
+مستقیم به Park چهار است، ولی از راه Shop سه. (شرط: وزن منفی نداشته باشیم.)
+
+@en
+A **tree** has one root, and every node can have children. In a **binary search tree**, smaller values go left and larger values go right, so searching a balanced tree takes O(log n). A **graph** is a set of nodes connected by edges, such as a metro map; in Python we store the neighbours in a dictionary. **BFS** explores level by level with a queue and finds the shortest path when all edges are equal. **DFS** goes as deep as possible first. Always remember visited nodes, or a cycle will trap you. When edges have different costs, use **Dijkstra's algorithm** with a priority queue.
+
+@terms
+tree | درخت | /triː/ | a structure with a root and branches
+root / leaf | ریشه / برگ | /ruːt/ | the top node / a node without children
+graph | گراف | /ɡrɑːf/ | nodes connected by edges
+edge | یال | /edʒ/ | a connection between two nodes
+neighbour | همسایه | /ˈneɪbə/ | a directly connected node
+visited | دیده‌شده | /ˈvɪzɪtɪd/ | already explored
+shortest path | کوتاه‌ترین مسیر | /ˈʃɔːtɪst pɑːθ/ | the best route between two nodes
+
+@quiz
+? در BST با ریشه‌ی ۱۰، عدد ۷ و بعد ۸ اضافه می‌شوند. ۸ کجاست؟
+- فرزند راست ۱۰
+* فرزند راست ۷
+- فرزند چپ ۷
+! ۸ از ۱۰ کوچک‌تر است (چپ)، بعد از ۷ بزرگ‌تر (راست).
+? پیمایش «چپ، خود گره، راست» در BST چه ترتیبی می‌دهد؟
+* مرتب از کوچک به بزرگ
+- ترتیب وارد شدن
+- برعکس
+! چون هر چه چپ است کوچک‌تر است.
+? برای کمترین تعداد ایستگاه در نقشه‌ی مترو؟
+* BFS
+- DFS
+- مرتب‌سازی
+! اولین باری که به مقصد می‌رسد، کمترین قدم است.
+? BFS از چه ساختاری استفاده می‌کند؟
+- پشته
+* صف
+- هیپ
+! DFS پشته و دایکسترا هیپ.
+? اگر `seen` را فراموش کنیم در گرافی با دور چه می‌شود؟
+- مسیر بلندتر می‌دهد
+* شاید هیچ‌وقت تمام نشود
+- هیچ فرقی نمی‌کند
+! بین گره‌های دور بی‌پایان می‌چرخد.
+? در مثال جاده‌ها، کوتاه‌ترین فاصله‌ی Home تا Uni؟
+= 6
+~ 1+2+3
+! Home ← Shop ← Park ← Uni: ۱ + ۲ + ۳.
+
+@code c1 | فاصله‌ی دوستی
+تابع `degrees(friends, a, b)`: کمترین تعداد قدم بین دو نفر در شبکه‌ی دوستی؛ خود شخص ۰، و اگر راهی نبود ‎`-1`.
+--- start
+from collections import deque
+
+def degrees(friends, a, b):
+    return 0
+--- test
+ns["g"] = {"Ada": ["Bob", "Cem"], "Bob": ["Ada", "Dan"], "Cem": ["Ada", "Dan"], "Dan": ["Bob", "Cem", "Eli"], "Eli": ["Dan"], "Zoe": []}
+t('degrees(g, "Ada", "Eli")', 3)
+t('degrees(g, "Ada", "Ada")', 0)
+t('degrees(g, "Ada", "Zoe")', -1)
+t('degrees(g, "Bob", "Cem")', 2)
+--- hint
+BFS با جفت `(نفر، فاصله)` در صف. وقتی به b رسیدی فاصله را برگردان.
+--- sol
+from collections import deque
+
+def degrees(friends, a, b):
+    queue = deque([(a, 0)])
+    seen = {a}
+    while queue:
+        person, d = queue.popleft()
+        if person == b:
+            return d
+        for f in friends[person]:
+            if f not in seen:
+                seen.add(f)
+                queue.append((f, d + 1))
+    return -1
+@code c2 | عمق درخت
+درختی به شکل دیکشنری تودرتو داری (مثل پوشه‌ها). تابع `depth(tree)` تعداد سطح‌ها را بدهد؛ دیکشنری خالی ۰.
+--- start
+def depth(tree):
+    return 1
+--- test
+t("depth({})", 0)
+t('depth({"a": {}, "b": {}})', 1)
+t('depth({"home": {"ada": {"code": {}, "music": {}}}, "tmp": {}})', 3)
+--- hint
+حالت پایه: خالی یعنی ۰. وگرنه `1 + max(depth(child) for child in tree.values())`.
+--- sol
+def depth(tree):
+    if not tree:
+        return 0
+    return 1 + max(depth(child) for child in tree.values())
+
+@@ d4 | alg | الگوهای حل مسئله | Problem-solving patterns | 65
+# هدف این درس
+به‌جای حفظ کردن صد سؤال، چهار الگو را یاد می‌گیری که بیشتر سؤال‌ها از آن‌ها ساخته می‌شوند.
+
+# روش پنج‌قدمی (در مصاحبه هم همین را بلند بگو)
+- **۱. بفهم:** ورودی، خروجی، حالت‌های مرزی. یک مثال با دست حل کن.
+- **۲. راه ساده:** اول راه کند ولی درست را بگو و هزینه‌اش را حساب کن.
+- **۳. گلوگاه:** کدام قسمت تکراری یا کند است؟
+- **۴. الگو:** کدام ساختار یا الگو آن را درست می‌کند؟
+- **۵. بنویس و آزمایش کن:** با مثال معمولی و مرزی.
+
+# الگوی ۱: دو اشاره‌گر (two pointers)
+داده مرتب است و دنبال یک جفت می‌گردی: یکی از اول، یکی از آخر.
+
+```py
+def pair_with_sum(a, target):
+    i, j = 0, len(a) - 1
+    while i < j:
+        s = a[i] + a[j]
+        if s == target:
+            return a[i], a[j]
+        if s < target:
+            i += 1
+        else:
+            j -= 1
+    return None
+
+print(pair_with_sum([1, 3, 4, 7, 11, 15], 15))
+```
+```out
+(4, 11)
+```
+
+جمع کم است؟ فقط با جلو بردن چپ بیشتر می‌شود. زیاد است؟ راست را عقب ببر. O(n) به‌جای O(n²).
+
+# الگوی ۲: پنجره‌ی لغزان (sliding window)
+«بهترین **بازه‌ی پشت سر هم**». به‌جای جمع زدن دوباره، یکی اضافه و یکی کم کن:
+
+```py
+def best_window(a, k):
+    s = best = sum(a[:k])
+    for i in range(k, len(a)):
+        s += a[i] - a[i - k]
+        best = max(best, s)
+    return best
+
+print(best_window([2, 1, 5, 1, 3, 2], 3))
+```
+```out
+9
+```
+
+# الگوی ۳: حریصانه (greedy)
+در هر قدم بهترین انتخاب همان لحظه. ساده و سریع، ولی **همیشه درست نیست**. با سکه‌های ۱، ۳، ۴ برای ساختن ۶: حریصانه `4+1+1` (سه سکه)، ولی بهترین `3+3` (دو سکه).
+
+# الگوی ۴: برنامه‌ریزی پویا (dynamic programming)
+جواب بزرگ از جواب‌های کوچک‌تر ساخته می‌شود و زیرمسئله‌ها **تکرار** می‌شوند. هر کدام را یک بار حل کن و یادداشت کن:
+
+```py
+def min_coins(coins, amount):
+    best = [0] + [float("inf")] * amount
+    for a in range(1, amount + 1):
+        for c in coins:
+            if c <= a:
+                best[a] = min(best[a], best[a - c] + 1)
+    return best[amount]
+
+print(min_coins([1, 3, 4], 6))
+```
+```out
+2
+```
+
+`best[a]` یعنی کمترین سکه برای مبلغ a. برای هر a همه‌ی سکه‌های آخر را امتحان می‌کنیم.
+
+همین ایده با بازگشت، به کمک **حافظه** (memoization):
+
+```py
+from functools import lru_cache
+
+@lru_cache(maxsize=None)
+def fib(n):
+    return n if n < 2 else fib(n - 1) + fib(n - 2)
+
+print(fib(90))
+```
+```out
+2880067194370816120
+```
+
+بدون `lru_cache` این تابع O(2ⁿ) است و هیچ‌وقت تمام نمی‌شد؛ با آن O(n).
+
+# کدام الگو؟
+| در سؤال می‌بینی | امتحان کن |
+| «قبلاً دیده‌ام؟»، شمردن | set یا dict |
+| داده‌ی مرتب، جفت | دو اشاره‌گر، جست‌وجوی دودویی |
+| بازه‌ی پشت سر هم | پنجره‌ی لغزان |
+| k تای بزرگ‌تر یا کوچک‌تر | هیپ |
+| کوتاه‌ترین مسیر، شبکه | BFS یا دایکسترا |
+| «چند راه؟»، «کمترین هزینه» با انتخاب‌های پی‌درپی | برنامه‌ریزی پویا |
+
+:::tip تمرین بیشتر
+بعد از این درس، روزی یک سؤال Easy در `leetcode.com` حل کن. ۲۰ دقیقه تلاش، بعد اگر نشد راه‌حل را بخوان و **فردا از حفظ دوباره بنویس**.
+:::
+
+@en
+Most interview questions follow a few patterns. Use **two pointers** on sorted data, a **sliding window** for the best run of neighbouring items, and a hash set or dictionary to remember what you have seen. A **greedy** algorithm takes the best choice at each step; it is simple but not always correct. **Dynamic programming** solves each smaller problem once and stores the answer. In an interview, first explain the simple solution and its cost, then find the slow part and improve it. Talk while you think.
+
+@terms
+pattern | الگو | /ˈpætən/ | a solution idea that works for many problems
+sliding window | پنجره‌ی لغزان | /ˈslaɪdɪŋ ˈwɪndəʊ/ | a range that moves over the data
+greedy | حریصانه | /ˈɡriːdi/ | taking the best choice now
+dynamic programming | برنامه‌ریزی پویا | /daɪˈnæmɪk/ | storing answers of smaller problems
+memoization | به‌خاطرسپاری | /ˌmeməʊaɪˈzeɪʃn/ | saving function results
+bottleneck | گلوگاه | /ˈbɒtlnek/ | the slowest part
+
+@quiz
+? دو اشاره‌گر برای «جفت با جمع مشخص» چه شرطی می‌خواهد؟
+* داده مرتب باشد
+- داده یکتا باشد
+- تعداد زوج باشد
+! وگرنه نمی‌دانیم کدام طرف را حرکت دهیم.
+? با سکه‌های ۱، ۵، ۷ کمترین سکه برای ۱۰؟
+= 2
+! `5 + 5`. حریصانه `7+1+1+1` چهار سکه می‌داد.
+? بزرگ‌ترین جمع ۲ عضو پشت سر هم در `[4, 1, 6, 3, 2]`؟
+= 9
+~ max(4+1,1+6,6+3,3+2)
+! `6 + 3`.
+? نشانه‌ی برنامه‌ریزی پویا چیست؟
+- داده مرتب است
+* زیرمسئله‌های تکراری
+- فقط یک حلقه لازم است
+! هر زیرمسئله یک بار حل و ذخیره می‌شود.
+? اولین کار در مصاحبه‌ی کدنویسی؟
+- فوری شروع به نوشتن
+* پرسیدن درباره‌ی ورودی و حالت‌های مرزی
+- گفتن Big-O
+! فهمیدن مسئله نصف راه است.
+
+@code c1 | پله‌ها
+از پله بالا می‌روی، هر بار ۱ یا ۲ پله. تابع `ways(n)` تعداد راه‌های مختلف. `ways(3) = 3`. برای n=۱۰۰ هم سریع.
+--- start
+def ways(n):
+    return n
+--- test
+t("[ways(i) for i in range(1, 7)]", [1, 2, 3, 5, 8, 13])
+t("ways(80)", 37889062373143906)
+--- hint
+آخرین قدم یا ۱ پله بوده یا ۲ پله: `ways(n) = ways(n-1) + ways(n-2)`. با حلقه یا `lru_cache`.
+--- sol
+def ways(n):
+    a, b = 1, 1
+    for _ in range(n):
+        a, b = b, a + b
+    return a
+@code c2 | بلندترین بخش بدون تکرار
+سؤال خیلی معروف: `longest(s)` طول بلندترین تکه‌ی **پشت سر هم** بدون حرف تکراری. `"abcabcbb"` می‌شود ۳.
+--- start
+def longest(s):
+    return len(set(s))
+--- test
+t('longest("abcabcbb")', 3)
+t('longest("bbbb")', 1)
+t('longest("pwwkew")', 3)
+t('longest("abba")', 2)
+t('longest("")', 0)
+--- hint
+پنجره با شروع `start`. دیکشنری «آخرین جای هر حرف». اگر حرف فعلی داخل پنجره دیده شده بود، `start` را به یکی بعد از آن ببر. مراقب `"abba"`: شروع هیچ‌وقت عقب نرود (`max`).
+--- sol
+def longest(s):
+    last, start, best = {}, 0, 0
+    for i, ch in enumerate(s):
+        if ch in last:
+            start = max(start, last[ch] + 1)
+        last[ch] = i
+        best = max(best, i - start + 1)
+    return best
+
+@@ j9 | proj | پروژه‌ی واحد ۹: راه خروج از هزارتو | Unit project: the maze solver | 75
+# پروژه
+هزارتو یک گراف است: هر خانه یک گره، و همسایه‌هایش چهار طرف. ربات‌ها و بازی‌ها دقیقاً همین‌طور مسیر پیدا می‌کنند.
+
+@code c1 | حل هزارتو
+`solve(maze)`: لیستی از متن‌ها، `#` دیوار، `S` شروع، `E` خروج. همان هزارتو را برگردان که خانه‌های کوتاه‌ترین مسیر (بین S و E) با `*` پر شده. اگر راهی نبود `None`.
+--- start
+from collections import deque
+
+MAZE = ["S.#.....",
+        "..#.###.",
+        "#...#...",
+        "..#.#.#E"]
+
+def solve(maze):
+    return maze
+
+for row in solve(MAZE) or ["no way"]:
+    print(row)
+--- test
+m = ns["solve"](["S.#.....", "..#.###.", "#...#...", "..#.#.#E"])
+if not isinstance(m, list): raise Fail("باید لیستی از متن‌ها برگردانی.")
+if sum(r.count("*") for r in m) != 13: raise Fail(f"کوتاه‌ترین مسیر ۱۳ خانه‌ی * دارد؛ مال تو {sum(r.count('*') for r in m)} تا.")
+if sum(r.count("#") for r in m) != 10 or m[0][0] != "S" or m[3][7] != "E": raise Fail("دیوارها و S و E نباید عوض شوند.")
+t('solve(["S#E"])', None)
+t('solve(["S.E"])', ["S*E"])
+t('solve(["S.", ".E"])[0][0]', "S")
+--- hint
+جای S را پیدا کن. BFS روی `(r, c)` با دیکشنری `came` (هر خانه از کجا آمده). وقتی به E رسیدی، از `came` عقب برو و هر خانه را `*` کن. متن تغییرناپذیر است؛ اول هر سطر را `list(row)` کن و آخر سر `"".join`.
+--- sol
+from collections import deque
+
+MAZE = ["S.#.....",
+        "..#.###.",
+        "#...#...",
+        "..#.#.#E"]
+
+def solve(maze):
+    cells = {(r, c): ch for r, row in enumerate(maze) for c, ch in enumerate(row)}
+    start = next(p for p, ch in cells.items() if ch == "S")
+    came = {start: None}
+    queue = deque([start])
+    while queue:
+        p = queue.popleft()
+        if cells[p] == "E":
+            grid = [list(row) for row in maze]
+            p = came[p]
+            while p != start:
+                grid[p[0]][p[1]] = "*"
+                p = came[p]
+            return ["".join(row) for row in grid]
+        r, c = p
+        for n in ((r + 1, c), (r - 1, c), (r, c + 1), (r, c - 1)):
+            if cells.get(n, "#") != "#" and n not in came:
+                came[n] = p
+                queue.append(n)
+    return None
+
+for row in solve(MAZE) or ["no way"]:
+    print(row)
+
+@@ t9 | test | آزمون واحد ۹ | Unit test 9 | 35
+@quiz
+? `s = [1, 2]`، `s.append(3)`، `s.pop()`، `s.pop()`. چه می‌ماند؟
+* `[1]`
+- `[3]`
+- `[2]`
+! پشته: ۳ و بعد ۲ برداشته شد.
+? `list.pop(0)` چه هزینه‌ای دارد؟
+- O(1)
+* O(n)
+- O(log n)
+! برای همین `deque` داریم.
+? merge sort روی ۱۰۰۰ داده ۱ میلی‌ثانیه طول کشید. روی ۲۰۰۰ داده تقریباً؟
+* کمی بیشتر از ۲ میلی‌ثانیه
+- ۴ میلی‌ثانیه
+- ۱ میلی‌ثانیه
+! O(n log n).
+? DFS با چه ساختاری پیاده می‌شود؟
+* پشته یا بازگشت
+- صف
+- هیپ
+! صف مال BFS است.
+? در BST متوازن با یک میلیون عضو، جست‌وجو حدود چند قدم است؟
+- ۱۰۰۰
+* ۲۰
+- ۵۰۰۰۰۰
+! `log₂(1,000,000) ≈ 20`.
+? کوتاه‌ترین زمان رانندگی بین دو شهر، با جاده‌های متفاوت؟
+- BFS ساده
+* دایکسترا
+- DFS
+! یال‌ها وزن دارند.
+? «چند راه برای ساختن ۱۰ یورو با این سکه‌ها؟» کدام الگو؟
+- حریصانه
+* برنامه‌ریزی پویا
+- دو اشاره‌گر
+! جواب هر مبلغ از مبلغ‌های کوچک‌تر ساخته می‌شود.
+@code c1 | k عدد پرتکرار
+`top_k(nums, k)`: لیست k عددی که بیشتر تکرار شده‌اند، از پرتکرارترین؛ در تساوی عدد کوچک‌تر اول.
+--- start
+def top_k(nums, k):
+    return []
+--- test
+t("top_k([1, 1, 1, 2, 2, 3], 2)", [1, 2])
+t("top_k([4, 4, 9, 9, 7], 2)", [4, 9])
+--- hint
+شمردن با Counter، بعد `sorted(counts, key=lambda x: (-counts[x], x))[:k]`.
+--- sol
+from collections import Counter
+
+def top_k(nums, k):
+    counts = Counter(nums)
+    return sorted(counts, key=lambda x: (-counts[x], x))[:k]
+@code c2 | چند جزیره؟
+`islands(grid)`: لیستی از متن‌های `1` (خشکی) و `0` (آب). چند جزیره‌ی جدا (چهار جهت) هست؟
+--- start
+def islands(grid):
+    return 0
+--- test
+t('islands(["1100", "1000", "0011"])', 2)
+t('islands(["101", "010", "101"])', 5)
+t('islands(["000"])', 0)
+--- hint
+روی همه‌ی خانه‌ها برو. هر خشکی دیده‌نشده یک جزیره‌ی تازه است؛ با DFS همه‌ی خشکی‌های وصل به آن را «دیده‌شده» کن.
+--- sol
+def islands(grid):
+    land = {(r, c) for r, row in enumerate(grid) for c, ch in enumerate(row) if ch == "1"}
+    count = 0
+    while land:
+        count += 1
+        stack = [land.pop()]
+        while stack:
+            r, c = stack.pop()
+            for n in ((r + 1, c), (r - 1, c), (r, c + 1), (r, c - 1)):
+                if n in land:
+                    land.remove(n)
+                    stack.append(n)
+    return count

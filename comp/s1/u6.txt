@@ -1,0 +1,896 @@
+# واحد ۶ | خطایابی، شیءگرایی و متغیر تصادفی | Week 6: Debugging, objects and random variables
+
+@@ p14 | py | خطاها، خطایابی و آزمون | Errors, debugging and testing | 60
+# هدف این درس
+برنامه‌ات با ورودی بد نمی‌شکند و برای پیدا کردن ایراد روش منظم داری.
+
+# سه نوع ایراد
+- **نحوی** (syntax): جمله غلط نوشته شده. پایتون قبل از اجرا می‌گوید.
+- **زمان اجرا** (runtime): وسط اجرا به مشکل می‌خورد. مثل تقسیم بر صفر.
+- **منطقی**: هیچ خطایی نمی‌دهد، فقط جواب غلط است. خطرناک‌ترین نوع.
+
+| خطا | معمولاً یعنی |
+| `SyntaxError` | پرانتز، کوتیشن یا دونقطه جا مانده |
+| `IndentationError` | فاصله‌ی اول خط به هم خورده |
+| `NameError` | اسم تعریف نشده یا غلط املایی |
+| `TypeError` | نوع نادرست، مثل متن + عدد |
+| `ValueError` | نوع درست ولی مقدار نادرست، مثل `int("abc")` |
+| `IndexError` | شماره بیرون از لیست |
+| `KeyError` | کلید در دیکشنری نیست |
+| `AttributeError` | آن مقدار چنین متدی ندارد (خیلی وقت‌ها چون `None` است) |
+| `ZeroDivisionError` | تقسیم بر صفر |
+
+# try / except
+```py in=abc|0|4
+while True:
+    try:
+        n = int(input("Number: "))
+        print(100 / n)
+        break
+    except ValueError:
+        print("Please type a whole number.")
+    except ZeroDivisionError:
+        print("Zero is not allowed.")
+```
+```out
+Number: abc
+Please type a whole number.
+Number: 0
+Zero is not allowed.
+Number: 4
+25.0
+```
+
+پایتون بلوک `try` را اجرا می‌کند. اگر خطا آمد، بقیه‌ی `try` رها می‌شود و سراغ `except` مناسب می‌رود.
+
+شکل کامل:
+
+```py
+def read_number(text):
+    try:
+        n = float(text)
+    except ValueError as e:
+        print("problem:", e)
+        return None
+    else:
+        print("ok")
+        return n
+    finally:
+        print("checked", repr(text))
+
+print(read_number("2.5"))
+print(read_number("x"))
+```
+```out
+ok
+checked '2.5'
+2.5
+problem: could not convert string to float: 'x'
+checked 'x'
+None
+```
+
+`else` فقط وقتی خطایی نبود، `finally` همیشه.
+
+:::warn هیچ‌وقت `except:` خالی ننویس
+همه‌ی خطاها را قورت می‌دهد، حتی غلط املایی خودت را، و ایراد ماه‌ها پنهان می‌ماند. فقط خطایی را بگیر که **انتظارش را داری** و می‌دانی با آن چه کنی.
+:::
+
+# خودت خطا بده: raise
+```py err
+def withdraw(balance, amount):
+    if amount > balance:
+        raise ValueError(f"not enough money: {balance} < {amount}")
+    return balance - amount
+
+print(withdraw(100, 30))
+print(withdraw(100, 500))
+```
+```out
+70
+ValueError: not enough money: 100 < 500
+```
+
+خطای زود و واضح بهتر از جواب غلط بی‌صداست.
+
+# روش منظم خطایابی
+- **۱. تکرارش کن.** ورودی‌ای پیدا کن که همیشه خراب می‌شود، و کوچکش کن.
+- **۲. پیام را کامل بخوان** (Traceback): از پایین به بالا؛ نوع خطا، بعد خط.
+- **۳. حدس بزن و بررسی کن.** قبل از خط خراب مقدارها را چاپ کن: `print(f"{x=} {type(x)=}")`.
+- **۴. نصف کن.** وسط برنامه را نگاه کن؛ اگر آنجا درست است، ایراد در نیمه‌ی دوم است.
+- **۵. یک چیز را عوض کن** و دوباره اجرا کن.
+- **۶. برای کسی توضیح بده**، حتی برای یک عروسک. خیلی وقت‌ها وسط توضیح، ایراد را می‌بینی (rubber duck debugging).
+
+```py
+x = "12"
+print(f"{x=} {type(x)=}")
+```
+```out
+x='12' type(x)=<class 'str'>
+```
+
+# آزمون بنویس: assert
+```py
+def mean(data):
+    return sum(data) / len(data)
+
+assert mean([2, 4]) == 3
+assert mean([5]) == 5
+print("all tests passed")
+```
+```out
+all tests passed
+```
+
+`assert` اگر شرط غلط باشد `AssertionError` می‌دهد. برای هر تابع آزمایش کن:
+- حالت **معمولی**
+- حالت‌های **مرزی**: خالی، یک عضو، صفر، منفی، تکراری
+- حالت **نامعتبر**
+
+در پروژه‌های واقعی از کتابخانه‌ی `pytest` استفاده می‌کنند که همین `assert`ها را خودکار اجرا می‌کند. تمرین‌های این دفتر هم با همین روش تصحیح می‌شوند.
+
+@en
+There are three kinds of bugs: syntax errors, runtime errors and logic errors. The last kind gives no message, only a wrong answer. Use `try` / `except` to handle a problem that you **expect**, such as bad user input, and always name the exception type. Use `raise` to report bad data early. To debug, make the problem repeatable, read the message from the bottom, print the values, and change one thing at a time. Write small tests with `assert`, including edge cases such as an empty list.
+
+@terms
+exception | استثنا، خطای زمان اجرا | /ɪkˈsepʃn/ | an error that happens while running
+debug | خطایابی کردن | /ˌdiːˈbʌɡ/ | to find and remove bugs
+traceback | مسیر خطا | /ˈtreɪsbæk/ | the report that shows where the error happened
+raise | خطا دادن | /reɪz/ | to signal an error yourself
+handle | رسیدگی کردن | /ˈhændl/ | to deal with an error
+edge case | حالت مرزی | /edʒ keɪs/ | an unusual input at the limit
+unit test | آزمون واحد | /ˈjuːnɪt test/ | a small automatic check of one function
+
+@quiz
+? `int("12a")` چه خطایی می‌دهد؟
+- `TypeError`
+* `ValueError`
+- `NameError`
+! نوع (متن) درست است ولی مقدارش عدد نیست.
+? `[1, 2, 3][3]` چه خطایی می‌دهد؟
+* `IndexError`
+- `KeyError`
+- `ValueError`
+! شماره‌های مجاز ۰ تا ۲ هستند.
+? پیام `'NoneType' object has no attribute 'append'` معمولاً یعنی چه؟
+- لیست خالی است
+* متغیری که فکر می‌کردی لیست است، `None` شده
+- append غلط املایی دارد
+! مثلاً بعد از `a = a.sort()` یا تابعی که return ندارد.
+? بلوک `finally` کی اجرا می‌شود؟
+- فقط وقتی خطا بیاید
+- فقط وقتی خطا نیاید
+* همیشه
+! برای کارهای تمیزکاری.
+? تابعی میانگین را بر `len(data) + 1` تقسیم می‌کند. این چه ایرادی است؟
+- نحوی
+- زمان اجرا
+* منطقی
+! خطا نمی‌دهد، فقط جواب غلط است. آزمون پیدایش می‌کند.
+? برای آزمایش `mean(data)` کدام حالت مرزی مهم‌تر است؟
+* لیست خالی
+- لیستی با ۷ عضو
+- لیستی با ۸ عضو
+! تقسیم بر صفر پیش می‌آید.
+
+@code c1 | تبدیل امن
+تابع `to_numbers(items)` لیستی از متن‌ها می‌گیرد و دو چیز برمی‌گرداند: لیست عددهای اعشاری، و تعداد مواردی که عدد نبودند.
+--- start
+def to_numbers(items):
+    return [float(x) for x in items], 0
+--- test
+t('to_numbers(["1", "x", "2.5", ""])', ([1.0, 2.5], 2))
+t("to_numbers([])", ([], 0))
+uses("Try", "با try و except بنویس.")
+if "except:" in src: raise Fail("نوع خطا را بنویس: except ValueError")
+--- hint
+داخل حلقه برای هر مورد `try: good.append(float(x))` و `except ValueError: bad += 1`.
+--- sol
+def to_numbers(items):
+    good, bad = [], 0
+    for x in items:
+        try:
+            good.append(float(x))
+        except ValueError:
+            bad += 1
+    return good, bad
+@code c2 | ایراد منطقی را پیدا کن
+این تابع باید میانه را بدهد ولی سه ایراد دارد. اول با چند ورودی آزمایشش کن، بعد درستش کن. برای لیست خالی باید `ValueError` بدهد.
+--- start
+def median(data):
+    data.sort()
+    n = len(data)
+    if n % 2 == 1:
+        return data[n // 2]
+    return (data[n // 2] + data[n // 2 + 1]) / 2
+--- test
+t("median([3, 1, 2])", 2)
+t("median([4, 1, 3, 2])", 2.5)
+t("(lambda d: (median(d), d))([3, 1, 2])", (2, [3, 1, 2]))
+raises("median([])", ValueError)
+--- hint
+ایراد ۱: ورودی را عوض می‌کند (`sorted` بهتر است). ایراد ۲: دو خانه‌ی وسط `n//2 - 1` و `n//2` هستند. ایراد ۳: حالت خالی.
+--- sol
+def median(data):
+    if not data:
+        raise ValueError("median of an empty list")
+    data = sorted(data)
+    n = len(data)
+    if n % 2 == 1:
+        return data[n // 2]
+    return (data[n // 2 - 1] + data[n // 2]) / 2
+
+@@ p15 | py | شیءگرایی ۱: کلاس و شیء | Objects 1: classes and objects | 60
+# هدف این درس
+داده و کارهای مربوط به آن را در یک بسته می‌گذاری. تمام کتابخانه‌های هوش مصنوعی این‌طور ساخته شده‌اند.
+
+# چرا کلاس؟
+یک حساب بانکی را با دیکشنری نگه دار: هر کسی می‌تواند موجودی را منفی کند و تابع‌هایش جدا از داده‌اند. **کلاس** نقشه‌ای است که می‌گوید هر حساب چه داده‌ای دارد و چه کارهایی بلد است. **شیء** (object) نمونه‌ی واقعی ساخته‌شده از آن نقشه است. نقشه‌ی خانه یکی است، خانه‌ها زیاد.
+
+```py
+class Account:
+    def __init__(self, owner, balance=0):
+        self.owner = owner
+        self.balance = balance
+
+    def deposit(self, amount):
+        if amount <= 0:
+            raise ValueError("amount must be positive")
+        self.balance += amount
+
+    def withdraw(self, amount):
+        if amount > self.balance:
+            raise ValueError("not enough money")
+        self.balance -= amount
+
+a = Account("Ada", 100)
+b = Account("Alan")
+a.deposit(50)
+a.withdraw(30)
+print(a.owner, a.balance)
+print(b.owner, b.balance)
+```
+```out
+Ada 120
+Alan 0
+```
+
+# جزءبه‌جزء
+- `class Account:` نقشه را تعریف می‌کند. رسم: اسم کلاس با حرف بزرگ (`CapWords`).
+- `__init__` هنگام ساختن شیء خودکار اجرا می‌شود و داده‌های اول را می‌گذارد.
+- `self` یعنی «همین شیء». وقتی می‌نویسی `a.deposit(50)`، پایتون آن را `Account.deposit(a, 50)` می‌خواند؛ پس `self` همان a است.
+- `self.balance` یک **ویژگی** (attribute) است و هر شیء مال خودش را دارد: موجودی b عوض نشد.
+- `deposit` یک **متد** است: تابعی که به کلاس تعلق دارد.
+
+:::warn فراموش کردن self
+اگر بنویسی `def deposit(amount):` و بعد `a.deposit(50)`، خطای `takes 1 positional argument but 2 were given` می‌گیری. آن «دومی» همان self است.
+:::
+
+# همین حالا هم از شیء استفاده می‌کردی
+`"abc".upper()`، `[1, 2].append(3)`، `Counter(...)`، `date(...)`: همه شیء و متد هستند. در پایتون همه‌چیز شیء است.
+
+# چاپ خوانا: __str__ و __repr__
+```py
+class Point:
+    def __init__(self, x, y):
+        self.x = x
+        self.y = y
+
+    def __repr__(self):
+        return f"Point({self.x}, {self.y})"
+
+    def distance(self, other):
+        return ((self.x - other.x) ** 2 + (self.y - other.y) ** 2) ** 0.5
+
+p, q = Point(0, 0), Point(3, 4)
+print(p, [p, q])
+print(p.distance(q))
+```
+```out
+Point(0, 0) [Point(0, 0), Point(3, 4)]
+5.0
+```
+
+بدون `__repr__` چیزی مثل `<Point object at 0x7f...>` چاپ می‌شد. متدهای دو‌زیرخطی (dunder) جاهای خاص خودکار صدا زده می‌شوند.
+
+# الگویی که در ماشین لرنینگ هر روز می‌بینی
+مدل‌ها در scikit-learn همه این شکل‌اند: `fit` یاد می‌گیرد، `predict` پیش‌بینی می‌کند. ساده‌ترین مدل دنیا، که همیشه میانگین را می‌گوید:
+
+```py
+class MeanModel:
+    def fit(self, y):
+        self.mean_ = sum(y) / len(y)
+        return self
+
+    def predict(self, n):
+        return [self.mean_] * n
+
+model = MeanModel().fit([10, 20, 30])
+print(model.predict(2))
+```
+```out
+[20.0, 20.0]
+```
+
+این مدل خنده‌دار مهم است: هر مدل واقعی باید **از این بهتر** باشد، وگرنه چیزی یاد نگرفته (به آن baseline می‌گویند).
+
+# کی کلاس بنویسم؟
+وقتی داده‌ای داری که **حالت** دارد و چند کار روی همان انجام می‌شود. اگر فقط یک تابع لازم است، همان تابع را بنویس.
+
+@en
+A **class** is a plan; an **object** is a real thing made from that plan. `__init__` runs when an object is created and stores its data in **attributes** such as `self.balance`. Functions inside a class are **methods**, and their first parameter, `self`, is the object itself. Every object has its own attributes, so changing one account does not touch another. `__repr__` controls how the object is printed. Machine-learning models are objects too: `fit` learns from data and `predict` uses what was learned.
+
+@terms
+class | کلاس | /klɑːs/ | the plan for a kind of object
+object / instance | شیء، نمونه | /ˈɒbdʒɪkt/ | one thing made from a class
+attribute | ویژگی | /ˈætrɪbjuːt/ | data stored in an object
+constructor | سازنده | /kənˈstrʌktə/ | the code that sets up a new object
+state | حالت | /steɪt/ | the current data of an object
+baseline | خط مبنا | /ˈbeɪslaɪn/ | the simplest result to compare with
+
+@quiz
+? `self` چیست؟
+- اسم کلاس
+* همان شیئی که متد رویش صدا زده شده
+- یک کلمه‌ی کلیدی مثل if
+! یک اسم قراردادی است، ولی همیشه همین را بنویس.
+? `__init__` کی اجرا می‌شود؟
+* هنگام ساختن هر شیء
+- هنگام تعریف کلاس
+- وقتی خودت صدایش بزنی
+! `Account("Ada")` آن را خودکار صدا می‌زند.
+? `a = Account("A", 5)`، `b = Account("B", 5)`، `a.deposit(10)`. مقدار `b.balance`؟
+= 5
+! هر شیء ویژگی‌های خودش را دارد.
+? `a = Account("A", 5)`، `c = a`، `c.deposit(10)`. مقدار `a.balance`؟
+= 15
+! `c = a` شیء تازه نمی‌سازد؛ دو اسم برای یک شیء.
+? برای این‌که `print(obj)` متن خوانا بدهد کدام را می‌نویسی؟
+- `__init__`
+* `__repr__` یا `__str__`
+- `print`
+! `__str__` برای کاربر، `__repr__` برای برنامه‌نویس. اگر فقط یکی، `__repr__`.
+
+@code c1 | دفتر نمره
+کلاس `GradeBook` بساز: با `add(name, grade)` نمره اضافه شود (هر نفر چند نمره)، `average(name)` میانگین آن نفر را بدهد، و `best()` اسم کسی با بیشترین میانگین.
+--- start
+class GradeBook:
+    def __init__(self):
+        self.grades = {}
+--- test
+exec("b = GradeBook()\nfor n, g in [('Ada', 20), ('Ada', 16), ('Alan', 19), ('Bob', 10)]: b.add(n, g)", ns)
+t('b.average("Ada")', 18)
+t("b.best()", "Alan")
+exec("b2 = GradeBook()\nb2.add('Z', 1)", ns)
+t("b2.best()", "Z")
+--- hint
+در add از `self.grades.setdefault(name, []).append(grade)`. در best: `max(self.grades, key=self.average)`؛ خود متد را به‌عنوان key بده.
+--- sol
+class GradeBook:
+    def __init__(self):
+        self.grades = {}
+
+    def add(self, name, grade):
+        self.grades.setdefault(name, []).append(grade)
+
+    def average(self, name):
+        g = self.grades[name]
+        return sum(g) / len(g)
+
+    def best(self):
+        return max(self.grades, key=self.average)
+@code c2 | استانداردساز
+کلاس `Scaler` مثل scikit-learn: `fit(data)` میانگین و انحراف معیار (جامعه) را در `mean_` و `sd_` یاد بگیرد و خود شیء را برگرداند. `transform(data)` نمره‌ی z هر داده را **با همان عددهای یادگرفته** بدهد.
+--- start
+class Scaler:
+    def fit(self, data):
+        pass
+
+    def transform(self, data):
+        pass
+--- test
+t("Scaler().fit([10, 12, 14, 16, 18]).mean_", 14)
+t("Scaler().fit([0, 10]).transform([0, 10, 20])", [-1.0, 1.0, 3.0])
+--- hint
+`return self` در آخر fit. در transform از `self.mean_` استفاده کن، نه میانگین داده‌ی تازه. دلیل: داده‌ی آزمایش نباید در یادگیری دخالت کند (گام ۴).
+--- sol
+class Scaler:
+    def fit(self, data):
+        n = len(data)
+        self.mean_ = sum(data) / n
+        self.sd_ = (sum((x - self.mean_) ** 2 for x in data) / n) ** 0.5
+        return self
+
+    def transform(self, data):
+        return [(x - self.mean_) / self.sd_ for x in data]
+
+@@ s9 | st | متغیر تصادفی و امید ریاضی | Random variables and expected value | 55
+# هدف این درس
+برای بازی، سرمایه‌گذاری یا مدل، «میانگین بلندمدت» و میزان ریسک را حساب می‌کنی.
+
+# متغیر تصادفی
+متغیری که مقدارش نتیجه‌ی یک آزمایش تصادفی است. با حرف بزرگ `X` نشانش می‌دهیم و مقدار مشخصش را با `x`.
+- **گسسته**: مقدارهای جدا؛ تعداد شیر در ۳ پرتاب: ۰، ۱، ۲، ۳.
+- **پیوسته**: هر مقداری در یک بازه؛ زمان انتظار اتوبوس.
+
+**توزیع احتمال** می‌گوید هر مقدار چه احتمالی دارد. برای تعداد شیر در ۲ پرتاب:
+
+| x | 0 | 1 | 2 |
+| P(X=x) | 0.25 | 0.5 | 0.25 |
+
+دو شرط: هیچ احتمالی منفی نیست، و جمع همه ۱ است.
+
+# امید ریاضی: میانگین وزن‌دار با احتمال
+```math
+E[X] = Σ x × P(X = x)
+```
+
+برای تاس: `(1+2+3+4+5+6) / 6 = 3.5`. هیچ تاسی ۳٫۵ نمی‌آید! امید ریاضی یعنی **میانگین در بلندمدت**، نه «مقداری که انتظار داریم بیاید».
+
+# بازی منصفانه است؟
+بازی‌ای ۲ یورو خرج دارد. تاس می‌اندازی؛ اگر ۶ بیاید ۱۰ یورو می‌گیری. سود خالص:
+
+| نتیجه | سود | احتمال |
+| برد | +8 | 1/6 |
+| باخت | -2 | 5/6 |
+
+`E = 8×1/6 - 2×5/6 = -2/6 ≈ -0.33`. به‌طور متوسط هر بازی ۳۳ سنت می‌بازی. کل صنعت کازینو و بیمه روی همین یک خط بنا شده.
+
+```py
+import random
+random.seed(3)
+n = 100000
+total = sum(8 if random.randint(1, 6) == 6 else -2 for _ in range(n))
+print(round(total / n, 2))
+```
+```out
+-0.34
+```
+
+# قانون‌های خیلی پرکاربرد
+```math
+E[aX + b] = a E[X] + b
+E[X + Y] = E[X] + E[Y]        (always, even if dependent)
+```
+
+جمع دو تاس: `3.5 + 3.5 = 7`. لازم نیست ۳۶ حالت را بنویسی.
+
+ولی `E[X × Y] = E[X] × E[Y]` فقط برای **مستقل**ها درست است.
+
+# واریانس متغیر تصادفی
+```math
+Var(X) = E[(X - μ)²] = E[X²] - (E[X])²
+```
+
+شکل دوم برای حساب راحت‌تر است: «میانگین مربع‌ها منهای مربع میانگین». برای تاس: `E[X²] = 91/6 ≈ 15.17` و `3.5² = 12.25`، پس `Var ≈ 2.92` و انحراف معیار حدود ۱٫۷۱.
+
+```math
+Var(aX + b) = a² Var(X)
+Var(X + Y) = Var(X) + Var(Y)       (only if independent)
+```
+
+واریانس‌ها جمع می‌شوند، **نه** انحراف معیارها. دو تاس: واریانس `2.92 × 2 = 5.83` و انحراف معیار `√5.83 = 2.42`، نه `3.42`.
+
+# امید یکسان، ریسک متفاوت
+- A: قطعی ۱۰۰ یورو.
+- B: ۵۰٪ شانس ۱۰۰۰ یورو، ۵۰٪ شانس ‎-800.
+
+هر دو `E = 100`، ولی انحراف معیار B برابر ۹۰۰ است. امید ریاضی به‌تنهایی برای تصمیم کافی نیست.
+
+# ارتباط با هوش مصنوعی
+آموزش یک مدل یعنی کم کردن **امید ریاضی خطا** (expected loss). چون توزیع واقعی را نداریم، میانگین خطا روی داده‌های نمونه را کم می‌کنیم.
+
+@en
+A **random variable** is a number that depends on chance. Its **distribution** lists the possible values and their probabilities, which add up to 1. The **expected value** is the average in the long run: multiply each value by its probability and add. It does not have to be a possible value; for a die it is 3.5. Expectation is linear, so E[X + Y] = E[X] + E[Y] always holds. Variances add only when the variables are independent, and standard deviations never simply add. Two choices with the same expected value can have very different risk.
+
+@terms
+random variable | متغیر تصادفی | /ˈrændəm ˈveəriəbl/ | a number decided by chance
+distribution | توزیع | /ˌdɪstrɪˈbjuːʃn/ | the values and their probabilities
+expected value | امید ریاضی | /ɪkˈspektɪd ˈvæljuː/ | the long-run average
+discrete | گسسته | /dɪˈskriːt/ | with separate values
+fair game | بازی منصفانه | /feə ɡeɪm/ | a game with expected gain zero
+risk | ریسک | /rɪsk/ | how uncertain the result is
+loss | خطای مدل، زیان | /lɒs/ | a number that says how wrong a model is
+
+@quiz
+? X مقدار ۰ با احتمال ۰٫۷ و ۱۰ با احتمال ۰٫۳ دارد. `E[X]`؟
+= 3
+~ 0*0.7+10*0.3
+! میانگین وزن‌دار.
+? همان X، واریانس چند است؟
+= 21
+~ 100*0.3-9
+! `E[X²] = 30` منهای `3² = 9`.
+? `E[X] = 4`. مقدار `E[3X - 5]`؟
+= 7
+~ 3*4-5
+! خطی بودن امید ریاضی.
+? `Var(X) = 9`. انحراف معیار `2X + 1` چند است؟
+= 6
+~ (4*9)**0.5
+! واریانس ۴ برابر می‌شود (۳۶)، جذرش ۶. عدد ۱ اثری ندارد.
+? امید ریاضی جمع ۱۰ تاس؟
+= 35
+~ 3.5*10
+! `10 × 3.5`.
+? بلیت ۵ یورو؛ با احتمال ۰٫۰۱ جایزه‌ی ۳۰۰ یورو. امید سود خالص؟
+= -2
+~ 300*0.01-5
+! `300×0.01 - 5`.
+? X و Y مستقل با انحراف معیار ۳ و ۴. انحراف معیار `X + Y`؟
+= 5
+~ (9+16)**0.5
+! واریانس‌ها جمع می‌شوند: `√(9 + 16)`.
+
+@code c1 | امید و واریانس
+توزیع به شکل دیکشنری (مقدار به احتمال) است. تابع‌های `ev(dist)` و `var(dist)` را بنویس. اگر جمع احتمال‌ها ۱ نبود `ev` خطای `ValueError` بدهد.
+--- start
+import math
+
+def ev(dist):
+    return 0
+
+def var(dist):
+    return 0
+--- test
+t("ev({x: 1/6 for x in range(1, 7)})", 3.5)
+t("var({x: 1/6 for x in range(1, 7)})", 35/12)
+t("ev({-2: 5/6, 8: 1/6})", -1/3)
+raises("ev({1: 0.5, 2: 0.4})", ValueError)
+--- hint
+`sum(x * p for x, p in dist.items())` و برای واریانس `sum(x**2 * p ...) - ev(dist)**2`. جمع را با `math.isclose` بررسی کن.
+--- sol
+import math
+
+def ev(dist):
+    if not math.isclose(sum(dist.values()), 1):
+        raise ValueError("probabilities must add up to 1")
+    return sum(x * p for x, p in dist.items())
+
+def var(dist):
+    return sum(x ** 2 * p for x, p in dist.items()) - ev(dist) ** 2
+@code c2 | توزیع جمع دو تاس
+دیکشنری `dist` را بساز: هر جمع (۲ تا ۱۲) به احتمالش. با شمردن ۳۶ حالت.
+--- start
+dist = {}
+--- test
+t("len(dist)", 11)
+t("dist[7]", 1/6)
+t("dist[2]", 1/36)
+t("sum(dist.values())", 1)
+--- hint
+برای هر جفت: `dist[a + b] = dist.get(a + b, 0) + 1 / 36`.
+--- sol
+dist = {}
+for a in range(1, 7):
+    for b in range(1, 7):
+        dist[a + b] = dist.get(a + b, 0) + 1 / 36
+for s, p in dist.items():
+    print(s, "#" * round(p * 36))
+
+@@ s10 | st | توزیع‌های گسسته: برنولی، دوجمله‌ای، پواسون | Bernoulli, binomial and Poisson | 60
+# هدف این درس
+سه الگوی تکراری دنیا را می‌شناسی تا به‌جای شمردن هر بار از صفر، فرمول درست را برداری.
+
+# برنولی: یک بار، بله یا نه
+یک آزمایش با احتمال موفقیت p. مقدار ۱ (موفق) یا ۰.
+
+```math
+E[X] = p        Var(X) = p(1 - p)
+```
+
+مثال: کاربر روی تبلیغ کلیک می‌کند یا نه. دسته‌بندی دوتایی در ماشین لرنینگ همین است. واریانس در `p = 0.5` بیشترین است؛ یعنی بیشترین عدم قطعیت.
+
+# دوجمله‌ای: n بار مستقل، چند موفقیت؟
+```math
+P(X = k) = C(n, k) × pᵏ × (1 - p)ⁿ⁻ᵏ
+```
+
+سه تکه را بفهم، حفظ نکن:
+- `pᵏ`: احتمال k موفقیت
+- `(1-p)ⁿ⁻ᵏ`: احتمال بقیه‌ی شکست‌ها
+- `C(n, k)`: این k موفقیت در چند ترتیب مختلف می‌تواند رخ دهد
+
+مثال: آزمون ۵ سؤالی چهارگزینه‌ای، همه شانسی (`p = 0.25`). احتمال دقیقاً ۲ درست:
+`C(5,2) × 0.25² × 0.75³ = 10 × 0.0625 × 0.4219 ≈ 0.264`.
+
+```math
+E[X] = np        Var(X) = np(1 - p)
+```
+
+```py
+import math
+
+def binom(n, k, p):
+    return math.comb(n, k) * p**k * (1 - p)**(n - k)
+
+for k in range(6):
+    print(k, round(binom(5, k, 0.25), 3))
+print("3 or more:", round(sum(binom(5, k, 0.25) for k in range(3, 6)), 3))
+```
+```out
+0 0.237
+1 0.396
+2 0.264
+3 0.088
+4 0.015
+5 0.001
+3 or more: 0.104
+```
+
+شرط‌های استفاده: تعداد ثابت، هر بار فقط دو نتیجه، احتمال ثابت، **مستقل** بودن.
+
+```bars تعداد جواب درست در ۵ سؤال شانسی (احتمال)
+0=0.237
+1=0.396
+2=0.264
+3=0.088
+4=0.015
+5=0.001
+```
+
+# هندسی: تا اولین موفقیت چند بار؟
+```math
+P(X = k) = (1 - p)ᵏ⁻¹ × p        E[X] = 1/p
+```
+
+به‌طور متوسط چند بار تاس تا اولین ۶؟ `1 / (1/6) = 6`.
+
+# پواسون: چند رویداد در یک بازه؟
+وقتی رویدادها مستقل و با نرخ متوسط ثابت `λ` (لاندا) رخ می‌دهند: تعداد درخواست به سرور در ثانیه، تعداد تماس در ساعت.
+
+```math
+P(X = k) = λᵏ × e^(-λ) / k!        E[X] = Var(X) = λ
+```
+
+سروری به‌طور متوسط ۳ درخواست در ثانیه دارد. احتمال هیچ درخواست در یک ثانیه: `e⁻³ ≈ 0.05`. احتمال بیشتر از ۶ (که سرور تحمل نمی‌کند):
+
+```py
+import math
+
+def poisson(k, lam):
+    return lam**k * math.exp(-lam) / math.factorial(k)
+
+print(round(poisson(0, 3), 4))
+print(round(1 - sum(poisson(k, 3) for k in range(7)), 4))
+```
+```out
+0.0498
+0.0335
+```
+
+بازه را عوض کنی، λ هم متناسب عوض می‌شود: در ۲ ثانیه `λ = 6`.
+
+پواسون تقریب خوبی برای دوجمله‌ای است وقتی n بزرگ و p کوچک باشد، با `λ = np`.
+
+# کدام را انتخاب کنم؟
+| سؤال | توزیع |
+| یک بار: بله یا نه؟ | برنولی |
+| از n بار، چند موفقیت؟ | دوجمله‌ای |
+| چند بار تا اولین موفقیت؟ | هندسی |
+| چند رویداد در بازه‌ی زمان یا مکان؟ | پواسون |
+
+@en
+A **Bernoulli** variable is one yes/no trial. The **binomial** distribution counts the successes in n independent trials with the same probability p; its mean is np. The factor C(n, k) counts the different orders in which k successes can happen. The **geometric** distribution counts trials until the first success, on average 1/p. The **Poisson** distribution counts events in an interval when they happen independently at an average rate λ, for example requests per second; its mean and variance are both λ.
+
+@terms
+trial | یک بار آزمایش | /ˈtraɪəl/ | one repetition of an experiment
+success | موفقیت | /səkˈses/ | the outcome we count
+binomial | دوجمله‌ای | /baɪˈnəʊmiəl/ | counts successes in n trials
+geometric | هندسی | /ˌdʒiːəˈmetrɪk/ | counts trials until the first success
+rate | نرخ | /reɪt/ | the average number per interval
+interval | بازه | /ˈɪntəvl/ | a period of time or a region
+
+@quiz
+? سکه‌ی سالم ۴ بار. احتمال دقیقاً ۲ شیر؟
+= 0.375|3/8|6/16
+~ comb(4,2)/16
+! `6 × 1/16`.
+? ۲۰۰ کاربر، هر کدام با احتمال ۰٫۰۵ خرید می‌کند. انتظار چند خرید داریم؟
+= 10
+~ 200*0.05
+! `np`.
+? همان مثال، انحراف معیار تعداد خرید؟ (دو رقم)
+= 3.08
+~ (200*0.05*0.95)**0.5
+! `√(np(1-p)) = √9.5`.
+? احتمال قبولی در آزمونی ۰٫۴ است. به‌طور متوسط بعد از چند بار قبول می‌شوی (بارها مستقل)؟
+= 2.5
+~ 1/0.4
+! هندسی: `1/p`.
+? مرکز تماسی به‌طور متوسط ۲ تماس در دقیقه دارد. λ برای ۵ دقیقه؟
+= 10
+~ 2*5
+! نرخ با طول بازه متناسب است.
+? با λ=۲ احتمال دقیقاً ۰ تماس؟ (سه رقم)
+= 0.135
+~ exp(-2)
+! `e⁻²`.
+? از جعبه‌ای با ۱۰ کالا (۳ خراب)، ۴ کالا **بدون جایگذاری** برمی‌داریم. تعداد خراب‌ها دوجمله‌ای است؟
+- بله
+* نه، چون احتمال هر بار عوض می‌شود
+- نه، چون دو نتیجه ندارد
+! بارها مستقل نیستند. (با ترکیب‌ها حساب کن.)
+
+@code c1 | قبولی شانسی
+تابع `binom(n, k, p)` را بنویس و بعد `luck` را حساب کن: احتمال این‌که در آزمون ۱۰ سؤالی چهارگزینه‌ای، با جواب شانسی دست‌کم ۵ درست بزنی.
+--- start
+import math
+
+def binom(n, k, p):
+    return 0
+
+luck = 0
+--- test
+t("binom(5, 2, 0.25)", 0.263671875)
+t("binom(3, 0, 0.5)", 0.125)
+t("luck", 0.0781, 0.0002)
+--- hint
+«دست‌کم ۵» یعنی جمع `binom(10, k, 0.25)` برای k از ۵ تا ۱۰: `range(5, 11)`.
+--- sol
+import math
+
+def binom(n, k, p):
+    return math.comb(n, k) * p ** k * (1 - p) ** (n - k)
+
+luck = sum(binom(10, k, 0.25) for k in range(5, 11))
+print(round(luck, 4))
+@code c2 | ظرفیت سرور
+درخواست‌ها با نرخ متوسط ۸ در ثانیه (پواسون) می‌آیند. کوچک‌ترین `capacity` را پیدا کن که احتمال این‌که تعداد درخواست از آن **بیشتر** شود کمتر از ۰٫۰۱ باشد.
+--- start
+import math
+
+def poisson(k, lam):
+    return lam ** k * math.exp(-lam) / math.factorial(k)
+
+capacity = 0
+print(capacity)
+--- test
+t("capacity", 15)
+--- hint
+`total` را از `poisson(0, 8)` شروع کن. تا وقتی `1 - total >= 0.01` است، capacity را یکی زیاد کن و احتمال آن را به total اضافه کن.
+--- sol
+import math
+
+def poisson(k, lam):
+    return lam ** k * math.exp(-lam) / math.factorial(k)
+
+capacity = 0
+total = poisson(0, 8)
+while 1 - total >= 0.01:
+    capacity += 1
+    total += poisson(capacity, 8)
+print(capacity, 1 - total)
+
+@@ j6 | proj | پروژه‌ی واحد ۶: کیف پول هوشمند | Unit project: a smart wallet | 75
+# پروژه
+کلاسی می‌سازی که خرج‌ها را نگه می‌دارد، ورودی بد را رد می‌کند و گزارش آماری می‌دهد. شیءگرایی، خطایابی و آمار با هم.
+
+@code c1 | کلاس Wallet
+کلاس `Wallet` با این متدها:
+- `add(category, amount)`: خرج را اضافه کند. اگر مبلغ صفر یا منفی بود `ValueError`.
+- `total(category=None)`: جمع یک دسته، یا همه اگر None.
+- `share()`: دیکشنری دسته به درصد از کل، گرد به یک رقم.
+- `unusual(k=2)`: لیست خرج‌هایی که بیشتر از `mean + k × sd` (انحراف معیار جامعه) هستند.
+- `len(wallet)` تعداد خرج‌ها را بدهد (متد `__len__`).
+--- start
+class Wallet:
+    def __init__(self):
+        self.items = []
+--- test
+exec("w = Wallet()\nfor c, a in [('food', 10), ('food', 12), ('bus', 8), ('food', 10), ('bus', 10), ('laptop', 200)]: w.add(c, a)", ns)
+t("w.total()", 250)
+t('w.total("bus")', 18)
+t('w.total("nothing")', 0)
+t("w.share()", {"food": 12.8, "bus": 7.2, "laptop": 80.0})
+t("w.unusual()", [200])
+t("len(w)", 6)
+raises('w.add("x", -5)', ValueError)
+t("len(w)", 6)
+--- hint
+هر خرج را به شکل تاپل `(category, amount)` در `self.items` نگه دار. برای `share` اول مجموعه‌ی دسته‌ها را به ترتیب بساز و از خود `self.total(c)` استفاده کن. `__len__` فقط `return len(self.items)`.
+--- sol
+class Wallet:
+    def __init__(self):
+        self.items = []
+
+    def __len__(self):
+        return len(self.items)
+
+    def add(self, category, amount):
+        if amount <= 0:
+            raise ValueError("amount must be positive")
+        self.items.append((category, amount))
+
+    def total(self, category=None):
+        return sum(a for c, a in self.items if category is None or c == category)
+
+    def share(self):
+        everything = self.total()
+        cats = {c for c, a in self.items}
+        return {c: round(self.total(c) / everything * 100, 1) for c in cats}
+
+    def unusual(self, k=2):
+        amounts = [a for c, a in self.items]
+        mean = sum(amounts) / len(amounts)
+        sd = (sum((a - mean) ** 2 for a in amounts) / len(amounts)) ** 0.5
+        return [a for a in amounts if a > mean + k * sd]
+
+@@ t6 | test | آزمون واحد ۶ | Unit test 6 | 30
+@quiz
+? `{"a": 1}["b"]` چه خطایی می‌دهد؟
+* `KeyError`
+- `IndexError`
+- `NameError`
+! کلید b نیست. `get` راه امن است.
+? در `try: x = int("7")` و `except ValueError: x = 0` و `else: x += 1` مقدار نهایی x؟
+= 8
+! خطایی نبود، پس else اجرا شد.
+? `except:` بدون نوع چرا بد است؟
+- کند است
+* ایرادهای پیش‌بینی‌نشده را هم پنهان می‌کند
+- در پایتون مجاز نیست
+! فقط خطایی را بگیر که انتظارش را داری.
+? متد `fit` در آخرش `return self` می‌نویسد. فایده؟
+* می‌شود نوشت `Model().fit(x).predict(y)`
+- سریع‌تر است
+- لازم است وگرنه خطا می‌دهد
+! به این «زنجیر کردن» می‌گویند.
+? `obj.area` بدون پرانتز، وقتی area یک متد است چه می‌دهد؟
+- مساحت را
+* خود متد را، بدون اجرا
+- `None`
+! برای اجرا پرانتز لازم است.
+? X برابر ۱، ۲، ۳ با احتمال‌های ۰٫۲، ۰٫۵، ۰٫۳. `E[X]`؟
+= 2.1
+~ 0.2+1.0+0.9
+! `0.2 + 1.0 + 0.9`.
+? در ۳ پرتاب تاس، احتمال دقیقاً یک بار ۶؟ (سه رقم)
+= 0.347|0.35|75/216
+~ 3*(1/6)*(5/6)**2
+! `3 × 1/6 × (5/6)²`.
+? میانگین یک متغیر پواسون ۹ است. انحراف معیارش؟
+= 3
+~ 9**0.5
+! واریانس هم ۹ است.
+? X و Y مستقل، `Var(X) = 5`، `Var(Y) = 3`. مقدار `Var(X - Y)`؟
+= 8
+~ 5+3
+! `Var(-Y) = (-1)² Var(Y)`، پس در تفاضل هم **جمع** می‌شوند.
+@code c1 | صف
+کلاس `Queue`: `push(x)` به آخر اضافه کند، `pop()` اولین را بردارد و برگرداند (اگر خالی بود `IndexError`)، و `size()`.
+--- start
+class Queue:
+    pass
+--- test
+exec("q = Queue()\nq.push(1)\nq.push(2)\nq.push(3)", ns)
+t("(q.pop(), q.pop(), q.size())", (1, 2, 1))
+raises("Queue().pop()", IndexError)
+--- hint
+`self.items.pop(0)` خودش برای لیست خالی `IndexError` می‌دهد.
+--- sol
+class Queue:
+    def __init__(self):
+        self.items = []
+
+    def push(self, x):
+        self.items.append(x)
+
+    def pop(self):
+        return self.items.pop(0)
+
+    def size(self):
+        return len(self.items)
+@code c2 | کنترل کیفیت
+احتمال خرابی هر قطعه ۰٫۰۲ است. `p` احتمال این‌که در ۵۰ قطعه **حداکثر ۲** خرابی باشد.
+--- start
+import math
+p = 0
+--- test
+t("p", 0.9216, 0.0002)
+--- hint
+جمع دوجمله‌ای برای k برابر ۰، ۱، ۲.
+--- sol
+import math
+p = sum(math.comb(50, k) * 0.02 ** k * 0.98 ** (50 - k) for k in range(3))
+print(p)
