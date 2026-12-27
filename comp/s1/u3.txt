@@ -1,0 +1,866 @@
+# واحد ۳ | مجموعه‌های داده و شکل توزیع | Week 3: Collections and the shape of data
+
+@@ p7 | py | لیست‌ها | Lists | 60
+# هدف این درس
+چندین مقدار را در یک متغیر نگه می‌داری، تغییر می‌دهی، مرتب می‌کنی و از یک دام معروف دور می‌مانی.
+
+# ساختن و خواندن
+```py
+scores = [18, 15, 20, 12]
+print(scores[0], scores[-1])
+print(scores[1:3])
+print(len(scores), sum(scores), max(scores))
+print(15 in scores)
+```
+```out
+18 12
+[15, 20]
+4 65 20
+True
+```
+
+شماره‌ها مثل متن از صفر شروع می‌شوند. اگر سراغ خانه‌ای بروی که نیست:
+
+```py err
+scores = [18, 15, 20, 12]
+print(scores[4])
+```
+```out
+IndexError: list index out of range
+```
+
+چهار خانه یعنی شماره‌های ۰ تا ۳. به این «اشتباه یکی کم یا زیاد» (off-by-one) می‌گویند.
+
+# لیست برخلاف متن عوض می‌شود
+```py
+a = [3, 1, 2]
+a[0] = 10
+a.append(7)
+a.insert(1, 99)
+print(a)
+last = a.pop()
+a.remove(99)
+print(a, last)
+a.extend([5, 6])
+print(a)
+```
+```out
+[10, 99, 1, 2, 7]
+[10, 1, 2] 7
+[10, 1, 2, 5, 6]
+```
+
+| کار | دستور |
+| اضافه به آخر | `a.append(x)` |
+| اضافه در جای i | `a.insert(i, x)` |
+| برداشتن آخری (و گرفتنش) | `a.pop()` |
+| حذف اولین x | `a.remove(x)` |
+| چسباندن لیست دیگر | `a.extend(b)` |
+
+# مرتب کردن
+```py
+a = [3, 1, 2]
+b = sorted(a)
+print(a, b)
+a.sort(reverse=True)
+print(a)
+```
+```out
+[3, 1, 2] [1, 2, 3]
+[3, 2, 1]
+```
+
+- `sorted(a)` لیست **تازه** می‌دهد و a دست نمی‌خورد.
+- `a.sort()` خود a را عوض می‌کند و `None` برمی‌گرداند. پس `a = a.sort()` لیستت را نابود می‌کند!
+
+مرتب کردن با معیار دلخواه:
+
+```py
+words = ["banana", "fig", "apple"]
+print(sorted(words, key=len))
+```
+```out
+['fig', 'apple', 'banana']
+```
+
+# دام معروف: دو اسم برای یک لیست
+```py
+a = [1, 2, 3]
+b = a
+b.append(4)
+print(a)
+c = a.copy()
+c.append(5)
+print(a, c)
+```
+```out
+[1, 2, 3, 4]
+[1, 2, 3, 4] [1, 2, 3, 4, 5]
+```
+
+`b = a` لیست را کپی **نمی‌کند**؛ فقط اسم دوم روی همان لیست می‌گذارد. هر تغییری با یک اسم، با اسم دیگر هم دیده می‌شود. برای نسخه‌ی جدا از `a.copy()` یا `a[:]` استفاده کن.
+
+# لیست از لیست‌ها
+```py
+matrix = [[1, 2, 3],
+          [4, 5, 6]]
+print(matrix[1][2])
+for row in matrix:
+    print(sum(row))
+```
+```out
+6
+6
+15
+```
+
+`matrix[1]` سطر دوم و `[2]` خانه‌ی سوم آن. ماتریس در گام ۲ و جدول داده در گام ۳ همین شکل‌اند.
+
+:::warn هنگام حلقه چیزی از همان لیست حذف نکن
+شماره‌ها جابه‌جا می‌شوند و بعضی خانه‌ها جا می‌مانند. به‌جایش لیست تازه بساز.
+:::
+
+@en
+A **list** holds many values in order. Indexes start at 0 and end at `len(a) - 1`. Lists are **mutable**: you can change, add and remove items. `sorted(a)` returns a new list, while `a.sort()` changes the list itself and returns `None`. Be careful: `b = a` does not copy a list; both names point to the same list. Use `a.copy()` when you need an independent one. A list can contain lists, which is how we write a table or a matrix.
+
+@terms
+list | فهرست، لیست | /lɪst/ | an ordered, changeable collection
+mutable | تغییرپذیر | /ˈmjuːtəbl/ | can be changed after it is made
+append | به آخر اضافه کردن | /əˈpend/ | to add at the end
+reference | ارجاع | /ˈrefrəns/ | a name that points to an object
+copy | نسخه‌ی جدا | /ˈkɒpi/ | an independent duplicate
+matrix | ماتریس | /ˈmeɪtrɪks/ | a table of numbers in rows and columns
+
+@quiz
+? `a = [5, 8, 2]`. مقدار `a[len(a) - 1]` چند است؟
+= 2
+~ [5,8,2][2]
+! آخرین شماره همیشه یکی کمتر از طول است.
+? بعد از `a = [1, 2]`، `b = a`، `b[0] = 9` مقدار `a` چیست؟
+- `[1, 2]`
+* `[9, 2]`
+- خطا
+! هر دو اسم روی یک لیست‌اند.
+? بعد از `a = [3, 1, 2]` و `a = a.sort()` مقدار a چیست؟
+- `[1, 2, 3]`
+* `None`
+- `[3, 1, 2]`
+! `sort()` خود لیست را مرتب می‌کند ولی چیزی برنمی‌گرداند.
+? `[1, 2] + [3]` چیست؟
+* `[1, 2, 3]`
+- `[1, 2, [3]]`
+- خطا
+! `+` دو لیست را به هم می‌چسباند و لیست تازه می‌سازد.
+? بعد از `a = [1, 2]` و `a.append([3, 4])` مقدار `len(a)` چند است؟
+= 3
+! کل لیست `[3, 4]` یک عضو شد. برای اضافه شدن تک‌تک، `extend` لازم است.
+? `m = [[1, 2], [3, 4], [5, 6]]`. مقدار `m[2][0]` چند است؟
+= 5
+~ [[1,2],[3,4],[5,6]][2][0]
+! سطر سوم، خانه‌ی اول.
+
+@code c1 | فقط قبول‌ها
+از `scores` لیست تازه‌ی `passed` را بساز که فقط نمره‌های ۱۰ به بالا را، از بزرگ به کوچک، داشته باشد. خود `scores` نباید عوض شود.
+--- start
+scores = [12, 7, 19, 9.5, 15, 10]
+passed = []
+print(passed)
+--- test
+t("passed", [19, 15, 12, 10])
+t("scores", [12, 7, 19, 9.5, 15, 10])
+--- hint
+حلقه بزن و با `append` قبول‌ها را اضافه کن، بعد `passed.sort(reverse=True)`.
+--- sol
+scores = [12, 7, 19, 9.5, 15, 10]
+passed = []
+for s in scores:
+    if s >= 10:
+        passed.append(s)
+passed.sort(reverse=True)
+print(passed)
+@code c2 | میانگین متحرک
+میانگین متحرک ۳تایی، نوسان داده را کم می‌کند: میانگین خانه‌های ۰ تا ۲، بعد ۱ تا ۳، و همین‌طور. نتیجه را در `smooth` بگذار.
+--- start
+data = [3, 6, 9, 6, 3, 0]
+smooth = []
+print(smooth)
+--- test
+t("smooth", [6.0, 7.0, 6.0, 3.0])
+--- hint
+`for i in range(len(data) - 2)` و در هر دور `data[i:i + 3]` را جمع و بر ۳ تقسیم کن.
+--- sol
+data = [3, 6, 9, 6, 3, 0]
+smooth = []
+for i in range(len(data) - 2):
+    smooth.append(sum(data[i:i + 3]) / 3)
+print(smooth)
+@code c3 | ترانهاده‌ی ماتریس
+سطرها را ستون کن. `m` دو سطر و سه ستون دارد؛ `tr` باید سه سطر و دو ستون داشته باشد.
+--- start
+m = [[1, 2, 3],
+     [4, 5, 6]]
+tr = []
+print(tr)
+--- test
+t("tr", [[1, 4], [2, 5], [3, 6]])
+if "[1, 4]" in src: raise Fail("با حلقه بساز، نه با نوشتن جواب.")
+--- hint
+حلقه‌ی بیرونی روی ستون‌ها (`range(3)`)، داخلش یک سطر خالی بساز و از هر سطر m خانه‌ی همان ستون را اضافه کن.
+--- sol
+m = [[1, 2, 3],
+     [4, 5, 6]]
+tr = []
+for col in range(len(m[0])):
+    new_row = []
+    for row in m:
+        new_row.append(row[col])
+    tr.append(new_row)
+print(tr)
+
+@@ p8 | py | دیکشنری، مجموعه، تاپل | Dictionaries, sets and tuples | 60
+# هدف این درس
+یاد می‌گیری داده را با «کلید» پیدا کنی، تکراری‌ها را حذف کنی و بدانی کدام ساختار کجا خوب است.
+
+# دیکشنری: کلید به مقدار
+مثل فرهنگ لغت: کلمه را می‌دهی، معنی را می‌گیری.
+
+```py
+person = {"name": "Ada", "age": 36}
+print(person["name"])
+person["age"] = 37
+person["city"] = "London"
+print(person)
+print(len(person), "age" in person)
+```
+```out
+Ada
+{'name': 'Ada', 'age': 37, 'city': 'London'}
+3 True
+```
+
+کلیدی که نیست، خطا می‌دهد؛ `get` راه امن است:
+
+```py err
+prices = {"tea": 2, "coffee": 3}
+print(prices.get("juice"))
+print(prices.get("juice", 0))
+print(prices["juice"])
+```
+```out
+None
+0
+KeyError: 'juice'
+```
+
+# قدم زدن روی دیکشنری
+```py
+prices = {"tea": 2, "coffee": 3}
+for item, price in prices.items():
+    print(f"{item} costs {price}")
+print(list(prices.keys()), list(prices.values()))
+```
+```out
+tea costs 2
+coffee costs 3
+['tea', 'coffee'] [2, 3]
+```
+
+`for x in prices` فقط روی **کلیدها** می‌رود.
+
+# الگوی شمردن (خیلی مهم)
+```py
+text = "banana"
+counts = {}
+for ch in text:
+    counts[ch] = counts.get(ch, 0) + 1
+print(counts)
+```
+```out
+{'b': 1, 'a': 3, 'n': 2}
+```
+
+`counts.get(ch, 0)` یعنی «اگر قبلاً دیده‌ای تعدادش، وگرنه صفر». این همان جدول فراوانی درس آمار است.
+
+# الگوی گروه‌بندی
+```py
+rows = [("Berlin", 5), ("Munich", 3), ("Berlin", 7)]
+groups = {}
+for city, value in rows:
+    groups.setdefault(city, []).append(value)
+print(groups)
+```
+```out
+{'Berlin': [5, 7], 'Munich': [3]}
+```
+
+`setdefault` اگر کلید نبود، آن را با لیست خالی می‌سازد. همین کار را در گام ۳ با `groupby` پانداس می‌کنی.
+
+# مجموعه: بدون تکرار
+```py
+a = {1, 2, 3, 3, 2}
+b = {3, 4}
+print(a)
+print(a & b, a | b, a - b)
+print(len(set("mississippi")))
+```
+```out
+{1, 2, 3}
+{3} {1, 2, 3, 4} {1, 2}
+4
+```
+
+`&` اشتراک، `|` اجتماع، `-` تفاضل. ترتیب ندارد، پس `a[0]` معنی ندارد. مجموعه‌ی خالی `set()` است، چون `{}` دیکشنری خالی است.
+
+# تاپل: بسته‌ی ثابت
+```py
+point = (3, 5)
+x, y = point
+print(x + y)
+low, *rest = [1, 2, 3, 4]
+print(low, rest)
+```
+```out
+8
+1 [2, 3, 4]
+```
+
+تاپل مثل لیست است ولی عوض نمی‌شود. برای چیزهایی که با هم معنی دارند، مثل مختصات. چون تغییرناپذیر است، می‌تواند **کلید دیکشنری** باشد؛ لیست نمی‌تواند.
+
+# کدام را کجا؟
+| ساختار | ترتیب | تکرار | تغییر | بهترین کاربرد |
+| `list` | بله | بله | بله | دنباله‌ی داده‌ها |
+| `tuple` | بله | بله | نه | یک رکورد ثابت |
+| `dict` | ترتیب ورود | کلید نه | بله | جست‌وجو با کلید |
+| `set` | نه | نه | بله | عضویت و حذف تکرار |
+
+:::tip سرعت
+`x in my_list` باید یکی‌یکی بگردد، ولی `x in my_set` و کلید دیکشنری تقریباً فوری پیدا می‌شوند، حتی با میلیون‌ها عضو. چرایش را در واحد ۸ می‌بینی.
+:::
+
+@en
+A **dictionary** maps keys to values: `prices["tea"]`. Asking for a missing key raises a `KeyError`, but `get()` returns a default. Counting with `counts[x] = counts.get(x, 0) + 1` is a pattern you will use all the time. A **set** keeps only unique items and is very fast for membership tests. A **tuple** is like a list that cannot change, so it can be a dictionary key. Choose the structure that fits the question you want to ask of the data.
+
+@terms
+dictionary | دیکشنری | /ˈdɪkʃənri/ | a collection of key-value pairs
+key | کلید | /kiː/ | what you use to look up a value
+set | مجموعه | /set/ | a collection without duplicates
+tuple | تاپل | /ˈtjuːpl/ | an ordered collection that cannot change
+unpacking | باز کردن بسته | /ʌnˈpækɪŋ/ | giving names to the parts of a collection
+duplicate | تکراری | /ˈdjuːplɪkət/ | a second copy of the same thing
+
+@quiz
+? `d = {"a": 1, "b": 2}`. نتیجه‌ی `d.get("c", 5)` چند است؟
+= 5
+~ {"a":1,"b":2}.get("c",5)
+! کلید c نیست، پس مقدار پیش‌فرض برمی‌گردد. d عوض نمی‌شود.
+? `len({"x": 1, "y": 2, "x": 3})` چند است؟
+= 2
+! کلید تکراری نداریم؛ مقدار x در آخر ۳ می‌شود.
+? `len(set([1, 1, 2, 5, 5, 5]))` چند است؟
+= 3
+~ len(set([1,1,2,5,5,5]))
+! مقدارهای متفاوت: ۱، ۲، ۵.
+? کدام می‌تواند کلید دیکشنری باشد؟
+- `[1, 2]`
+* `(1, 2)`
+- `{1, 2}`
+! کلید باید تغییرناپذیر باشد.
+? `{1, 2, 3} & {2, 3, 4}` چیست؟
+* `{2, 3}`
+- `{1, 2, 3, 4}`
+- `{1, 4}`
+! `&` اشتراک است: عضوهایی که در هر دو هستند.
+? برای بررسی میلیون‌ها بار «آیا این شناسه قبلاً دیده شده؟» بهترین ساختار؟
+- `list`
+* `set`
+- `tuple`
+! جست‌وجو در مجموعه تقریباً ثابت و سریع است.
+
+@code c1 | شمارش کلمه‌ها
+یک جمله بگیر و دیکشنری `counts` را بساز که تعداد هر کلمه را (کوچک‌شده) بدهد. بعد پرتکرارترین کلمه را در `top` بگذار.
+--- start in=the cat and the dog and The bird
+text = input()
+counts = {}
+top = ""
+print(counts, top)
+--- test
+t("counts", {"the": 3, "cat": 1, "and": 2, "dog": 1, "bird": 1})
+t("top", "the")
+--- hint
+`for w in text.lower().split():` و الگوی شمردن. برای top روی `counts.items()` بگرد و بزرگ‌ترین را نگه دار، یا `max(counts, key=counts.get)`.
+--- sol
+text = input()
+counts = {}
+for w in text.lower().split():
+    counts[w] = counts.get(w, 0) + 1
+top = max(counts, key=counts.get)
+print(counts, top)
+@code c2 | میانگین هر گروه
+`rows` نمره‌ی دانشجوها در هر درس است. دیکشنری `avg` را بساز: درس به میانگین نمره.
+--- start
+rows = [("math", 18), ("python", 20), ("math", 12), ("python", 17), ("python", 14)]
+avg = {}
+print(avg)
+--- test
+t("avg", {"math": 15.0, "python": 17.0})
+--- hint
+اول با `setdefault` گروه‌بندی کن، بعد برای هر گروه `sum(v) / len(v)`.
+--- sol
+rows = [("math", 18), ("python", 20), ("math", 12), ("python", 17), ("python", 14)]
+groups = {}
+for course, grade in rows:
+    groups.setdefault(course, []).append(grade)
+avg = {}
+for course, values in groups.items():
+    avg[course] = sum(values) / len(values)
+print(avg)
+@code c3 | مهارت‌های کم
+آگهی شغلی مهارت‌های `needed` را می‌خواهد و تو `have` را داری. لیست مرتب (الفبایی) `missing` و عدد `match` (درصد مهارت‌هایی که داری از خواسته‌ها، گرد به عدد صحیح) را بساز.
+--- start
+needed = ["python", "sql", "docker", "git", "pytorch"]
+have = ["git", "python", "excel"]
+missing = []
+match = 0
+--- test
+t("missing", ["docker", "pytorch", "sql"])
+t("match", 40)
+--- hint
+`set(needed) - set(have)` و `set(needed) & set(have)`. برای مرتب کردن `sorted(...)`.
+--- sol
+needed = ["python", "sql", "docker", "git", "pytorch"]
+have = ["git", "python", "excel"]
+missing = sorted(set(needed) - set(have))
+match = round(len(set(needed) & set(have)) / len(needed) * 100)
+print(missing, match)
+
+@@ p9 | py | ساختن سریع لیست و داده‌های تودرتو | Comprehensions and nested data | 50
+# هدف این درس
+کد کوتاه و خوانا به سبک پایتون می‌نویسی و با داده‌ی واقعی (لیستی از دیکشنری‌ها) کار می‌کنی.
+
+# از حلقه به comprehension
+این دو یک کار می‌کنند:
+
+```py
+squares = []
+for x in range(5):
+    squares.append(x ** 2)
+print(squares)
+print([x ** 2 for x in range(5)])
+```
+```out
+[0, 1, 4, 9, 16]
+[0, 1, 4, 9, 16]
+```
+
+این‌طور بخوان: «`x ** 2` را بگیر، **برای** هر x در range(5)». شکل کلی:
+
+```math
+[ expression  for item in sequence  if condition ]
+```
+
+```py
+nums = [4, -1, 7, -3, 10]
+print([n for n in nums if n > 0])
+print([n if n > 0 else 0 for n in nums])
+```
+```out
+[4, 7, 10]
+[4, 0, 7, 0, 10]
+```
+
+دقت کن: `if` **آخر** برای حذف کردن است و طول را کم می‌کند. `if ... else` **اول** برای تبدیل کردن است و طول ثابت می‌ماند.
+
+# برای دیکشنری و مجموعه هم هست
+```py
+words = ["data", "model", "ai"]
+print({w: len(w) for w in words})
+print(sum(len(w) for w in words))
+```
+```out
+{'data': 4, 'model': 5, 'ai': 2}
+11
+```
+
+خط آخر بدون کروشه است: مقدارها یکی‌یکی ساخته و همان لحظه جمع می‌شوند، بدون این‌که لیستی در حافظه بماند.
+
+# any و all
+```py
+scores = [12, 18, 9]
+print(any(s < 10 for s in scores))
+print(all(s < 20 for s in scores))
+```
+```out
+True
+True
+```
+
+# داده‌ی واقعی چه شکلی است؟
+بیشتر داده‌هایی که از اینترنت می‌گیری لیستی از دیکشنری‌هاست:
+
+```py
+people = [
+    {"name": "Ada", "age": 36, "skills": ["math", "logic"]},
+    {"name": "Alan", "age": 41, "skills": ["logic"]},
+    {"name": "Grace", "age": 29, "skills": ["cobol", "math", "navy"]},
+]
+print(people[0]["skills"][1])
+print([p["name"] for p in people if p["age"] > 30])
+print(sorted(p["age"] for p in people))
+oldest = max(people, key=lambda p: p["age"])
+print(oldest["name"])
+for p in sorted(people, key=lambda p: len(p["skills"]), reverse=True):
+    print(p["name"], len(p["skills"]))
+```
+```out
+logic
+['Ada', 'Alan']
+[29, 36, 41]
+Alan
+Grace 3
+Ada 2
+Alan 1
+```
+
+`people[0]["skills"][1]` را از چپ بخوان: نفر اول، بعد مهارت‌هایش، بعد دومی. `lambda p: p["age"]` یک تابع کوچک یک‌خطی است: «p را بگیر، سنش را بده». در واحد ۴ کامل می‌خوانی.
+
+:::tip کی استفاده نکنی؟
+اگر comprehension بیشتر از یک خط شد یا دو حلقه و دو شرط داشت، حلقه‌ی معمولی بنویس. خوانا بودن از کوتاه بودن مهم‌تر است.
+:::
+
+@en
+A **list comprehension** builds a list in one readable line: `[x**2 for x in nums if x > 0]`. An `if` at the end filters items; `a if cond else b` at the start transforms them. The same idea works for dictionaries and sets. Without brackets, inside `sum()` or `any()`, it becomes a generator that uses almost no memory. Real data is often a list of dictionaries, and `key=` tells `sorted()`, `min()` and `max()` what to compare.
+
+@terms
+comprehension | ساخت فشرده | /ˌkɒmprɪˈhenʃn/ | a short way to build a collection
+filter | صاف کردن، جدا کردن | /ˈfɪltə/ | to keep only some items
+transform | تبدیل | /trænsˈfɔːm/ | to change every item
+nested | تودرتو | /ˈnestɪd/ | one inside another
+record | رکورد | /ˈrekɔːd/ | the data about one thing or person
+
+@quiz
+? `[x * 2 for x in [1, 2, 3]]` چیست؟
+* `[2, 4, 6]`
+- `[1, 2, 3, 1, 2, 3]`
+- `12`
+! هر عضو جدا دو برابر می‌شود.
+? `len([n for n in range(10) if n % 3 == 0])` چند است؟
+= 4
+~ len([n for n in range(10) if n % 3 == 0])
+! ۰، ۳، ۶، ۹. صفر هم بر ۳ بخش‌پذیر است.
+? `sum(1 for s in [5, 12, 8, 15] if s >= 10)` چند است؟
+= 2
+~ sum(1 for s in [5, 12, 8, 15] if s >= 10)
+! الگوی شمردن: برای هر عضو قبول‌شده یک ۱ جمع می‌شود.
+? `[1 if x > 2 else 0 for x in [1, 3, 2, 5]]` چیست؟
+- `[3, 5]`
+* `[0, 1, 0, 1]`
+- `[1, 1]`
+! این شکل تبدیل می‌کند، حذف نمی‌کند.
+? `d = {"a": [1, 2], "b": [3]}`. مقدار `d["a"][1]` چند است؟
+= 2
+! اول لیست کلید a، بعد خانه‌ی دوم.
+
+@code c1 | سه لیست در سه خط
+با comprehension بساز: `caps` همه‌ی کلمه‌ها با حروف بزرگ؛ `long` کلمه‌های بیشتر از ۴ حرف؛ `size` دیکشنری کلمه به طول.
+--- start
+words = ["data", "python", "ai", "model"]
+caps = []
+long = []
+size = {}
+--- test
+t("caps", ["DATA", "PYTHON", "AI", "MODEL"])
+t("long", ["python", "model"])
+t("size", {"data": 4, "python": 6, "ai": 2, "model": 5})
+uses("ListComp", "با comprehension بنویس.")
+--- hint
+`[w.upper() for w in words]`، `[w for w in words if len(w) > 4]`، `{w: len(w) for w in words}`.
+--- sol
+words = ["data", "python", "ai", "model"]
+caps = [w.upper() for w in words]
+long = [w for w in words if len(w) > 4]
+size = {w: len(w) for w in words}
+@code c2 | شهرهای گران
+از `flats` این‌ها را بساز: `cheap` لیست شهر آپارتمان‌های زیر ۱۰۰۰ یورو (به ترتیب خود داده)، و `best` شهری که قیمت هر متر مربعش از همه کمتر است.
+--- start
+flats = [
+    {"city": "Munich", "rent": 1500, "size": 60},
+    {"city": "Leipzig", "rent": 600, "size": 65},
+    {"city": "Berlin", "rent": 1100, "size": 50},
+    {"city": "Dresden", "rent": 640, "size": 80},
+]
+cheap = []
+best = ""
+--- test
+t("cheap", ["Leipzig", "Dresden"])
+t("best", "Dresden")
+--- hint
+برای best از `min(flats, key=lambda f: f["rent"] / f["size"])` استفاده کن و بعد کلید city را بگیر.
+--- sol
+flats = [
+    {"city": "Munich", "rent": 1500, "size": 60},
+    {"city": "Leipzig", "rent": 600, "size": 65},
+    {"city": "Berlin", "rent": 1100, "size": 50},
+    {"city": "Dresden", "rent": 640, "size": 80},
+]
+cheap = [f["city"] for f in flats if f["rent"] < 1000]
+best = min(flats, key=lambda f: f["rent"] / f["size"])["city"]
+print(cheap, best)
+
+@@ s4 | st | شکل توزیع، هیستوگرام و نمره‌ی z | Shape, histograms and z-scores | 55
+# هدف این درس
+شکل داده را می‌خوانی و می‌توانی دو عدد از دو مقیاس متفاوت را منصفانه مقایسه کنی.
+
+# هیستوگرام
+برای داده‌ی پیوسته، بازه را به چند **دسته** (bin) تقسیم می‌کنیم و می‌شماریم در هر دسته چند داده هست.
+
+```bars زمان رسیدن ۴۰ نفر به محل کار (دقیقه)
+0-10=3
+10-20=9
+20-30=14
+30-40=8
+40-50=4
+50-60=2
+```
+
+فرق با نمودار میله‌ای: در هیستوگرام محور افقی **عددی و پیوسته** است و ترتیب دسته‌ها معنی دارد. پهنای دسته مهم است؛ خیلی پهن شکل را پنهان می‌کند و خیلی باریک پر از نوسان می‌شود. چند پهنا را امتحان کن.
+
+یک هیستوگرام متنی با چیزهایی که بلدی:
+
+```py
+data = [12, 25, 27, 31, 8, 22, 29, 18, 24, 41, 26, 15, 33, 21, 55]
+for start in range(0, 60, 10):
+    n = sum(1 for x in data if start <= x < start + 10)
+    print(f"{start:2}-{start + 10:2} {'#' * n}")
+```
+```out
+ 0-10 #
+10-20 ###
+20-30 #######
+30-40 ##
+40-50 #
+50-60 #
+```
+
+# شکل‌ها
+- **متقارن**: دو طرف شبیه هم. میانگین و میانه نزدیک هم‌اند. مثل قد آدم‌ها.
+- **چوله به راست** (right-skewed): دُم بلند سمت مقدارهای بزرگ. میانگین > میانه. مثل درآمد.
+- **چوله به چپ** (left-skewed): دُم بلند سمت مقدارهای کوچک. میانگین < میانه. مثل نمره‌ی یک امتحان آسان.
+- **دو قله‌ای** (bimodal): معمولاً یعنی دو گروه متفاوت با هم قاطی شده‌اند. مثلاً زمان ناهار و شام در یک رستوران.
+
+:::tip اسم چولگی از دُم می‌آید
+«چوله به راست» یعنی **دُم** سمت راست است، نه تپه‌ی اصلی.
+:::
+
+# نمره‌ی z: چند انحراف معیار از میانگین؟
+```math
+z = (x - mean) / sd
+```
+
+علی در ریاضی ۱۵ گرفت (میانگین کلاس ۱۲، انحراف معیار ۲) و در فیزیک ۱۶ (میانگین ۱۵، انحراف معیار ۴). کدام نتیجه‌ی بهتری نسبت به کلاس است؟
+- ریاضی: `(15 - 12) / 2 = 1.5`
+- فیزیک: `(16 - 15) / 4 = 0.25`
+
+ریاضی، با این‌که عددش کوچک‌تر است. `z` واحد ندارد، پس همه‌چیز را قابل مقایسه می‌کند. مثبت یعنی بالای میانگین، منفی یعنی پایین، صفر یعنی خود میانگین.
+
+# استانداردسازی
+اگر **همه‌ی** داده‌ها را به z تبدیل کنی، میانگین ۰ و انحراف معیار ۱ می‌شود، ولی **شکل توزیع عوض نمی‌شود** (چوله، چوله می‌ماند).
+
+```py
+import statistics as st
+data = [10, 12, 14, 16, 18]
+m, s = st.mean(data), st.pstdev(data)
+z = [(x - m) / s for x in data]
+print([round(v, 2) for v in z])
+print(round(st.mean(z), 6), round(st.pstdev(z), 6))
+```
+```out
+[-1.41, -0.71, 0.0, 0.71, 1.41]
+0.0 1.0
+```
+
+در ماشین لرنینگ (گام ۴) این کار اسمش `StandardScaler` است. اگر یک ستون «سن» (۰ تا ۱۰۰) و دیگری «درآمد» (۰ تا ۱۰۰۰۰۰) باشد، بعضی مدل‌ها فقط درآمد را می‌بینند؛ با z هر دو هم‌وزن می‌شوند.
+
+# چند درصد داده‌ها نزدیک میانگین‌اند؟
+برای **هر** توزیعی، قضیه‌ی چبیشف می‌گوید دست‌کم `1 - 1/k²` داده‌ها در فاصله‌ی k انحراف معیار از میانگین‌اند (برای k بزرگ‌تر از ۱). یعنی با k=۲ دست‌کم ۷۵٪ و با k=۳ دست‌کم ۸۹٪. برای توزیع زنگوله‌ای این عددها خیلی بیشتر است (۹۵٪ و ۹۹٫۷٪) که در درس توزیع نرمال می‌بینی.
+
+# صدک (percentile)
+صدک ۹۰ یعنی مقداری که ۹۰٪ داده‌ها از آن کمتر یا مساوی‌اند. میانه صدک ۵۰ و Q1 صدک ۲۵ است. در کلاد زیاد می‌شنوی «زمان پاسخ p95 برابر ۲۰۰ میلی‌ثانیه»: یعنی ۹۵٪ درخواست‌ها سریع‌تر از این بوده‌اند.
+
+@en
+A **histogram** groups continuous data into bins and shows how many values fall in each. The shape matters: in a right-skewed distribution the long tail is on the right and the mean is larger than the median. Two peaks often mean that two different groups are mixed. A **z-score** tells you how many standard deviations a value is from the mean, so you can compare results measured on different scales. Standardising the data gives mean 0 and standard deviation 1, but it does not change the shape.
+
+@terms
+histogram | هیستوگرام | /ˈhɪstəɡræm/ | bars showing how many values are in each bin
+bin | دسته، بازه | /bɪn/ | one interval of a histogram
+skewed | چوله، کج | /skjuːd/ | with a longer tail on one side
+tail | دُم توزیع | /teɪl/ | the thin end of a distribution
+z-score | نمره‌ی z | /ˈzed skɔː/ | distance from the mean in standard deviations
+standardise | استاندارد کردن | /ˈstændədaɪz/ | to change values to z-scores
+percentile | صدک | /pəˈsentaɪl/ | the value below which a given per cent of data falls
+
+@quiz
+? میانگین ۵۰، انحراف معیار ۸. نمره‌ی z برای ۶۲ چند است؟
+= 1.5
+~ (62-50)/8
+! ۱۲ تقسیم بر ۸.
+? میانگین ۱۰۰، انحراف معیار ۱۵، و `z = -2`. خود مقدار چند است؟
+= 70
+~ 100-2*15
+! `x = mean + z × sd`.
+? درآمد مردم یک کشور معمولاً چه شکلی دارد؟
+- چوله به چپ
+* چوله به راست
+- متقارن
+! بیشتر مردم درآمد معمولی دارند و تعداد کمی خیلی زیاد؛ دُم سمت راست است.
+? نمره‌ی کلاس دو قله دارد، یکی روی ۸ و یکی روی ۱۸. بهترین حدس؟
+- انحراف معیار صفر است
+* دو گروه متفاوت در داده هست
+- داده اشتباه ثبت شده
+! مثلاً کسانی که درس را از قبل بلد بودند و کسانی که نبودند.
+? بعد از استاندارد کردن همه‌ی داده‌ها، انحراف معیار چند است؟
+= 1
+! و میانگین صفر.
+? طبق چبیشف، دست‌کم چند درصد داده‌ها در فاصله‌ی ۲ انحراف معیار از میانگین‌اند؟
+= 75|75%
+~ (1-1/4)*100
+! `1 - 1/2² = 0.75`. برای هر شکل توزیعی درست است.
+
+@code c1 | مقایسه‌ی منصفانه
+دیکشنری `z` را بساز که برای هر درس نمره‌ی z را بدهد (نمره، میانگین، انحراف معیار داده شده) و `best` درسی باشد که z بیشتری دارد.
+--- start
+marks = {"math": (15, 12, 2), "physics": (16, 15, 4), "english": (18, 14, 2.5)}
+z = {}
+best = ""
+print(z, best)
+--- test
+t("z", {"math": 1.5, "physics": 0.25, "english": 1.6})
+t("best", "english")
+--- hint
+`{k: (x - m) / s for k, (x, m, s) in marks.items()}` و بعد `max(z, key=z.get)`.
+--- sol
+marks = {"math": (15, 12, 2), "physics": (16, 15, 4), "english": (18, 14, 2.5)}
+z = {k: (x - m) / s for k, (x, m, s) in marks.items()}
+best = max(z, key=z.get)
+print(z, best)
+@code c2 | هیستوگرام خودت
+برای `data` لیست `counts` را بساز که تعداد داده در دسته‌های [0,5)، [5,10)، [10,15)، [15,20) باشد، و برای هر دسته یک خط ستاره چاپ کن (دسته‌ی خالی هم یک خط خالی).
+--- start
+data = [3, 7, 8, 12, 5, 19, 1, 9, 6]
+counts = []
+--- test
+t("counts", [2, 5, 1, 1])
+o("**\n*****\n*\n*")
+--- hint
+`for start in range(0, 20, 5)` و داخلش تعداد x هایی که `start <= x < start + 5`.
+--- sol
+data = [3, 7, 8, 12, 5, 19, 1, 9, 6]
+counts = []
+for start in range(0, 20, 5):
+    n = sum(1 for x in data if start <= x < start + 5)
+    counts.append(n)
+    print("*" * n)
+
+@@ j3 | proj | پروژه‌ی واحد ۳: تحلیل متن | Unit project: text analyser | 60
+# پروژه
+برنامه‌ای می‌سازی که یک متن را تحلیل می‌کند. مدل‌های زبانی هم کارشان را از همین‌جا شروع می‌کنند: تکه کردن متن و شمردن تکه‌ها.
+
+@code c1 | تحلیل‌گر متن
+یک متن (یک خط) بگیر. نقطه، ویرگول، علامت سؤال و تعجب را حذف کن و همه را کوچک کن. بعد چاپ کن:
+
+`Words: ` تعداد کلمه‌ها
+
+`Unique: ` تعداد کلمه‌های متفاوت
+
+`Average length: ` میانگین طول کلمه‌ها با یک رقم اعشار
+
+و بعد سه کلمه‌ی پرتکرار، هر کدام در یک خط به شکل `the: 3`. اگر تعدادها برابر بود، ترتیب الفبایی.
+--- start in=The cat saw the dog. The dog ran, and the cat ran!
+text = input()
+--- test
+r(["The cat saw the dog. The dog ran, and the cat ran!"], "Words: 12", "Unique: 6", "Average length: 3.0", "the: 4\ncat: 2\ndog: 2")
+r(["Data, data and models."], "Words: 4", "Unique: 3", "data: 2\nand: 1\nmodels: 1")
+--- hint
+برای حذف علامت‌ها: `for ch in ".,?!": text = text.replace(ch, "")`. برای ترتیب: `sorted(counts, key=lambda w: (-counts[w], w))` اول بر اساس تعداد نزولی، بعد الفبا؛ و `[:3]`.
+--- sol
+text = input().lower()
+for ch in ".,?!":
+    text = text.replace(ch, "")
+words = text.split()
+counts = {}
+for w in words:
+    counts[w] = counts.get(w, 0) + 1
+print("Words:", len(words))
+print("Unique:", len(counts))
+print(f"Average length: {sum(len(w) for w in words) / len(words):.1f}")
+for w in sorted(counts, key=lambda w: (-counts[w], w))[:3]:
+    print(f"{w}: {counts[w]}")
+
+@@ t3 | test | آزمون واحد ۳ | Unit test 3 | 30
+@quiz
+? `a = [1, 2, 3, 4, 5]`. `sum(a[1:4])` چند است؟
+= 9
+~ sum([1,2,3,4,5][1:4])
+! ۲ + ۳ + ۴.
+? بعد از `a = [1]`، `b = a.copy()`، `b.append(2)` طول a چند است؟
+= 1
+! کپی، لیست جدا می‌سازد.
+? برای شمردن تعداد هر کلمه کدام ساختار طبیعی است؟
+- `tuple`
+* `dict`
+- `set`
+! کلمه کلید و تعداد مقدار است.
+? `{k: v for k, v in {"a": 1, "b": 5}.items() if v > 2}` چیست؟
+* `{"b": 5}`
+- `{"a": 1}`
+- `["b"]`
+! فقط جفت‌هایی می‌مانند که مقدارشان بیشتر از ۲ است.
+? `type({})` چیست؟
+- `set`
+* `dict`
+- `list`
+! مجموعه‌ی خالی را با `set()` می‌سازیم.
+? در توزیع چوله به راست معمولاً:
+* میانگین از میانه بزرگ‌تر است
+- میانگین از میانه کوچک‌تر است
+- هر دو برابرند
+! دُم راست میانگین را بالا می‌کشد.
+? قد علی ۱۸۹ است؛ میانگین ۱۷۵، انحراف معیار ۷. z چند است؟
+= 2
+~ (189-175)/7
+! ۱۴ تقسیم بر ۷.
+? صدک ۲۵ همان چیست؟
+* Q1
+- میانه
+- Q3
+! یک‌چهارم داده‌ها از آن کمتر یا مساوی‌اند.
+@code c1 | معکوس دیکشنری
+`students` هر نفر را به شهرش وصل می‌کند. `by_city` را بساز: هر شهر به لیست مرتب اسم‌ها.
+--- start
+students = {"Sara": "Berlin", "Ali": "Bonn", "Bea": "Berlin", "Max": "Bonn"}
+by_city = {}
+--- test
+t("by_city", {"Berlin": ["Bea", "Sara"], "Bonn": ["Ali", "Max"]})
+--- hint
+روی `sorted(students)` حلقه بزن تا اسم‌ها از اول مرتب بیایند، بعد `setdefault`.
+--- sol
+students = {"Sara": "Berlin", "Ali": "Bonn", "Bea": "Berlin", "Max": "Bonn"}
+by_city = {}
+for name in sorted(students):
+    by_city.setdefault(students[name], []).append(name)
+print(by_city)
+@code c2 | استاندارد کردن
+لیست `z` را بساز: نمره‌ی z هر داده با انحراف معیار **جامعه**، گرد به ۲ رقم.
+--- start
+data = [2, 4, 4, 4, 5, 5, 7, 9]
+z = []
+--- test
+t("z", [-1.5, -0.5, -0.5, -0.5, 0.0, 0.0, 1.0, 2.0])
+--- hint
+میانگین ۵ و انحراف معیار جامعه ۲ است. می‌توانی از `statistics.pstdev` استفاده کنی.
+--- sol
+import statistics as st
+data = [2, 4, 4, 4, 5, 5, 7, 9]
+m = st.mean(data)
+s = st.pstdev(data)
+z = [round((x - m) / s, 2) for x in data]
+print(z)

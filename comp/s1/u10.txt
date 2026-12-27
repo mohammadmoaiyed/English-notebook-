@@ -1,0 +1,1205 @@
+# واحد ۱۰ | تست، لینوکس، Git و GitHub | Testing, Linux, Git and GitHub
+
+@@ x1 | tool | تست‌نویسی با pytest و ثبت لاگ | Testing with pytest, and logging | 55
+# هدف این درس
+تست می‌نویسی تا با خیال راحت کدت را عوض کنی، و برنامه‌ات گزارش کارش را نگه می‌دارد.
+
+# چرا تست؟
+هر بار که کدی را عوض می‌کنی ممکن است چیز دیگری بشکند. تست خودکار در چند ثانیه همه‌چیز را دوباره بررسی می‌کند. در شرکت‌ها کد بدون تست معمولاً قبول نمی‌شود.
+
+# pytest
+ابزار استاندارد تست در پایتون. روی کامپیوتر: `python -m pip install pytest`. دو قرار ساده دارد: اسم فایل با `test_` شروع شود، اسم تابع هم با `test_`:
+
+```txt
+# stats_tools.py
+def mean(data):
+    if not data:
+        raise ValueError("empty data")
+    return sum(data) / len(data)
+
+# test_stats_tools.py
+import pytest
+from stats_tools import mean
+
+def test_normal():
+    assert mean([2, 4, 6]) == 4
+
+def test_one_value():
+    assert mean([5]) == 5
+
+def test_empty():
+    with pytest.raises(ValueError):
+        mean([])
+
+@pytest.mark.parametrize("data, want", [([1, 2], 1.5), ([-1, 1], 0), ([0.1, 0.2], 0.15)])
+def test_many(data, want):
+    assert mean(data) == pytest.approx(want)
+```
+
+در ترمینال `python -m pytest` بزن؛ خودش همه‌ی تست‌ها را پیدا و اجرا می‌کند.
+- `pytest.raises` می‌گوید «اینجا **باید** خطا بیاید».
+- `pytest.approx` برای مقایسه‌ی اعشار.
+- `parametrize` یک تست را با چند ورودی اجرا می‌کند.
+
+# هر تست سه قسمت دارد
+**آماده کن، اجرا کن، بررسی کن** (Arrange, Act, Assert):
+
+```py
+def add_to_cart(cart, item, price):
+    return cart | {item: price}
+
+def test_add():
+    cart = {"pen": 2}
+    new = add_to_cart(cart, "book", 12)
+    assert new == {"pen": 2, "book": 12}
+    assert cart == {"pen": 2}
+
+test_add()
+print("passed")
+```
+```out
+passed
+```
+
+خط آخر چیز مهمی را می‌گیرد: تابع نباید ورودی را خراب کند.
+
+# چه چیزی را تست کنم؟
+- حالت معمولی
+- مرزها: خالی، یک عضو، صفر، منفی، دقیقاً روی مرز شرط (۱۸ در `age >= 18`)
+- ورودی غلط
+- **هر ایرادی که پیدا کردی**: اول تستی بنویس که آن را نشان دهد، بعد درستش کن. دیگر هیچ‌وقت بی‌خبر برنمی‌گردد.
+
+تست **واحد** یک تابع را جدا می‌آزماید؛ تست **یکپارچگی** چند بخش را با هم (مثلاً برنامه با دیتابیس). اولی زیاد و سریع، دومی کمتر.
+
+# TDD: اول تست
+قرمز (تست بنویس، شکست بخورد)، سبز (ساده‌ترین کد که قبول شود)، بازآرایی (کد را تمیز کن؛ تست‌ها مراقب‌اند). لازم نیست همیشه این‌طور کار کنی، ولی برای مسئله‌های گیج‌کننده عالی است.
+
+# لاگ به‌جای print
+```py
+import logging
+import sys
+logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s", stream=sys.stdout, force=True)
+logging.debug("you will not see this")
+logging.info("started")
+logging.warning("disk is 90%% full")
+logging.error("could not save %s", "data.csv")
+```
+```out
+INFO: started
+WARNING: disk is 90%% full
+ERROR: could not save data.csv
+```
+
+پنج سطح: DEBUG، INFO، WARNING، ERROR، CRITICAL. با عوض کردن یک خط، جزئیات روشن یا خاموش می‌شود. در کلاد، لاگ تنها چشم تو به برنامه‌ای است که روی سرور دوری اجرا می‌شود.
+
+:::warn هیچ‌وقت رمز و کلید را لاگ نکن
+لاگ‌ها جاهای زیادی کپی می‌شوند.
+:::
+
+@en
+Automatic tests let you change code without fear. With **pytest**, put functions whose names start with `test_` in a file whose name starts with `test_`, and use plain `assert`. Test the normal case, the edge cases and wrong input. When you find a bug, first write a test that shows it, then fix it. A **unit test** checks one function; an **integration test** checks several parts together. For messages from a running program, use **logging** with levels such as INFO and ERROR instead of `print`, and never log passwords.
+
+@terms
+test case | مورد آزمون | /test keɪs/ | one situation that is checked
+assertion | ادعا، بررسی | /əˈsɜːʃn/ | a statement that must be true
+integration test | تست یکپارچگی | /ˌɪntɪˈɡreɪʃn/ | checks several parts together
+regression | برگشت ایراد | /rɪˈɡreʃn/ | an old bug that comes back
+log | گزارش اجرا | /lɒɡ/ | messages written by a running program
+coverage | پوشش تست | /ˈkʌvərɪdʒ/ | how much of the code the tests run
+
+@quiz
+? pytest کدام فایل را خودش پیدا می‌کند؟
+- `stats_check.py`
+* `test_stats.py`
+- `my_tests.txt`
+! اسم با `test_` شروع شود (یا با `_test.py` تمام شود).
+? برای بررسی این‌که تابع باید خطا بدهد؟
+- `assert error`
+* `with pytest.raises(ValueError):`
+- `try` بدون except
+! اگر خطا نیاید، تست رد می‌شود.
+? تابع `is_adult(age)` با `age >= 18`. مهم‌ترین ورودی‌های تست؟
+- ۵ و ۵۰
+* ۱۷ و ۱۸
+- ۱۰۰ و ۲۰۰
+! ایرادها روی مرز پنهان می‌شوند (مثل `>` به‌جای `>=`).
+? ایرادی در برنامه پیدا کردی. اولین قدم حرفه‌ای؟
+- فوری درستش کنی
+* تستی بنویسی که آن را نشان دهد
+- از اول بنویسی
+! بعد از درست شدن، همان تست نگهبان می‌ماند.
+? با `level=logging.WARNING` کدام دیده می‌شود؟
+- `logging.info(...)`
+- `logging.debug(...)`
+* `logging.error(...)`
+! فقط همان سطح و بالاتر.
+
+@code c1 | شکارچی ایراد
+این‌بار تو تست می‌نویسی! تابع `shipping(total)` باید: زیر ۰ خطای `ValueError`، زیر ۵۰ هزینه‌ی ۵، از ۵۰ به بالا (خود ۵۰ هم) رایگان یعنی ۰. تابع `run_tests(shipping)` را با چند `assert` بنویس تا نسخه‌ی درست قبول شود و همه‌ی نسخه‌های خراب گرفته شوند.
+--- start
+def run_tests(shipping):
+    assert shipping(10) == 5
+--- test
+def ok(x):
+    if x < 0: raise ValueError
+    return 5 if x < 50 else 0
+def b1(x):
+    if x < 0: raise ValueError
+    return 5 if x <= 50 else 0
+def b2(x): return 5 if x < 50 else 0
+def b3(x):
+    if x < 0: raise ValueError
+    return 5
+def b4(x):
+    if x <= 0: raise ValueError
+    return 5 if x < 50 else 0
+def b5(x):
+    if x < 0: raise ValueError
+    return 0
+f = ns["run_tests"]
+try: f(ok)
+except Exception as e: raise Fail(f"تست‌هایت نسخه‌ی درست را هم رد می‌کنند ({type(e).__name__}).")
+for bad, why in [(b5, "همیشه رایگان است"), (b3, "هیچ‌وقت رایگان نمی‌شود"), (b1, "روی مرز ۵۰ اشتباه می‌کند"), (b2, "برای عدد منفی خطا نمی‌دهد"), (b4, "برای صفر خطا می‌دهد")]:
+    try: f(bad)
+    except Exception: continue
+    raise Fail("یک نسخه‌ی خراب از دستت در رفت: نسخه‌ای که " + why + ".")
+--- hint
+مرزها را بنویس: ۰، ۴۹٫۹۹، ۵۰. برای خطا: `try: shipping(-1)` و `except ValueError: pass` و `else: raise AssertionError("no error")`.
+--- sol
+def run_tests(shipping):
+    assert shipping(0) == 5
+    assert shipping(49.99) == 5
+    assert shipping(50) == 0
+    assert shipping(200) == 0
+    try:
+        shipping(-1)
+    except ValueError:
+        pass
+    else:
+        raise AssertionError("no error for a negative total")
+
+@@ x2 | tool | لینوکس ۱: پوشه‌ها و فایل‌ها | Linux 1: files and folders | 60
+# هدف این درس
+بدون ماوس در کامپیوتر راه می‌روی. تقریباً همه‌ی سرورهای کلاد لینوکس‌اند و صفحه‌ی گرافیکی ندارند.
+
+:::tip ترمینال تمرینی
+پایین این درس یک ترمینال واقعی‌نما داخل دفتر داری. هیچ چیزی را در گوشی‌ات عوض نمی‌کند، پس با خیال راحت هر چیزی را امتحان کن.
+:::
+
+# نقشه‌ی فایل‌ها
+همه‌چیز از ریشه `/` شروع می‌شود (در لینوکس `C:` نداریم):
+
+| مسیر | چه چیزی |
+| `/` | ریشه |
+| `/home/student` | پوشه‌ی شخصی تو؛ کوتاهش `~` |
+| `/etc` | تنظیمات سیستم |
+| `/var/log` | لاگ‌ها |
+| `/tmp` | فایل‌های موقت |
+
+- مسیر **مطلق** با `/` شروع می‌شود: `/home/student/code`
+- مسیر **نسبی** از جای فعلی: `code/main.py`
+- `.` همین پوشه و `..` پوشه‌ی بالاتر
+
+# کجا هستم، چه دارم، بروم کجا
+```sh
+$ pwd
+/home/student
+$ mkdir projects
+$ mkdir -p projects/ai/data
+$ ls
+projects/
+$ cd projects/ai
+$ pwd
+/home/student/projects/ai
+$ cd ..
+$ ls
+ai/
+$ cd
+$ pwd
+/home/student
+```
+
+`mkdir -p` پوشه‌های میانی را هم می‌سازد. `cd` بدون چیزی به خانه می‌رود. لینوکس بزرگ و کوچک را فرق می‌گذارد: `Data` با `data` فرق دارد.
+
+# ساختن و خواندن فایل
+```sh
+$ echo "first line" > notes.txt
+$ echo "second line" >> notes.txt
+$ cat notes.txt
+first line
+second line
+$ touch empty.txt
+$ ls -l
+-rw-r--r-- student      0 empty.txt
+-rw-r--r-- student     23 notes.txt
+$ ls -a
+empty.txt  notes.txt
+```
+
+- `>` خروجی را در فایل می‌ریزد و **محتوای قبلی را پاک می‌کند**؛ `>>` به آخرش اضافه می‌کند. همان فرق `"w"` و `"a"`.
+- `ls -l` جزئیات و `ls -a` فایل‌های پنهان (شروع با نقطه) را هم نشان می‌دهد.
+
+# کپی، جابه‌جایی، حذف
+```sh
+% echo "hello" > a.txt
+% mkdir backup
+$ cp a.txt b.txt
+$ mv b.txt backup/
+$ mv a.txt hello.txt
+$ cp -r backup copy
+$ ls
+backup/  copy/  hello.txt
+$ rm hello.txt
+$ rm -r copy
+$ ls
+backup/
+```
+
+تغییر اسم هم همان `mv` است.
+
+:::warn rm سطل زباله ندارد
+فایل حذف‌شده برنمی‌گردد. قبل از `rm -r` همیشه `pwd` و `ls` بزن. دستوری را که از اینترنت پیدا کردی و نمی‌فهمی، اجرا نکن؛ مخصوصاً با `rm -rf` یا `sudo`.
+:::
+
+# الگو با ستاره
+`*.txt` یعنی همه‌ی فایل‌هایی که به `.txt` تمام می‌شوند: `ls *.txt`، `mv *.csv data/`.
+
+# میان‌بُرهای هر روز
+| کلید | کار |
+| Tab | کامل کردن اسم |
+| ↑ | دستور قبلی |
+| Ctrl + C | توقف برنامه |
+| Ctrl + R | جست‌وجو در دستورهای قبلی |
+| `man ls` یا `ls --help` | راهنما |
+
+روی ویندوز هم می‌توانی لینوکس واقعی داشته باشی: در PowerShell (با دسترسی مدیر) `wsl --install` بزن تا اوبونتو نصب شود.
+
+@en
+Most cloud servers run **Linux** and have no windows or icons, so you control them with commands. Everything starts at the root `/`, and your own folder is `~`. An **absolute path** starts with `/`; a **relative path** starts from where you are. Use `pwd` to see where you are, `ls` to list, `cd` to move, `mkdir` to make a folder, `cp` to copy, `mv` to move or rename and `rm` to delete. `>` replaces the content of a file, and `>>` adds to it. There is no recycle bin: what you delete with `rm` is gone.
+
+@terms
+command line | خط فرمان | /kəˈmɑːnd laɪn/ | controlling a computer by typing
+directory | پوشه | /dəˈrektəri/ | another word for folder
+absolute path | مسیر مطلق | /ˈæbsəluːt/ | a path from the root
+relative path | مسیر نسبی | /ˈrelətɪv/ | a path from the current folder
+redirect | هدایت خروجی | /ˌriːdəˈrekt/ | to send output to a file
+flag / option | گزینه‌ی دستور | /flæɡ/ | a setting such as -l
+
+@quiz
+? در `/home/student/code` هستی. بعد از `cd ../..` کجایی؟
+= /home
+! دو پوشه بالاتر.
+? دستور دیدن فایل‌های پنهان؟
+= ls -a|ls -la|ls -al
+! فایل پنهان با نقطه شروع می‌شود، مثل `.gitignore`.
+? `echo hi > a.txt` وقتی `a.txt` از قبل پر است؟
+- به آخرش اضافه می‌کند
+* محتوای قبلی از بین می‌رود
+- خطا می‌دهد
+! برای اضافه کردن `>>`.
+? دستور تغییر اسم `old.py` به `new.py`؟
+= mv old.py new.py
+! تغییر اسم همان جابه‌جایی است.
+? `mkdir a/b/c` خطا داد چون `a` وجود ندارد. چه بنویسم؟
+= mkdir -p a/b/c
+! `-p` پوشه‌های میانی را هم می‌سازد.
+
+@term c1 | پروژه را بساز
+در خانه‌ات پوشه‌ی `shop` و داخلش پوشه‌ی `data` را بساز. داخل `shop` فایل `README.md` با متن `My shop` و یک فایل خالی `main.py` بساز.
+--- setup
+--- test
+isdir("shop/data") and F("shop/README.md") == "My shop\n" and F("shop/main.py") == ""
+--- hint
+`mkdir -p shop/data`، بعد `cd shop`، بعد `echo "My shop" > README.md` و `touch main.py`.
+--- sol
+mkdir -p shop/data
+cd shop
+echo "My shop" > README.md
+touch main.py
+@term c2 | اتاق را مرتب کن
+در پوشه‌ی `desk` همه‌چیز قاطی است. همه‌ی `.csv` ها را به `desk/data` و همه‌ی `.py` ها را به `desk/code` ببر (پوشه‌ها را بساز). فایل `junk.tmp` را پاک کن. `notes.txt` سر جایش بماند.
+--- setup
+mkdir desk
+echo "1" > desk/a.csv
+echo "2" > desk/b.csv
+echo "print(1)" > desk/main.py
+echo "print(2)" > desk/tools.py
+echo "x" > desk/junk.tmp
+echo "keep me" > desk/notes.txt
+--- test
+F("desk/data/a.csv") and F("desk/data/b.csv") and F("desk/code/main.py") and F("desk/code/tools.py") and F("desk/notes.txt") and F("desk/junk.tmp") is None and F("desk/a.csv") is None and F("desk/main.py") is None
+--- hint
+`cd desk`، `mkdir data code`، بعد `mv *.csv data` و `mv *.py code` و `rm junk.tmp`.
+--- sol
+cd desk
+mkdir data code
+mv *.csv data
+mv *.py code
+rm junk.tmp
+
+@@ x3 | tool | لینوکس ۲: لوله، دسترسی، اسکریپت | Linux 2: pipes, permissions, scripts | 60
+# هدف این درس
+دستورهای کوچک را به هم وصل می‌کنی، دسترسی‌ها را می‌فهمی و کار تکراری را خودکار می‌کنی.
+
+# لوله: خروجی یکی، ورودی بعدی
+`|` خروجی دستور چپ را به دستور راست می‌دهد. فلسفه‌ی لینوکس: ابزارهای کوچک که هر کدام یک کار را خوب انجام می‌دهند.
+
+```sh
+% echo "10:01 INFO start" > app.log
+% echo "10:02 ERROR disk full" >> app.log
+% echo "10:03 INFO saved" >> app.log
+% echo "10:04 ERROR no network" >> app.log
+$ grep ERROR app.log
+10:02 ERROR disk full
+10:04 ERROR no network
+$ grep ERROR app.log | wc -l
+2
+$ tail -n 2 app.log
+10:03 INFO saved
+10:04 ERROR no network
+$ cut -d " " -f 2 app.log | sort | uniq -c
+   2 ERROR
+   2 INFO
+```
+
+خط آخر را بخوان: ستون دوم را جدا کن (`-d` جداکننده، `-f` شماره‌ی ستون)، مرتب کن، بعد تکراری‌ها را بشمار. `uniq` فقط تکراری‌های **پشت سر هم** را می‌بیند، پس اول `sort`.
+
+| دستور | کار |
+| `grep` | خط‌هایی که متنی دارند (`-i` بی‌توجه به بزرگی، `-n` با شماره، `-r` در همه‌ی پوشه‌ها، `-v` برعکس) |
+| `wc -l` | تعداد خط‌ها |
+| `head`، `tail` | اول و آخر فایل (`tail -f` زنده دنبال می‌کند) |
+| `sort -n` | مرتب کردن عددی (`-r` برعکس) |
+| `find . -name "*.py"` | پیدا کردن فایل |
+
+# دسترسی‌ها
+```sh
+% echo "echo hello from script" > hi.sh
+$ ls -l hi.sh
+-rw-r--r-- student     23 hi.sh
+$ ./hi.sh
+./hi.sh: Permission denied
+$ chmod +x hi.sh
+$ ls -l hi.sh
+-rwxr-xr-x student     23 hi.sh
+$ ./hi.sh
+hello from script
+```
+
+`rwxr-xr-x` را سه تا سه تا بخوان: **صاحب**، **گروه**، **بقیه**. `r` خواندن، `w` نوشتن، `x` اجرا. عددی هم می‌شود: `r=4`، `w=2`، `x=1`؛ پس `755` یعنی `rwxr-xr-x` و `600` یعنی فقط خودت بخوانی و بنویسی (کلیدهای خصوصی همیشه `600`).
+
+`sudo` دستور را با دسترسی مدیر اجرا می‌کند. فقط وقتی می‌دانی چرا لازم است.
+
+# نصب برنامه و برنامه‌های در حال اجرا
+این‌ها را روی لینوکس واقعی امتحان کن:
+
+```txt
+sudo apt update && sudo apt install htop    install a program (Ubuntu)
+ps aux | grep python                        find a running program
+kill 4321                                   stop program number 4321
+python main.py &                            run in the background
+df -h                                       free disk space
+export API_KEY=abc                          set an environment variable
+echo $API_KEY                               read it
+```
+
+**متغیر محیطی** جای درست کلید و رمز است، نه داخل کد. در پایتون: `os.environ["API_KEY"]`.
+
+# اسکریپت: چند دستور در یک فایل
+```txt
+#!/bin/bash
+for f in data/*.csv; do
+  echo "$f: $(wc -l < "$f") lines"
+done
+```
+
+خط اول می‌گوید با چه برنامه‌ای اجرا شود. برای کارهای پیچیده‌تر از چند خط، پایتون بهتر است.
+
+# ssh: ورود به کامپیوتر دور
+```txt
+ssh-keygen -t ed25519              make a key pair (once)
+ssh ubuntu@203.0.113.10            log in to a server
+scp report.csv ubuntu@203.0.113.10:~/     copy a file to it
+```
+
+کلید **عمومی** (`.pub`) را به سرور و GitHub می‌دهی؛ کلید **خصوصی** هیچ‌وقت از کامپیوترت بیرون نمی‌رود. در گام ۷ با همین وارد سرور کلاد می‌شوی.
+
+@en
+A **pipe** `|` sends the output of one command into the next, so small tools can do big jobs: `cut ... | sort | uniq -c` counts values in a file. `grep` finds lines, `wc -l` counts them, and `find` looks for files. **Permissions** such as `rwxr-xr-x` say what the owner, the group and everyone else may do; `chmod +x` makes a file executable. Keep secrets in **environment variables**, not in your code. **SSH** lets you log in to a remote server safely with a key pair; never share the private key.
+
+@terms
+pipe | لوله | /paɪp/ | sends output to the next command
+permission | دسترسی | /pəˈmɪʃn/ | what a user is allowed to do
+executable | قابل اجرا | /ˈeksɪkjuːtəbl/ | can be run as a program
+script | اسکریپت | /skrɪpt/ | a file of commands
+process | پردازه | /ˈprəʊses/ | a running program
+environment variable | متغیر محیطی | /ɪnˈvaɪrənmənt/ | a setting stored outside the code
+remote server | سرور دور | /rɪˈməʊt ˈsɜːvə/ | a computer you use over the network
+
+@quiz
+? `grep -i error log.txt | wc -l` چه می‌دهد؟
+- خط‌های error
+* تعداد خط‌هایی که error دارند (بزرگ یا کوچک)
+- تعداد کلمه‌ها
+! لوله خط‌ها را به شمارنده می‌دهد.
+? چرا قبل از `uniq` می‌نویسیم `sort`؟
+* چون uniq فقط تکراری‌های پشت سر هم را می‌بیند
+- تا سریع‌تر شود
+- اجباری است وگرنه خطا می‌دهد
+! مرتب کردن، مساوی‌ها را کنار هم می‌آورد.
+? عدد دسترسی `rwxr-xr--`؟
+= 754
+! صاحب ۴+۲+۱، گروه ۴+۱، بقیه ۴.
+? `./run.sh` می‌گوید Permission denied. دستور درست کردنش؟
+= chmod +x run.sh|chmod u+x run.sh|chmod 755 run.sh
+! اجازه‌ی اجرا ندارد.
+? کلید API را کجا بگذاریم؟
+- داخل کد
+* متغیر محیطی
+- README
+! کد به GitHub می‌رود و همه می‌بینند.
+? کدام کلید ssh را می‌شود به سرور داد؟
+* عمومی (`.pub`)
+- خصوصی
+- هر دو
+! خصوصی فقط پیش خودت.
+
+@term c1 | کارآگاه لاگ
+در `server.log` هر خط این شکل است: ساعت، آی‌پی، کد وضعیت. فقط خط‌های با کد `500` را در فایل `errors.txt` بریز. بعد تعداد آن‌ها را روی صفحه چاپ کن.
+--- setup
+echo "10:00 10.0.0.1 200" > server.log
+echo "10:01 10.0.0.2 500" >> server.log
+echo "10:02 10.0.0.1 200" >> server.log
+echo "10:03 10.0.0.3 500" >> server.log
+echo "10:04 10.0.0.2 500" >> server.log
+echo "10:05 10.0.0.1 404" >> server.log
+--- test
+(F("errors.txt") or "").count("\n") == 3 and (F("errors.txt") or "").count(" 500") == 3 and re.search(r"(^|\n)\s*3\b", out)
+--- hint
+`grep 500 server.log > errors.txt` و بعد `wc -l errors.txt`.
+--- sol
+grep 500 server.log > errors.txt
+wc -l errors.txt
+@term c2 | پرکارترین آی‌پی
+در `access.txt` ستون دوم (جداکننده‌ی ویرگول) آی‌پی است. با لوله، تعداد هر آی‌پی را بشمار، از بیشترین به کمترین مرتب کن و فقط خط اول را در `top.txt` ذخیره کن.
+--- setup
+echo "a,10.0.0.7,x" > access.txt
+echo "b,10.0.0.3,x" >> access.txt
+echo "c,10.0.0.7,y" >> access.txt
+echo "d,10.0.0.9,y" >> access.txt
+echo "e,10.0.0.7,z" >> access.txt
+echo "f,10.0.0.3,z" >> access.txt
+--- test
+re.fullmatch(r"\s*3 10\.0\.0\.7\n", F("top.txt") or "")
+--- hint
+`cut -d, -f2 access.txt | sort | uniq -c | sort -rn | head -n 1 > top.txt`. قدم‌به‌قدم بساز و بعد از هر لوله نتیجه را ببین.
+--- sol
+cut -d, -f2 access.txt | sort | uniq -c | sort -rn | head -n 1 > top.txt
+@term c3 | اسکریپت پشتیبان
+فایل `backup.sh` بساز که پوشه‌ی `work` را در `work_backup` کپی کند. قابل اجرایش کن و اجرایش کن.
+--- setup
+mkdir work
+echo "important" > work/plan.txt
+--- test
+F("work_backup/plan.txt") == "important\n" and "x" in sh.mode.get("/home/student/backup.sh", "") and any(u.strip() == "./backup.sh" for u in used)
+--- hint
+`echo "cp -r work work_backup" > backup.sh`، بعد `chmod +x backup.sh` و `./backup.sh`.
+--- sol
+echo "cp -r work work_backup" > backup.sh
+chmod +x backup.sh
+./backup.sh
+
+@@ x4 | tool | ‏Git: تاریخچه‌ی کد | Git: the history of your code | 65
+# هدف این درس
+دیگر `project_final_v3_REAL.py` نداری. هر نسخه‌ی کار ذخیره می‌ماند و می‌توانی به عقب برگردی.
+
+# Git چیست؟
+برنامه‌ای که روی کامپیوتر خودت از پروژه **عکس لحظه‌ای** (commit) می‌گیرد. GitHub چیز دیگری است: سایتی برای نگه داشتن و به اشتراک گذاشتن همین تاریخچه (درس بعد).
+
+# سه جا
+```txt
+working folder  --git add-->  staging area  --git commit-->  history
+```
+
+- **پوشه‌ی کار**: فایل‌هایی که ویرایش می‌کنی.
+- **صحنه** (staging): چیزهایی که برای عکس بعدی انتخاب کرده‌ای.
+- **تاریخچه**: عکس‌های گرفته‌شده.
+
+چرا دو مرحله؟ شاید پنج فایل عوض کرده‌ای ولی فقط دو تا به یک موضوع مربوط‌اند. هر commit باید **یک کار** باشد.
+
+# اولین مخزن
+روی کامپیوتر واقعی، یک بار خودت را معرفی کن: `git config --global user.name "..."` و `git config --global user.email "..."`.
+
+```sh
+% mkdir notes
+% cd notes
+$ git init
+Initialized empty Git repository in /home/student/notes/.git/
+$ echo "# My notes" > README.md
+$ git status
+On branch main
+
+No commits yet
+Untracked files:
+	README.md
+$ git add README.md
+$ git status
+On branch main
+
+No commits yet
+Changes to be committed:
+	new file:   README.md
+$ git commit -m "Add README"
+[main (root-commit) be3385f] Add README
+ 1 file changed
+$ git log --oneline
+be3385f (HEAD -> main) Add README
+```
+
+`git status` بهترین دوست توست: هر وقت گیج شدی بزن؛ می‌گوید کجایی و چه کاری مانده.
+
+# تغییر بده، ببین، ذخیره کن
+```sh
+% mkdir notes
+% cd notes
+% git init
+% echo "line one" > a.txt
+% git add .
+% git commit -m "Add a.txt"
+$ echo "line two" >> a.txt
+$ git diff
+--- a/a.txt
++++ b/a.txt
+@@ -1 +1,2 @@
+ line one
++line two
+$ git add a.txt
+$ git commit -m "Add second line"
+[main 99cc7d8] Add second line
+ 1 file changed
+$ git log --oneline
+99cc7d8 (HEAD -> main) Add second line
+7bd0c1b Add a.txt
+```
+
+در diff، `+` یعنی خط اضافه‌شده و `-` خط حذف‌شده.
+
+# پیام خوب
+| بد | خوب |
+| `update` | `Fix crash when the file is empty` |
+| `asdf` | `Add median to the report` |
+
+به انگلیسی، کوتاه، با فعل امری: «این commit چه می‌کند؟»
+
+# برگشتن
+| می‌خواهم... | دستور |
+| تغییر ذخیره‌نشده‌ی فایل را دور بریزم | `git restore a.txt` |
+| فایل را از صحنه بیرون بیاورم | `git restore --staged a.txt` |
+| یک commit قدیمی را با commit تازه خنثی کنم | `git revert <id>` |
+| نسخه‌ی قدیمی را فقط ببینم | `git switch --detach <id>` |
+
+:::warn git restore تغییر ذخیره‌نشده را برای همیشه پاک می‌کند
+چیزی که commit شده تقریباً همیشه برمی‌گردد؛ چیزی که نشده، نه. پس زود و کوچک commit کن.
+:::
+
+# چه چیزی وارد Git نشود؟
+فایل `.gitignore` بساز:
+
+```txt
+.venv/
+__pycache__/
+.env
+*.log
+data/raw/
+```
+
+رمزها و کلیدها **هیچ‌وقت**. اگر یک بار commit شوند، در تاریخچه می‌مانند، حتی بعد از پاک کردن فایل. باید کلید را فوراً باطل کنی.
+
+@en
+**Git** takes snapshots of your project, called **commits**. Work moves through three places: the working folder, the **staging area** (`git add`) and the history (`git commit`). `git status` always tells you where you are. Make small commits, each with one purpose, and write clear messages in the imperative: "Fix crash when the file is empty". `git diff` shows what you changed. List files that should never be saved, such as `.venv/` and `.env`, in `.gitignore`. Never commit passwords: they stay in the history.
+
+@terms
+version control | کنترل نسخه | /ˈvɜːʃn kənˈtrəʊl/ | keeping the history of files
+repository (repo) | مخزن | /rɪˈpɒzətri/ | a project with its Git history
+commit | ثبت نسخه | /kəˈmɪt/ | a saved snapshot
+staging area | صحنه، محل آماده‌سازی | /ˈsteɪdʒɪŋ ˈeəriə/ | changes chosen for the next commit
+diff | تفاوت | /dɪf/ | the changes between two versions
+untracked | دنبال‌نشده | /ʌnˈtrækt/ | not yet known to Git
+
+@quiz
+? ترتیب درست؟
+- commit و بعد add
+* add و بعد commit
+- فقط commit
+! اول انتخاب، بعد عکس.
+? دستوری که وضعیت فعلی مخزن را می‌گوید؟
+= git status
+! هر وقت گیج شدی.
+? فایلی را عوض کردی و هنوز add نکرده‌ای؛ می‌خواهی به آخرین نسخه برگردد. برای `app.py`؟
+= git restore app.py|git checkout -- app.py|git checkout app.py
+! تغییرهایت پاک می‌شوند، پس مطمئن باش.
+? کدام پیام commit بهتر است؟
+- `changes`
+* `Add login form validation`
+- `I worked on many files today`
+! کوتاه، مشخص، با فعل.
+? کلید API را اشتباهی commit کردی و بعد فایل را پاک و دوباره commit کردی. الان؟
+- امن است
+* هنوز در تاریخچه هست؛ کلید را باطل کن
+- Git خودش پاکش می‌کند
+! تاریخچه همه‌ی نسخه‌ها را دارد.
+? کدام باید در `.gitignore` باشد؟
+- `main.py`
+* `.venv/`
+- `README.md`
+! از روی `requirements.txt` دوباره ساخته می‌شود.
+
+@term c1 | اولین مخزن
+در پوشه‌ی `app` (که از قبل هست) مخزن Git بساز، همه‌ی فایل‌ها را اضافه کن و با پیام `First version` ثبت کن.
+--- setup
+mkdir app
+echo "print('hi')" > app/main.py
+echo "# App" > app/README.md
+--- test
+git("app").messages == ["First version"] and len(git("app").tree()) == 2
+--- hint
+`cd app`، `git init`، `git add .`، `git commit -m "First version"`.
+--- sol
+cd app
+git init
+git add .
+git commit -m "First version"
+@term c2 | هر commit یک کار
+در مخزن `site` دو فایل عوض شده: `login.py` (رفع ایراد) و `style.css` (رنگ تازه). آن‌ها را در **دو commit جدا** ثبت کن: اول `Fix login`، بعد `New colours`. فایل `secret.env` نباید وارد هیچ commit شود؛ با `.gitignore` کنارش بگذار (خود `.gitignore` را هم می‌توانی commit کنی).
+--- setup
+mkdir site
+cd site
+git init
+echo "old" > login.py
+echo "blue" > style.css
+git add .
+git commit -m "Start"
+echo "fixed" > login.py
+echo "green" > style.css
+echo "KEY=123" > secret.env
+cd
+--- test
+[m for m in git("site").messages if m in ("Fix login", "New colours", "Start")] == ["New colours", "Fix login", "Start"] and git("site").tree()["login.py"] == "fixed\n" and git("site").tree()["style.css"] == "green\n" and all("secret.env" not in c["tree"] for c in git("site").commits.values()) and "secret.env" in (F("site/.gitignore") or "") and next(c for c in git("site").commits.values() if c["msg"] == "Fix login")["tree"]["style.css"] == "blue\n"
+--- hint
+`cd site`، `echo "secret.env" > .gitignore`، بعد `git add login.py` و commit، بعد `git add style.css` و commit. از `git add .` در این تمرین استفاده نکن.
+--- sol
+cd site
+echo "secret.env" > .gitignore
+git add login.py
+git commit -m "Fix login"
+git add style.css
+git commit -m "New colours"
+
+@@ x5 | tool | شاخه‌ها و GitHub | Branches and GitHub | 70
+# هدف این درس
+روی قابلیت تازه بدون ترس کار می‌کنی و کدت را به GitHub می‌بری: ویترین تو برای دانشگاه و کارفرما.
+
+# شاخه (branch)
+یک خط کار جدا. نسخه‌ی اصلی `main` سالم می‌ماند و تو در شاخه‌ی خودت آزمایش می‌کنی:
+
+```sh
+% mkdir app
+% cd app
+% git init
+% echo "v1" > app.py
+% git add .
+% git commit -m "Start"
+$ git switch -c dark-mode
+Switched to a new branch 'dark-mode'
+$ echo "dark = True" > theme.py
+$ git add theme.py
+$ git commit -m "Add dark mode"
+[dark-mode 9dcd4c3] Add dark mode
+ 1 file changed
+$ git switch main
+Switched to branch 'main'
+$ ls
+app.py
+$ git merge dark-mode
+Fast-forward
+$ ls
+app.py  theme.py
+$ git branch -d dark-mode
+Deleted branch dark-mode.
+```
+
+روی `main` که برگشتی، `theme.py` ناپدید شد؛ چون فقط در آن شاخه بود. با `merge` آمد.
+
+# تعارض (conflict)
+دو شاخه **همان خط‌ها** را متفاوت عوض کرده‌اند و Git نمی‌داند کدام درست است:
+
+```sh
+% mkdir app
+% cd app
+% git init
+% echo "colour = blue" > app.py
+% git add .
+% git commit -m "Start"
+% git switch -c red
+% echo "colour = red" > app.py
+% git commit -am "Red"
+% git switch main
+% echo "colour = green" > app.py
+% git commit -am "Green"
+$ git merge red
+CONFLICT (content): Merge conflict in app.py
+Automatic merge failed; fix conflicts and then commit the result.
+$ cat app.py
+<<<<<<< HEAD
+colour = green
+=======
+colour = red
+>>>>>>> red
+$ echo "colour = green" > app.py
+$ git add app.py
+$ git commit -m "Merge red, keep green"
+[main bde21aa] Merge red, keep green
+ 0 files changed
+$ git log --oneline
+bde21aa (HEAD -> main) Merge red, keep green
+7240819 Green
+3260788 (red) Red
+c55c7eb Start
+```
+
+بین `<<<<<<<` و `=======` نسخه‌ی توست، تا `>>>>>>>` نسخه‌ی آن شاخه. فایل را آن‌طور که **باید** باشد بنویس، علامت‌ها را پاک کن، بعد add و commit. تعارض عادی است، نه خرابی.
+
+# GitHub: نسخه‌ی دور
+```txt
+git remote add origin https://github.com/you/app.git     connect (once)
+git push -u origin main                                  send your commits
+git pull                                                 get new commits
+git clone https://github.com/you/app.git                 copy a repo to this computer
+```
+
+- `origin` فقط اسم قراردادی آن آدرس است.
+- هر روز: اول `git pull`، کار، commit، بعد `git push`.
+- برای ورود، GitHub رمز معمولی را قبول نمی‌کند؛ از کلید SSH یا ابزار GitHub CLI (`gh auth login`) استفاده کن.
+
+# Pull request: روش کار تیمی
+- ۱. شاخه بساز.
+- ۲. کار کن و commit کن.
+- ۳. شاخه را push کن: `git push -u origin dark-mode`.
+- ۴. در سایت GitHub یک **Pull request** باز کن: «لطفاً این تغییرها را بررسی و وارد main کنید».
+- ۵. هم‌تیمی نظر می‌دهد (code review)، تست‌ها خودکار اجرا می‌شوند، بعد merge.
+
+حتی وقتی تنها کار می‌کنی، این روش عادت خوبی است.
+
+# مخزنی که کارفرما را نگه می‌دارد
+بیشتر آدم‌ها فقط **README** را می‌خوانند:
+
+```txt
+# Student data analyser
+One sentence: what it does and for whom.
+
+## Demo           a screenshot or example output
+## How to run     exact commands, tested on a clean computer
+## What I learned / results     numbers, not adjectives
+## Next steps
+```
+
+- سه پروژه‌ی تمام‌شده و مرتب بهتر از بیست پروژه‌ی نصفه.
+- تاریخچه‌ی commit های کوچک و منظم نشان می‌دهد واقعاً خودت ساخته‌ای.
+- README را انگلیسی بنویس؛ هم تمرین رایتینگ است.
+
+:::tip همین دفتر روی GitHub است
+این دفتر زبان هم یک مخزن GitHub در حساب خودت است. بازش کن و به تب Commits نگاه کن: تاریخچه‌ی ساخته شدنش را می‌بینی.
+:::
+
+@en
+A **branch** is a separate line of work, so `main` stays healthy while you experiment. `git switch -c name` creates one, and `git merge name` brings its work back. If two branches changed the same lines, you get a **conflict**: edit the file to what it should be, remove the markers, then add and commit. **GitHub** stores a remote copy: `git push` sends your commits and `git pull` gets new ones. In a team, you open a **pull request** so that others can review your changes. For your portfolio, write a clear README and keep a few finished projects.
+
+@terms
+branch | شاخه | /brɑːntʃ/ | a separate line of commits
+merge | ادغام | /mɜːdʒ/ | to join two branches
+conflict | تعارض | /ˈkɒnflɪkt/ | two different changes to the same lines
+remote | مخزن دور | /rɪˈməʊt/ | a copy of the repo on another computer
+push / pull | فرستادن / گرفتن | /pʊʃ/ | to send / get commits
+pull request | درخواست ادغام | /pʊl rɪˈkwest/ | asking others to review and merge your work
+code review | بازبینی کد | /kəʊd rɪˈvjuː/ | reading a colleague's changes
+
+@quiz
+? دستور ساختن شاخه‌ی `search` و رفتن روی آن؟
+= git switch -c search|git checkout -b search
+! `-c` یعنی create.
+? روی `main` هستی و می‌خواهی کار `search` را بیاوری؟
+= git merge search
+! همیشه روی شاخه‌ی **مقصد** باش.
+? بعد از حل تعارض در فایل، قدم بعد؟
+- `git push`
+* `git add` و `git commit`
+- `git init`
+! به Git می‌گویی حل شد.
+? فرق Git و GitHub؟
+- یکی هستند
+* Git ابزار روی کامپیوتر توست، GitHub سایت نگهداری مخزن‌ها
+- GitHub نسخه‌ی پولی Git است
+! Git بدون اینترنت هم کار می‌کند.
+? `git push` گفت rejected چون نسخه‌ی دور commit هایی دارد که تو نداری. چه کنی؟
+* `git pull` و بعد دوباره push
+- مخزن را پاک کنی
+- `git push --force`
+! با force کار دیگران از بین می‌رود.
+? مهم‌ترین فایل مخزن برای بازدیدکننده؟
+- `requirements.txt`
+* `README.md`
+- `.gitignore`
+! اولین و شاید تنها چیزی که می‌خوانند.
+
+@term c1 | قابلیت تازه در شاخه
+در مخزن `calc`: شاخه‌ی `power` بساز، فایل `power.py` را اضافه و با پیام `Add power` ثبت کن، به `main` برگرد و ادغام کن.
+--- setup
+mkdir calc
+cd calc
+git init
+echo "def add(a, b): return a + b" > calc.py
+git add .
+git commit -m "Start"
+--- test
+"power" in git("calc").branches and git("calc").head == "main" and "power.py" in git("calc").tree() and "Add power" in git("calc").messages
+--- hint
+`git switch -c power`، `echo "..." > power.py`، add، commit، `git switch main`، `git merge power`. شاخه را پاک نکن.
+--- sol
+git switch -c power
+echo "def power(a, b): return a ** b" > power.py
+git add power.py
+git commit -m "Add power"
+git switch main
+git merge power
+@term c2 | تعارض را حل کن
+شاخه‌ی `anna` و شاخه‌ی `main` هر دو `price.txt` را عوض کرده‌اند. روی `main` هستی. `anna` را ادغام کن و تعارض را طوری حل کن که محتوای فایل دقیقاً `price = 15` شود.
+--- setup
+mkdir shop
+cd shop
+git init
+echo "price = 10" > price.txt
+git add .
+git commit -m "Start"
+git switch -c anna
+echo "price = 15" > price.txt
+git commit -am "Raise price"
+git switch main
+echo "price = 12" > price.txt
+git commit -am "Small raise"
+--- test
+git("shop").head == "main" and git("shop").tree()["price.txt"] == "price = 15\n" and len(git("shop").commits[git("shop").tip]["parents"]) == 2
+--- hint
+`git merge anna`، `cat price.txt` را ببین، بعد `echo "price = 15" > price.txt`، `git add price.txt`، `git commit -m "Merge anna"`.
+--- sol
+git merge anna
+cat price.txt
+echo "price = 15" > price.txt
+git add price.txt
+git commit -m "Merge anna"
+@term c3 | به GitHub بفرست
+مخزن `blog` فقط روی این کامپیوتر است. آدرس `https://github.com/you/blog.git` را با اسم `origin` وصل کن و شاخه‌ی `main` را بفرست. (اینجا فقط تمرین است و چیزی واقعاً فرستاده نمی‌شود.)
+--- setup
+mkdir blog
+cd blog
+git init
+echo "# Blog" > README.md
+git add .
+git commit -m "Start blog"
+--- test
+git("blog").remote == "https://github.com/you/blog.git" and git("blog").remote_refs.get("main") == git("blog").tip
+--- hint
+`git remote add origin آدرس` و بعد `git push -u origin main`.
+--- sol
+git remote add origin https://github.com/you/blog.git
+git push -u origin main
+
+@@ j10 | proj | پروژه‌ی پایان گام: مدیریت و تحلیل اطلاعات | Step project: manage and analyse records | 240
+# پروژه
+یک برنامه‌ی واقعی: ثبت، جست‌وجو، ذخیره و تحلیل رکوردها (مثلاً آگهی‌های کاری که برایشان درخواست می‌فرستی). همه‌ی گام ۱ در آن هست: کلاس، فایل، خطایابی، تست، آمار و الگوریتم.
+
+هر مرحله را روی مرحله‌ی قبلی بساز. برای هر کدام اول روی کاغذ بنویس چه لازم است.
+
+@code c1 | مرحله ۱: هسته‌ی برنامه
+کلاس `Tracker` برای درخواست‌های کاری:
+- `add(company, city, salary, status="sent")`: رکورد (دیکشنری با همین کلیدها و `id` از ۱ به بالا) اضافه کند و id را برگرداند. حقوق غیرعددی یا منفی: `ValueError`. وضعیت فقط `sent`، `interview`، `offer`، `rejected`؛ وگرنه `ValueError`.
+- `update(id, status)`: وضعیت را عوض کند؛ id ناموجود: `KeyError`.
+- `find(text="", status=None)`: رکوردهایی که text (بی‌توجه به بزرگی) در شرکت یا شهرشان باشد و وضعیتشان جور باشد.
+--- start
+class Tracker:
+    STATUSES = ("sent", "interview", "offer", "rejected")
+
+    def __init__(self):
+        self.items = {}
+--- test
+exec("k = Tracker()", ns)
+t('k.add("SAP", "Berlin", 60000)', 1)
+t('k.add("Siemens", "Munich", 65000, "interview")', 2)
+t('k.add("Berlin Labs", "Hamburg", 52000)', 3)
+t('[x["id"] for x in k.find("berlin")]', [1, 3])
+t('[x["id"] for x in k.find(status="interview")]', [2])
+exec('k.update(1, "offer")', ns)
+t('k.find("sap")[0]["status"]', "offer")
+raises('k.add("X", "Y", -1)', ValueError)
+raises('k.add("X", "Y", "a lot")', ValueError)
+raises('k.add("X", "Y", 100, "maybe")', ValueError)
+raises('k.update(99, "offer")', KeyError)
+raises('k.update(1, "maybe")', ValueError)
+t("len(k.find())", 3)
+--- hint
+یک متد کمکی `_check(status)` بنویس تا بررسی تکرار نشود. `float("a lot")` خودش `ValueError` می‌دهد. id بعدی `len(self.items) + 1` است چون چیزی حذف نمی‌شود.
+--- sol
+class Tracker:
+    STATUSES = ("sent", "interview", "offer", "rejected")
+
+    def __init__(self):
+        self.items = {}
+
+    def _check(self, status):
+        if status not in self.STATUSES:
+            raise ValueError(f"unknown status: {status}")
+
+    def add(self, company, city, salary, status="sent"):
+        self._check(status)
+        salary = float(salary)
+        if salary < 0:
+            raise ValueError("salary cannot be negative")
+        new_id = len(self.items) + 1
+        self.items[new_id] = {"id": new_id, "company": company, "city": city, "salary": salary, "status": status}
+        return new_id
+
+    def update(self, item_id, status):
+        self._check(status)
+        self.items[item_id]["status"] = status
+
+    def find(self, text="", status=None):
+        text = text.lower()
+        return [x for x in self.items.values()
+                if (text in x["company"].lower() or text in x["city"].lower())
+                and (status is None or x["status"] == status)]
+@code c2 | مرحله ۲: ذخیره و بازیابی
+رکوردها حالا لیستی از دیکشنری‌اند. `save(path, records)` با JSON؛ `load(path)`: فایل نبود لیست خالی؛ فایل خراب (JSON نامعتبر) `ValueError` با پیامی که اسم فایل را داشته باشد. `export_csv(path, records)` جدول CSV با سطر عنوان بسازد.
+--- start
+import csv
+import json
+from pathlib import Path
+
+def save(path, records):
+    pass
+
+def load(path):
+    return []
+
+def export_csv(path, records):
+    pass
+--- test
+ns["rs"] = [{"id": 1, "company": "Müller, AG", "city": "Köln"}, {"id": 2, "company": "SAP", "city": "Berlin"}]
+exec('save("zz1.json", rs)\nexport_csv("zz1.csv", rs)', ns)
+t('load("zz1.json")', ns["rs"])
+t('load("zz_none.json")', [])
+open("zz_bad.json", "w").write("{oops")
+raises('load("zz_bad.json")', ValueError)
+try: ns["load"]("zz_bad.json")
+except ValueError as e:
+    if "zz_bad.json" not in str(e): raise Fail("اسم فایل را در پیام خطا بیاور تا کاربر بفهمد کدام فایل خراب است.")
+import csv as C
+with open("zz1.csv", encoding="utf-8", newline="") as f: rows = list(C.DictReader(f))
+if [r.get("company") for r in rows] != ["Müller, AG", "SAP"]: raise Fail(f"CSV درست نیست: {rows}")
+--- hint
+`json.JSONDecodeError` را بگیر و `raise ValueError(f"{path} is damaged") from e`. برای CSV: `csv.DictWriter(f, fieldnames=list(records[0]))`، `writeheader()`، `writerows(records)`.
+--- sol
+import csv
+import json
+from pathlib import Path
+
+def save(path, records):
+    Path(path).write_text(json.dumps(records, ensure_ascii=False, indent=2), encoding="utf-8")
+
+def load(path):
+    if not Path(path).exists():
+        return []
+    try:
+        return json.loads(Path(path).read_text(encoding="utf-8"))
+    except json.JSONDecodeError as e:
+        raise ValueError(f"{path} is damaged") from e
+
+def export_csv(path, records):
+    with open(path, "w", encoding="utf-8", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=list(records[0]) if records else [])
+        writer.writeheader()
+        writer.writerows(records)
+@code c3 | مرحله ۳: تحلیل
+تابع `report(records)` دیکشنری بدهد: `count`؛ `by_status` (وضعیت به تعداد)؛ `median_salary`؛ `sd_salary` (نمونه، گرد ۱ رقم؛ کمتر از ۲ رکورد: ۰)؛ `top_city` شهری با بیشترین میانگین حقوق؛ و `offer_rate` نسبت offer به کل با بازه‌ی ۹۵٪: تاپل `(نسبت، پایین، بالا)` گرد ۳ رقم و محدود به ۰ تا ۱. لیست خالی: `ValueError`.
+--- start
+import statistics as st
+
+def report(records):
+    return {}
+--- test
+ns["rs"] = [dict(city=c, salary=s, status=x) for c, s, x in [("Berlin", 60, "offer"), ("Munich", 70, "sent"), ("Berlin", 50, "rejected"), ("Munich", 64, "offer"), ("Bonn", 40, "sent")]]
+t('report(rs)["count"]', 5)
+t('report(rs)["by_status"]', {"offer": 2, "sent": 2, "rejected": 1})
+t('report(rs)["median_salary"]', 60)
+t('report(rs)["sd_salary"]', 11.9)
+t('report(rs)["top_city"]', "Munich")
+t('report(rs)["offer_rate"]', (0.4, 0.0, 0.829))
+t('report(rs[:1])["sd_salary"]', 0)
+raises("report([])", ValueError)
+--- hint
+`SE = √(p(1-p)/n)` و `max(0, p - 1.96·SE)` و `min(1, ...)`. با ۵ رکورد بازه خیلی پهن است: یعنی هنوز نمی‌شود نتیجه گرفت!
+--- sol
+import statistics as st
+from collections import Counter
+
+def report(records):
+    if not records:
+        raise ValueError("no records")
+    n = len(records)
+    salaries = [r["salary"] for r in records]
+    cities = {}
+    for r in records:
+        cities.setdefault(r["city"], []).append(r["salary"])
+    counts = Counter(r["status"] for r in records)
+    p = counts["offer"] / n
+    margin = 1.96 * (p * (1 - p) / n) ** 0.5
+    return {
+        "count": n,
+        "by_status": dict(Counter(r["status"] for r in records)),
+        "median_salary": st.median(salaries),
+        "sd_salary": round(st.stdev(salaries), 1) if n > 1 else 0,
+        "top_city": max(cities, key=lambda c: st.mean(cities[c])),
+        "offer_rate": (round(p, 3), round(max(0, p - margin), 3), round(min(1, p + margin), 3)),
+    }
+@code c4 | مرحله ۴: منوی برنامه
+تابع `main()` دستورها را با `input` می‌گیرد تا `quit`: `add` (بعد شرکت، شهر، حقوق جدا پرسیده شود)، `list` (هر رکورد: `1. SAP, Berlin, 60000`)، و هر چیز دیگر `Unknown command`. حقوق غلط: `Bad salary` و برنامه ادامه پیدا کند. آخرش `Bye`. از کلاس کوچک خودت یا یک لیست استفاده کن.
+--- start in=add|SAP|Berlin|60000|list|quit
+def main():
+    pass
+
+main()
+--- test
+r(["add", "SAP", "Berlin", "60000", "list", "quit"], "1. SAP, Berlin, 60000", "Bye")
+r(["add", "X", "Y", "lots", "add", "Bosch", "Stuttgart", "58000", "list", "quit"], "Bad salary", "1. Bosch, Stuttgart, 58000", "Bye")
+r(["dance", "quit"], "Unknown command", "Bye")
+--- hint
+`while True:` با if و elif. `int(input(...))` را در try بگذار؛ در `except ValueError` پیام بده و `continue`.
+--- sol
+def main():
+    items = []
+    while True:
+        command = input("> ").strip().lower()
+        if command == "quit":
+            print("Bye")
+            break
+        elif command == "add":
+            company = input("Company: ")
+            city = input("City: ")
+            try:
+                salary = int(input("Salary: "))
+            except ValueError:
+                print("Bad salary")
+                continue
+            items.append((company, city, salary))
+        elif command == "list":
+            for i, (company, city, salary) in enumerate(items, 1):
+                print(f"{i}. {company}, {city}, {salary}")
+        else:
+            print("Unknown command")
+
+main()
+@term c5 | مرحله ۵: مخزن مرتب
+برنامه آماده است. در پوشه‌ی `tracker` مخزن بساز؛ `.gitignore` با `.venv` و `data.json`؛ یک `README.md`؛ همه را با پیام `First version` ثبت کن؛ به `https://github.com/you/tracker.git` وصل کن و بفرست.
+--- setup
+mkdir tracker
+mkdir tracker/.venv
+echo "big" > tracker/.venv/lib.txt
+echo "private" > tracker/data.json
+echo "print('tracker')" > tracker/main.py
+--- test
+"First version" in git("tracker").messages and {"main.py", "README.md", ".gitignore"} <= git("tracker").tree().keys() and not any(k == "data.json" or k.startswith(".venv") for c in git("tracker").commits.values() for k in c["tree"]) and git("tracker").remote == "https://github.com/you/tracker.git" and git("tracker").remote_refs.get("main") == git("tracker").tip
+--- hint
+`.gitignore` را **قبل** از `git add .` بساز: `echo ".venv" > .gitignore` و `echo "data.json" >> .gitignore`. قبل از commit با `git status` مطمئن شو.
+--- sol
+cd tracker
+git init
+echo ".venv" > .gitignore
+echo "data.json" >> .gitignore
+echo "# Job tracker" > README.md
+git add .
+git status
+git commit -m "First version"
+git remote add origin https://github.com/you/tracker.git
+git push -u origin main
+
+@@ t10 | test | آزمون واحد ۱۰ | Unit test 10 | 35
+@quiz
+? در pytest برای مقایسه‌ی `0.1 + 0.2` با `0.3`؟
+- `==`
+* `pytest.approx`
+- `is`
+! خطای کوچک اعشار.
+? دستور شمردن خط‌های `data.csv`؟
+= wc -l data.csv|wc -l < data.csv
+! `-l` یعنی lines.
+? آخرین ۲۰ خط `app.log`؟
+= tail -n 20 app.log|tail -20 app.log|tail -n20 app.log
+! `head` برای اول فایل.
+? عدد دسترسی «فقط صاحب بخواند و بنویسد»؟
+= 600
+! ۴ + ۲ برای صاحب، صفر برای بقیه.
+? همه‌ی تغییرها را برای commit آماده کن (در پوشه‌ی اصلی)؟
+= git add .|git add -A|git add --all
+! بعد `git commit -m`.
+? فایل را اشتباهی add کردی ولی commit نکرده‌ای. `git restore --staged f.py` چه می‌کند؟
+* از صحنه بیرون می‌آورد، تغییرها می‌مانند
+- تغییرها را پاک می‌کند
+- فایل را حذف می‌کند
+! بدون `--staged` تغییر پاک می‌شد.
+? تعارض وقتی پیش می‌آید که:
+- دو نفر دو فایل متفاوت را عوض کنند
+* دو شاخه همان خط‌ها را متفاوت عوض کنند
+- اینترنت قطع شود
+! فایل‌های متفاوت خودکار ادغام می‌شوند.
+? بهترین جای رمز دیتابیس؟
+- `config.py` در مخزن
+* متغیر محیطی یا فایل `.env` که در `.gitignore` است
+- پیام commit
+! هیچ رمزی وارد تاریخچه نشود.
+@term c1 | همه با هم
+در `~/lab` فایل `results.txt` هست. مخزن Git بساز و فایل را با پیام `Raw results` ثبت کن. بعد شاخه‌ی `clean` بساز؛ در آن فقط خط‌هایی را که `FAIL` **ندارند** در `clean.txt` بریز و با پیام `Remove failed runs` ثبت کن.
+--- setup
+mkdir lab
+cd lab
+echo "run1 0.91" > results.txt
+echo "run2 FAIL" >> results.txt
+echo "run3 0.88" >> results.txt
+echo "run4 FAIL" >> results.txt
+cd
+--- test
+git("lab").head == "clean" and git("lab").messages == ["Remove failed runs", "Raw results"] and git("lab").tree()["clean.txt"] == "run1 0.91\nrun3 0.88\n" and "clean.txt" not in git("lab").tree(git("lab").branches["main"])
+--- hint
+`grep -v FAIL results.txt > clean.txt`.
+--- sol
+cd lab
+git init
+git add results.txt
+git commit -m "Raw results"
+git switch -c clean
+grep -v FAIL results.txt > clean.txt
+git add clean.txt
+git commit -m "Remove failed runs"
+@code c2 | لاگ‌خوان
+تابع `count_levels(text)` از متن لاگی با خط‌های `10:02 ERROR disk full` دیکشنری سطح به تعداد بدهد. خط‌های خالی یا با کمتر از دو کلمه رد شوند.
+--- start
+def count_levels(text):
+    return {}
+--- test
+t('count_levels("10:01 INFO a\\n10:02 ERROR b c\\n\\nbad\\n10:03 INFO d")', {"INFO": 2, "ERROR": 1})
+--- hint
+`line.split()` و بررسی طول؛ بعد الگوی شمردن.
+--- sol
+def count_levels(text):
+    counts = {}
+    for line in text.splitlines():
+        parts = line.split()
+        if len(parts) >= 2:
+            counts[parts[1]] = counts.get(parts[1], 0) + 1
+    return counts

@@ -1,0 +1,964 @@
+# واحد ۷ | کد حرفه‌ای و توزیع نرمال | Week 7: Professional code and the normal distribution
+
+@@ p16 | py | شیءگرایی ۲: ارث‌بری و متدهای ویژه | Objects 2: inheritance and special methods | 60
+# هدف این درس
+کلاس تازه را روی کلاس قبلی می‌سازی و شیء‌هایت مثل مقدارهای خود پایتون رفتار می‌کنند.
+
+# ارث‌بری: «یک نوع از»
+```py
+class Employee:
+    def __init__(self, name, salary):
+        self.name = name
+        self.salary = salary
+
+    def yearly(self):
+        return self.salary * 12
+
+    def describe(self):
+        return f"{self.name}: {self.yearly()}"
+
+class Manager(Employee):
+    def __init__(self, name, salary, bonus):
+        super().__init__(name, salary)
+        self.bonus = bonus
+
+    def yearly(self):
+        return super().yearly() + self.bonus
+
+for person in [Employee("Ada", 4000), Manager("Grace", 5000, 8000)]:
+    print(person.describe())
+```
+```out
+Ada: 48000
+Grace: 68000
+```
+
+- `class Manager(Employee)`: مدیر یک **نوع از** کارمند است و همه‌ی متدهایش را به ارث می‌برد.
+- `super()` نسخه‌ی کلاس بالاتر را صدا می‌زند تا کد تکرار نشود.
+- `yearly` در Manager **بازنویسی** (override) شده.
+- `describe` فقط یک بار نوشته شده ولی برای هر شیء، `yearly` خودش را صدا می‌زند. به این **چندریختی** (polymorphism) می‌گویند.
+
+```py
+class A:
+    pass
+
+class B(A):
+    pass
+
+print(isinstance(B(), A), isinstance(A(), B), issubclass(B, A))
+```
+```out
+True False True
+```
+
+در PyTorch (گام ۵) هر شبکه‌ی عصبی را دقیقاً همین‌طور می‌نویسی: `class Net(nn.Module)` و اولین خطش `super().__init__()`.
+
+# ارث‌بری یا ترکیب؟
+از خودت بپرس: «**یک نوع از**» است یا «**دارد**»؟ ماشین یک نوع از وسیله‌ی نقلیه **است** (ارث‌بری)، ولی موتور **دارد** (ترکیب: موتور یک ویژگی داخل ماشین). وقتی شک داری، ترکیب ساده‌تر و امن‌تر است.
+
+# متدهای ویژه
+| متد | کی صدا زده می‌شود |
+| `__len__` | `len(x)` |
+| `__eq__` | `x == y` |
+| `__add__` | `x + y` |
+| `__getitem__` | `x[i]` |
+| `__contains__` | `a in x` |
+| `__call__` | `x(...)` |
+
+```py
+class Vector:
+    def __init__(self, *values):
+        self.values = list(values)
+
+    def __add__(self, other):
+        return Vector(*[a + b for a, b in zip(self.values, other.values)])
+
+    def __eq__(self, other):
+        return self.values == other.values
+
+    def __len__(self):
+        return len(self.values)
+
+    def __getitem__(self, i):
+        return self.values[i]
+
+    def __repr__(self):
+        return f"Vector{tuple(self.values)}"
+
+v = Vector(1, 2) + Vector(10, 20)
+print(v, len(v), v[0], v == Vector(11, 22))
+```
+```out
+Vector(11, 22) 2 11 True
+```
+
+حالا می‌فهمی چطور NumPy با یک `+` هزاران عدد را جمع می‌کند: خودش `__add__` را نوشته.
+
+# property: ویژگی حساب‌شده
+```py
+class Circle:
+    def __init__(self, r):
+        self.r = r
+
+    @property
+    def area(self):
+        return round(3.14159 * self.r ** 2, 2)
+
+c = Circle(2)
+print(c.area)
+c.r = 3
+print(c.area)
+```
+```out
+12.57
+28.27
+```
+
+مثل ویژگی خوانده می‌شود (بدون پرانتز) ولی هر بار تازه حساب می‌شود، پس هیچ‌وقت کهنه نیست.
+
+# dataclass: کلاسِ داده، کوتاه
+```py
+from dataclasses import dataclass
+
+@dataclass
+class Student:
+    name: str
+    grade: float = 0.0
+
+a = Student("Ada", 19)
+print(a, a == Student("Ada", 19))
+```
+```out
+Student(name='Ada', grade=19) True
+```
+
+`__init__` و `__repr__` و `__eq__` را خودش می‌سازد.
+
+:::tip رسم خصوصی بودن
+ویژگی‌ای که با یک زیرخط شروع شود (`self._cache`) یعنی «داخلی است، از بیرون دست نزن». پایتون جلویت را نمی‌گیرد؛ یک قرار بین برنامه‌نویس‌هاست.
+:::
+
+@en
+**Inheritance** lets a new class reuse an existing one: a Manager *is an* Employee. `super()` calls the version in the parent class, and a child class can **override** a method. The same call then does the right thing for each object; this is polymorphism. If the relationship is "has a" rather than "is a", store the object as an attribute instead (composition). Special methods such as `__len__`, `__add__` and `__eq__` make your objects work with normal Python syntax. For simple data holders, use `@dataclass`.
+
+@terms
+inheritance | ارث‌بری | /ɪnˈherɪtəns/ | building a class on another class
+parent class | کلاس والد | /ˈpeərənt klɑːs/ | the class that is inherited from
+override | بازنویسی | /ˌəʊvəˈraɪd/ | to replace an inherited method
+polymorphism | چندریختی | /ˌpɒliˈmɔːfɪzəm/ | the same call, different behaviour
+composition | ترکیب | /ˌkɒmpəˈzɪʃn/ | an object that contains other objects
+decorator | آرایه‌گر (با @) | /ˈdekəreɪtə/ | something that adds behaviour to a function or class
+
+@quiz
+? `super().__init__(name)` چه می‌کند؟
+- شیء تازه‌ای از والد می‌سازد
+* سازنده‌ی کلاس والد را روی همین شیء اجرا می‌کند
+- کلاس والد را پاک می‌کند
+! بدون آن، ویژگی‌های والد ساخته نمی‌شوند.
+? کدام رابطه برای ارث‌بری مناسب است؟
+* گربه و حیوان
+- خانه و در
+- کتاب و نویسنده
+! گربه «یک نوع از» حیوان است؛ خانه در «دارد».
+? برای کار کردن `len(obj)` چه متدی لازم است؟
+- `length`
+* `__len__`
+- `size`
+! پایتون خودش آن را صدا می‌زند.
+? بدون `__eq__`، نتیجه‌ی `Point(1, 2) == Point(1, 2)` چیست؟
+- `True`
+* `False`
+- خطا
+! پیش‌فرض می‌پرسد «آیا همان شیء است؟» و این‌ها دو شیء جدا هستند.
+? `@property` چه فایده‌ای دارد؟
+* مقدار حساب‌شده را مثل ویژگی و بدون پرانتز می‌خوانیم
+- متد را سریع‌تر می‌کند
+- ویژگی را مخفی می‌کند
+! و همیشه به‌روز است.
+
+@code c1 | شکل‌ها
+کلاس `Shape` متد `describe()` دارد که `"<name> with area <area>"` می‌دهد. `Rect(w, h)` و `Square(side)` را بساز. Square باید از Rect ارث ببرد و `area()` را دوباره ننویسد.
+--- start
+class Shape:
+    name = "Shape"
+
+    def area(self):
+        raise NotImplementedError
+
+    def describe(self):
+        return f"{self.name} with area {self.area()}"
+--- test
+t("Rect(2, 3).describe()", "Rect with area 6")
+t("Square(4).describe()", "Square with area 16")
+t("isinstance(Square(1), Rect) and isinstance(Rect(1, 1), Shape)", True)
+if src.count("def area") > 2: raise Fail("Square نباید area خودش را بنویسد؛ از Rect به ارث می‌برد.")
+--- hint
+در Square: `name = "Square"` و `def __init__(self, side): super().__init__(side, side)`.
+--- sol
+class Shape:
+    name = "Shape"
+
+    def area(self):
+        raise NotImplementedError
+
+    def describe(self):
+        return f"{self.name} with area {self.area()}"
+
+class Rect(Shape):
+    name = "Rect"
+
+    def __init__(self, w, h):
+        self.w = w
+        self.h = h
+
+    def area(self):
+        return self.w * self.h
+
+class Square(Rect):
+    name = "Square"
+
+    def __init__(self, side):
+        super().__init__(side, side)
+@code c2 | پول
+کلاس `Money(amount, currency)`: جمع دو پول با ارز یکسان پول تازه بدهد، با ارز متفاوت `ValueError`. برابری درست کار کند و `print` چیزی مثل `12.50 EUR` نشان دهد.
+--- start
+class Money:
+    def __init__(self, amount, currency):
+        self.amount = amount
+        self.currency = currency
+--- test
+t('Money(5, "EUR") + Money(7.5, "EUR") == Money(12.5, "EUR")', True)
+t('str(Money(12.5, "EUR"))', "12.50 EUR")
+t('Money(5, "EUR") == Money(5, "USD")', False)
+raises('Money(5, "EUR") + Money(5, "USD")', ValueError)
+--- hint
+سه متد لازم داری: `__add__`، `__eq__` و `__str__`.
+--- sol
+class Money:
+    def __init__(self, amount, currency):
+        self.amount = amount
+        self.currency = currency
+
+    def __add__(self, other):
+        if self.currency != other.currency:
+            raise ValueError("different currencies")
+        return Money(self.amount + other.amount, self.currency)
+
+    def __eq__(self, other):
+        return (self.amount, self.currency) == (other.amount, other.currency)
+
+    def __str__(self):
+        return f"{self.amount:.2f} {self.currency}"
+
+@@ p17 | py | کد تمیز، راهنمای نوع و مولدها | Clean code, type hints and generators | 55
+# هدف این درس
+کدی می‌نویسی که سه ماه بعد خودت (و همکار آلمانی‌ات) بفهمد، و داده‌ی بزرگ را بدون پر کردن حافظه پردازش می‌کنی.
+
+# کد تمیز: قبل و بعد
+```py
+def f(l):
+    r = []
+    for i in range(len(l)):
+        if l[i][1] > 17:
+            r.append(l[i][0])
+    return r
+
+ADULT_AGE = 18
+
+def adult_names(people):
+    """Return the names of all adults. people: list of (name, age)."""
+    return [name for name, age in people if age >= ADULT_AGE]
+
+data = [("Ada", 36), ("Tim", 12)]
+print(f(data) == adult_names(data), adult_names(data))
+```
+```out
+True ['Ada']
+```
+
+چه چیزی بهتر شد؟
+- اسم‌ها می‌گویند چیست و چه می‌کند.
+- عدد جادویی ۱۷ شد ثابتِ اسم‌دار `ADULT_AGE` (رسم: ثابت‌ها با حروف بزرگ).
+- به‌جای شماره، مستقیم روی خود داده قدم می‌زنیم.
+
+راهنمای رسمی سبک پایتون **PEP 8** است: ۴ فاصله، `snake_case` برای تابع و متغیر، `CapWords` برای کلاس، دو خط خالی بین تابع‌ها. ابزارهایی مثل `ruff` و `black` خودکار مرتبش می‌کنند.
+
+# راهنمای نوع (type hints)
+```py
+def average(values: list[float]) -> float:
+    return sum(values) / len(values)
+
+def find(name: str, ages: dict[str, int]) -> int | None:
+    return ages.get(name)
+
+print(average([1, 2, 6]), find("Bob", {"Ada": 36}))
+```
+```out
+3.0 None
+```
+
+`-> float` یعنی «عدد اعشاری برمی‌گرداند» و `int | None` یعنی «عدد صحیح یا هیچ». پایتون هنگام اجرا بررسی‌شان **نمی‌کند**؛ برای خواننده، ویرایشگر و ابزارهایی مثل `mypy` است. در شغل واقعی تقریباً همیشه لازم است.
+
+# مولد: مقدارها یکی‌یکی
+```py
+def countdown(n):
+    while n > 0:
+        yield n
+        n -= 1
+
+for x in countdown(3):
+    print(x)
+
+g = countdown(2)
+print(next(g), next(g))
+```
+```out
+3
+2
+1
+2 1
+```
+
+`yield` مقدار را می‌دهد و تابع را **نگه می‌دارد**؛ دفعه‌ی بعد از همان‌جا ادامه می‌دهد. `return` تابع را تمام می‌کرد.
+
+چرا مهم است؟ حافظه:
+
+```py
+import sys
+big_list = [x * x for x in range(100_000)]
+lazy = (x * x for x in range(100_000))
+print(sys.getsizeof(big_list) > 100 * sys.getsizeof(lazy))
+print(sum(lazy))
+print(sum(lazy))
+```
+```out
+True
+333328333350000
+0
+```
+
+لیست همه را یکجا نگه می‌دارد؛ مولد فقط «دستور ساختن» را. ولی مولد **یک‌بارمصرف** است: جمع دوم صفر شد.
+
+# دسته‌های کوچک (batch)
+مدل‌ها داده را دسته‌دسته می‌بینند. این الگو را در PyTorch به اسم DataLoader می‌بینی:
+
+```py
+def batches(data, size):
+    for i in range(0, len(data), size):
+        yield data[i:i + size]
+
+print(list(batches([1, 2, 3, 4, 5], 2)))
+```
+```out
+[[1, 2], [3, 4], [5]]
+```
+
+# decorator: پوشاندن یک تابع
+```py
+def log(func):
+    def wrapper(*args):
+        result = func(*args)
+        print(f"{func.__name__}{args} -> {result}")
+        return result
+    return wrapper
+
+@log
+def add(a, b):
+    return a + b
+
+add(2, 3)
+```
+```out
+add(2, 3) -> 5
+```
+
+`@log` یعنی `add = log(add)`. تابعی که تابع می‌گیرد و نسخه‌ی مجهزتر برمی‌گرداند. فعلاً کافی است خواندنش را بلد باشی؛ در گام ۶ می‌بینی که `@app.get("/")` در ساخت API همین است.
+
+@en
+Clean code is easy to read: clear names, short functions, no magic numbers and no repeated code. **PEP 8** is Python's official style guide. **Type hints** such as `def average(values: list[float]) -> float` document what goes in and out; Python does not check them at run time, but editors and tools do. A **generator** uses `yield` to produce values one at a time, so it can process huge data with little memory, but you can go through it only once. A **decorator** wraps a function to add behaviour.
+
+@terms
+readable | خوانا | /ˈriːdəbl/ | easy to understand
+constant | ثابت | /ˈkɒnstənt/ | a value that does not change
+type hint | راهنمای نوع | /taɪp hɪnt/ | a note about the expected type
+generator | مولد | /ˈdʒenəreɪtə/ | a function that yields values one by one
+lazy | تنبل (محاسبه هنگام نیاز) | /ˈleɪzi/ | computed only when needed
+batch | دسته | /bætʃ/ | a small group of data processed together
+refactor | بازآرایی کد | /ˌriːˈfæktə/ | to improve code without changing its behaviour
+
+@quiz
+? `def f(x: int) -> int: return x` و بعد `f("hi")` چه می‌شود؟
+- خطای نوع
+* `"hi"` برمی‌گردد
+- `None`
+! پایتون هنگام اجرا راهنمای نوع را بررسی نمی‌کند.
+? `g = (x for x in [1, 2])`، بعد `list(g)` و دوباره `list(g)`. نتیجه‌ی دومی؟
+- `[1, 2]`
+* `[]`
+- خطا
+! مولد یک‌بارمصرف است.
+? فرق `yield` با `return`؟
+* `yield` مقدار می‌دهد و تابع بعداً ادامه پیدا می‌کند
+- هیچ فرقی ندارند
+- `yield` چاپ می‌کند
+! `return` تابع را تمام می‌کند.
+? طبق PEP 8 کدام اسم برای کلاس مناسب است؟
+- `spam_filter`
+* `SpamFilter`
+- `SPAMFILTER`
+! `snake_case` برای تابع و متغیر، حروف بزرگ کامل برای ثابت.
+? فایلی ۵۰ گیگابایتی داری و حافظه ۸ گیگ است. کدام؟
+- `f.read()`
+- `f.readlines()`
+* `for line in f:`
+! خط به خط و تنبل.
+
+@code c1 | مولد عددهای اول
+مولد `primes()` را بنویس که بی‌پایان عددهای اول را یکی‌یکی بدهد: ۲، ۳، ۵، ۷، ...
+--- start
+def primes():
+    yield 2
+--- test
+exec("import itertools as _it", ns)
+t("list(_it.islice(primes(), 10))", [2, 3, 5, 7, 11, 13, 17, 19, 23, 29])
+uses("Yield", "با yield بنویس.")
+--- hint
+`n = 2` و `while True:`؛ اگر هیچ d از ۲ تا جذر n آن را نشمرد (`all(n % d for d in range(2, int(n**0.5) + 1))`)، `yield n`. بعد n را زیاد کن.
+--- sol
+def primes():
+    n = 2
+    while True:
+        if all(n % d for d in range(2, int(n ** 0.5) + 1)):
+            yield n
+        n += 1
+@code c2 | بازآرایی
+این کد درست کار می‌کند ولی زشت است. تابع `mean_by_group(rows: list[tuple[str, float]]) -> dict[str, float]` را تمیز بنویس، با docstring و راهنمای نوع، که همان نتیجه را بدهد.
+--- start
+def p(d):
+    a = {}
+    b = {}
+    for i in range(len(d)):
+        if d[i][0] in a:
+            a[d[i][0]] = a[d[i][0]] + d[i][1]
+            b[d[i][0]] = b[d[i][0]] + 1
+        else:
+            a[d[i][0]] = d[i][1]
+            b[d[i][0]] = 1
+    for k in a:
+        a[k] = a[k] / b[k]
+    return a
+--- test
+t('mean_by_group([("a", 1), ("b", 5), ("a", 3)])', {"a": 2.0, "b": 5.0})
+t("mean_by_group([])", {})
+f = ns["mean_by_group"]
+if not f.__doc__: raise Fail("docstring یادت رفت.")
+if "return" not in f.__annotations__ or len(f.__annotations__) < 2: raise Fail("راهنمای نوع ورودی و خروجی را بنویس.")
+if "range(len" in src: raise Fail("تابع قدیمی p را پاک کن و مستقیم روی rows قدم بزن.")
+--- hint
+اول گروه‌بندی با `setdefault`، بعد dict comprehension برای میانگین.
+--- sol
+def mean_by_group(rows: list[tuple[str, float]]) -> dict[str, float]:
+    """Return the mean value of each group."""
+    groups: dict[str, list[float]] = {}
+    for name, value in rows:
+        groups.setdefault(name, []).append(value)
+    return {name: sum(values) / len(values) for name, values in groups.items()}
+
+@@ s11 | st | توزیع‌های پیوسته و نرمال | Continuous and normal distributions | 60
+# هدف این درس
+معروف‌ترین منحنی دنیا را می‌فهمی و احتمال بازه‌ها را حساب می‌کنی.
+
+# چگالی: مساحت یعنی احتمال
+برای متغیر پیوسته، احتمال یک عدد **دقیق** صفر است: احتمال این‌که قد کسی دقیقاً ۱۷۵٫۰۰۰۰۰... باشد صفر است. پس فقط درباره‌ی **بازه‌ها** حرف می‌زنیم: `P(174 < X < 176)`.
+
+منحنی **چگالی** (density) می‌کشیم؛ احتمال هر بازه **مساحت زیر منحنی** در آن بازه است و کل مساحت ۱. ارتفاع منحنی خودش احتمال نیست و حتی می‌تواند از ۱ بیشتر باشد.
+
+# یکنواخت (uniform)
+همه‌ی مقدارهای بین a و b هم‌شانس. اتوبوس هر ۱۰ دقیقه می‌آید و تو تصادفی می‌رسی. احتمال انتظار کمتر از ۳ دقیقه: `3/10 = 0.3` (مساحت یک مستطیل). میانگین `(a + b)/2 = 5`.
+
+# نرمال: منحنی زنگوله‌ای
+با دو عدد کامل مشخص می‌شود: `N(μ, σ)`. میانگین جای قله و انحراف معیار پهنای زنگ را می‌گوید.
+
+```normal 0 1 -1 1 | حدود ۶۸٪ داده‌ها در فاصله‌ی یک انحراف معیار از میانگین‌اند
+```
+
+# قانون ۶۸ - ۹۵ - ۹۹٫۷
+| فاصله از میانگین | سهم داده‌ها |
+| یک σ | 68% |
+| دو σ | 95% |
+| سه σ | 99.7% |
+
+نمره‌ی هوش: `N(100, 15)`. پس ۹۵٪ مردم بین ۷۰ و ۱۳۰ هستند. بالای ۱۳۰ چند درصد؟ ۵٪ بیرون است و نصفش بالا: حدود ۲٫۵٪.
+
+```normal 100 15 70 130 | نمره‌ی هوش: ۹۵٪ بین ۷۰ و ۱۳۰
+```
+
+# هر نرمالی را به z تبدیل کن
+با `z = (x - μ)/σ` هر نرمالی می‌شود نرمال **استاندارد** `N(0, 1)`. پس یک جدول (یا تابع) برای همه کافی است. آن تابع **CDF** است: `P(X ≤ x)`، یعنی مساحت سمت چپ x.
+
+```py
+from statistics import NormalDist
+iq = NormalDist(100, 15)
+print(round(iq.cdf(120), 4))
+print(round(1 - iq.cdf(120), 4))
+print(round(iq.cdf(115) - iq.cdf(85), 4))
+print(round(iq.inv_cdf(0.90), 1))
+```
+```out
+0.9088
+0.0912
+0.6827
+119.2
+```
+
+- `cdf(120)`: سهم کمتر از ۱۲۰
+- `1 - cdf(120)`: سهم بیشتر از ۱۲۰
+- `cdf(b) - cdf(a)`: سهم بین دو عدد
+- `inv_cdf(0.90)`: برعکس؛ چه نمره‌ای صدک ۹۰ است؟
+
+عددهایی که خوب است حفظ باشی: `z = 1.96` برای ۹۵٪ وسط، `z = 1.645` برای ۹۰٪ وسط، `z = 2.576` برای ۹۹٪ وسط.
+
+# چرا نرمال این‌قدر همه‌جا هست؟
+چون هر چیزی که **جمعِ خیلی اثر کوچک و مستقل** باشد تقریباً نرمال می‌شود: قد (ژن‌ها و تغذیه و...)، خطای اندازه‌گیری. دلیلش قضیه‌ی حد مرکزی در درس بعد است.
+
+:::warn همه‌چیز نرمال نیست
+درآمد، تعداد فالوور، اندازه‌ی شهرها و بازده بورس دُم‌های سنگین دارند. اگر نرمال فرض کنی، رخدادهای بزرگ را «تقریباً غیرممکن» حساب می‌کنی و غافلگیر می‌شوی. قبل از فرض نرمال، هیستوگرام را ببین.
+:::
+
+# نمایی (exponential)
+زمان **بین** دو رویداد پواسون با نرخ λ:
+
+```math
+P(X > t) = e^(-λt)        E[X] = 1/λ
+```
+
+اگر سرور به‌طور متوسط ۳ درخواست در ثانیه بگیرد، زمان بین دو درخواست به‌طور متوسط `1/3` ثانیه است و احتمال یک ثانیه سکوت `e⁻³ ≈ 0.05`؛ همان جواب پواسون برای «صفر درخواست».
+
+@en
+For a continuous variable, probability is the **area** under the density curve, and the probability of one exact value is zero. The **normal distribution** is described by its mean μ and standard deviation σ. About 68% of values lie within one σ of the mean, 95% within two and 99.7% within three. Convert any value to a z-score to use the standard normal distribution. The **CDF** gives the probability of being less than or equal to x. Do not assume that everything is normal: incomes and stock returns have much heavier tails.
+
+@terms
+density | چگالی | /ˈdensəti/ | the height of the curve; area gives probability
+normal distribution | توزیع نرمال | /ˈnɔːml/ | the bell-shaped distribution
+bell curve | منحنی زنگوله‌ای | /bel kɜːv/ | the shape of the normal distribution
+uniform | یکنواخت | /ˈjuːnɪfɔːm/ | every value is equally likely
+CDF | تابع توزیع تجمعی | /ˌsiː diː ˈef/ | the probability of being at most x
+exponential | نمایی | /ˌekspəˈnenʃl/ | the distribution of waiting times
+
+@quiz
+? قد: `N(175, 7)`. حدوداً چند درصد بین ۱۶۸ و ۱۸۲ هستند؟ (قانون سه‌گانه)
+= 68|68%
+~ (N(175,7).cdf(182)-N(175,7).cdf(168))*100
+! یک انحراف معیار از دو طرف.
+? قد: `N(175, 7)`. طبق قانون، چند درصد از ۱۸۹ بلندترند؟
+= 2.5|2.5%|2.28|2.3
+! ۱۸۹ یعنی دو σ بالا؛ ۵٪ بیرون است و نصفش بالا. (دقیق‌تر: ۲٫۲۸٪.)
+? برای متغیر پیوسته `P(X = 5)` چند است؟
+= 0
+! مساحت یک خط صفر است.
+? یکنواخت بین ۰ و ۲۰. `P(5 < X < 12)`؟
+= 0.35
+~ 7/20
+! `7 / 20`.
+? `NormalDist(50, 10).cdf(50)` چند است؟
+= 0.5
+~ N(50,10).cdf(50)
+! نصف مساحت سمت چپ میانگین است.
+? برای درصد «بیشتر از x» کدام؟
+- `cdf(x)`
+* `1 - cdf(x)`
+- `inv_cdf(x)`
+! `cdf` همیشه سمت چپ را می‌دهد.
+? مشتری‌ها به‌طور متوسط هر ۴ دقیقه یک نفر می‌آیند (زمان نمایی). احتمال این‌که بیشتر از ۴ دقیقه کسی نیاید؟ (دو رقم)
+= 0.368|0.37
+~ exp(-1)
+! `λ = 1/4`، پس `e⁻¹`.
+
+@code c1 | پذیرش دانشگاه
+نمره‌های آزمونی `N(500, 100)` است. حساب کن: `above` سهم افراد با نمره‌ی بیشتر از ۶۵۰، `between` سهم بین ۴۰۰ و ۶۰۰، و `cut` حداقل نمره برای این‌که جزو ۵٪ برتر باشی.
+--- start
+from statistics import NormalDist
+exam = NormalDist(500, 100)
+above = 0
+between = 0
+cut = 0
+--- test
+t("above", 0.0668, 0.0002)
+t("between", 0.6827, 0.0002)
+t("cut", 664.485, 0.05)
+--- hint
+۵٪ برتر یعنی ۹۵٪ زیر تو هستند: `exam.inv_cdf(0.95)`.
+--- sol
+from statistics import NormalDist
+exam = NormalDist(500, 100)
+above = 1 - exam.cdf(650)
+between = exam.cdf(600) - exam.cdf(400)
+cut = exam.inv_cdf(0.95)
+print(round(above, 4), round(between, 4), round(cut, 1))
+@code c2 | قانون ۶۸ را آزمایش کن
+با `random.gauss(170, 8)` بیست هزار قد بساز و `within` را حساب کن: چه کسری در فاصله‌ی **دو** انحراف معیار از ۱۷۰ هستند؟
+--- start
+import random
+random.seed(5)
+within = 0
+--- test
+t("within", 0.9545, 0.008)
+if "gauss" not in src: raise Fail("با random.gauss بساز.")
+--- hint
+`sum(1 for h in heights if abs(h - 170) <= 16) / len(heights)`.
+--- sol
+import random
+random.seed(5)
+heights = [random.gauss(170, 8) for _ in range(20000)]
+within = sum(1 for h in heights if abs(h - 170) <= 16) / len(heights)
+print(within)
+
+@@ s12 | st | نمونه‌گیری، قضیه‌ی حد مرکزی، بازه‌ی اطمینان | Sampling, the CLT and confidence intervals | 65
+# هدف این درس
+از یک نمونه‌ی کوچک درباره‌ی کل جامعه حرف می‌زنی و می‌گویی چقدر مطمئنی.
+
+# نمونه‌ی دیگر، جواب دیگر
+از شهری ۵۰ نفر را بپرس، میانگین قد ۱۷۴ می‌شود. ۵۰ نفر دیگر، ۱۷۶. خود **میانگینِ نمونه** یک متغیر تصادفی است! توزیعش را «توزیع نمونه‌گیری» می‌گویند.
+
+# خطای معیار
+```math
+SE = σ / √n
+```
+
+پراکندگی میانگینِ نمونه‌ها. هر چه n بزرگ‌تر، میانگین‌ها به μ نزدیک‌تر. ولی به‌خاطر **جذر**: برای نصف کردن خطا، **چهار برابر** داده لازم است. برای یک‌دهم کردن، صد برابر.
+
+:::warn SD با SE فرق دارد
+SD می‌گوید **آدم‌ها** چقدر با هم فرق دارند (با n بزرگ‌تر کوچک نمی‌شود). SE می‌گوید **میانگین نمونه** چقدر ممکن است با واقعیت فرق کند.
+:::
+
+# قضیه‌ی حد مرکزی (CLT)
+اگر نمونه به اندازه‌ی کافی بزرگ باشد، توزیع **میانگین نمونه** تقریباً نرمال است، **هر شکلی که داده‌ی اصلی داشته باشد** (به شرط واریانس محدود و مستقل بودن):
+
+```math
+x̄ ≈ N( μ , σ/√n )
+```
+
+باورش سخت است، پس ببین. زمان انتظار نمایی، که خیلی چوله است:
+
+```py
+import random
+import statistics as st
+random.seed(2)
+
+def sample_mean(n):
+    return st.mean(random.expovariate(1) for _ in range(n))
+
+means = [sample_mean(40) for _ in range(3000)]
+print(round(st.mean(means), 2), round(st.stdev(means), 3), round(1 / 40**0.5, 3))
+for low in [0.6, 0.7, 0.8, 0.9, 1.0, 1.1, 1.2, 1.3, 1.4]:
+    n = sum(1 for m in means if low <= m < low + 0.1)
+    print(f"{low:.1f} {'#' * (n // 20)}")
+```
+```out
+1.0 0.158 0.158
+0.6 ##
+0.7 ###########
+0.8 ###########################
+0.9 ######################################
+1.0 ###############################
+1.1 ######################
+1.2 ###########
+1.3 ###
+1.4 #
+```
+
+داده‌ی اصلی اصلاً زنگوله‌ای نیست، ولی میانگین‌ها هستند. عدد معروف «n دست‌کم ۳۰» فقط یک راهنمای سرانگشتی است؛ داده‌ی خیلی چوله بیشتر لازم دارد.
+
+# بازه‌ی اطمینان ۹۵٪
+به‌جای یک عدد، یک **بازه** بده:
+
+```math
+x̄ ± 1.96 × s/√n
+```
+
+۱۰۰ کاربر، میانگین زمان ۵۰ ثانیه، انحراف معیار ۱۰: `SE = 10/√100 = 1`، بازه `50 ± 1.96` یعنی `[48.04, 51.96]`.
+
+:::warn معنی دقیقش
+«۹۵٪» درباره‌ی **روش** است: اگر بارها نمونه بگیری و هر بار بازه بسازی، حدود ۹۵٪ آن بازه‌ها مقدار واقعی را در بر می‌گیرند. معنی‌اش این نیست که ۹۵٪ داده‌ها در این بازه‌اند.
+:::
+
+ببینیم روش واقعاً ۹۵٪ مواقع درست می‌گوید:
+
+```py
+import random
+import statistics as st
+random.seed(4)
+hits = 0
+for _ in range(2000):
+    x = [random.gauss(100, 15) for _ in range(50)]
+    m, se = st.mean(x), st.stdev(x) / 50**0.5
+    if m - 1.96 * se <= 100 <= m + 1.96 * se:
+        hits += 1
+print(hits / 2000)
+```
+```out
+0.9515
+```
+
+# نمونه‌ی کوچک: توزیع t
+وقتی n کوچک است، `s` خودش تخمین نامطمئنی است و ۱٫۹۶ بیش از حد خوش‌بینانه می‌شود. به‌جایش عدد توزیع **t** با `n - 1` درجه‌ی آزادی را بگذار که بزرگ‌تر است: برای n=۱۰ عدد ۲٫۲۶، برای n=۳۰ عدد ۲٫۰۵. با n بزرگ، t همان نرمال می‌شود.
+
+# بازه برای نسبت
+```math
+p̂ ± 1.96 × √( p̂(1 - p̂)/n )
+```
+
+از ۴۰۰ نفر ۲۲۰ نفر موافق: `p̂ = 0.55`، `SE = √(0.55×0.45/400) ≈ 0.0249`، بازه `0.55 ± 0.049`، یعنی ۵۰٪ تا ۶۰٪. (برای n کوچک یا p نزدیک ۰ و ۱ این فرمول ضعیف است.)
+
+# بوت‌استرپ: بدون فرمول
+فرمول نداری (مثلاً برای میانه)؟ از خود نمونه بارها **با جایگذاری** نمونه بگیر و ببین جواب چقدر تکان می‌خورد:
+
+```py
+import random
+import statistics as st
+random.seed(1)
+data = [12, 15, 14, 10, 48, 13, 17, 11, 16, 19]
+meds = sorted(st.median(random.choices(data, k=len(data))) for _ in range(4000))
+print("median:", st.median(data))
+print("95% interval:", meds[100], "to", meds[3899])
+```
+```out
+median: 14.5
+95% interval: 12.0 to 17.5
+```
+
+۲٫۵٪ از هر طرف را کنار گذاشتیم. Random Forest در گام ۴ بر اساس همین ایده کار می‌کند.
+
+@en
+A sample mean changes from sample to sample. Its spread is the **standard error**, σ/√n, so to halve the error you need four times as much data. The **central limit theorem** says that the means of large samples are approximately normal, whatever the shape of the original data. A **95% confidence interval** is roughly the mean plus or minus 1.96 standard errors. The 95% describes the method: about 95 out of 100 such intervals contain the true value. For small samples use the t distribution. The **bootstrap** resamples your own data when there is no simple formula.
+
+@terms
+standard error | خطای معیار | /ˈstændəd ˈerə/ | the spread of a sample statistic
+central limit theorem | قضیه‌ی حد مرکزی | /ˈsentrəl ˈlɪmɪt ˈθɪərəm/ | sample means become normal
+confidence interval | بازه‌ی اطمینان | /ˈkɒnfɪdəns ˈɪntəvl/ | a range that probably contains the true value
+margin of error | حاشیه‌ی خطا | /ˈmɑːdʒɪn əv ˈerə/ | half the width of the interval
+estimate | تخمین | /ˈestɪmət/ | a value calculated from a sample
+bootstrap | بوت‌استرپ | /ˈbuːtstræp/ | resampling your data many times
+degrees of freedom | درجه‌ی آزادی | /dɪˈɡriːz əv ˈfriːdəm/ | the number of independent pieces of information
+
+@quiz
+? انحراف معیار ۲۰ و n برابر ۱۰۰. خطای معیار میانگین؟
+= 2
+~ 20/10
+! `20 / √100`.
+? برای این‌که خطای معیار یک‌سوم شود، n باید چند برابر شود؟
+= 9
+~ 3**2
+! `√9 = 3`.
+? قضیه‌ی حد مرکزی درباره‌ی چه چیزی می‌گوید نرمال می‌شود؟
+- خود داده‌ها
+* میانگین نمونه‌ها
+- انحراف معیار جامعه
+! داده‌ی اصلی هر شکلی دارد، همان می‌ماند.
+? میانگین ۸۰، `s = 12`، `n = 144`. حد بالای بازه‌ی ۹۵٪؟
+= 81.96
+~ 80+1.96*12/12
+! `SE = 1`، پس `80 + 1.96`.
+? بازه‌ی ۹۹٪ نسبت به ۹۵٪ (همان داده) چطور است؟
+* پهن‌تر
+- باریک‌تر
+- برابر
+! اطمینان بیشتر، بازه‌ی بزرگ‌تر می‌خواهد.
+? نظرسنجی از ۹۰۰ نفر: ۵۰٪ موافق. حاشیه‌ی خطای ۹۵٪ چند واحد درصد است؟ (دو رقم)
+= 3.27|3.3
+~ 1.96*(0.25/900)**0.5*100
+! `1.96 × √(0.25/900) = 0.0327`.
+? در بوت‌استرپ چطور نمونه می‌گیریم؟
+- بدون جایگذاری
+* با جایگذاری و هم‌اندازه‌ی داده
+- از جامعه
+! بدون جایگذاری همیشه همان داده‌ها می‌آمد.
+
+@code c1 | تابع بازه‌ی اطمینان
+تابع `ci(data, z=1.96)` تاپل (پایین، بالا) را بدهد، با انحراف معیار نمونه.
+--- start
+import statistics as st
+
+def ci(data, z=1.96):
+    return 0, 0
+--- test
+t("ci([10, 12, 14, 16, 18])", (14 - 1.96 * 2**0.5, 14 + 1.96 * 2**0.5))
+t("ci([10, 12, 14, 16, 18], z=0)", (14.0, 14.0))
+--- hint
+`se = st.stdev(data) / len(data) ** 0.5`.
+--- sol
+import statistics as st
+
+def ci(data, z=1.96):
+    m = st.mean(data)
+    se = st.stdev(data) / len(data) ** 0.5
+    return m - z * se, m + z * se
+@code c2 | بوت‌استرپ
+تابع `bootstrap_se(data, stat, n=2000)` را بنویس: n بار نمونه‌ی با جایگذاری بگیر، تابع `stat` را رویش حساب کن و انحراف معیار نتیجه‌ها را برگردان.
+--- start
+import random
+import statistics as st
+random.seed(0)
+
+def bootstrap_se(data, stat, n=2000):
+    return 0
+--- test
+t("bootstrap_se(list(range(100)), st.mean)", 2.886, 0.3)
+t("bootstrap_se([5, 5, 5, 5], st.median, n=50)", 0)
+--- hint
+`random.choices(data, k=len(data))` و بعد `st.stdev(results)`.
+--- sol
+import random
+import statistics as st
+random.seed(0)
+
+def bootstrap_se(data, stat, n=2000):
+    results = [stat(random.choices(data, k=len(data))) for _ in range(n)]
+    return st.stdev(results)
+
+print(bootstrap_se(list(range(100)), st.mean))
+
+@@ j7 | proj | پروژه‌ی واحد ۷: آزمایش A/B | Unit project: simulate an A/B test | 75
+# پروژه
+شرکتی دو نسخه‌ی صفحه‌ی خرید دارد. نسخه‌ی A به ۱۰۰۰ نفر نشان داده شد و ۱۰۰ نفر خریدند؛ نسخه‌ی B به ۱۰۰۰ نفر و ۱۳۰ نفر خریدند. B بهتر است یا شانس بوده؟ این دقیقاً کاری است که در گوگل و زالاندو هر روز می‌کنند.
+
+# ایده: دنیای «بدون فرق» را شبیه‌سازی کن
+اگر A و B هیچ فرقی نداشته باشند، نرخ خرید هر دو `230 / 2000 = 0.115` است. حالا هزاران بار این دنیا را بساز و ببین چند درصد مواقع، فقط از روی شانس، اختلافی **به بزرگی** ۳ واحد درصد (یا بیشتر) دیده می‌شود. اگر خیلی کم بود، «فقط شانس» توضیح خوبی نیست.
+
+این عدد **p-value** است که در واحد ۸ کامل می‌خوانی.
+
+@code c1 | A/B
+کلاس `ABTest(n_a, buy_a, n_b, buy_b)` با سه متد: `lift()` اختلاف نرخ B منهای A؛ `ci()` بازه‌ی ۹۵٪ برای اختلاف با `SE = √(pa(1-pa)/na + pb(1-pb)/nb)`؛ و `chance(rounds=400)` سهم دنیاهای بدون‌فرق که قدرمطلق اختلافشان دست‌کم به بزرگی اختلاف واقعی است.
+--- start
+import random
+random.seed(8)
+
+class ABTest:
+    def __init__(self, n_a, buy_a, n_b, buy_b):
+        self.n_a, self.buy_a = n_a, buy_a
+        self.n_b, self.buy_b = n_b, buy_b
+
+    def lift(self):
+        return 0
+--- test
+exec("ab = ABTest(1000, 100, 1000, 130)", ns)
+t("ab.lift()", 0.03)
+t("ab.ci()[0]", 0.00209, 0.0002)
+t("ab.ci()[1]", 0.05791, 0.0002)
+t("ab.chance(rounds=300)", 0.035, 0.04)
+t("ABTest(200, 20, 200, 20).chance(rounds=50)", 1.0)
+--- hint
+در chance: `p = (buy_a + buy_b) / (n_a + n_b)`. در هر دور خریدهای هر گروه را با `sum(random.random() < p for _ in range(n))` بساز و اختلاف نرخ‌ها را با `abs(self.lift())` مقایسه کن (منهای یک عدد خیلی کوچک مثل `1e-12` برای خطای اعشار).
+--- sol
+import random
+random.seed(8)
+
+class ABTest:
+    def __init__(self, n_a, buy_a, n_b, buy_b):
+        self.n_a, self.buy_a = n_a, buy_a
+        self.n_b, self.buy_b = n_b, buy_b
+
+    def lift(self):
+        return self.buy_b / self.n_b - self.buy_a / self.n_a
+
+    def ci(self):
+        pa, pb = self.buy_a / self.n_a, self.buy_b / self.n_b
+        se = (pa * (1 - pa) / self.n_a + pb * (1 - pb) / self.n_b) ** 0.5
+        return self.lift() - 1.96 * se, self.lift() + 1.96 * se
+
+    def chance(self, rounds=400):
+        p = (self.buy_a + self.buy_b) / (self.n_a + self.n_b)
+        real = abs(self.lift()) - 1e-12
+        extreme = 0
+        for _ in range(rounds):
+            a = sum(random.random() < p for _ in range(self.n_a)) / self.n_a
+            b = sum(random.random() < p for _ in range(self.n_b)) / self.n_b
+            if abs(b - a) >= real:
+                extreme += 1
+        return extreme / rounds
+
+ab = ABTest(1000, 100, 1000, 130)
+print(ab.lift(), ab.ci(), ab.chance())
+
+@@ t7 | test | آزمون واحد ۷ | Unit test 7 | 30
+@quiz
+? کلاس فرزند متدی هم‌اسم با والد می‌نویسد. به این چه می‌گویند؟
+* override
+- overload
+- import
+! و با `super()` می‌شود نسخه‌ی والد را هم صدا زد.
+? برای این‌که `v1 + v2` برای کلاس خودت کار کند؟
+- `__plus__`
+* `__add__`
+- `__sum__`
+! پایتون `v1.__add__(v2)` را صدا می‌زند.
+? `sum(x for x in range(5) if x % 2)` چند است؟
+= 4
+~ sum(x for x in range(5) if x % 2)
+! فقط فردها: ۱ + ۳.
+? `def f() -> int | None:` یعنی چه؟
+- تابع دو مقدار برمی‌گرداند
+* یا عدد صحیح یا None برمی‌گرداند
+- تابع خطا می‌دهد
+! برای «شاید جواب نباشد».
+? وزن بسته‌ها `N(500, 4)` گرم. طبق قانون سه‌گانه، حدوداً ۹۵٪ بسته‌ها حداقل چند گرم دارند (حد پایین بازه‌ی وسط)؟
+= 492
+~ 500-2*4
+! `500 - 2×4`.
+? `z = 1.5` برای `N(20, 6)` چه مقداری است؟
+= 29
+~ 20+1.5*6
+! `μ + zσ`.
+? n از ۲۵ به ۱۰۰ رسید. خطای معیار چند برابر شد؟
+= 0.5|1/2
+~ (25/100)**0.5
+! با جذر n نسبت عکس دارد.
+? «بازه‌ی اطمینان ۹۵٪ میانگین قد [۱۷۳، ۱۷۷] است.» کدام غلط است؟
+- روش ما در ۹۵٪ نمونه‌ها مقدار واقعی را می‌گیرد
+* ۹۵٪ مردم قدی بین ۱۷۳ و ۱۷۷ دارند
+- با نمونه‌ی بزرگ‌تر بازه باریک‌تر می‌شود
+! بازه درباره‌ی میانگین است، نه تک‌تک آدم‌ها.
+@code c1 | مجموعه‌داده
+کلاس `Dataset(items)` که `len(ds)`، `ds[i]` و مولد `ds.batches(size)` را داشته باشد. (همین شکل را در PyTorch می‌بینی.)
+--- start
+class Dataset:
+    def __init__(self, items):
+        self.items = items
+--- test
+t("len(Dataset([1, 2, 3]))", 3)
+t('Dataset(["a", "b"])[1]', "b")
+t("list(Dataset([1, 2, 3, 4, 5]).batches(2))", [[1, 2], [3, 4], [5]])
+uses("Yield", "batches را با yield بنویس.")
+--- hint
+`__len__`، `__getitem__` و همان الگوی batches درس، با self.items.
+--- sol
+class Dataset:
+    def __init__(self, items):
+        self.items = items
+
+    def __len__(self):
+        return len(self.items)
+
+    def __getitem__(self, i):
+        return self.items[i]
+
+    def batches(self, size):
+        for i in range(0, len(self.items), size):
+            yield self.items[i:i + size]
+@code c2 | احتمال با نرمال
+زمان تحویل غذا `N(30, 5)` دقیقه است. `late` احتمال بیشتر از ۴۰ دقیقه و `promise` زمانی که ۹۰٪ سفارش‌ها تا آن موقع رسیده‌اند.
+--- start
+from statistics import NormalDist
+late = 0
+promise = 0
+--- test
+t("late", 0.02275, 0.0001)
+t("promise", 36.408, 0.01)
+--- hint
+`1 - cdf(40)` و `inv_cdf(0.9)`.
+--- sol
+from statistics import NormalDist
+d = NormalDist(30, 5)
+late = 1 - d.cdf(40)
+promise = d.inv_cdf(0.9)
+print(late, promise)

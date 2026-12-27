@@ -1,0 +1,1071 @@
+# واحد ۲ | تصمیم، تکرار و مرکز داده‌ها | Week 2: Decisions, loops and averages
+
+@@ p4 | py | شرط: if، elif، else | Conditions: if, elif, else | 60
+# هدف این درس
+برنامه‌ات بر اساس شرایط راه‌های مختلف را انتخاب می‌کند.
+
+# درست یا غلط: نوع bool
+هر مقایسه جوابی از نوع `bool` می‌دهد که فقط `True` یا `False` است:
+
+```py
+print(5 > 3, 5 == 3, 5 != 3)
+print(5 >= 5, "a" < "b")
+```
+```out
+True False True
+True True
+```
+
+:::warn یک = یا دو ==
+`=` مقدار می‌دهد، `==` می‌پرسد «آیا برابرند؟». نوشتن `if x = 5` خطای `SyntaxError` می‌دهد.
+:::
+
+# ساختمان if
+```py in=17
+age = int(input("Age: "))
+if age >= 18:
+    print("adult")
+    print("You can vote.")
+else:
+    print("minor")
+print("end")
+```
+```out
+Age: 17
+minor
+end
+```
+
+سه چیز را دقیق ببین:
+- آخر خط `if` و `else` **دونقطه** `:` می‌آید.
+- خط‌های داخل شرط **۴ فاصله** تو می‌روند (indentation). پایتون بلوک را فقط از همین فاصله می‌فهمد.
+- `print("end")` تو نرفته، پس بیرون شرط است و همیشه اجرا می‌شود.
+
+# چند حالت: elif
+```py
+score = 74
+if score >= 90:
+    grade = "A"
+elif score >= 75:
+    grade = "B"
+elif score >= 60:
+    grade = "C"
+else:
+    grade = "F"
+print(grade)
+```
+```out
+C
+```
+
+پایتون از بالا می‌پرسد و **اولین شرط درست** را اجرا می‌کند؛ بقیه را اصلاً نگاه نمی‌کند. پس ترتیب مهم است: اگر `score >= 60` را اول بگذاری، نمره‌ی ۹۵ هم C می‌شود.
+
+# ترکیب شرط‌ها: and، or، not
+| A | B | A and B | A or B |
+| True | True | True | True |
+| True | False | False | True |
+| False | True | False | True |
+| False | False | False | False |
+
+```py
+age, student = 22, True
+if age < 26 and student:
+    print("discount")
+print(not student)
+print(18 <= age < 65)
+```
+```out
+discount
+False
+True
+```
+
+`18 <= age < 65` شکل کوتاه `18 <= age and age < 65` است.
+
+:::warn اشتباه خیلی رایج
+`if day == "Sat" or "Sun":` همیشه درست است! پایتون آن را `(day == "Sat") or ("Sun")` می‌خواند و متن غیرخالی درست حساب می‌شود. درستش: `if day == "Sat" or day == "Sun":` یا `if day in ("Sat", "Sun"):`
+:::
+
+# چه چیزهایی «غلط» حساب می‌شوند؟
+در شرط، این‌ها مثل `False` هستند: `0`، `0.0`، `""`، فهرست خالی `[]` و `None`. بقیه مثل `True`:
+
+```py
+name = ""
+if not name:
+    print("Name is empty")
+```
+```out
+Name is empty
+```
+
+# میان‌بر and و or
+```py
+x = 0
+print(x != 0 and 10 / x > 1)
+```
+```out
+False
+```
+
+چون سمت چپ `False` است، پایتون سمت راست را اصلاً حساب نمی‌کند و تقسیم بر صفر پیش نمی‌آید. این ترفند را زیاد استفاده می‌کنی.
+
+# شرط یک‌خطی
+```py
+n = 7
+kind = "even" if n % 2 == 0 else "odd"
+print(kind)
+```
+```out
+odd
+```
+
+@en
+An `if` statement lets a program choose. The condition is `True` or `False`. Python checks `if`, then each `elif`, from top to bottom and runs only the **first** block whose condition is true; `else` runs when none of them is. Blocks are shown by indentation (four spaces). Combine conditions with `and`, `or` and `not`. Remember: `=` assigns a value, `==` compares two values. Empty values such as `0`, `""` and `[]` count as false.
+
+@terms
+condition | شرط | /kənˈdɪʃn/ | an expression that is true or false
+boolean | منطقی (درست/غلط) | /ˈbuːliən/ | the type of True and False
+indentation | تورفتگی | /ˌɪndenˈteɪʃn/ | the spaces at the start of a line
+block | بلوک | /blɒk/ | lines that belong together
+comparison | مقایسه | /kəmˈpærɪsn/ | checking how two values relate
+branch | شاخه | /brɑːntʃ/ | one of the possible paths
+
+@quiz
+? با `x = 15` این کد چه چاپ می‌کند؟ `if x > 5: print("A")` و بعد `elif x > 10: print("B")`
+* `A`
+- `B`
+- `A` و `B`
+! اولین شرط درست اجرا می‌شود و بقیه نادیده گرفته می‌شوند.
+? `not (3 > 2 and 1 > 5)` چه می‌شود؟
+= True
+~ not (3 > 2 and 1 > 5)
+! داخل پرانتز `True and False` یعنی `False`، و `not` آن را برعکس می‌کند.
+? کدام یکی درست می‌پرسد «آیا n بین ۱ و ۱۰ است (خود ۱ و ۱۰ هم)؟»
+- `1 < n < 10`
+* `1 <= n <= 10`
+- `n >= 1 or n <= 10`
+! با `or` هر عددی قبول می‌شود، چون هر عدد دست‌کم یکی از دو شرط را دارد.
+? `if city == "Berlin" or "Munich":` چه مشکلی دارد؟
+- خطای SyntaxError می‌دهد
+* همیشه درست است
+- هیچ‌وقت درست نیست
+! `"Munich"` به‌تنهایی متن غیرخالی است و درست حساب می‌شود.
+? کدام مقدار در شرط «درست» حساب می‌شود؟
+- `0`
+- `""`
+* `"0"`
+- `None`
+! `"0"` متنی با یک نویسه است، پس خالی نیست.
+? کد `if x > 3` بدون دونقطه چه می‌دهد؟
+* `SyntaxError`
+- `NameError`
+- بی‌خطا اجرا می‌شود
+! ساختار جمله غلط است، پس قبل از اجرای هر خطی خطا می‌دهد.
+
+@code c1 | فرد یا زوج، مثبت یا منفی
+یک عدد صحیح بگیر. اگر صفر است `zero`، وگرنه دو کلمه چاپ کن: `positive` یا `negative` و بعد `even` یا `odd`. مثلاً برای ‎-3: `negative odd`.
+--- start in=-3
+n = int(input())
+--- test
+r(["-3"], "negative odd")
+r(["8"], "positive even")
+r(["0"], "zero")
+r(["5"], "positive odd")
+--- hint
+اول `if n == 0`. در `else` دو متغیر بساز: یکی برای علامت، یکی برای زوج و فرد (`n % 2 == 0`).
+--- sol
+n = int(input())
+if n == 0:
+    print("zero")
+else:
+    sign = "positive" if n > 0 else "negative"
+    kind = "even" if n % 2 == 0 else "odd"
+    print(sign, kind)
+@code c2 | سال کبیسه
+سال را بگیر و `leap` یا `normal` چاپ کن. قانون: بر ۴ بخش‌پذیر باشد کبیسه است، **مگر** بر ۱۰۰ بخش‌پذیر باشد؛ ولی اگر بر ۴۰۰ بخش‌پذیر باشد باز کبیسه است.
+--- start in=2024
+year = int(input())
+print("leap")
+--- test
+r(["2024"], "leap")
+r(["2023"], "normal")
+r(["1900"], "normal")
+r(["2000"], "leap")
+--- hint
+`(year % 4 == 0 and year % 100 != 0) or year % 400 == 0`
+--- sol
+year = int(input())
+if (year % 4 == 0 and year % 100 != 0) or year % 400 == 0:
+    print("leap")
+else:
+    print("normal")
+@code c3 | نمره‌ی آیلتس به سطح
+نمره (اعشاری) را بگیر و سطح را چاپ کن: ۸٫۵ به بالا `C2`، از ۷ به بالا `C1`، از ۵٫۵ به بالا `B2`، از ۴ به بالا `B1`، وگرنه `A`. اگر نمره کمتر از ۰ یا بیشتر از ۹ بود، `invalid`.
+--- start in=6.5
+score = float(input())
+--- test
+for a, b in [("6.5","B2"),("7","C1"),("8.5","C2"),("9","C2"),("4","B1"),("3.5","A"),("9.5","invalid"),("-1","invalid")]:
+    r([a], b)
+--- hint
+اول نامعتبر را جدا کن، بعد از بزرگ به کوچک با `elif` پایین بیا.
+--- sol
+score = float(input())
+if score < 0 or score > 9:
+    print("invalid")
+elif score >= 8.5:
+    print("C2")
+elif score >= 7:
+    print("C1")
+elif score >= 5.5:
+    print("B2")
+elif score >= 4:
+    print("B1")
+else:
+    print("A")
+
+@@ p5 | py | حلقه‌ی while | The while loop | 50
+# هدف این درس
+کاری را تا وقتی شرطی برقرار است تکرار می‌کنی و از حلقه‌ی بی‌نهایت نجات پیدا می‌کنی.
+
+# تکرار تا وقتی که شرط درست است
+```py
+n = 3
+while n > 0:
+    print(n)
+    n -= 1
+print("Go!")
+```
+```out
+3
+2
+1
+Go!
+```
+
+مثل مفسر فکر کن و جدول بکش. به این کار **ردگیری** (tracing) می‌گویند و بهترین راه فهمیدن حلقه است:
+
+| دور | n اول دور | شرط | چاپ | n آخر دور |
+| 1 | 3 | True | 3 | 2 |
+| 2 | 2 | True | 2 | 1 |
+| 3 | 1 | True | 1 | 0 |
+| - | 0 | False | - | خروج |
+
+# سه جزء هر while
+- **شروع**: قبل از حلقه مقدار اول را بده (`n = 3`).
+- **شرط**: کی ادامه بده (`n > 0`).
+- **پیشرفت**: چیزی باید عوض شود تا شرط روزی غلط شود (`n -= 1`).
+
+اگر سومی را فراموش کنی، **حلقه‌ی بی‌نهایت** می‌شود. در این دفتر برنامه بعد از چند ثانیه خودش متوقف می‌شود و دکمه‌ی «توقف» هم هست. روی کامپیوتر `Ctrl + C` بزن.
+
+# الگوی جمع‌کننده
+```py
+total = 0
+i = 1
+while i <= 100:
+    total += i
+    i += 1
+print(total)
+```
+```out
+5050
+```
+
+یک متغیر را از صفر شروع کن و در هر دور چیزی به آن اضافه کن. این الگو (accumulator) را در آمار و ماشین لرنینگ همه‌جا می‌بینی. برای ضرب از ۱ شروع کن، نه ۰.
+
+# وقتی نمی‌دانی چند بار
+`while` مناسب وقتی است که تعداد دور از قبل معلوم نیست:
+
+```py
+money = 1000
+years = 0
+while money < 2000:
+    money *= 1.07
+    years += 1
+print(years, round(money, 2))
+```
+```out
+11 2104.85
+```
+
+یعنی با سود ۷٪، پول تقریباً در ۱۱ سال دو برابر می‌شود.
+
+# break و continue
+- `break` فوری از حلقه بیرون می‌رود.
+- `continue` بقیه‌ی همین دور را رها می‌کند و می‌رود سر دور بعد.
+
+```py in=5|abc|8|stop
+total = 0
+while True:
+    text = input("Number (or stop): ")
+    if text == "stop":
+        break
+    if not text.isdigit():
+        print("not a number, skipped")
+        continue
+    total += int(text)
+print("total:", total)
+```
+```out
+Number (or stop): 5
+Number (or stop): abc
+not a number, skipped
+Number (or stop): 8
+Number (or stop): stop
+total: 13
+```
+
+`while True` با یک `break` روشن، روش معمول گرفتن ورودی تا پایان است.
+
+@en
+A `while` loop repeats its block as long as the condition is true. Every loop needs a start value, a condition, and **progress**: something must change, or the loop never ends. Use `while` when you do not know in advance how many times to repeat. `break` leaves the loop at once; `continue` jumps to the next round. To understand a loop, trace it: write the value of each variable for every round on paper.
+
+@terms
+loop | حلقه | /luːp/ | code that repeats
+iteration | یک دور حلقه | /ˌɪtəˈreɪʃn/ | one round of a loop
+infinite loop | حلقه‌ی بی‌نهایت | /ˈɪnfɪnət luːp/ | a loop that never ends
+trace | ردگیری | /treɪs/ | to follow the values step by step
+counter | شمارنده | /ˈkaʊntə/ | a variable that counts
+accumulator | جمع‌کننده | /əˈkjuːmjəleɪtə/ | a variable that collects a total
+
+@quiz
+? این کد چند بار `hi` چاپ می‌کند؟ `i = 0` سپس `while i < 4:` با بدنه‌ی `print("hi")` و `i += 1`
+= 4
+! i برابر ۰، ۱، ۲، ۳.
+? بعد از حلقه‌ی سؤال قبل، مقدار `i` چند است؟
+= 4
+! حلقه وقتی تمام می‌شود که `i < 4` غلط شود، یعنی i برابر ۴ باشد.
+? `x = 10` سپس `while x > 0:` با بدنه‌ی `x -= 3`. در پایان x چند است؟
+= -2
+! ۱۰، ۷، ۴، ۱، ‎-2.
+? `n = 5` سپس `while n > 0:` با بدنه‌ی فقط `print(n)` چه می‌شود؟
+- ۵ بار چاپ می‌کند
+- خطا می‌دهد
+* هیچ‌وقت تمام نمی‌شود
+! چیزی n را کم نمی‌کند، پس شرط همیشه درست است.
+? فرق `break` و `continue`؟
+* `break` کل حلقه را تمام می‌کند، `continue` فقط همین دور را
+- هر دو حلقه را تمام می‌کنند
+- `continue` برنامه را می‌بندد
+! بعد از `continue` شرط دوباره بررسی می‌شود.
+
+@code c1 | رقم‌ها را جمع کن
+یک عدد مثبت بگیر و جمع رقم‌هایش را چاپ کن، با `while` و `%` و `//`. مثلاً ۴۰۷ می‌شود ۱۱.
+--- start in=407
+n = int(input())
+total = 0
+print(total)
+--- test
+uses("While", "این‌بار با while بنویس.")
+r(["407"], "11")
+r(["99999"], "45")
+--- hint
+رقم آخر `n % 10` است. آن را اضافه کن و بعد با `n //= 10` رقم آخر را بینداز، تا وقتی n صفر شود.
+--- sol
+n = int(input())
+total = 0
+while n > 0:
+    total += n % 10
+    n //= 10
+print(total)
+@code c2 | حدس کولاتز
+عدد n را بگیر. تا وقتی n برابر ۱ نشده: اگر زوج است نصفش کن، اگر فرد است `3n + 1`. در پایان تعداد قدم‌ها را چاپ کن. برای ۶ می‌شود ۸.
+--- start in=6
+n = int(input())
+steps = 0
+print(steps)
+--- test
+r(["6"], "8")
+r(["1"], "0")
+r(["27"], "111")
+--- hint
+`while n != 1:` و داخلش یک if و else. برای نصف کردن از `//` استفاده کن تا عدد صحیح بماند.
+--- sol
+n = int(input())
+steps = 0
+while n != 1:
+    if n % 2 == 0:
+        n //= 2
+    else:
+        n = 3 * n + 1
+    steps += 1
+print(steps)
+@code c3 | میانگین تا done
+عددها را یکی‌یکی بگیر تا کاربر `done` بنویسد. بعد میانگین را با دو رقم اعشار چاپ کن. اگر هیچ عددی نداد `no data` چاپ کن.
+--- start in=10|20|15|done
+total = 0
+count = 0
+--- test
+r(["10", "20", "15", "done"], "15.00")
+r(["done"], "no data")
+r(["1", "2", "done"], "1.50")
+--- hint
+`while True`، بعد `if text == "done": break`. قبل از تقسیم بررسی کن `count` صفر نباشد.
+--- sol
+total = 0
+count = 0
+while True:
+    text = input()
+    if text == "done":
+        break
+    total += float(text)
+    count += 1
+if count == 0:
+    print("no data")
+else:
+    print(f"{total / count:.2f}")
+
+@@ p6 | py | حلقه‌ی for و range | The for loop and range | 55
+# هدف این درس
+روی هر مجموعه‌ای از چیزها قدم می‌زنی: عددها، حرف‌ها و بعداً داده‌ها.
+
+# برای هر چیز، این کار را بکن
+```py
+for letter in "AI!":
+    print(letter)
+for city in ["Berlin", "Munich"]:
+    print("Hello from", city)
+```
+```out
+A
+I
+!
+Hello from Berlin
+Hello from Munich
+```
+
+`for` خودش هر بار مقدار بعدی را داخل متغیر می‌گذارد. شمارنده و پیشرفت لازم نیست، پس حلقه‌ی بی‌نهایت هم نمی‌شود.
+
+# range: دنباله‌ی عددها
+```py
+print(list(range(5)))
+print(list(range(2, 7)))
+print(list(range(0, 20, 5)))
+print(list(range(5, 0, -1)))
+```
+```out
+[0, 1, 2, 3, 4]
+[2, 3, 4, 5, 6]
+[0, 5, 10, 15]
+[5, 4, 3, 2, 1]
+```
+
+`range(start, stop, step)`: از start شروع، **قبل از** stop تمام. `range(5)` پنج عدد است: ۰ تا ۴. اگر می‌خواهی ۱ تا n باشد: `range(1, n + 1)`.
+
+```py
+total = 0
+for i in range(1, 101):
+    total += i
+print(total)
+```
+```out
+5050
+```
+
+# for یا while؟
+- تعداد یا مجموعه معلوم است: `for`
+- «تا وقتی که ...» و تعداد نامعلوم: `while`
+
+# شماره و مقدار با هم: enumerate
+```py
+for i, name in enumerate(["Ada", "Alan", "Grace"], start=1):
+    print(i, name)
+```
+```out
+1 Ada
+2 Alan
+3 Grace
+```
+
+# دو دنباله کنار هم: zip
+```py
+names = ["Ada", "Alan"]
+scores = [19, 17]
+for name, score in zip(names, scores):
+    print(f"{name}: {score}")
+```
+```out
+Ada: 19
+Alan: 17
+```
+
+# پیدا کردن بزرگ‌ترین، بدون max
+```py
+data = [12, 45, 7, 30]
+best = data[0]
+for x in data:
+    if x > best:
+        best = x
+print(best)
+```
+```out
+45
+```
+
+مقدار اول را بهترین فرض کن و هر چه بهتر دیدی جایگزین کن. چرا از `best = 0` شروع نمی‌کنیم؟ چون اگر همه‌ی عددها منفی باشند، جواب غلط ۰ می‌شود.
+
+# حلقه داخل حلقه
+```py
+for row in range(1, 4):
+    for col in range(1, 4):
+        print(row * col, end=" ")
+    print()
+```
+```out
+1 2 3 
+2 4 6 
+3 6 9 
+```
+
+برای **هر** دور حلقه‌ی بیرونی، حلقه‌ی داخلی کامل اجرا می‌شود: ۳ × ۳ یعنی ۹ بار. اگر هر دو ۱۰۰۰ دور باشند، یک میلیون بار. این موضوع سرعت را در واحد ۸ می‌بینی.
+
+@en
+A `for` loop takes the items of a sequence one by one. `range(start, stop, step)` produces numbers from start up to, but **not including**, stop, so `range(1, n + 1)` gives 1 to n. Use `enumerate()` when you need the position as well, and `zip()` to walk through two lists together. A nested loop runs the inner loop completely for every round of the outer loop, so the number of steps is multiplied.
+
+@terms
+sequence | دنباله | /ˈsiːkwəns/ | items in order
+range | بازه | /reɪndʒ/ | a series of numbers
+nested loop | حلقه‌ی تودرتو | /ˈnestɪd luːp/ | a loop inside another loop
+step | گام | /step/ | how much we move each time
+inclusive | شامل خود عدد آخر | /ɪnˈkluːsɪv/ | the end value is included
+
+@quiz
+? `list(range(3, 8))` چند عضو دارد؟
+= 5
+~ len(range(3, 8))
+! ۳، ۴، ۵، ۶، ۷. تعداد برابر `8 - 3` است.
+? برای گرفتن عددهای زوج ۲ تا ۱۰ (خود ۱۰ هم) کدام درست است؟
+- `range(2, 10, 2)`
+* `range(2, 11, 2)`
+- `range(1, 10, 2)`
+! stop خودش نمی‌آید، پس باید از ۱۰ بزرگ‌تر باشد.
+? `t = 0` سپس `for i in range(4): t += i`. مقدار t چند است؟
+= 6
+~ sum(range(4))
+! ۰ + ۱ + ۲ + ۳.
+? حلقه‌ی بیرونی ۵ دور و حلقه‌ی داخلی ۴ دور است. بدنه‌ی داخلی چند بار اجرا می‌شود؟
+= 20
+! ۵ × ۴.
+? `for a, b in zip([1,2,3], [10,20])` چند دور می‌زند؟
+= 2
+~ len(list(zip([1,2,3],[10,20])))
+! `zip` با تمام شدن کوتاه‌ترین دنباله می‌ایستد.
+? برای جمع همه‌ی حقوق‌های یک فهرست کدام طبیعی‌تر است؟
+* `for`
+- `while`
+- `if`
+! مجموعه معلوم است و می‌خواهیم روی همه‌اش قدم بزنیم.
+
+@code c1 | FizzBuzz
+سؤال معروف مصاحبه: از ۱ تا n (ورودی) را چاپ کن، هر کدام در یک خط. به‌جای مضرب ۳ بنویس `Fizz`، مضرب ۵ `Buzz`، مضرب هر دو `FizzBuzz`.
+--- start in=15
+n = int(input())
+for i in range(n):
+    print(i)
+--- test
+r(["5"], "1\n2\nFizz\n4\nBuzz")
+r(["15"], "11\nFizz\n13\n14\nFizzBuzz")
+--- hint
+اول حالت «هر دو» را بررسی کن (`i % 15 == 0`)، چون اولین شرط درست برنده است. بازه باید `range(1, n + 1)` باشد.
+--- sol
+n = int(input())
+for i in range(1, n + 1):
+    if i % 15 == 0:
+        print("FizzBuzz")
+    elif i % 3 == 0:
+        print("Fizz")
+    elif i % 5 == 0:
+        print("Buzz")
+    else:
+        print(i)
+@code c2 | شمردن صدادارها
+یک متن بگیر و تعداد حرف‌های صدادار انگلیسی (a e i o u) را چاپ کن. بزرگ و کوچک فرقی ندارد.
+--- start in=Artificial Intelligence
+text = input()
+count = 0
+print(count)
+--- test
+r(["Artificial Intelligence"], "10")
+r(["rhythm"], "0")
+r(["AEIOU"], "5")
+--- hint
+روی `text.lower()` قدم بزن و بپرس `if ch in "aeiou"`.
+--- sol
+text = input()
+count = 0
+for ch in text.lower():
+    if ch in "aeiou":
+        count += 1
+print(count)
+@code c3 | آیا عدد اول است؟
+عدد n (بزرگ‌تر از ۱) را بگیر و `prime` یا `not prime` چاپ کن.
+--- start in=29
+n = int(input())
+print("prime")
+--- test
+for a in ("29", "2", "97"):
+    r([a], "prime")
+    r([a], no="not prime")
+for a in ("9", "91", "4"):
+    r([a], "not prime")
+--- hint
+متغیر `is_prime = True` بگذار. برای d از ۲ تا قبل از n، اگر `n % d == 0` شد آن را `False` کن و `break`. (سریع‌تر: تا جذر n کافی است.)
+--- sol
+n = int(input())
+is_prime = True
+for d in range(2, int(n ** 0.5) + 1):
+    if n % d == 0:
+        is_prime = False
+        break
+print("prime" if is_prime else "not prime")
+
+@@ s2 | st | میانگین، میانه، مد | Mean, median and mode | 50
+# هدف این درس
+برای «مقدار معمولی» داده‌ها عدد درست را انتخاب می‌کنی و می‌فهمی چرا میانگین گاهی گمراه می‌کند.
+
+# میانگین (mean)
+```math
+x̄ = Σ xᵢ / n
+```
+
+همه را جمع کن، بر تعداد تقسیم کن. برای ۲، ۴، ۴، ۵، ۱۰: جمع ۲۵، تقسیم بر ۵، میانگین ۵.
+
+معنای شهودی: میانگین **نقطه‌ی تعادل** است. اگر داده‌ها وزنه‌هایی روی یک الاکلنگ باشند، تکیه‌گاه روی میانگین می‌ایستد. برای همین جمع فاصله‌ها از میانگین همیشه صفر است: `(2-5) + (4-5) + (4-5) + (5-5) + (10-5) = 0`.
+
+در کتاب‌ها میانگین **نمونه** را `x̄` و میانگین **جامعه** را `μ` (مو) می‌نویسند.
+
+# میانه (median)
+داده‌ها را **مرتب** کن؛ عدد وسط میانه است.
+- تعداد فرد: `2, 4, 4, 5, 10` عدد وسط ۴ است.
+- تعداد زوج: `2, 4, 5, 10` میانگین دو عدد وسط، `(4 + 5) / 2 = 4.5`.
+
+یعنی نصف داده‌ها از میانه کمتر یا مساوی‌اند و نصف بیشتر یا مساوی.
+
+# مد (mode)
+پرتکرارترین مقدار. در مثال بالا ۴. تنها معیاری که برای داده‌ی اسمی (مثل رنگ) هم معنی دارد. ممکن است دو یا چند مد باشد.
+
+# چرا فقط میانگین کافی نیست؟
+حقوق ۵ نفر (هزار یورو): ۳۰، ۳۲، ۳۵، ۳۸، ۴۰. میانگین و میانه هر دو ۳۵. حالا مدیری با حقوق ۳۰۰ به‌جای نفر آخر می‌آید:
+
+```py
+import statistics as st
+a = [30, 32, 35, 38, 40]
+b = [30, 32, 35, 38, 300]
+print(st.mean(a), st.median(a))
+print(st.mean(b), st.median(b))
+print(st.mode([2, 4, 4, 5, 10]))
+```
+```out
+35 35
+87 35
+4
+```
+
+یک داده‌ی خیلی دور (**داده‌ی پرت**، outlier) میانگین را از ۳۵ به ۸۷ کشید، ولی میانه تکان نخورد. می‌گوییم میانه **مقاوم** (robust) است.
+
+| وضعیت | بهترین معیار |
+| داده‌ی متقارن، بدون پرت | میانگین |
+| داده‌ی کج یا پرت‌دار (حقوق، قیمت خانه) | میانه |
+| داده‌ی اسمی | مد |
+
+# میانگین وزن‌دار
+وقتی همه‌ی داده‌ها هم‌اهمیت نیستند:
+
+```math
+x̄ = Σ (wᵢ × xᵢ) / Σ wᵢ
+```
+
+درس A نمره ۱۸ با ۳ واحد، درس B نمره ۱۲ با ۱ واحد: `(3×18 + 1×12) / 4 = 66 / 4 = 16.5`. میانگین ساده (۱۵) غلط است.
+
+همین در هوش مصنوعی: هر نورون اول یک جمع وزن‌دار از ورودی‌هایش حساب می‌کند.
+
+:::warn میانگینِ میانگین‌ها
+کلاس اول ۱۰ نفر با میانگین ۱۴، کلاس دوم ۳۰ نفر با میانگین ۱۸. میانگین کل ۱۶ **نیست**: `(10×14 + 30×18) / 40 = 17`. اندازه‌ی گروه‌ها وزن است.
+:::
+
+# اول داده را ببین
+آنسکوم در ۱۹۷۳ چهار مجموعه‌داده ساخت که میانگین و پراکندگی یکسان داشتند ولی شکلشان کاملاً فرق داشت. نتیجه: همیشه قبل از خلاصه کردن، نمودار داده را نگاه کن.
+
+@en
+The **mean** is the sum divided by the number of values; it is the balance point of the data. The **median** is the middle value after sorting. The **mode** is the most frequent value. One extreme value (an **outlier**) can pull the mean a long way, but it hardly moves the median, so we say the median is **robust**. That is why house prices and salaries are usually reported with the median. When values have different importance, use a **weighted mean**.
+
+@terms
+mean | میانگین | /miːn/ | the sum divided by the count
+median | میانه | /ˈmiːdiən/ | the middle value after sorting
+mode | مد، نما | /məʊd/ | the most frequent value
+outlier | داده‌ی پرت | /ˈaʊtlaɪə/ | a value far from the others
+robust | مقاوم | /rəʊˈbʌst/ | not much changed by outliers
+weighted mean | میانگین وزن‌دار | /ˈweɪtɪd miːn/ | a mean where some values count more
+
+@quiz
+? میانگین ۳، ۷، ۸، ۲ چند است؟
+= 5
+~ st.mean([3,7,8,2])
+! جمع ۲۰، تقسیم بر ۴.
+? میانه‌ی ۹، ۱، ۴، ۷، ۳ چند است؟
+= 4
+~ st.median([9,1,4,7,3])
+! اول مرتب کن: ۱، ۳، ۴، ۷، ۹.
+? میانه‌ی ۱۰، ۲، ۸، ۴ چند است؟
+= 6
+~ st.median([10,2,8,4])
+! مرتب: ۲، ۴، ۸، ۱۰. میانگین ۴ و ۸.
+? میانگین ۴ عدد ۱۰ است. عدد پنجم ۲۰ اضافه شد. میانگین تازه؟
+= 12
+~ (4*10+20)/5
+! جمع قبلی ۴۰ بود؛ حالا ۶۰ تقسیم بر ۵.
+? برای گزارش «حقوق معمولی» شرکتی با چند مدیر خیلی پولدار، کدام بهتر است؟
+- میانگین
+* میانه
+- بزرگ‌ترین حقوق
+! میانه به حقوق‌های پرت حساس نیست.
+? امتحان میان‌ترم ۳۰٪ و پایان‌ترم ۷۰٪ وزن دارد. نمره‌ها ۱۰ و ۲۰. نمره‌ی نهایی؟
+= 17
+~ 0.3*10+0.7*20
+! `0.3×10 + 0.7×20 = 3 + 14`.
+? در داده‌ای میانگین خیلی بزرگ‌تر از میانه است. احتمالاً چه خبر است؟
+* چند مقدار خیلی بزرگ وجود دارد
+- چند مقدار خیلی کوچک وجود دارد
+- داده متقارن است
+! مقدارهای بزرگ میانگین را بالا می‌کشند، میانه را نه.
+
+@code c1 | میانگین و میانه با دست خودت
+بدون `statistics`، برای `data` متغیرهای `mean` و `median` را حساب کن. کدت باید برای تعداد زوج و فرد هر دو کار کند. (`sorted(data)` فهرست مرتب می‌دهد.)
+--- start
+data = [7, 1, 9, 4, 4, 11]
+mean = 0
+median = 0
+print(mean, median)
+--- test
+import re
+if "statistics" in src: raise Fail("این‌بار بدون ماژول statistics.")
+t("mean", 6.0)
+t("median", 5.5)
+n = {}
+exec(re.sub(r"data\s*=\s*\[.*?\]", "data = [5, 100, 1]", src, count=1), n)
+if n["median"] != 5: raise Fail("برای داده‌ی [5, 100, 1] (تعداد فرد) میانه باید 5 باشد.")
+--- hint
+`s = sorted(data)` و `mid = len(s) // 2`. اگر تعداد فرد است میانه `s[mid]` است، وگرنه میانگین `s[mid - 1]` و `s[mid]`.
+--- sol
+data = [7, 1, 9, 4, 4, 11]
+mean = sum(data) / len(data)
+s = sorted(data)
+mid = len(s) // 2
+if len(s) % 2 == 1:
+    median = s[mid]
+else:
+    median = (s[mid - 1] + s[mid]) / 2
+print(mean, median)
+@code c2 | معدل وزن‌دار
+نمره‌ها و واحدها را داری. معدل وزن‌دار را در `gpa` حساب کن.
+--- start
+grades = [18, 15, 20, 12]
+units = [3, 2, 1, 4]
+gpa = sum(grades) / len(grades)
+print(gpa)
+--- test
+t("gpa", 15.2)
+--- hint
+با `zip(grades, units)` روی هر دو قدم بزن و `g * u` را جمع کن. بعد بر جمع واحدها تقسیم کن.
+--- sol
+grades = [18, 15, 20, 12]
+units = [3, 2, 1, 4]
+total = 0
+for g, u in zip(grades, units):
+    total += g * u
+gpa = total / sum(units)
+print(gpa)
+
+@@ s3 | st | پراکندگی: واریانس و انحراف معیار | Spread: variance and standard deviation | 60
+# هدف این درس
+می‌فهمی داده‌ها چقدر پخش‌اند. انحراف معیار مهم‌ترین عدد این گام است، پس آرام پیش برو.
+
+# چرا مرکز کافی نیست؟
+دو شهر، هر دو میانگین دمای ۲۰ درجه. اولی هر روز بین ۱۸ و ۲۲، دومی بین ‎-10 و ۵۰. میانگین یکی است ولی زندگی فرق دارد. باید **پراکندگی** را هم بگوییم.
+
+# دامنه
+`range = max - min`. ساده است ولی فقط دو عدد را می‌بیند و به داده‌ی پرت خیلی حساس است.
+
+# واریانس، قدم‌به‌قدم
+داده‌ها: ۲، ۴، ۴، ۵، ۱۰ با میانگین ۵. سؤال: داده‌ها به‌طور معمول چقدر از میانگین دورند؟
+
+| x | x - 5 | (x - 5)² |
+| 2 | -3 | 9 |
+| 4 | -1 | 1 |
+| 4 | -1 | 1 |
+| 5 | 0 | 0 |
+| 10 | 5 | 25 |
+| جمع | 0 | 36 |
+
+- جمع ستون وسط همیشه صفر است، چون مثبت‌ها و منفی‌ها خنثی می‌شوند. برای همین فاصله‌ها را **به توان ۲** می‌رسانیم.
+- میانگینِ ستون آخر **واریانس** است: `36 / 5 = 7.2`.
+- واحد واریانس «مربع» است (مثلاً یورو به توان ۲). با جذر گرفتن به واحد اصلی برمی‌گردیم: **انحراف معیار** `√7.2 ≈ 2.68`.
+
+```math
+σ² = Σ (xᵢ - μ)² / N        σ = √σ²
+```
+
+یعنی داده‌ها به‌طور معمول حدود ۲٫۷ واحد از میانگین دورند.
+
+# تقسیم بر n یا n - 1 ؟
+- همه‌ی **جامعه** را داری: تقسیم بر `N`، با علامت `σ²`.
+- فقط **نمونه** داری و می‌خواهی پراکندگی جامعه را تخمین بزنی: تقسیم بر `n - 1`، با علامت `s²`.
+
+```math
+s² = Σ (xᵢ - x̄)² / (n - 1)
+```
+
+چرا؟ چون فاصله‌ها را از `x̄` حساب می‌کنی که از خود همین نمونه آمده و به داده‌های نمونه از `μ` واقعی نزدیک‌تر است. پس جمع مربع‌ها کمی کوچک‌تر از واقعیت درمی‌آید. تقسیم بر عدد کوچک‌تر این کمبود را جبران می‌کند (تصحیح بسل). برای داده‌ی زیاد فرقشان ناچیز است.
+
+```py
+import statistics as st
+data = [2, 4, 4, 5, 10]
+print(st.pvariance(data), round(st.pstdev(data), 3))
+print(st.variance(data), round(st.stdev(data), 3))
+```
+```out
+7.2 2.683
+9 3.0
+```
+
+`p` اول اسم یعنی population. بعداً می‌بینی `numpy.std` پیش‌فرض بر N تقسیم می‌کند ولی `pandas` بر n-1. حالا می‌دانی چرا جوابشان کمی فرق دارد.
+
+# تغییر داده چه اثری دارد؟
+- به همه ۱۰ اضافه کنی: میانگین ۱۰ زیاد می‌شود، انحراف معیار **عوض نمی‌شود**.
+- همه را ضربدر ۳ کنی: میانگین و انحراف معیار هر دو ۳ برابر، واریانس **۹ برابر**.
+
+# چارک‌ها و IQR
+داده‌ی مرتب را چهار قسمت کن:
+- `Q1`: یک‌چهارم داده‌ها زیر آن‌اند.
+- `Q2`: همان میانه.
+- `Q3`: سه‌چهارم داده‌ها زیر آن‌اند.
+- `IQR = Q3 - Q1`: پهنای نیمه‌ی وسط داده‌ها. مثل میانه، در برابر داده‌ی پرت مقاوم است.
+
+قانون رایج برای داده‌ی پرت: هر چه کمتر از `Q1 - 1.5×IQR` یا بیشتر از `Q3 + 1.5×IQR` باشد مشکوک است.
+
+```py
+import statistics as st
+data = [3, 5, 7, 8, 9, 11, 13, 40]
+q1, q2, q3 = st.quantiles(data, n=4, method="inclusive")
+iqr = q3 - q1
+print(q1, q2, q3, iqr)
+print("limits:", q1 - 1.5 * iqr, q3 + 1.5 * iqr)
+```
+```out
+6.5 8.5 11.5 5.0
+limits: -1.0 19.0
+```
+
+۴۰ بیرون از بازه است، پس پرت حساب می‌شود. (چند روش برای حساب چارک هست و نرم‌افزارها کمی متفاوت جواب می‌دهند؛ عادی است.)
+
+:::tip پرت یعنی حذف؟ نه.
+داده‌ی پرت شاید اشتباه تایپی باشد، شاید هم مهم‌ترین داده‌ات (مثل تقلب بانکی). اول دلیلش را پیدا کن، بعد تصمیم بگیر.
+:::
+
+@en
+The mean tells us the centre; the **standard deviation** tells us how far values typically are from it. To find the variance, take each distance from the mean, square it, and average the squares. The square root of the variance is the standard deviation, which has the same unit as the data. Divide by **N** for a whole population, and by **n - 1** for a sample. The **interquartile range** (Q3 - Q1) covers the middle half of the data and is not disturbed by outliers.
+
+@terms
+spread | پراکندگی | /spred/ | how far apart the values are
+variance | واریانس | /ˈveəriəns/ | the average squared distance from the mean
+standard deviation | انحراف معیار | /ˈstændəd ˌdiːviˈeɪʃn/ | the square root of the variance
+quartile | چارک | /ˈkwɔːtaɪl/ | one of the values that cut data into four parts
+interquartile range (IQR) | دامنه‌ی میان‌چارکی | /ˌɪntəˈkwɔːtaɪl reɪndʒ/ | Q3 minus Q1
+square root | جذر | /skweə ruːt/ | the number that gives x when multiplied by itself
+
+@quiz
+? واریانس جامعه برای ۱، ۳، ۵ چند است؟ (دو رقم اعشار)
+= 2.67|8/3
+~ st.pvariance([1,3,5])
+! میانگین ۳؛ مربع فاصله‌ها ۴، ۰، ۴؛ جمع ۸ تقسیم بر ۳.
+? همان داده‌ها، واریانس **نمونه** چند است؟
+= 4
+~ st.variance([1,3,5])
+! ۸ تقسیم بر `n - 1 = 2`.
+? واریانس ۴۹ است. انحراف معیار؟
+= 7
+~ 49**0.5
+! جذر ۴۹.
+? همه‌ی عددها برابر ۶ هستند. انحراف معیار؟
+= 0
+! هیچ عددی از میانگین دور نیست.
+? انحراف معیار دما ۵ درجه‌ی سلسیوس است. به فارنهایت (`F = 1.8C + 32`) چند می‌شود؟
+= 9
+~ 1.8*5
+! جمع با ۳۲ پراکندگی را عوض نمی‌کند، ولی ضرب در ۱٫۸ آن را ۱٫۸ برابر می‌کند.
+? Q1 برابر ۱۰ و Q3 برابر ۱۸ است. از چه عددی به بالا پرت حساب می‌شود؟
+= 30
+~ 18+1.5*8
+! `IQR = 8` و `18 + 1.5×8`.
+? چرا فاصله‌ها را به توان ۲ می‌رسانیم؟
+- تا عدد بزرگ شود
+* تا مثبت و منفی همدیگر را خنثی نکنند
+- چون واحد درست شود
+! جمع فاصله‌های ساده همیشه صفر است.
+
+@code c1 | انحراف معیار از صفر
+بدون `statistics`، برای `data` واریانس و انحراف معیار **نمونه** را در `var` و `sd` بساز.
+--- start
+data = [4, 8, 6, 5, 3, 7]
+var = 0
+sd = 0
+print(var, sd)
+--- test
+if "statistics" in src: raise Fail("خودت حساب کن، بدون statistics.")
+if abs(ns["var"] - 17.5/6) < 1e-6: raise Fail("بر n تقسیم کردی. برای نمونه باید بر n - 1 تقسیم کنی.")
+t("var", 3.5)
+t("sd", 1.8708286933869707)
+--- hint
+اول میانگین. بعد با `for` جمع `(x - mean) ** 2`. تقسیم بر `len(data) - 1`. جذر یعنی `** 0.5`.
+--- sol
+data = [4, 8, 6, 5, 3, 7]
+mean = sum(data) / len(data)
+total = 0
+for x in data:
+    total += (x - mean) ** 2
+var = total / (len(data) - 1)
+sd = var ** 0.5
+print(var, sd)
+@code c2 | داده‌های پرت را پیدا کن
+با قانون `1.5×IQR` همه‌ی پرت‌ها را چاپ کن، هر کدام در یک خط. چارک‌ها را مثل درس با `method="inclusive"` بگیر.
+--- start
+import statistics as st
+data = [21, 19, 24, 22, 80, 20, 23, 1, 22]
+--- test
+oeq("80\n1")
+uses("For", "با حلقه روی همه‌ی داده‌ها بگرد.")
+--- hint
+`low = q1 - 1.5 * iqr` و `high = q3 + 1.5 * iqr`، بعد در حلقه `if x < low or x > high`.
+--- sol
+import statistics as st
+data = [21, 19, 24, 22, 80, 20, 23, 1, 22]
+q1, q2, q3 = st.quantiles(data, n=4, method="inclusive")
+iqr = q3 - q1
+low = q1 - 1.5 * iqr
+high = q3 + 1.5 * iqr
+for x in data:
+    if x < low or x > high:
+        print(x)
+
+@@ j2 | proj | پروژه‌ی واحد ۲: گزارش آماری | Unit project: a statistics report | 50
+# پروژه
+برنامه‌ای می‌نویسی که عددها را از کاربر می‌گیرد و گزارش کوچکی می‌دهد. این اولین «تحلیل داده»ی توست.
+
+@code c1 | گزارش نمره‌ها
+در خط اول `n` (تعداد) و بعد n عدد، هر کدام جدا، گرفته می‌شود. این‌ها را چاپ کن (همه با دو رقم اعشار، انحراف معیار **نمونه**). برای ۴، ۸، ۶، ۱۰:
+
+`Mean: 7.00`
+
+`Std: 2.58`
+
+`Min: 4.00`
+
+`Max: 10.00`
+
+`Above mean: 2`
+
+خط آخر تعداد عددهای بزرگ‌تر از میانگین است.
+--- start in=4|4|8|6|10
+n = int(input())
+data = []
+for i in range(n):
+    data.append(float(input()))
+print(data)
+--- test
+r(["4","4","8","6","10"], "Mean: 7.00", "Std: 2.58", "Min: 4.00", "Max: 10.00", "Above mean: 2")
+r(["3","1","1","4"], "Mean: 2.00", "Std: 1.73", "Min: 1.00", "Max: 4.00", "Above mean: 1")
+--- hint
+`data.append(x)` عدد را به آخر فهرست اضافه می‌کند (درس بعد کامل می‌خوانی). `min(data)` و `max(data)` آماده‌اند. برای خط آخر یک شمارنده لازم داری.
+--- sol
+n = int(input())
+data = []
+for i in range(n):
+    data.append(float(input()))
+mean = sum(data) / n
+total = 0
+above = 0
+for x in data:
+    total += (x - mean) ** 2
+    if x > mean:
+        above += 1
+sd = (total / (n - 1)) ** 0.5
+print(f"Mean: {mean:.2f}")
+print(f"Std: {sd:.2f}")
+print(f"Min: {min(data):.2f}")
+print(f"Max: {max(data):.2f}")
+print(f"Above mean: {above}")
+
+@@ t2 | test | آزمون واحد ۲ | Unit test 2 | 30
+@quiz
+? با `a = 5` و `b = 8` نتیجه‌ی `a > 3 and b < 8` چیست؟
+= False
+~ 5 > 3 and 8 < 8
+! `8 < 8` غلط است.
+? `for i in range(10, 0, -3): print(i)` آخرین عددی که چاپ می‌کند؟
+= 1
+~ list(range(10,0,-3))[-1]
+! ۱۰، ۷، ۴، ۱.
+? `x = 1` سپس `while x < 50: x *= 2`. در پایان x چند است؟
+= 64
+! ۱، ۲، ۴، ۸، ۱۶، ۳۲، ۶۴.
+? در زنجیره‌ی `if / elif / else` حداکثر چند بلوک اجرا می‌شود؟
+= 1
+! اولین شرط درست، یا else.
+? در `for i in range(6)` اگر `i == 2` باشد `continue` و اگر `i == 4` باشد `break`، وگرنه `print(i)`. چه چاپ می‌شود؟
+- 0 1 2 3
+* 0 1 3
+- 0 1 3 5
+! ۲ رد می‌شود و در ۴ حلقه تمام می‌شود.
+? میانگین ۵ عدد ۱۲ است. اگر یکی از آن‌ها (۲۰) حذف شود، میانگین بقیه؟
+= 10
+~ (60-20)/4
+! جمع ۶۰ بود؛ ۴۰ تقسیم بر ۴.
+? به همه‌ی نمره‌ها ۲ اضافه کردیم. کدام عوض نمی‌شود؟
+- میانگین
+- میانه
+* انحراف معیار
+! همه با هم جابه‌جا شدند، پس فاصله‌ها ثابت ماند.
+? انحراف معیار جامعه برای ۲، ۲، ۶، ۶ چند است؟
+= 2
+~ st.pstdev([2,2,6,6])
+! میانگین ۴، همه‌ی فاصله‌ها ۲.
+? گروه A با ۲۰ نفر میانگین ۷۰ و گروه B با ۸۰ نفر میانگین ۹۰ دارد. میانگین کل؟
+= 86
+~ (20*70+80*90)/100
+! وزن هر گروه تعدادش است.
+@code c1 | دومین عدد بزرگ
+برای `data` دومین مقدار بزرگ **متفاوت** را در `second` بگذار، بدون `sorted` و `max`. برای این داده ۳۰ است.
+--- start
+data = [12, 45, 7, 45, 30]
+second = 0
+--- test
+if "sorted" in src or "max(" in src or ".sort" in src: raise Fail("بدون sorted و max.")
+t("second", 30)
+import re
+n = {}
+exec(re.sub(r"data\s*=\s*\[.*?\]", "data = [-5, -2, -9]", src, count=1), n)
+if n["second"] != -5: raise Fail("برای [-5, -2, -9] باید -5 بیاید. از صفر شروع نکن.")
+--- hint
+دو متغیر `best` و `second` را از `float("-inf")` (منفی بی‌نهایت) شروع کن. اگر x از best بزرگ‌تر بود، best قبلی می‌شود second.
+--- sol
+data = [12, 45, 7, 45, 30]
+best = second = float("-inf")
+for x in data:
+    if x > best:
+        second = best
+        best = x
+    elif best > x > second:
+        second = x
+print(second)
+@code c2 | مثلث ستاره
+n را بگیر و مثلث چاپ کن. برای ۳: خط اول `*`، دوم `**`، سوم `***`.
+--- start in=3
+n = int(input())
+--- test
+r(["3"], "*\n**\n***")
+r(["1"], "*")
+--- hint
+`"*" * i` برای i از ۱ تا n.
+--- sol
+n = int(input())
+for i in range(1, n + 1):
+    print("*" * i)

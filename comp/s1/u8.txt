@@ -1,0 +1,963 @@
+# واحد ۸ | سرعت، ابزار واقعی و نتیجه‌گیری آماری | Week 8: Speed, real tools and statistical inference
+
+@@ p18 | py | سرعت الگوریتم و Big-O | Algorithms and Big-O | 65
+# هدف این درس
+می‌فهمی چرا یک برنامه با ۱۰۰ داده فوری و با یک میلیون داده یک روز طول می‌کشد. این موضوع در بیشتر مصاحبه‌های فنی هست.
+
+# سؤال درست
+نمی‌پرسیم «چند ثانیه؟»، چون به کامپیوتر بستگی دارد. می‌پرسیم: **اگر داده دو برابر شود، کار چند برابر می‌شود؟**
+
+| Big-O | اسم | n دو برابر شود | مثال |
+| O(1) | ثابت | فرقی نمی‌کند | `d[key]`، `a[i]` |
+| O(log n) | لگاریتمی | فقط یک قدم بیشتر | جست‌وجوی دودویی |
+| O(n) | خطی | ۲ برابر | یک حلقه، `x in list` |
+| O(n log n) | | کمی بیش از ۲ برابر | `sorted` |
+| O(n²) | درجه‌دو | ۴ برابر | دو حلقه‌ی تودرتو |
+| O(2ⁿ) | نمایی | با هر **یک** عضو بیشتر، ۲ برابر | همه‌ی زیرمجموعه‌ها |
+
+برای n یک میلیون: O(n) یک میلیون قدم، ولی O(n²) هزار میلیارد قدم.
+
+# چطور بشمارم؟
+- ضریب و جمله‌های کوچک را بینداز: `3n² + 10n + 5` می‌شود O(n²).
+- کارهای پشت سر هم جمع می‌شوند و بزرگ‌ترین می‌ماند: O(n) + O(n²) = O(n²).
+- حلقه‌های تودرتو ضرب می‌شوند.
+- معمولاً **بدترین حالت** را می‌گوییم.
+
+:::warn حلقه‌ی پنهان
+`x in my_list` و `my_list.insert(0, x)` و `max(a)` خودشان O(n) هستند. اگر داخل حلقه بیایند، O(n²) می‌شود!
+:::
+
+# مثال: پیدا کردن تکراری
+```py
+def has_dup_slow(a):
+    for i in range(len(a)):
+        for j in range(i + 1, len(a)):
+            if a[i] == a[j]:
+                return True
+    return False
+
+def has_dup_fast(a):
+    seen = set()
+    for x in a:
+        if x in seen:
+            return True
+        seen.add(x)
+    return False
+
+import time
+a = list(range(1500))
+for f in (has_dup_slow, has_dup_fast):
+    start = time.perf_counter()
+    f(a)
+    f.time = time.perf_counter() - start
+print("fast is faster:", has_dup_fast.time < has_dup_slow.time)
+```
+```out
+fast is faster: True
+```
+
+اولی O(n²)، دومی O(n). هزینه‌اش کمی حافظه‌ی بیشتر است: معامله‌ی همیشگی **زمان در برابر حافظه**.
+
+# چرا set و dict این‌قدر سریع‌اند؟
+از روی هر کلید یک عدد (**hash**) حساب می‌شود و آن عدد می‌گوید در کدام خانه‌ی حافظه بگرد. پس مستقیم سراغ جای درست می‌رود. مثل کمدی که شماره‌اش روی کلید نوشته شده. (برای همین کلید باید تغییرناپذیر باشد: اگر عوض شود، شماره‌اش هم عوض می‌شود.)
+
+# جست‌وجوی دودویی
+در لیست **مرتب**، وسط را نگاه کن و هر بار نصف را دور بینداز. مثل پیدا کردن کلمه در فرهنگ لغت:
+
+```py
+def binary_search(a, target):
+    low, high = 0, len(a) - 1
+    steps = 0
+    while low <= high:
+        steps += 1
+        mid = (low + high) // 2
+        if a[mid] == target:
+            return mid, steps
+        if a[mid] < target:
+            low = mid + 1
+        else:
+            high = mid - 1
+    return -1, steps
+
+a = list(range(0, 2_000_000, 2))
+print(binary_search(a, 1_234_566))
+print(binary_search(a, 7)[0])
+```
+```out
+(617283, 20)
+-1
+```
+
+یک میلیون عضو، حداکثر ۲۰ قدم، چون `2²⁰ ≈ 1,000,000`.
+
+# مرتب‌سازی را هم بفهم
+ساده‌ترین روش (انتخابی): کوچک‌ترین را پیدا کن و اول بگذار، بعد دومی...
+
+```py
+def selection_sort(a):
+    a = a.copy()
+    for i in range(len(a)):
+        small = i
+        for j in range(i + 1, len(a)):
+            if a[j] < a[small]:
+                small = j
+        a[i], a[small] = a[small], a[i]
+    return a
+
+print(selection_sort([5, 2, 9, 1]))
+```
+```out
+[1, 2, 5, 9]
+```
+
+O(n²). روش بهتر، **ادغامی** (merge sort): لیست را نصف کن، هر نصف را مرتب کن (بازگشتی)، بعد دو نیمه‌ی مرتب را ادغام کن: O(n log n). در کار واقعی همیشه از `sorted` استفاده کن؛ دانستن این‌ها برای فهمیدن و مصاحبه است.
+
+@en
+**Big-O** describes how the work grows when the input grows. O(1) does not change, O(log n) adds only one step when n doubles, O(n) doubles, and O(n²) becomes four times as much. Drop constants and small terms. Watch out for hidden loops: `x in my_list` is O(n), but `x in my_set` is O(1) on average because sets and dictionaries use **hashing**. **Binary search** halves a sorted list at each step, so a million items need about 20 steps. Often you can save time by using more memory.
+
+@terms
+algorithm | الگوریتم | /ˈælɡərɪðəm/ | a step-by-step method for solving a problem
+time complexity | پیچیدگی زمانی | /kəmˈpleksəti/ | how the running time grows
+binary search | جست‌وجوی دودویی | /ˈbaɪnəri sɜːtʃ/ | search by halving a sorted list
+hash | درهم‌سازی | /hæʃ/ | a number calculated from a key
+worst case | بدترین حالت | /wɜːst keɪs/ | the input that needs the most work
+trade-off | بده‌بستان | /ˈtreɪd ɒf/ | giving up one thing to get another
+
+@quiz
+? `5n² + 100n + 7` چه Big-O دارد؟
+- O(n)
+* O(n²)
+- O(5n²)
+! ضریب و جمله‌های کوچک حذف می‌شوند.
+? الگوریتم O(n²) با ۱۰۰۰ داده ۱ ثانیه طول کشید. با ۱۰۰۰۰ داده تقریباً چند ثانیه؟
+= 100
+~ 10**2
+! داده ۱۰ برابر، کار ۱۰۰ برابر.
+? داخل حلقه‌ای روی n عضو، `if x in other_list` (آن هم n عضو). کل؟
+- O(n)
+* O(n²)
+- O(log n)
+! `in` روی لیست خودش O(n) است.
+? برای جست‌وجوی دودویی چه شرطی لازم است؟
+* لیست مرتب باشد
+- لیست عددی باشد
+- لیست کوتاه باشد
+! وگرنه نمی‌دانیم کدام نصف را دور بیندازیم.
+? جست‌وجوی دودویی روی ۱۰۲۴ عضو حداکثر حدود چند بار نصف می‌کند؟
+= 10|11
+~ log2(1024)
+! `log2(1024) = 10`، (با قدم آخر ۱۱).
+? `d[key]` در دیکشنری با ۱۰ میلیون کلید به‌طور متوسط؟
+* O(1)
+- O(n)
+- O(log n)
+! hash مستقیم جای کلید را می‌گوید.
+
+@code c1 | دو عدد با جمع مشخص
+سؤال معروف مصاحبه: `two_sum(nums, target)` شماره‌ی دو خانه را بدهد (تاپل، کوچک‌تر اول) که جمعشان target است، یا `None`. باید O(n) باشد؛ دو حلقه‌ی تودرتو قبول نیست.
+--- start
+def two_sum(nums, target):
+    return None
+--- test
+t("two_sum([2, 7, 11, 15], 9)", (0, 1))
+t("two_sum([3, 2, 4], 6)", (1, 2))
+t("two_sum([3, 3], 6)", (0, 1))
+t("two_sum([1, 2], 10)", None)
+import time
+a = time.perf_counter()
+ns["two_sum"](list(range(6000)), -1)
+if time.perf_counter() - a > 1.0: raise Fail("درست است ولی کند؛ با دیکشنری O(n) بنویس.")
+if src.count("for ") > 1: raise Fail("با یک حلقه بنویس.")
+--- hint
+یک دیکشنری «عدد به شماره» نگه دار. برای هر x بپرس آیا `target - x` را قبلاً دیده‌ای.
+--- sol
+def two_sum(nums, target):
+    seen = {}
+    for i, x in enumerate(nums):
+        if target - x in seen:
+            return seen[target - x], i
+        seen[x] = i
+    return None
+@code c2 | ادغام دو لیست مرتب
+`merge(a, b)` دو لیست مرتب را به یک لیست مرتب تبدیل کند، بدون `sorted` و `sort`. این قلب merge sort است.
+--- start
+def merge(a, b):
+    return a + b
+--- test
+if "sort" in src: raise Fail("بدون sort.")
+t("merge([1, 4, 9], [2, 3, 10, 11])", [1, 2, 3, 4, 9, 10, 11])
+t("merge([], [1])", [1])
+t("merge([5], [])", [5])
+t("merge([1, 1], [1])", [1, 1, 1])
+--- hint
+دو شماره‌ی i و j. تا وقتی هر دو لیست چیزی دارند، کوچک‌تر را اضافه کن و شماره‌ی همان را جلو ببر. آخر سر باقی‌مانده را با `+ a[i:] + b[j:]` بچسبان.
+--- sol
+def merge(a, b):
+    i = j = 0
+    out = []
+    while i < len(a) and j < len(b):
+        if a[i] <= b[j]:
+            out.append(a[i])
+            i += 1
+        else:
+            out.append(b[j])
+            j += 1
+    return out + a[i:] + b[j:]
+
+@@ p19 | py | پایتون روی کامپیوتر خودت | Python on your own computer | 60
+# هدف این درس
+محیط کار واقعی را روی لپ‌تاپ می‌سازی. تا اینجا همه‌چیز در دفتر اجرا می‌شد؛ برای Git، GitHub و گام‌های بعد به کامپیوتر خودت نیاز داری.
+
+:::tip لپ‌تاپ نداری؟
+فعلاً این درس را بخوان و سؤال‌هایش را جواب بده. تا آخر گام ۱ همه‌چیز روی گوشی هم کار می‌کند.
+:::
+
+# ۱. نصب پایتون
+- **ویندوز**: از `python.org/downloads` برنامه‌ی **Python install manager** را بگیر. بعد در PowerShell بنویس `py install default` تا آخرین نسخه‌ی پایدار نصب شود.
+- **مک**: نصب‌کننده‌ی رسمی از همان سایت.
+- **لینوکس (اوبونتو)**: پایتون معمولاً هست؛ `sudo apt install python3 python3-venv python3-pip`.
+
+بررسی:
+
+```txt
+py --version          (Windows)
+python3 --version     (Mac / Linux)
+```
+
+کتابخانه‌های هوش مصنوعی گاهی چند ماه دیرتر با نسخه‌ی تازه‌ی پایتون سازگار می‌شوند. اگر روزی نصب PyTorch خطا داد، نسخه‌ی قبلی پایتون را کنارش نصب کن.
+
+# ۲. ترمینال: پنج دستور برای شروع
+| کار | ویندوز (PowerShell) | مک / لینوکس |
+| کجا هستم؟ | `pwd` | `pwd` |
+| فهرست فایل‌ها | `ls` | `ls` |
+| رفتن به پوشه | `cd projects` | `cd projects` |
+| یک پوشه بالاتر | `cd ..` | `cd ..` |
+| ساختن پوشه | `mkdir ai` | `mkdir ai` |
+
+کلید Tab اسم را کامل می‌کند و کلید بالا دستور قبلی را می‌آورد.
+
+# ۳. ویرایشگر: VS Code
+از `code.visualstudio.com` نصب کن، بعد از بخش Extensions افزونه‌ی **Python** (از مایکروسافت) را اضافه کن. پوشه‌ی پروژه را با File و بعد Open Folder باز کن، فایل `main.py` بساز، کد بنویس و دکمه‌ی ▷ را بزن.
+
+یا از ترمینال: `python main.py`.
+
+# ۴. محیط مجازی: برای هر پروژه یک جعبه‌ی جدا
+پروژه‌ی الف نسخه‌ی ۱ کتابخانه‌ای را می‌خواهد و پروژه‌ی ب نسخه‌ی ۲ را. اگر همه را یک‌جا نصب کنی دعوا می‌شود. **محیط مجازی** (venv) برای هر پروژه پوشه‌ی کتابخانه‌ی جدا می‌سازد:
+
+```txt
+# Windows
+py -m venv .venv
+.venv\Scripts\activate
+
+# Mac / Linux
+python3 -m venv .venv
+source .venv/bin/activate
+```
+
+وقتی فعال است، `(.venv)` اول خط ترمینال دیده می‌شود. حالا نصب فقط داخل همین جعبه می‌رود:
+
+```txt
+python -m pip install numpy pandas matplotlib
+python -m pip freeze > requirements.txt
+```
+
+`requirements.txt` فهرست کتابخانه‌هاست تا هر کسی با `python -m pip install -r requirements.txt` همان محیط را بسازد. برای خروج: `deactivate`.
+
+اگر ویندوز گفت اجرای اسکریپت مجاز نیست، یک بار بنویس: `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned`.
+
+در VS Code: `Ctrl+Shift+P` و بعد `Python: Select Interpreter` و `.venv` را انتخاب کن.
+
+# ۵. ساختار یک پروژه‌ی مرتب
+```txt
+my_project/
+├── .venv/              never share this folder
+├── data/
+├── main.py
+├── stats_tools.py
+├── test_stats.py
+├── requirements.txt
+└── README.md
+```
+
+# ۶. Jupyter Notebook
+برای کار با داده، «دفترچه» رایج است: کد را تکه‌تکه اجرا می‌کنی و نتیجه و نمودار همان‌جا می‌ماند. شبیه مثال‌های همین دفتر. با افزونه‌ی Jupyter در VS Code، فایل `.ipynb` بساز. **Google Colab** هم همین را در مرورگر، بدون نصب و با کارت گرافیک می‌دهد (گام ۵).
+
+:::warn دام دفترچه
+خانه‌ها را می‌شود بی‌ترتیب اجرا کرد و نتیجه‌ی اشتباه گرفت. قبل از اعتماد به نتیجه، Restart و بعد Run All بزن.
+:::
+
+# ۷. debugger
+در VS Code کنار شماره‌ی خط کلیک کن تا نقطه‌ی قرمز (breakpoint) بیاید، بعد F5. برنامه آنجا می‌ایستد و همه‌ی متغیرها را می‌بینی. F10 خط به خط جلو می‌رود.
+
+# کار امروز
+- پایتون و VS Code را نصب کن.
+- پوشه‌ی `ai-path` و داخلش یک محیط مجازی بساز.
+- یکی از پروژه‌های این دفتر را در فایل بگذار و اجرا کن.
+
+@en
+On your own computer you need three things: Python, an editor such as VS Code, and the terminal. Create a **virtual environment** for every project with `python -m venv .venv` and activate it before you install anything, so that projects cannot break each other. Install packages with `pip`, and save the list in `requirements.txt` so that other people can build the same environment. Never share the `.venv` folder itself. Notebooks are great for exploring data, but restart and run all cells before you trust the result.
+
+@terms
+terminal | ترمینال، خط فرمان | /ˈtɜːmɪnl/ | a window where you type commands
+folder / directory | پوشه | /dəˈrektəri/ | a place that holds files
+virtual environment | محیط مجازی | /ˈvɜːtʃuəl ɪnˈvaɪrənmənt/ | a separate set of packages for one project
+install | نصب کردن | /ɪnˈstɔːl/ | to add software to a computer
+dependency | وابستگی | /dɪˈpendənsi/ | a package your project needs
+breakpoint | نقطه‌ی توقف | /ˈbreɪkpɔɪnt/ | a line where the debugger stops
+
+@quiz
+? چرا برای هر پروژه محیط مجازی می‌سازیم؟
+- تا برنامه سریع‌تر شود
+* تا نسخه‌ی کتابخانه‌های پروژه‌ها با هم دعوا نکنند
+- چون پایتون بدون آن کار نمی‌کند
+! هر پروژه جعبه‌ی خودش را دارد.
+? کدام را **نباید** برای دیگران بفرستی؟
+- `requirements.txt`
+* پوشه‌ی `.venv`
+- `main.py`
+! بزرگ است و روی کامپیوتر دیگر کار نمی‌کند؛ از روی requirements ساخته می‌شود.
+? `cd ..` چه می‌کند؟
+- پوشه را پاک می‌کند
+* یک پوشه بالاتر می‌رود
+- فهرست فایل‌ها را نشان می‌دهد
+! دو نقطه یعنی پوشه‌ی بالاتر.
+? پایتون می‌گوید `ModuleNotFoundError: No module named 'pandas'` ولی مطمئنی نصبش کرده‌ای. محتمل‌ترین دلیل؟
+* محیط مجازی فعال نیست یا ویرایشگر مفسر دیگری را انتخاب کرده
+- پانداس خراب است
+- باید کامپیوتر را عوض کنی
+! نصب در یک محیط، در محیط دیگر دیده نمی‌شود.
+? نتیجه‌ی دفترچه‌ی Jupyter عجیب است. اولین کار؟
+- نصب دوباره‌ی پایتون
+* Restart و Run All
+- پاک کردن داده
+! شاید خانه‌ها بی‌ترتیب اجرا شده‌اند.
+
+@code c1 | خواندن requirements
+تابع `parse(text)` متن یک `requirements.txt` را به دیکشنری اسم به نسخه تبدیل کند. خط خالی و خط‌های شروع‌شده با `#` رد شوند. اگر نسخه نداشت، مقدار `None`.
+--- start
+def parse(text):
+    return {}
+--- test
+t('parse("numpy==2.1.0\\n# tools\\n\\npandas\\nscipy==1.14.1")', {"numpy": "2.1.0", "pandas": None, "scipy": "1.14.1"})
+--- hint
+`text.splitlines()`، بعد `strip`. اگر `"=="` در خط بود، `name, version = line.split("==")`.
+--- sol
+def parse(text):
+    result = {}
+    for line in text.splitlines():
+        line = line.strip()
+        if not line or line.startswith("#"):
+            continue
+        if "==" in line:
+            name, version = line.split("==")
+            result[name] = version
+        else:
+            result[line] = None
+    return result
+
+@@ s13 | st | همبستگی و خط رگرسیون | Correlation and the regression line | 65
+# هدف این درس
+رابطه‌ی دو متغیر را اندازه می‌گیری و اولین مدل پیش‌بینی‌ات را می‌سازی: پلی به ماشین لرنینگ.
+
+# نمودار پراکندگی
+هر نقطه یک نفر: ساعت مطالعه (افقی) و نمره (عمودی).
+
+```scatter ساعت مطالعه و نمره
+1,8
+2,9
+3,12
+4,13
+5,13
+6,17
+7,16
+8,19
+```
+
+نقطه‌ها رو به بالا می‌روند: هر چه مطالعه بیشتر، نمره معمولاً بیشتر.
+
+# کوواریانس
+```math
+cov(x, y) = Σ (xᵢ - x̄)(yᵢ - ȳ) / (n - 1)
+```
+
+اگر هر دو با هم بالای میانگین یا با هم پایین باشند، ضرب **مثبت** می‌شود. اگر یکی بالا و دیگری پایین، **منفی**. پس علامت کوواریانس جهت رابطه است. ولی اندازه‌اش به واحد بستگی دارد (متر یا سانتی‌متر) و تفسیرش سخت است.
+
+# ضریب همبستگی پیرسون
+```math
+r = cov(x, y) / (sₓ × s_y)
+```
+
+با تقسیم بر انحراف معیارها واحد حذف می‌شود و همیشه بین ‎-1 و ‎+1 است:
+
+| r | معنی |
+| نزدیک +1 | رابطه‌ی خطی قوی، هم‌جهت |
+| نزدیک 0 | رابطه‌ی **خطی** نیست |
+| نزدیک -1 | رابطه‌ی خطی قوی، برعکس |
+
+```py
+import statistics as st
+hours = [1, 2, 3, 4, 5, 6, 7, 8]
+score = [8, 9, 12, 13, 13, 17, 16, 19]
+print(round(st.covariance(hours, score), 2))
+print(round(st.correlation(hours, score), 3))
+x = [-2, -1, 0, 1, 2]
+print(st.correlation(x, [v**2 for v in x]))
+```
+```out
+9.07
+0.971
+0.0
+```
+
+:::warn r صفر یعنی «بی‌ربط» نیست
+در مثال آخر `y = x²` کاملاً به x وابسته است ولی r صفر شد، چون رابطه **خطی** نیست. همیشه نمودار را هم ببین. داده‌ی پرت هم می‌تواند r را کاملاً عوض کند.
+:::
+
+# همبستگی علت نیست
+فروش بستنی با غرق شدن همبستگی مثبت دارد. بستنی آدم غرق نمی‌کند؛ **گرما** هر دو را بیشتر می‌کند. وقتی A و B همبسته‌اند، ممکن است: A علت B باشد، B علت A باشد، عامل سومی پشت هر دو باشد، یا فقط اتفاق باشد. راه مطمئن برای علت: **آزمایش تصادفی** (مثل A/B).
+
+# خط رگرسیون
+بهترین خط `ŷ = a + b x` را می‌خواهیم. «بهترین» یعنی جمع **مربع خطاها** کمترین باشد (کمترین مربعات):
+
+```math
+b = cov(x, y) / var(x) = r × s_y / sₓ
+a = ȳ - b x̄
+```
+
+- `b` شیب: با هر یک واحد بیشتر شدن x، y به‌طور متوسط چقدر عوض می‌شود.
+- `a` عرض از مبدأ: پیش‌بینی برای x صفر.
+
+```py
+import statistics as st
+hours = [1, 2, 3, 4, 5, 6, 7, 8]
+score = [8, 9, 12, 13, 13, 17, 16, 19]
+b, a = st.linear_regression(hours, score)
+print(round(b, 3), round(a, 3))
+print("5.5 hours:", round(a + b * 5.5, 1))
+mean = st.mean(score)
+sse = sum((y - (a + b * x))**2 for x, y in zip(hours, score))
+sst = sum((y - mean)**2 for y in score)
+print("R2:", round(1 - sse / sst, 3))
+```
+```out
+1.512 6.571
+5.5 hours: 14.9
+R2: 0.942
+```
+
+یعنی هر ساعت بیشتر، حدود ۱٫۵ نمره بیشتر.
+
+# R²: مدل چقدر خوب است؟
+```math
+R² = 1 - (model errors²) / (errors² of always guessing the mean)
+```
+
+همان baseline درس کلاس‌ها! R² صفر یعنی بهتر از «همیشه میانگین» نیستی؛ ۱ یعنی بی‌خطا. در رگرسیون ساده `R² = r²`. اینجا حدود ۹۴٪ تغییرات نمره با ساعت مطالعه توضیح داده می‌شود (باز هم نه لزوماً «علت»).
+
+:::warn بیرون از بازه پیش‌بینی نکن
+طبق این خط، ۱۵ ساعت مطالعه نمره‌ی حدود ۲۹ از ۲۰ می‌دهد! مدل فقط در بازه‌ی داده‌هایی که دیده قابل اعتماد است (extrapolation خطرناک است).
+:::
+
+در گام ۴ همین مدل را با ده‌ها متغیر می‌سازی. ایده همان است: خطا را تعریف کن، بعد کمش کن.
+
+@en
+**Correlation** (r) measures how strong a *linear* relationship is, from -1 to +1. It has no unit. r = 0 does not mean "no relationship": the pattern may be curved, so always look at a scatter plot. Correlation does not prove causation; a third factor may drive both variables. **Linear regression** finds the line ŷ = a + bx with the smallest sum of squared errors. The slope b tells you how much y changes, on average, when x goes up by one. **R²** compares the model with always guessing the mean. Do not predict far outside the range of your data.
+
+@terms
+correlation | همبستگی | /ˌkɒrəˈleɪʃn/ | how strongly two variables move together
+causation | رابطه‌ی علّی | /kɔːˈzeɪʃn/ | when one thing makes another happen
+scatter plot | نمودار پراکندگی | /ˈskætə plɒt/ | a chart with one point per case
+regression | رگرسیون | /rɪˈɡreʃn/ | predicting a number from other variables
+slope | شیب | /sləʊp/ | how steep a line is
+intercept | عرض از مبدأ | /ˈɪntəsept/ | the value of y when x is 0
+residual | باقی‌مانده، خطای پیش‌بینی | /rɪˈzɪdjuəl/ | real value minus predicted value
+
+@quiz
+? `r = -0.9` یعنی چه؟
+- رابطه‌ی ضعیف
+* رابطه‌ی خطی قوی و برعکس
+- ۹۰٪ داده‌ها غلط‌اند
+! علامت جهت است و اندازه قدرت.
+? `ŷ = 3 + 2x`. پیش‌بینی برای x=۷؟
+= 17
+~ 3+2*7
+! `3 + 14`.
+? `ŷ = 3 + 2x` و مقدار واقعی برای x=۷ برابر ۱۵ بود. باقی‌مانده (واقعی منهای پیش‌بینی)؟
+= -2
+~ 15-17
+! مدل بیشتر حدس زده.
+? قد را از متر به سانتی‌متر تبدیل کنیم. r قد و وزن چه می‌شود؟
+- ۱۰۰ برابر
+* عوض نمی‌شود
+- یک‌صدم
+! r واحد ندارد.
+? `sₓ = 2`، `s_y = 6`، `r = 0.5`. شیب خط؟
+= 1.5
+~ 0.5*6/2
+! `b = r × s_y / sₓ`.
+? در رگرسیون ساده `r = 0.8`. مقدار R²؟
+= 0.64
+~ 0.8**2
+! `r²`.
+? «شهرهایی با کتابخانه‌ی بیشتر جرم بیشتری دارند.» بهترین نتیجه؟
+- کتابخانه‌ها را ببندیم
+* احتمالاً جمعیت شهر پشت هر دو است
+- جرم باعث ساخت کتابخانه می‌شود
+! عامل سوم.
+
+@code c1 | رگرسیون از صفر
+تابع `fit(x, y)` بدون `statistics` تاپل `(a, b)` (عرض از مبدأ، شیب) را بدهد و `predict(model, x)` پیش‌بینی را.
+--- start
+def fit(x, y):
+    return 0, 0
+
+def predict(model, x):
+    return 0
+--- test
+if "statistics" in src: raise Fail("خودت حساب کن.")
+t("fit([1, 2, 3], [5, 7, 9])", (3.0, 2.0))
+t("predict(fit([0, 1, 2], [1, 3, 2]), 4)", 3.5)
+--- hint
+`b = Σ(x-x̄)(y-ȳ) / Σ(x-x̄)²`؛ تقسیم بر n-1 در صورت و مخرج حذف می‌شود.
+--- sol
+def fit(x, y):
+    mx = sum(x) / len(x)
+    my = sum(y) / len(y)
+    top = sum((p - mx) * (q - my) for p, q in zip(x, y))
+    b = top / sum((p - mx) ** 2 for p in x)
+    return my - b * mx, b
+
+def predict(model, x):
+    a, b = model
+    return a + b * x
+@code c2 | R²
+تابع `r2(real, guess)` را بنویس. آزمایش: اگر همیشه میانگین را حدس بزنی باید ۰ شود.
+--- start
+def r2(real, guess):
+    return 1
+--- test
+t("r2([1, 2, 3], [1, 2, 3])", 1.0)
+t("r2([1, 2, 3], [2, 2, 2])", 0.0)
+t("r2([2, 4, 6, 8], [3, 4, 6, 7])", 0.9)
+t("r2([1, 2, 3], [3, 2, 1])", -3.0)
+--- hint
+`1 - sse / sst`. اگر منفی شد تعجب نکن: یعنی مدل از «همیشه میانگین» هم بدتر است.
+--- sol
+def r2(real, guess):
+    mean = sum(real) / len(real)
+    sse = sum((r - g) ** 2 for r, g in zip(real, guess))
+    sst = sum((r - mean) ** 2 for r in real)
+    return 1 - sse / sst
+
+@@ s14 | st | آزمون فرضیه و p-value | Hypothesis tests and p-values | 65
+# هدف این درس
+تصمیم می‌گیری یک اختلاف «واقعی» است یا می‌تواند شانس باشد، و اشتباه‌های رایج تفسیر را نمی‌کنی.
+
+# منطق دادگاه
+متهم بی‌گناه فرض می‌شود تا مدرک کافی پیدا شود. در آمار:
+- **فرض صفر** `H₀`: هیچ خبری نیست. «سکه سالم است»، «دکمه‌ی تازه فرقی ندارد».
+- **فرض مقابل** `H₁`: چیزی که حدس می‌زنی.
+- می‌پرسیم: **اگر H₀ درست بود، دیدن داده‌ای به این عجیبی (یا عجیب‌تر) چقدر احتمال داشت؟** این عدد **p-value** است.
+- اگر از آستانه‌ی `α` (معمولاً ۰٫۰۵، که **از قبل** انتخاب شده) کمتر بود، H₀ را رد می‌کنیم.
+
+# مثال: سکه‌ی مشکوک
+۱۰۰ پرتاب، ۶۲ شیر. H₀: سکه سالم است. تعداد شیر دوجمله‌ای است با `μ = 50` و `σ = √(100×0.5×0.5) = 5`.
+
+`z = (62 - 50) / 5 = 2.4`
+
+احتمال این‌که دست‌کم ۲٫۴ انحراف معیار دور باشیم (از **هر دو** طرف):
+
+```py
+from statistics import NormalDist
+import math
+z = (62 - 50) / 5
+p = 2 * (1 - NormalDist().cdf(abs(z)))
+print(round(z, 2), round(p, 4))
+exact = 2 * sum(math.comb(100, k) for k in range(62, 101)) / 2**100
+print(round(exact, 4))
+```
+```out
+2.4 0.0164
+0.021
+```
+
+هر دو از ۰٫۰۵ کمترند؛ H₀ را رد می‌کنیم: سکه احتمالاً سالم نیست. (حساب دوم دقیق است؛ تقریب نرمال کمی فرق دارد.)
+
+# یک‌طرفه یا دوطرفه؟
+«فرق دارد؟» دوطرفه است (هر دو دُم). «**بیشتر** است؟» یک‌طرفه است. باید **قبل از دیدن داده** انتخاب کنی. اگر شک داری، دوطرفه.
+
+# مقایسه‌ی دو گروه
+برای نمونه‌های بزرگ:
+
+```math
+z = (x̄₁ - x̄₂) / √( s₁²/n₁ + s₂²/n₂ )
+```
+
+دو روش تدریس، هر کدام ۱۰۰ نفر: میانگین ۷۲ و ۶۸، انحراف معیار هر دو ۱۲. `SE = √(144/100 + 144/100) ≈ 1.70`، `z ≈ 2.36`، `p ≈ 0.018`. فرق معنادار است.
+
+برای نمونه‌ی کوچک به‌جای نرمال از توزیع t استفاده می‌شود (**t-test**)، که `scipy.stats.ttest_ind` آماده دارد.
+
+# آزمون جایگشت: بدون فرمول
+اگر برچسب گروه‌ها مهم نباشد، می‌شود قاطی‌شان کرد. هزاران بار بُر بزن و ببین اختلافی به این بزرگی چند بار می‌آید:
+
+```py
+import random
+import statistics as st
+random.seed(0)
+a = [14, 16, 15, 18, 17, 19]
+b = [12, 13, 15, 11, 14, 13]
+real = st.mean(a) - st.mean(b)
+both = a + b
+count = 0
+for _ in range(5000):
+    random.shuffle(both)
+    if abs(st.mean(both[:6]) - st.mean(both[6:])) >= real - 1e-9:
+        count += 1
+print(round(real, 2), "p < 0.05:", count / 5000 < 0.05)
+```
+```out
+3.5 p < 0.05: True
+```
+
+# دو نوع اشتباه
+| | H₀ واقعاً درست | H₀ واقعاً غلط |
+| ردش کردیم | **خطای نوع ۱** (هشدار دروغ)، احتمال α | درست (توان آزمون) |
+| ردش نکردیم | درست | **خطای نوع ۲** (از دست دادن) |
+
+کم کردن یکی، با همان داده، دیگری را زیاد می‌کند. داده‌ی بیشتر نوع ۲ را کم می‌کند.
+
+# p-value چه **نیست**
+- احتمال درست بودن H₀ **نیست**. (برای آن بیز لازم داری.)
+- اندازه‌ی اثر **نیست**. با یک میلیون نفر، فرق ۰٫۰۱ نمره هم «معنادار» می‌شود ولی بی‌اهمیت است. همیشه اندازه‌ی اختلاف و بازه‌ی اطمینان را هم گزارش کن.
+- `p > 0.05` ثابت **نمی‌کند** که فرقی نیست؛ شاید داده کم بوده. می‌گوییم «مدرک کافی نداریم»، مثل حکم دادگاه.
+
+:::warn p-hacking
+اگر ۲۰ آزمون بی‌ربط بزنی، با `α = 0.05` احتمال این‌که دست‌کم یکی «معنادار» شود `1 - 0.95²⁰ ≈ 64%` است! یک ساده‌ترین چاره: α را بر تعداد آزمون‌ها تقسیم کن (تصحیح بونفرونی).
+:::
+
+# قدم‌ها، برای همیشه
+- ۱. سؤال و H₀ و H₁ را بنویس.
+- ۲. α و یک‌طرفه یا دوطرفه بودن را **قبل از داده** انتخاب کن.
+- ۳. داده را جمع کن، نمودارش را ببین.
+- ۴. p را حساب کن.
+- ۵. تصمیم، به‌علاوه‌ی اندازه‌ی اثر و بازه‌ی اطمینان، با زبان ساده.
+
+@en
+A hypothesis test starts from the **null hypothesis**: nothing special is happening. The **p-value** is the probability of seeing data at least this extreme *if the null hypothesis is true*. If it is below a level chosen in advance (often 0.05), we reject the null hypothesis. A p-value is not the probability that the null hypothesis is true, and it does not tell you how large or important the effect is. A **type I error** is a false alarm; a **type II error** is a missed effect. If you run many tests, some will look significant by chance alone.
+
+@terms
+null hypothesis | فرض صفر | /nʌl haɪˈpɒθəsɪs/ | the claim that nothing special happens
+alternative hypothesis | فرض مقابل | /ɔːlˈtɜːnətɪv/ | the claim we look for evidence of
+p-value | مقدار p | /ˈpiː ˈvæljuː/ | how surprising the data would be under H0
+significant | معنادار (آماری) | /sɪɡˈnɪfɪkənt/ | unlikely to be only chance
+effect size | اندازه‌ی اثر | /ɪˈfekt saɪz/ | how big the difference is
+type I error | خطای نوع ۱ | /ˈerə/ | rejecting a true null hypothesis
+power | توان آزمون | /ˈpaʊə/ | the chance of finding a real effect
+
+@quiz
+? `p = 0.03` یعنی چه؟
+- H₀ با احتمال ۳٪ درست است
+* اگر H₀ درست بود، داده‌ای به این عجیبی فقط ۳٪ مواقع می‌آمد
+- اثر ۳٪ است
+! شرط «اگر H₀ درست باشد» قلب ماجراست.
+? در آزمون دوطرفه `z = 1.96`. مقدار p؟
+= 0.05
+~ round(2*(1-N().cdf(1.96)),4)
+! ۲٫۵٪ در هر دُم.
+? سکه ۴۰۰ بار، ۲۲۰ شیر. z چند است؟
+= 2
+~ (220-200)/10
+! `σ = √(400×0.25) = 10`.
+? داروی بی‌اثری را «مؤثر» اعلام کردیم. چه خطایی است؟
+* نوع ۱
+- نوع ۲
+- هیچ‌کدام
+! H₀ درست بود و ردش کردیم.
+? `p = 0.4` شد. نتیجه؟
+- ثابت شد فرقی نیست
+* مدرک کافی برای رد H₀ نداریم
+- داده غلط است
+! نبودن مدرک، مدرکِ نبودن نیست.
+? با ۵۰ میلیون کاربر، نرخ خرید از ۳٫۰۰٪ به ۳٫۰۱٪ رسید و `p = 0.04` شد. قبل از تصمیم چه می‌پرسی؟
+* آیا ۰٫۰۱ واحد درصد برای کسب‌وکار مهم است؟
+- هیچ، چون p کوچک است
+- آیا p صفر می‌شود؟
+! معنادار بودن آماری با مهم بودن فرق دارد.
+? با ۱۰ آزمون مستقل و `α = 0.05`، وقتی همه‌ی H₀ ها درست‌اند، احتمال دست‌کم یک هشدار دروغ؟ (دو رقم)
+= 0.40|0.401
+~ 1-0.95**10
+! `1 - 0.95¹⁰`.
+
+@code c1 | آزمون z برای دو نسبت
+تابع `ab_pvalue(n1, x1, n2, x2)` مقدار p دوطرفه را بدهد. `p̂ = (x1+x2)/(n1+n2)` و `SE = √(p̂(1-p̂)(1/n1 + 1/n2))`.
+--- start
+from statistics import NormalDist
+
+def ab_pvalue(n1, x1, n2, x2):
+    return 1
+--- test
+t("ab_pvalue(1000, 100, 1000, 130)", 0.0355, 0.0003)
+t("ab_pvalue(500, 50, 500, 50)", 1.0)
+t("ab_pvalue(1000, 130, 1000, 100)", 0.0355, 0.0003)
+--- hint
+`z = (x1/n1 - x2/n2) / se` و `2 * (1 - NormalDist().cdf(abs(z)))`.
+--- sol
+from statistics import NormalDist
+
+def ab_pvalue(n1, x1, n2, x2):
+    p = (x1 + x2) / (n1 + n2)
+    se = (p * (1 - p) * (1 / n1 + 1 / n2)) ** 0.5
+    z = (x1 / n1 - x2 / n2) / se
+    return 2 * (1 - NormalDist().cdf(abs(z)))
+@code c2 | آزمون جایگشت
+تابع `perm_test(a, b, rounds=1000)` سهم بُرهایی را بدهد که قدرمطلق اختلاف میانگینشان دست‌کم به بزرگی اختلاف واقعی است. ورودی‌ها عوض نشوند.
+--- start
+import random
+random.seed(3)
+
+def perm_test(a, b, rounds=1000):
+    return 0
+--- test
+t("perm_test([14, 16, 15, 18, 17, 19], [12, 13, 15, 11, 14, 13])", 0.0087, 0.012)
+if ns["perm_test"]([14, 16, 15, 18, 17, 19], [12, 13, 15, 11, 14, 13], 3000) == 0: raise Fail("p نباید دقیقاً صفر باشد؛ مقایسه‌ی >= را بررسی کن.")
+t("perm_test([1, 2, 3], [1, 2, 3])", 1.0)
+t("(lambda a: (perm_test(a, [9, 9]), a)[1])([1, 2])", [1, 2])
+--- hint
+`both = a + b` لیست تازه می‌سازد. بعد از shuffle، `both[:len(a)]` و `both[len(a):]`. در مقایسه `real - 1e-9` بگذار.
+--- sol
+import random
+random.seed(3)
+
+def perm_test(a, b, rounds=1000):
+    def gap(x, y):
+        return abs(sum(x) / len(x) - sum(y) / len(y))
+
+    real = gap(a, b) - 1e-9
+    both = a + b
+    count = 0
+    for _ in range(rounds):
+        random.shuffle(both)
+        if gap(both[:len(a)], both[len(a):]) >= real:
+            count += 1
+    return count / rounds
+
+@@ j8 | proj | پروژه‌ی واحد ۸: تحلیل کامل یک داده | Unit project: a full data analysis | 120
+# پروژه
+همه‌ی گام ۱ با هم: فایل، کلاس، خطایابی و آمار. داده‌ی ساختگی ۱۲ دانشجوست: ساعت مطالعه‌ی هفتگی، خواب، گروه (صبح یا عصر) و نمره. دو سطر خراب هم دارد، مثل داده‌ی واقعی.
+
+این پروژه را در سه مرحله بساز. مرحله‌ی قبلی را در مرحله‌ی بعد کپی کن.
+
+# بعد از تمام شدن
+همین را روی کامپیوترت در یک پوشه‌ی مرتب با `README.md` بگذار. در واحد ۱۰ یاد می‌گیری آن را با Git روی GitHub بگذاری و می‌شود اولین تکه‌ی رزومه‌ات.
+
+@code c1 | مرحله ۱: خواندن و تمیز کردن
+تابع `load(path)` فایل CSV را بخواند و لیستی از دیکشنری‌ها بدهد، با `hours` و `sleep` و `score` به شکل float. سطرهایی که عددشان خراب یا خالی است رد شوند. نتیجه را در `rows` بگذار و تعداد سطرهای ردشده را در `skipped`.
+--- start
+import csv
+
+RAW = """name,group,hours,sleep,score
+Ada,am,12,7,18
+Ben,pm,5,6,11
+Cem,am,8,8,15
+Dana,pm,7,7,13
+Eli,am,15,6,19
+Fay,pm,3,5,8
+Gus,am,,7,14
+Hana,pm,10,8,16
+Ian,am,9,7,15
+Jo,pm,abc,6,12
+Kim,am,11,8,17
+Leo,pm,6,7,12
+"""
+with open("study.csv", "w", encoding="utf-8") as f:
+    f.write(RAW)
+
+rows = []
+skipped = 0
+--- test
+t("len(rows)", 10)
+t("skipped", 2)
+t('rows[0]["hours"], rows[0]["score"], rows[0]["group"]', (12.0, 18.0, "am"))
+if "DictReader" not in src and "reader(" not in src: raise Fail("فایل را با ماژول csv بخوان.")
+uses("Try", "سطرهای خراب را با try و except رد کن.")
+--- hint
+داخل حلقه‌ی `csv.DictReader(f)`: در try سه ستون را float کن و append، در `except ValueError` شمارنده را زیاد کن. `load` می‌تواند هر دو را برگرداند: `return rows, skipped`.
+--- sol
+import csv
+
+RAW = """name,group,hours,sleep,score
+Ada,am,12,7,18
+Ben,pm,5,6,11
+Cem,am,8,8,15
+Dana,pm,7,7,13
+Eli,am,15,6,19
+Fay,pm,3,5,8
+Gus,am,,7,14
+Hana,pm,10,8,16
+Ian,am,9,7,15
+Jo,pm,abc,6,12
+Kim,am,11,8,17
+Leo,pm,6,7,12
+"""
+with open("study.csv", "w", encoding="utf-8") as f:
+    f.write(RAW)
+
+def load(path):
+    rows, skipped = [], 0
+    with open(path, encoding="utf-8", newline="") as f:
+        for row in csv.DictReader(f):
+            try:
+                for key in ("hours", "sleep", "score"):
+                    row[key] = float(row[key])
+                rows.append(row)
+            except ValueError:
+                skipped += 1
+    return rows, skipped
+
+rows, skipped = load("study.csv")
+print(len(rows), skipped)
+@code c2 | مرحله ۲: توصیف و رابطه
+داده‌ی تمیز آماده است. دیکشنری `summary` را با این کلیدها بساز: `mean`، `median`، `sd` (نمونه) نمره‌ها؛ `r_hours` و `r_sleep` همبستگی نمره با ساعت و با خواب. همه گرد به ۳ رقم. از `statistics` استفاده کن.
+--- start
+import statistics as st
+hours = [12, 5, 8, 7, 15, 3, 10, 9, 11, 6]
+sleep = [7, 6, 8, 7, 6, 5, 8, 7, 8, 7]
+score = [18, 11, 15, 13, 19, 8, 16, 15, 17, 12]
+summary = {}
+--- test
+import statistics as S
+h, sl, sc = ns["hours"], ns["sleep"], ns["score"]
+t("summary", {"mean": 14.4, "median": 15.0, "sd": round(S.stdev(sc), 3), "r_hours": round(S.correlation(h, sc), 3), "r_sleep": round(S.correlation(sl, sc), 3)})
+--- hint
+`st.correlation(hours, score)`. حالا فکر کن: کدام متغیر رابطه‌ی قوی‌تری دارد؟ آیا این «علت» را ثابت می‌کند؟
+--- sol
+import statistics as st
+hours = [12, 5, 8, 7, 15, 3, 10, 9, 11, 6]
+sleep = [7, 6, 8, 7, 6, 5, 8, 7, 8, 7]
+score = [18, 11, 15, 13, 19, 8, 16, 15, 17, 12]
+summary = {
+    "mean": round(st.mean(score), 3),
+    "median": round(st.median(score), 3),
+    "sd": round(st.stdev(score), 3),
+    "r_hours": round(st.correlation(hours, score), 3),
+    "r_sleep": round(st.correlation(sleep, score), 3),
+}
+print(summary)
+@code c3 | مرحله ۳: مدل و مقایسه
+کلاس `LineModel` با `fit(x, y)` (خود شیء را برگرداند)، `predict(xs)` (لیست) و `r2(x, y)` بساز. بعد `best` را پر کن: اسم متغیری (`"hours"` یا `"sleep"`) که مدلش R² بیشتری دارد.
+--- start
+hours = [12, 5, 8, 7, 15, 3, 10, 9, 11, 6]
+sleep = [7, 6, 8, 7, 6, 5, 8, 7, 8, 7]
+score = [18, 11, 15, 13, 19, 8, 16, 15, 17, 12]
+
+class LineModel:
+    pass
+
+best = ""
+--- test
+t("LineModel().fit([1, 2, 3], [5, 7, 9]).predict([10])", [23.0])
+t("LineModel().fit([1, 2, 3], [5, 7, 9]).r2([1, 2, 3], [5, 7, 9])", 1.0)
+t("LineModel().fit([0, 1, 2], [1, 3, 2]).r2([0, 1, 2], [1, 3, 2])", 0.25)
+t("best", "hours")
+--- hint
+کد `fit` و `r2` درس همبستگی را داخل کلاس بگذار و `self.a` و `self.b` را ذخیره کن.
+--- sol
+hours = [12, 5, 8, 7, 15, 3, 10, 9, 11, 6]
+sleep = [7, 6, 8, 7, 6, 5, 8, 7, 8, 7]
+score = [18, 11, 15, 13, 19, 8, 16, 15, 17, 12]
+
+class LineModel:
+    def fit(self, x, y):
+        mx, my = sum(x) / len(x), sum(y) / len(y)
+        top = sum((p - mx) * (q - my) for p, q in zip(x, y))
+        self.b = top / sum((p - mx) ** 2 for p in x)
+        self.a = my - self.b * mx
+        return self
+
+    def predict(self, xs):
+        return [self.a + self.b * x for x in xs]
+
+    def r2(self, x, y):
+        mean = sum(y) / len(y)
+        sse = sum((t - g) ** 2 for t, g in zip(y, self.predict(x)))
+        return 1 - sse / sum((t - mean) ** 2 for t in y)
+
+columns = {"hours": hours, "sleep": sleep}
+best = max(columns, key=lambda c: LineModel().fit(columns[c], score).r2(columns[c], score))
+print(best)
+
+@@ t8 | test | آزمون واحد ۸ | Unit test 8 | 30
+@quiz
+? O(n log n) با n برابر ۸ تقریباً چند قدم است (لگاریتم پایه‌ی ۲)؟
+= 24
+~ 8*log2(8)
+! `8 × 3`.
+? کد `for x in a: if x in b_set: ...` با دو مجموعه‌ی n عضوی؟
+* O(n)
+- O(n²)
+- O(1)
+! جست‌وجو در set به‌طور متوسط O(1) است.
+? `a.insert(0, x)` در لیست n عضوی؟
+- O(1)
+* O(n)
+- O(log n)
+! همه‌ی خانه‌ها باید یکی جابه‌جا شوند.
+? برای ساختن محیط مجازی کدام؟
+- `pip install venv`
+* `python -m venv .venv`
+- `python .venv`
+! بعد باید فعالش کنی.
+? `cov(x, y) = 12`، `sₓ = 4`، `s_y = 5`. مقدار r؟
+= 0.6
+~ 12/20
+! `12 / (4 × 5)`.
+? خط `ŷ = 50 - 3x`. با ۲ واحد بیشتر شدن x، پیش‌بینی چقدر عوض می‌شود؟
+= -6
+~ -3*2
+! شیب ضربدر تغییر.
+? `α = 0.01` و `p = 0.03`. تصمیم؟
+- H₀ را رد می‌کنیم
+* H₀ را رد نمی‌کنیم
+- آزمون را عوض می‌کنیم
+! p از آستانه‌ی انتخاب‌شده کوچک‌تر نیست، و آستانه را بعد از دیدن p عوض نمی‌کنیم.
+? همبستگی فروش چتر و تصادف ماشین مثبت است. بهترین توضیح؟
+- چتر باعث تصادف است
+* باران پشت هر دو است
+- شانس محض، حتماً
+! عامل سوم.
+@code c1 | کد مشترک
+تابع `common(a, b)` لیست مرتب عضوهای مشترک بدون تکرار را بدهد؛ باید برای ورودی بزرگ سریع باشد.
+--- start
+def common(a, b):
+    return [x for x in a if x in b]
+--- test
+t("common([3, 1, 3, 5], [5, 3, 9])", [3, 5])
+import time
+s = time.perf_counter()
+ns["common"](list(range(20000)), list(range(20000, 40000)))
+if time.perf_counter() - s > 1.0: raise Fail("درست است ولی O(n²)؛ از set استفاده کن.")
+--- hint
+`sorted(set(a) & set(b))`
+--- sol
+def common(a, b):
+    return sorted(set(a) & set(b))
+@code c2 | نتیجه‌ی آزمایش
+تابع `verdict(z, alpha=0.05)` متن `"reject"` یا `"not enough evidence"` را برای آزمون دوطرفه بدهد.
+--- start
+from statistics import NormalDist
+
+def verdict(z, alpha=0.05):
+    return "reject"
+--- test
+t("verdict(2.4)", "reject")
+t("verdict(-2.4)", "reject")
+t("verdict(1.5)", "not enough evidence")
+t("verdict(2.4, alpha=0.01)", "not enough evidence")
+--- hint
+`p = 2 * (1 - NormalDist().cdf(abs(z)))`.
+--- sol
+from statistics import NormalDist
+
+def verdict(z, alpha=0.05):
+    p = 2 * (1 - NormalDist().cdf(abs(z)))
+    return "reject" if p < alpha else "not enough evidence"

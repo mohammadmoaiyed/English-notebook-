@@ -1,0 +1,331 @@
+# پایان گام ۱ | آزمون‌های جامع | Final exams
+
+@@ f1 | exam | آزمون جامع ۱ | Final exam 1 | 75
+@quiz
+? خروجی `print(7 // 2, 7 % 2, 7 / 2)` چیست؟
+* `3 1 3.5`
+- `3.5 1 3`
+- `4 1 3.5`
+! تقسیم صحیح، باقی‌مانده، تقسیم اعشاری.
+? `"abcdef"[1:5:2]` چیست؟
+= bd
+~ "abcdef"[1:5:2]
+! از شماره‌ی ۱ تا قبل از ۵، یکی در میان.
+? بعد از `a = [1, 2, 3]`، `b = a[:]`، `b[0] = 9`، مقدار `a[0]`؟
+= 1
+! `a[:]` کپی می‌سازد.
+? `sum(i for i in range(1, 11) if i % 5)` چند است؟
+= 40
+~ sum(i for i in range(1, 11) if i % 5)
+! همه منهای ۵ و ۱۰: `55 - 15`.
+? `def f(x, y=[]): y.append(x); return len(y)`. بعد از `f(1)` و `f(1)`، نتیجه‌ی `f(1)` سوم؟
+= 3
+! لیست پیش‌فرض مشترک می‌ماند.
+? `{"a": 1, "b": 2}.get("z", 0) + len({1, 1, 2})` چند است؟
+= 2
+~ {"a": 1, "b": 2}.get("z", 0) + len({1, 1, 2})
+! ۰ + ۲.
+? `d = {}` و `d[[1, 2]] = 3` چه می‌شود؟
+* `TypeError`
+- ذخیره می‌شود
+- `KeyError`
+! لیست تغییرپذیر است و hash ندارد.
+? میانه‌ی ۵، ۱، ۹، ۳، ۷، ۱۱ چند است؟
+= 6
+~ st.median([5,1,9,3,7,11])
+! میانگین ۵ و ۷.
+? واریانس نمونه‌ی ۲، ۴، ۶، ۸ چند است؟ (دو رقم)
+= 6.67|20/3
+~ st.variance([2,4,6,8])
+! جمع مربع فاصله‌ها ۲۰، تقسیم بر ۳.
+? `P(A) = 0.3`، `P(B) = 0.5`، `P(A and B) = 0.1`. مقدار `P(A | B)`؟
+= 0.2
+~ 0.1/0.5
+! پس مستقل نیستند، چون با ۰٫۳ فرق دارد.
+? از ۹ نفر چند جور کمیته‌ی ۳ نفره می‌شود ساخت؟
+= 84
+~ comb(9,3)
+! ترتیب مهم نیست.
+? بیماری ۲٪، حساسیت ۹۵٪، مثبت کاذب ۱۰٪. احتمال بیماری بعد از مثبت؟ (دو رقم)
+= 0.162|0.16
+~ 0.019/(0.019+0.098)
+! `0.019 / 0.117`.
+? ۸۰ پرتاب پنالتی با احتمال گل ۰٫۷۵. انتظار چند گل؟
+= 60
+~ 80*0.75
+! `np`.
+? `N(60, 5)`. `z` برای ۵۲ چند است؟
+= -1.6
+~ (52-60)/5
+! ‎-8 تقسیم بر ۵.
+? انحراف معیار ۱۸، n برابر ۸۱. خطای معیار میانگین؟
+= 2
+~ 18/9
+! `18 / √81`.
+? p-value کوچک یعنی چه؟
+- اثر بزرگ است
+* داده با فرض صفر جور درنمی‌آید
+- فرض صفر حتماً غلط است
+! «حتماً» نداریم، و اندازه‌ی اثر را p نمی‌گوید.
+? پشته‌ای با ۱، ۲، ۳ (به همین ترتیب اضافه شده). بعد از دو `pop` چه می‌ماند؟
+= 1|[1]
+! ۳ و ۲ برداشته شدند.
+? `grep -c error app.log` چه می‌دهد؟
+- خود خط‌ها
+* تعداد خط‌هایی که error دارند
+- شماره‌ی خط‌ها
+! `-c` یعنی count.
+? فایل تازه‌ای ساختی و فقط `git commit -m "x"` زدی. چه می‌شود؟
+- فایل ثبت می‌شود
+* ثبت نمی‌شود، چون `git add` نشده
+- فایل پاک می‌شود
+! اول صحنه، بعد عکس.
+@code c1 | رشته‌ی فشرده
+تابع `compress(s)`: حرف‌های تکراری پشت سر هم را با تعدادشان بنویس. `"aaabcc"` می‌شود `"a3b1c2"`. متن خالی، خالی.
+--- start
+def compress(s):
+    return s
+--- test
+t('compress("aaabcc")', "a3b1c2")
+t('compress("")', "")
+t('compress("aba")', "a1b1a1")
+--- hint
+حرف فعلی و شمارنده را نگه دار؛ وقتی حرف عوض شد قبلی را به نتیجه اضافه کن. آخرین گروه را فراموش نکن.
+--- sol
+def compress(s):
+    out = ""
+    i = 0
+    while i < len(s):
+        j = i
+        while j < len(s) and s[j] == s[i]:
+            j += 1
+        out += s[i] + str(j - i)
+        i = j
+    return out
+@code c2 | موجودی انبار
+کلاس `Stock`: `add(name, n)`، `remove(name, n)` (اگر کافی نبود `ValueError`)، `low(limit)` لیست مرتب کالاهایی با موجودی کمتر از limit.
+--- start
+class Stock:
+    pass
+--- test
+exec("s = Stock()\ns.add('pen', 10)\ns.add('ink', 2)\ns.add('pen', 5)\ns.remove('pen', 12)", ns)
+t("s.low(5)", ["ink", "pen"])
+t("s.low(3)", ["ink"])
+raises("s.remove('pen', 4)", ValueError)
+raises("s.remove('cup', 1)", ValueError)
+--- hint
+یک دیکشنری در `__init__`. در remove از `.get(name, 0)` استفاده کن تا کالای ناموجود هم `ValueError` بدهد.
+--- sol
+class Stock:
+    def __init__(self):
+        self.items = {}
+
+    def add(self, name, n):
+        self.items[name] = self.items.get(name, 0) + n
+
+    def remove(self, name, n):
+        if self.items.get(name, 0) < n:
+            raise ValueError("not enough in stock")
+        self.items[name] -= n
+
+    def low(self, limit):
+        return sorted(k for k, v in self.items.items() if v < limit)
+@code c3 | خلاصه‌ی پنج‌عددی و پرت‌ها
+تابع `box(data)` دیکشنری با `min`، `q1`، `median`، `q3`، `max` و `outliers` (لیست مرتب، قانون 1.5×IQR) بدهد. چارک‌ها با `method="inclusive"`.
+--- start
+import statistics as st
+
+def box(data):
+    return {}
+--- test
+t("box([3, 5, 7, 8, 9, 11, 13, 40])", {"min": 3, "q1": 6.5, "median": 8.5, "q3": 11.5, "max": 40, "outliers": [40]})
+t('box([1, 2, 3, 4, 5])["outliers"]', [])
+--- hint
+`q1, q2, q3 = st.quantiles(data, n=4, method="inclusive")`.
+--- sol
+import statistics as st
+
+def box(data):
+    q1, q2, q3 = st.quantiles(data, n=4, method="inclusive")
+    gap = 1.5 * (q3 - q1)
+    return {
+        "min": min(data),
+        "q1": q1,
+        "median": q2,
+        "q3": q3,
+        "max": max(data),
+        "outliers": sorted(x for x in data if x < q1 - gap or x > q3 + gap),
+    }
+
+@term c4 | خط فرمان و Git
+در `~/work` فایل‌های `a.tmp`، `b.tmp` و `report.md` هست. فایل‌های `.tmp` را پاک کن، مخزن Git بساز و `report.md` را با پیام `Add report` ثبت کن.
+--- setup
+mkdir work
+echo x > work/a.tmp
+echo y > work/b.tmp
+echo "# Report" > work/report.md
+--- test
+F("work/a.tmp") is None and F("work/b.tmp") is None and git("work").messages == ["Add report"] and list(git("work").tree()) == ["report.md"]
+--- hint
+`rm *.tmp`، بعد `git init`، `git add report.md` و commit.
+--- sol
+cd work
+rm *.tmp
+git init
+git add report.md
+git commit -m "Add report"
+
+@@ f2 | exam | آزمون جامع ۲ | Final exam 2 | 75
+@quiz
+? `x = "5"` و `y = 2`. کدام خطا نمی‌دهد؟
+- `x + y`
+* `x * y`
+- `x - y`
+! متن ضربدر عدد یعنی تکرار: `"55"`.
+? `[a + b for a, b in zip([1, 2], [10, 20])]` چیست؟
+* `[11, 22]`
+- `[1, 2, 10, 20]`
+- `[33]`
+! جفت‌جفت.
+? `for i in range(3): for j in range(i): print("x")` چند x چاپ می‌کند؟
+= 3
+~ sum(range(3))
+! ۰ + ۱ + ۲.
+? `sorted(["bb", "a", "ccc"], key=lambda w: -len(w))[0]` چیست؟
+= ccc
+~ sorted(["bb", "a", "ccc"], key=lambda w: -len(w))[0]
+! بلندترین اول.
+? تابع `def h(n): return 1 if n <= 1 else n * h(n - 2)`. مقدار `h(7)`؟
+= 105
+~ 7*5*3
+! `7 × 5 × 3 × 1`.
+? بعد از `g = (n for n in range(3))` و `next(g)`، نتیجه‌ی `sum(g)`؟
+= 3
+! صفر مصرف شد؛ ۱ + ۲ مانده.
+? `class B(A)` متد `run` را ننوشته. `B().run()` چه می‌کند؟
+- خطا
+* `run` کلاس A را اجرا می‌کند
+- هیچ
+! ارث‌بری.
+? الگوریتمی O(n²) برای n=۵۰۰ یک ثانیه می‌خواهد. برای n=۲۰۰۰ چند ثانیه؟
+= 16
+~ (2000/500)**2
+! ۴ برابر داده، ۱۶ برابر کار.
+? حقوق یک نفر ۱۰٪ زیاد و بعد ۱۰٪ کم شد. الان چند درصد حقوق اول است؟
+= 99|99%
+~ 1.1*0.9*100
+! `1.1 × 0.9`.
+? همه‌ی داده‌ها را ضربدر ۵ کردیم. واریانس چند برابر شد؟
+= 25
+~ 5**2
+! توان دو.
+? احتمال دست‌کم یک خرابی در ۱۰ قطعه‌ی مستقل با احتمال ۰٫۰۵؟ (دو رقم)
+= 0.401|0.40
+~ 1-0.95**10
+! `1 - 0.95¹⁰`.
+? `E[X] = 2`، `E[X²] = 13`. انحراف معیار X؟
+= 3
+~ (13-4)**0.5
+! `√(13 - 4)`.
+? پواسون با λ=۴. احتمال صفر رویداد؟ (سه رقم)
+= 0.0183|0.018
+~ exp(-4)
+! `e⁻⁴`.
+? میانگین ۲۰، `s = 6`، `n = 36`. حد پایین بازه‌ی ۹۵٪؟
+= 18.04
+~ 20-1.96
+! `SE = 1`.
+? r بین ساعت بازی و نمره ‎-0.6 است. کدام درست است؟
+- بازی نمره را کم می‌کند
+* با هم رابطه‌ی خطی برعکس دارند، ولی علت ثابت نشده
+- ۶۰٪ دانشجوها بازی می‌کنند
+! همبستگی علت نیست.
+? آزمونی در دنیایی که هیچ اثری نیست با `α = 0.05` چند درصد مواقع هشدار دروغ می‌دهد؟
+= 5|5%
+! تعریف α.
+? کوتاه‌ترین مسیر در گراف بدون وزن با کدام؟
+* BFS
+- DFS
+- quicksort
+! سطح به سطح جلو می‌رود.
+? `heapq` با عددهای ۶، ۲، ۸. بعد از دو `heappop`، عدد دوم چند بود؟
+= 6
+! اول ۲، بعد ۶.
+? کد تو روی شاخه‌ی `fix` است و الان روی `main` هستی. دستور آوردنش؟
+= git merge fix
+! روی شاخه‌ی مقصد می‌ایستی.
+? بهترین زمان نوشتن تست برای یک ایراد؟
+* قبل از درست کردنش
+- آخر پروژه
+- لازم نیست
+! تست باید اول شکست بخورد تا مطمئن شوی ایراد را می‌بیند.
+@code c1 | پرانتزها درست بسته شده‌اند؟
+تابع `balanced(s)` برای سه نوع پرانتز `()[]{}` بگوید درست تو در تو بسته شده‌اند یا نه.
+--- start
+def balanced(s):
+    return s.count("(") == s.count(")")
+--- test
+t('balanced("a(b[c]{d})")', True)
+t('balanced("(]")', False)
+t('balanced(")(")', False)
+t('balanced("((")', False)
+t('balanced("")', True)
+--- hint
+یک لیست به‌عنوان پشته (stack): بازها را append کن؛ با هر بسته، آخرین باز را pop کن و جور بودنش را بررسی کن. در آخر پشته باید خالی باشد.
+--- sol
+def balanced(s):
+    pairs = {")": "(", "]": "[", "}": "{"}
+    stack = []
+    for ch in s:
+        if ch in "([{":
+            stack.append(ch)
+        elif ch in pairs:
+            if not stack or stack.pop() != pairs[ch]:
+                return False
+    return not stack
+@code c2 | گزارش گروه‌ها
+`rows` لیستی از `(group, value)` است و شاید مقدارهای خراب (متن غیرعددی یا None) داشته باشد. تابع `report(rows)` برای هر گروه تاپل `(تعداد، میانگین گرد به ۲ رقم)` از مقدارهای سالم بدهد.
+--- start
+def report(rows):
+    return {}
+--- test
+t('report([("a", "1"), ("a", 2), ("b", None), ("b", "7.5"), ("a", "x")])', {"a": (2, 1.5), "b": (1, 7.5)})
+t("report([])", {})
+--- hint
+`float(None)` خطای `TypeError` می‌دهد و `float("x")` خطای `ValueError`: `except (TypeError, ValueError): continue`.
+--- sol
+def report(rows):
+    groups = {}
+    for group, value in rows:
+        try:
+            number = float(value)
+        except (TypeError, ValueError):
+            continue
+        groups.setdefault(group, []).append(number)
+    return {g: (len(v), round(sum(v) / len(v), 2)) for g, v in groups.items()}
+@code c3 | شبیه‌سازی کوپن‌ها
+در هر بسته‌ی چیپس یکی از ۶ کارت، تصادفی و هم‌شانس است. `mean_packs` میانگین تعداد بسته‌هایی باشد که باید بخری تا هر ۶ کارت را داشته باشی (دست‌کم ۴۰۰۰ شبیه‌سازی).
+--- start
+import random
+random.seed(11)
+mean_packs = 6
+--- test
+t("mean_packs", 14.7, 0.5)
+if "random" not in src.split("seed", 1)[1]: raise Fail("با شبیه‌سازی حساب کن.")
+--- hint
+یک set خالی؛ تا وقتی `len(cards) < 6`، یک کارت اضافه کن و بسته را بشمار. (جواب دقیق: `6 × (1 + 1/2 + 1/3 + 1/4 + 1/5 + 1/6) = 14.7`.)
+--- sol
+import random
+random.seed(11)
+
+def packs_needed():
+    cards = set()
+    count = 0
+    while len(cards) < 6:
+        cards.add(random.randint(1, 6))
+        count += 1
+    return count
+
+n = 5000
+mean_packs = sum(packs_needed() for _ in range(n)) / n
+print(mean_packs)

@@ -1,0 +1,900 @@
+# واحد ۴ | تابع‌ها و احتمال | Week 4: Functions and probability
+
+@@ p10 | py | تابع‌ها | Functions | 60
+# هدف این درس
+کد را به تکه‌های اسم‌دار و قابل استفاده‌ی دوباره تقسیم می‌کنی. از اینجا به بعد برنامه‌نویسی واقعی شروع می‌شود.
+
+# تابع بساز، بعد صدا بزن
+```py
+def area(width, height):
+    return width * height
+
+print(area(3, 4))
+room = area(5, 2) + area(1, 1)
+print(room)
+```
+```out
+12
+11
+```
+
+- `def` تابع را **تعریف** می‌کند. تا صدایش نزنی، داخلش اجرا نمی‌شود.
+- `width` و `height` **پارامتر** هستند: جای خالی برای ورودی.
+- `3` و `4` **آرگومان** هستند: مقدار واقعی.
+- `return` جواب را برمی‌گرداند و تابع همان‌جا تمام می‌شود.
+
+# return با print فرق دارد
+این مهم‌ترین نکته‌ی درس است:
+
+```py
+def add_print(a, b):
+    print(a + b)
+
+def add_return(a, b):
+    return a + b
+
+x = add_print(2, 3)
+y = add_return(2, 3)
+print("x:", x, " y:", y)
+```
+```out
+5
+x: None  y: 5
+```
+
+`add_print` فقط روی صفحه نشان می‌دهد و چیزی دست تو نمی‌دهد، پس x می‌شود `None`. مثل فرق بین کسی که جواب را داد می‌زند با کسی که جواب را روی کاغذ به دستت می‌دهد. تابع خوب معمولاً `return` می‌کند و تصمیم چاپ کردن را به تو می‌سپارد.
+
+# return زودهنگام
+```py
+def grade(score):
+    if score < 0 or score > 20:
+        return "invalid"
+    if score >= 10:
+        return "pass"
+    return "fail"
+
+print(grade(25), grade(14), grade(3))
+```
+```out
+invalid pass fail
+```
+
+اول حالت‌های بد را بیرون بینداز. بقیه‌ی کد ساده و بدون تورفتگی زیاد می‌ماند.
+
+# مقدار پیش‌فرض و آرگومان با اسم
+```py
+def price(amount, tax=0.19, discount=0):
+    return round(amount * (1 - discount) * (1 + tax), 2)
+
+print(price(100))
+print(price(100, 0.07))
+print(price(100, discount=0.1))
+```
+```out
+119.0
+107.0
+107.1
+```
+
+آرگومان‌های با اسم را به هر ترتیبی می‌شود داد و کد خواناتر می‌شود.
+
+# چند جواب با هم
+```py
+def stats(data):
+    return min(data), max(data), sum(data) / len(data)
+
+low, high, mean = stats([4, 8, 6])
+print(low, high, mean)
+```
+```out
+4 8 6.0
+```
+
+# docstring: توضیح رسمی تابع
+```py
+def bmi(weight, height):
+    """Return the body mass index. weight in kg, height in metres."""
+    return weight / height ** 2
+
+print(round(bmi(70, 1.75), 1))
+print(bmi.__doc__)
+```
+```out
+22.9
+Return the body mass index. weight in kg, height in metres.
+```
+
+# تابع خوب چه شکلی است؟
+- **یک کار** می‌کند و اسمش همان کار را می‌گوید (فعل): `clean_text`، نه `do_stuff`.
+- ورودی را از پارامتر می‌گیرد، نه از متغیرهای بیرون.
+- کوتاه است. اگر در یک صفحه جا نشد، احتمالاً دو تابع است.
+- هر جا یک تکه کد را **سه بار** کپی کردی، تابعش کن.
+
+@en
+A **function** is a named piece of code that you can use again and again. `def` defines it; writing its name with parentheses calls it. **Parameters** are the names in the definition, and **arguments** are the values you pass. `return` sends a result back to the caller and ends the function; `print` only shows something on the screen. A function without `return` gives `None`. Good functions are short, do one job, and get everything they need through their parameters.
+
+@terms
+function | تابع | /ˈfʌŋkʃn/ | a named, reusable piece of code
+call | صدا زدن | /kɔːl/ | to run a function
+parameter | پارامتر | /pəˈræmɪtə/ | a name in the function definition
+argument | آرگومان | /ˈɑːɡjumənt/ | the value given to a parameter
+return | برگرداندن | /rɪˈtɜːn/ | to give a result back
+default value | مقدار پیش‌فرض | /dɪˈfɔːlt ˈvæljuː/ | used when no argument is given
+docstring | توضیح تابع | /ˈdɒkstrɪŋ/ | text that explains a function
+
+@quiz
+? `def f(x): return x * 2` و بعد `f(f(3))` چند است؟
+= 12
+~ 3*2*2
+! اول `f(3) = 6` و بعد `f(6) = 12`.
+? تابعی `return` ندارد. نتیجه‌ی صدا زدنش چیست؟
+- `0`
+* `None`
+- خطا
+! پایتون خودش `None` برمی‌گرداند.
+? در `def f(a, b=2): return a ** b` مقدار `f(5)` چند است؟
+= 25
+~ 5**2
+! b پیش‌فرض ۲ است.
+? بعد از `return` در همان مسیر چه خطی اجرا می‌شود؟
+- همه‌ی خط‌های بعد
+* هیچ خطی از تابع
+- فقط خط بعد
+! `return` تابع را تمام می‌کند.
+? کدام تعریف خطا می‌دهد؟
+- `def f(a, b=1):`
+* `def f(a=1, b):`
+- `def f(a=1, b=2):`
+! پارامترهای پیش‌فرض‌دار باید بعد از بقیه بیایند.
+? چرا `total = add(2, 3)` بعد از تعریف `def add(a, b): print(a + b)` مشکل دارد؟
+- خطای نام می‌دهد
+* `total` برابر `None` می‌شود
+- `total` متن `"5"` می‌شود
+! تابع فقط چاپ می‌کند و چیزی برنمی‌گرداند.
+
+@code c1 | تبدیل دما
+دو تابع بنویس: `to_f(c)` سلسیوس به فارنهایت (`c × 1.8 + 32`) و `to_c(f)` برعکسش.
+--- start
+def to_f(c):
+    pass
+--- test
+t("to_f(100)", 212)
+t("to_f(-40)", -40)
+t("to_c(212)", 100)
+t("to_c(to_f(37))", 37)
+--- hint
+`pass` یعنی «فعلاً هیچ کاری نکن»؛ پاکش کن. برای برعکس: اول ۳۲ کم کن، بعد بر ۱٫۸ تقسیم کن.
+--- sol
+def to_f(c):
+    return c * 1.8 + 32
+
+def to_c(f):
+    return (f - 32) / 1.8
+@code c2 | جعبه‌ابزار آمار
+تابع `mean(data)` و `sd(data, sample=True)` را بنویس. اگر `sample=True` بر n-1 و اگر `False` بر n تقسیم کند.
+--- start
+def mean(data):
+    pass
+
+def sd(data, sample=True):
+    pass
+--- test
+t("mean([2, 4, 9])", 5)
+t("sd([2, 4, 4, 4, 5, 5, 7, 9], sample=False)", 2)
+t("sd([1, 3, 5])", 2)
+--- hint
+در `sd` از خود `mean` استفاده کن. مقسوم: `n - 1 if sample else n`.
+--- sol
+def mean(data):
+    return sum(data) / len(data)
+
+def sd(data, sample=True):
+    m = mean(data)
+    n = len(data) - 1 if sample else len(data)
+    return (sum((x - m) ** 2 for x in data) / n) ** 0.5
+@code c3 | رمز قوی
+تابع `is_strong(pw)` بنویس که `True` بدهد اگر رمز دست‌کم ۸ نویسه، دست‌کم یک رقم و دست‌کم یک حرف بزرگ داشته باشد.
+--- start
+def is_strong(pw):
+    return True
+--- test
+t('is_strong("Python2026")', True)
+t('is_strong("python2026")', False)
+t('is_strong("Py2")', False)
+t('is_strong("PythonPython")', False)
+--- hint
+`any(ch.isdigit() for ch in pw)` و `any(ch.isupper() for ch in pw)`.
+--- sol
+def is_strong(pw):
+    has_digit = any(ch.isdigit() for ch in pw)
+    has_upper = any(ch.isupper() for ch in pw)
+    return len(pw) >= 8 and has_digit and has_upper
+
+@@ p11 | py | تابع‌ها، عمیق‌تر | More about functions | 60
+# هدف این درس
+می‌فهمی متغیرها کجا زندگی می‌کنند، تابع را مثل مقدار پاس می‌دهی و بازگشت را یاد می‌گیری.
+
+# محدوده‌ی متغیر (scope)
+```py
+x = 10
+
+def f():
+    x = 5
+    print("inside:", x)
+
+f()
+print("outside:", x)
+```
+```out
+inside: 5
+outside: 10
+```
+
+متغیری که داخل تابع ساخته می‌شود **محلی** (local) است: با تمام شدن تابع از بین می‌رود و به x بیرونی دست نمی‌زند. تابع می‌تواند متغیر بیرونی را **بخواند**، ولی بهتر است همه‌چیز را از پارامتر بگیرد تا بتوانی جدا آزمایشش کنی.
+
+# لیست به تابع بدهی، همان لیست است
+```py
+def add_item(items):
+    items.append("new")
+
+cart = ["book"]
+add_item(cart)
+print(cart)
+```
+```out
+['book', 'new']
+```
+
+همان نکته‌ی «دو اسم برای یک لیست». اگر نمی‌خواهی ورودی عوض شود، داخل تابع اول کپی کن.
+
+:::warn دام معروف: لیست به‌عنوان مقدار پیش‌فرض
+`def f(x, items=[])` خطرناک است: آن لیست یک بار ساخته می‌شود و بین همه‌ی صدا زدن‌ها **مشترک** می‌ماند. بنویس `items=None` و داخل تابع `if items is None: items = []`.
+:::
+
+```py
+def bad(x, items=[]):
+    items.append(x)
+    return items
+
+print(bad(1))
+print(bad(2))
+```
+```out
+[1]
+[1, 2]
+```
+
+# تعداد نامعلوم ورودی: *args و **kwargs
+```py
+def total(*numbers):
+    return sum(numbers)
+
+def show(**info):
+    for key, value in info.items():
+        print(key, "=", value)
+
+print(total(1, 2, 3, 4))
+show(name="Ada", age=36)
+nums = [5, 6]
+print(total(*nums))
+```
+```out
+10
+name = Ada
+age = 36
+11
+```
+
+`*numbers` همه را در یک تاپل و `**info` در یک دیکشنری جمع می‌کند. در صدا زدن، `*nums` برعکس عمل می‌کند: لیست را باز می‌کند. این را در PyTorch و پانداس زیاد می‌بینی.
+
+# تابع هم یک مقدار است
+```py
+def twice(f, x):
+    return f(f(x))
+
+print(twice(lambda n: n + 3, 10))
+words = ["bb", "a", "ccc"]
+print(sorted(words, key=len))
+print(sorted(words, key=lambda w: -len(w)))
+```
+```out
+16
+['a', 'bb', 'ccc']
+['ccc', 'bb', 'a']
+```
+
+`lambda n: n + 3` تابع بی‌نام یک‌خطی است. تابع را **بدون پرانتز** پاس می‌دهی: `key=len` یعنی خود تابع، `len()` یعنی صدا زدنش.
+
+# بازگشت: تابعی که خودش را صدا می‌زند
+```math
+n! = n × (n - 1)!        0! = 1
+```
+
+```py
+def factorial(n):
+    if n == 0:
+        return 1
+    return n * factorial(n - 1)
+
+print(factorial(5))
+```
+```out
+120
+```
+
+مسیر را دنبال کن: `5 × f(4)`، `f(4) = 4 × f(3)`، ... تا `f(0) = 1` و بعد همه برمی‌گردند: ۱، ۱، ۲، ۶، ۲۴، ۱۲۰.
+
+هر تابع بازگشتی دو چیز لازم دارد:
+- **حالت پایه**: جایی که دیگر خودش را صدا نمی‌زند (`n == 0`).
+- **کوچک‌تر شدن**: هر بار به حالت پایه نزدیک‌تر شود.
+
+بدون حالت پایه، `RecursionError` می‌گیری. برای کارهای ساده حلقه بهتر است؛ بازگشت برای ساختارهای درختی (پوشه‌ها، درخت تصمیم) می‌درخشد:
+
+```py
+def deep_sum(items):
+    total = 0
+    for x in items:
+        total += deep_sum(x) if isinstance(x, list) else x
+    return total
+
+print(deep_sum([1, [2, 3], [4, [5]]]))
+```
+```out
+15
+```
+
+@en
+Names created inside a function are **local**: they disappear when the function ends. If you pass a list, however, the function works on the same list, so changes are visible outside. Never use a list as a default value; use `None` instead. `*args` collects extra positional arguments in a tuple, and `**kwargs` collects named ones in a dictionary. Functions are values, so you can pass them to other functions, often as a short `lambda`. A **recursive** function calls itself and needs a base case where it stops.
+
+@terms
+scope | محدوده | /skəʊp/ | where a name can be used
+local variable | متغیر محلی | /ˈləʊkl/ | exists only inside a function
+global variable | متغیر سراسری | /ˈɡləʊbl/ | defined outside all functions
+lambda | تابع بی‌نام | /ˈlæmdə/ | a small one-line function
+recursion | بازگشت | /rɪˈkɜːʃn/ | when a function calls itself
+base case | حالت پایه | /beɪs keɪs/ | where recursion stops
+
+@quiz
+? `x = 1`، `def f(): x = 99`، بعد `f()` و `print(x)`. چه چاپ می‌شود؟
+= 1
+! x داخل تابع محلی است.
+? تابعی `data.append(0)` روی لیست ورودی می‌زند. لیست بیرونی چه می‌شود؟
+- عوض نمی‌شود
+* یک صفر به آن اضافه می‌شود
+- خالی می‌شود
+! همان لیست است، نه کپی.
+? `(lambda a, b: a * b + 1)(3, 4)` چند است؟
+= 13
+~ (lambda a, b: a * b + 1)(3, 4)
+! ۱۲ + ۱.
+? در `def f(*args)`، نوع `args` چیست؟
+- `list`
+* `tuple`
+- `dict`
+! و `**kwargs` دیکشنری است.
+? `def g(n): return 0 if n == 0 else n + g(n - 1)`. مقدار `g(4)` چند است؟
+= 10
+~ sum(range(5))
+! ۴ + ۳ + ۲ + ۱ + ۰.
+? برای مرتب کردن `pairs = [("a", 3), ("b", 1)]` بر اساس عدد دوم؟
+- `sorted(pairs, key=1)`
+* `sorted(pairs, key=lambda p: p[1])`
+- `sorted(pairs, lambda p: p[1])`
+! `key` باید یک تابع باشد و با اسم داده شود.
+
+@code c1 | تابع امن
+تابع `add_tag(tag, tags=None)` لیستی **تازه** برمی‌گرداند که همان برچسب‌ها به‌علاوه‌ی tag است. ورودی نباید عوض شود و صدا زدن‌ها نباید روی هم اثر بگذارند.
+--- start
+def add_tag(tag, tags=[]):
+    tags.append(tag)
+    return tags
+--- test
+t('add_tag("a")', ["a"])
+t('add_tag("b")', ["b"])
+t('(lambda old: (add_tag("z", old), old))(["x"])', (["x", "z"], ["x"]))
+--- hint
+اگر None بود لیست خالی. بعد به‌جای append بنویس `return tags + [tag]` که لیست تازه می‌سازد.
+--- sol
+def add_tag(tag, tags=None):
+    if tags is None:
+        tags = []
+    return tags + [tag]
+@code c2 | فیبوناچی
+تابع `fib(n)`: صفر، یک، و بعد هر عدد جمع دو عدد قبلی. `fib(0) = 0`، `fib(1) = 1`، `fib(10) = 55`. باید برای n=۸۰ هم سریع باشد.
+--- start
+def fib(n):
+    return n
+--- test
+t("[fib(i) for i in range(8)]", [0, 1, 1, 2, 3, 5, 8, 13])
+if "fib(n - 1) + fib(n - 2)" in src or "fib(n-1)+fib(n-2)" in src or "fib(n-1) + fib(n-2)" in src: raise Fail("این شکل بازگشتی برای n=80 سال‌ها طول می‌کشد، چون یک چیز را بارها حساب می‌کند. با حلقه بنویس.")
+t("fib(80)", 23416728348467685)
+--- hint
+دو متغیر `a, b = 0, 1` نگه دار و n بار `a, b = b, a + b` را تکرار کن.
+--- sol
+def fib(n):
+    a, b = 0, 1
+    for _ in range(n):
+        a, b = b, a + b
+    return a
+@code c3 | پالایش با تابع
+تابع `apply_all(value, *functions)` مقدار را به ترتیب از همه‌ی تابع‌ها رد می‌کند و نتیجه‌ی آخر را می‌دهد. (در گام ۴ به این «خط لوله» یا pipeline می‌گویند.)
+--- start
+def apply_all(value, *functions):
+    return value
+--- test
+t('apply_all("  Hi ", str.strip, str.lower, len)', 2)
+t("apply_all(3, lambda x: x + 1, lambda x: x * 10)", 40)
+t("apply_all(7)", 7)
+--- hint
+`for f in functions: value = f(value)`.
+--- sol
+def apply_all(value, *functions):
+    for f in functions:
+        value = f(value)
+    return value
+
+@@ s5 | st | احتمال از پایه | Probability from the ground up | 60
+# هدف این درس
+احتمال را درست تعریف می‌کنی و چهار قانون اصلی‌اش را به کار می‌بری.
+
+# زبان احتمال
+- **آزمایش تصادفی**: کاری که نتیجه‌اش از قبل معلوم نیست. مثل انداختن تاس.
+- **فضای نمونه** `S`: همه‌ی نتیجه‌های ممکن. تاس: `{1,2,3,4,5,6}`.
+- **پیشامد** (event): بخشی از فضای نمونه که برایمان مهم است. «زوج بیاید»: `{2,4,6}`.
+
+اگر همه‌ی نتیجه‌ها **هم‌شانس** باشند:
+
+```math
+P(A) = number of outcomes in A / number of outcomes in S
+```
+
+احتمال زوج: `3/6 = 0.5`. احتمال همیشه بین ۰ (نشدنی) و ۱ (قطعی) است. اگر در حسابت عددی بیرون از این بازه آمد، حتماً اشتباه کرده‌ای.
+
+:::warn شرط «هم‌شانس» را فراموش نکن
+«فردا یا باران می‌بارد یا نمی‌بارد، پس ۵۰٪» غلط است. دو حالت داریم ولی هم‌شانس نیستند.
+:::
+
+# معنی ۰٫۳ چیست؟
+- **دیدگاه فراوانی**: اگر آزمایش را خیلی زیاد تکرار کنی، در حدود ۳۰٪ دفعات رخ می‌دهد.
+- **دیدگاه باور (بیزی)**: میزان اطمینان تو با اطلاعات فعلی.
+
+**قانون عددهای بزرگ** می‌گوید با تکرار بیشتر، فراوانی نسبی به احتمال واقعی نزدیک می‌شود. ببین:
+
+```py
+import random
+random.seed(1)
+for n in [10, 100, 1000, 100000]:
+    sixes = sum(1 for _ in range(n) if random.randint(1, 6) == 6)
+    print(n, round(sixes / n, 4))
+print("true:", round(1 / 6, 4))
+```
+```out
+10 0.1
+100 0.21
+1000 0.161
+100000 0.1654
+true: 0.1667
+```
+
+به این کار **شبیه‌سازی** می‌گویند. هر وقت به جواب کاغذی‌ات شک داشتی، شبیه‌سازی کن. `random.seed(1)` باعث می‌شود هر بار همان عددهای «تصادفی» بیاید تا نتیجه قابل تکرار باشد.
+
+# قانون ۱: مکمل
+```math
+P(not A) = 1 - P(A)
+```
+
+هر جا «**دست‌کم یکی**» دیدی، مکمل را حساب کن. احتمال دست‌کم یک ۶ در ۴ بار تاس: راه مستقیم سخت است، ولی «هیچ ۶» ساده است: `(5/6)⁴ ≈ 0.482`. پس جواب `1 - 0.482 = 0.518`.
+
+# قانون ۲: جمع (یا)
+```math
+P(A or B) = P(A) + P(B) - P(A and B)
+```
+
+از ۵۲ کارت، احتمال «دل یا شاه»: `13/52 + 4/52 - 1/52 = 16/52`. شاهِ دل دو بار شمرده شده بود، پس یک بار کم می‌کنیم. اگر دو پیشامد **ناسازگار** باشند (با هم رخ ندهند)، قسمت آخر صفر است.
+
+# قانون ۳: ضرب برای مستقل‌ها (و)
+دو پیشامد **مستقل** (independent) هستند اگر رخ دادن یکی احتمال دیگری را عوض نکند:
+
+```math
+P(A and B) = P(A) × P(B)       (only if independent)
+```
+
+دو بار شیر آوردن: `0.5 × 0.5 = 0.25`.
+
+:::warn ناسازگار با مستقل فرق دارد
+اگر A و B ناسازگار باشند و هر دو احتمال مثبت داشته باشند، حتماً **وابسته**‌اند: با رخ دادن A مطمئن می‌شوی B رخ نداده.
+:::
+
+# خطای قمارباز
+سکه‌ی سالم ۵ بار پشت سر هم شیر آمده. احتمال شیر در بار ششم؟ **هنوز ۰٫۵**. سکه حافظه ندارد. قانون عددهای بزرگ نمی‌گوید «جبران می‌شود»؛ فقط آن ۵ تا در میان هزاران پرتاب بعدی کم‌اثر می‌شوند.
+
+# مثال کامل: دو تاس
+احتمال این‌که جمع دو تاس ۷ شود؟ فضای نمونه `6 × 6 = 36` جفت هم‌شانس دارد. جفت‌های خوب: (1,6)، (2,5)، (3,4)، (4,3)، (5,2)، (6,1)، یعنی ۶ تا. جواب: `6/36 = 1/6`.
+
+```py
+pairs = [(a, b) for a in range(1, 7) for b in range(1, 7)]
+good = [p for p in pairs if sum(p) == 7]
+print(len(pairs), len(good), round(len(good) / len(pairs), 4))
+```
+```out
+36 6 0.1667
+```
+
+این روش «همه را بنویس و بشمار» برای فضاهای کوچک عالی است.
+
+@en
+The probability of an event is a number between 0 and 1. If all outcomes are equally likely, divide the number of favourable outcomes by the number of all outcomes. For "at least one", use the **complement**: 1 minus the probability of none. For "or", add the probabilities and subtract the overlap. For "and", multiply, but only when the events are **independent**. By the **law of large numbers**, the relative frequency gets closer to the true probability as you repeat the experiment. A coin has no memory: past results do not change the next one.
+
+@terms
+probability | احتمال | /ˌprɒbəˈbɪləti/ | how likely something is, from 0 to 1
+sample space | فضای نمونه | /ˈsɑːmpl speɪs/ | all possible outcomes
+event | پیشامد | /ɪˈvent/ | a set of outcomes we care about
+complement | مکمل | /ˈkɒmplɪmənt/ | the event not happening
+independent | مستقل | /ˌɪndɪˈpendənt/ | not influencing each other
+mutually exclusive | ناسازگار | /ˈmjuːtʃuəli ɪkˈskluːsɪv/ | cannot happen together
+simulation | شبیه‌سازی | /ˌsɪmjuˈleɪʃn/ | imitating a random process on a computer
+
+@quiz
+? احتمال آمدن عدد بزرگ‌تر از ۴ با یک تاس؟
+= 0.333|1/3|0.33
+~ 2/6
+! ۵ و ۶: دو حالت از شش.
+? احتمال باران ۰٫۳۵ است. احتمال نباریدن؟
+= 0.65
+~ 1-0.35
+! مکمل.
+? سکه را ۳ بار می‌اندازیم. احتمال دست‌کم یک شیر؟
+= 0.875|7/8
+~ 1-0.5**3
+! `1 - (1/2)³`.
+? ۶۰٪ دانشجوها پایتون، ۴۰٪ SQL و ۲۵٪ هر دو را بلدند. چه کسری دست‌کم یکی را بلد است؟
+= 0.75|75%
+~ 0.6+0.4-0.25
+! جمع منهای اشتراک.
+? سه سرور مستقل، هر کدام با احتمال ۰٫۱ خراب می‌شوند. احتمال خرابی هر سه با هم؟
+= 0.001
+~ 0.1**3
+! `0.1³`. برای همین در کلاد چند نسخه نگه می‌دارند.
+? در رولت ۸ بار پشت سر هم قرمز آمده. برای بار بعد؟
+- سیاه محتمل‌تر شده
+- قرمز محتمل‌تر شده
+* احتمال‌ها همان قبلی است
+! چرخش‌ها مستقل‌اند؛ این «خطای قمارباز» است.
+? احتمال این‌که جمع دو تاس ۴ شود؟
+= 0.0833|1/12|0.083|3/36
+~ 3/36
+! (1,3)، (2,2)، (3,1): سه از ۳۶.
+
+@code c1 | دقیق در برابر شبیه‌سازی
+احتمال «جمع دو تاس دست‌کم ۱۰» را دو جور حساب کن: `exact` با شمردن همه‌ی جفت‌ها، و `sim` با ۲۰۰۰۰ بار شبیه‌سازی.
+--- start
+import random
+random.seed(0)
+exact = 0
+sim = 0
+print(exact, sim)
+--- test
+t("exact", 1/6)
+t("sim", 1/6, 0.012)
+if ns["sim"] == ns["exact"]: raise Fail("sim باید از شبیه‌سازی بیاید، نه از exact.")
+--- hint
+برای sim: ۲۰۰۰۰ بار `random.randint(1, 6) + random.randint(1, 6)` و شمردن آن‌هایی که `>= 10` هستند، تقسیم بر ۲۰۰۰۰.
+--- sol
+import random
+random.seed(0)
+pairs = [(a, b) for a in range(1, 7) for b in range(1, 7)]
+exact = sum(1 for a, b in pairs if a + b >= 10) / len(pairs)
+n = 20000
+hits = 0
+for _ in range(n):
+    if random.randint(1, 6) + random.randint(1, 6) >= 10:
+        hits += 1
+sim = hits / n
+print(exact, sim)
+@code c2 | دست‌کم یکی
+تابع `at_least_one(p, n)` احتمال این‌که در n بار تکرار مستقل، پیشامدی با احتمال p دست‌کم یک بار رخ دهد. بعد `days` را پیدا کن: اگر هر روز احتمال خرابی ۰٫۰۱ باشد، بعد از چند روز این احتمال برای اولین بار از ۰٫۵ بیشتر می‌شود؟
+--- start
+def at_least_one(p, n):
+    return 0
+
+days = 0
+print(days)
+--- test
+t("at_least_one(1/6, 4)", 1 - (5/6)**4)
+t("at_least_one(0.5, 1)", 0.5)
+t("days", 69)
+--- hint
+`1 - (1 - p) ** n`. برای days یک `while` که تا وقتی احتمال کمتر یا مساوی ۰٫۵ است روز را زیاد کند.
+--- sol
+def at_least_one(p, n):
+    return 1 - (1 - p) ** n
+
+days = 1
+while at_least_one(0.01, days) <= 0.5:
+    days += 1
+print(days)
+
+@@ s6 | st | شمردن: جایگشت و ترکیب | Counting: permutations and combinations | 50
+# هدف این درس
+حالت‌ها را بدون نوشتن همه‌شان می‌شماری و در احتمال به کار می‌بری.
+
+# اصل ضرب
+اگر مرحله‌ی اول a راه و مرحله‌ی دوم b راه داشته باشد، با هم `a × b` راه. ۳ پیراهن و ۴ شلوار: ۱۲ لباس.
+
+رمز ۴ رقمی: `10 × 10 × 10 × 10 = 10⁴ = 10000`. اگر رقم تکراری مجاز نباشد: `10 × 9 × 8 × 7 = 5040`.
+
+# فاکتوریل: چیدن همه
+چند جور می‌شود n نفر را در صف چید؟ جای اول n انتخاب، دوم n-1، ...
+
+```math
+n! = n × (n-1) × … × 2 × 1        0! = 1
+```
+
+۵ نفر: `5! = 120`.
+
+# جایگشت: انتخاب r تا، ترتیب مهم
+```math
+P(n, r) = n! / (n - r)!
+```
+
+از ۸ دونده، چند جور مدال طلا و نقره و برنز؟ `8 × 7 × 6 = 336`. علی اول و سارا دوم با برعکسش **فرق دارد**.
+
+# ترکیب: انتخاب r تا، ترتیب مهم نیست
+از ۸ نفر، چند جور تیم ۳ نفره؟ هر تیم سه‌نفره در شمارش بالا `3! = 6` بار تکراری شمرده شده، پس تقسیم می‌کنیم:
+
+```math
+C(n, r) = n! / ( r! × (n - r)! )
+```
+
+`336 / 6 = 56`. می‌خوانیم «n choose r».
+
+# چطور تشخیص بدهم؟
+از خودت بپرس: **اگر دو انتخاب را جابه‌جا کنم، نتیجه فرق می‌کند؟**
+- بله (رتبه، رمز، صف): جایگشت.
+- نه (تیم، دست کارت، بلیت لاتاری): ترکیب.
+
+```py
+import math
+print(math.factorial(5), math.perm(8, 3), math.comb(8, 3))
+from itertools import combinations
+print(list(combinations("ABC", 2)))
+```
+```out
+120 336 56
+[('A', 'B'), ('A', 'C'), ('B', 'C')]
+```
+
+# در احتمال
+لاتاری: ۶ عدد از ۴۹. تعداد حالت‌ها `C(49, 6) = 13,983,816`. احتمال بردن: یک در ۱۴ میلیون.
+
+از کلاسی با ۶ زن و ۴ مرد، ۳ نفر تصادفی انتخاب می‌شوند. احتمال دقیقاً ۲ زن:
+
+```math
+C(6,2) × C(4,1) / C(10,3) = 15 × 4 / 120 = 0.5
+```
+
+ایده: صورت یعنی «راه‌های خوب»: ۲ زن از ۶ **و** ۱ مرد از ۴.
+
+# مسئله‌ی معروف تولد
+در جمع ۲۳ نفره، احتمال این‌که دست‌کم دو نفر روز تولد یکسان داشته باشند چقدر است؟ بیشتر مردم می‌گویند خیلی کم. با مکمل حساب کن (همه متفاوت):
+
+```py
+p = 1
+for i in range(23):
+    p *= (365 - i) / 365
+print(round(1 - p, 3))
+```
+```out
+0.507
+```
+
+بیشتر از ۵۰٪! چون تعداد **جفت‌ها** زیاد است: `C(23, 2) = 253`. همین موضوع در کامپیوتر دلیل برخورد (collision) در hash است.
+
+@en
+If one step has a ways and the next has b ways, together there are a × b ways. **n!** counts the orders of n different things. A **permutation** counts selections where the order matters, such as gold, silver and bronze. A **combination** counts selections where the order does not matter, such as a team. To decide, ask: "If I swap two of the chosen items, is the result different?" In Python use `math.factorial`, `math.perm` and `math.comb`.
+
+@terms
+factorial | فاکتوریل | /fækˈtɔːriəl/ | n × (n-1) × … × 1
+permutation | جایگشت | /ˌpɜːmjuˈteɪʃn/ | an ordered selection
+combination | ترکیب | /ˌkɒmbɪˈneɪʃn/ | a selection where order does not matter
+arrangement | چیدمان | /əˈreɪndʒmənt/ | a particular order
+selection | انتخاب | /sɪˈlekʃn/ | the things that are chosen
+with replacement | با جایگذاری | /rɪˈpleɪsmənt/ | an item can be chosen again
+
+@quiz
+? چند جور می‌شود ۴ کتاب متفاوت را در قفسه چید؟
+= 24
+~ factorial(4)
+! `4! = 24`.
+? از ۱۰ نفر، چند جور می‌شود رئیس و معاون انتخاب کرد؟
+= 90
+~ perm(10,2)
+! نقش‌ها فرق دارند، پس ترتیب مهم است: `10 × 9`.
+? از ۱۰ نفر، چند جور می‌شود ۲ نماینده (بدون نقش جدا) انتخاب کرد؟
+= 45
+~ comb(10,2)
+! `90 / 2`.
+? رمزی با ۲ حرف انگلیسی کوچک و بعد ۲ رقم، تکرار مجاز. چند حالت؟
+= 67600
+~ 26*26*100
+! `26 × 26 × 10 × 10`.
+? `C(7, 7)` چند است؟
+= 1
+~ comb(7,7)
+! فقط یک راه برای انتخاب همه هست.
+? از ۵ سیب سالم و ۳ سیب خراب، ۲ تا برمی‌داری. احتمال هر دو سالم؟ (سه رقم اعشار)
+= 0.357|10/28|5/14|0.36
+~ comb(5,2)/comb(8,2)
+! `C(5,2) / C(8,2) = 10 / 28`.
+
+@code c1 | تیم انتخاب کن
+تابع `choose(n, r)` را بدون `math.comb` بنویس (می‌توانی `math.factorial` را استفاده کنی). اگر r بزرگ‌تر از n بود صفر برگردان. جواب باید عدد صحیح باشد.
+--- start
+import math
+
+def choose(n, r):
+    return 0
+--- test
+if ".comb" in src: raise Fail("بدون math.comb.")
+t("choose(8, 3)", 56)
+t("choose(49, 6)", 13983816)
+t("choose(3, 5)", 0)
+t("type(choose(8, 3)).__name__", "int")
+--- hint
+برای صحیح ماندن از `//` استفاده کن: `factorial(n) // (factorial(r) * factorial(n - r))`.
+--- sol
+import math
+
+def choose(n, r):
+    if r > n:
+        return 0
+    return math.factorial(n) // (math.factorial(r) * math.factorial(n - r))
+@code c2 | تولد
+تابع `birthday(n)` احتمال این‌که در n نفر دست‌کم دو نفر هم‌تولد باشند. بعد `need` کوچک‌ترین n که احتمالش از ۰٫۹ بیشتر است.
+--- start
+def birthday(n):
+    return 0
+
+need = 0
+--- test
+t("birthday(23)", 0.5073, 0.0005)
+t("birthday(1)", 0)
+t("need", 41)
+--- hint
+همان حلقه‌ی درس را داخل تابع بگذار و `1 - p` برگردان. برای need از while استفاده کن.
+--- sol
+def birthday(n):
+    p = 1
+    for i in range(n):
+        p *= (365 - i) / 365
+    return 1 - p
+
+need = 1
+while birthday(need) <= 0.9:
+    need += 1
+print(need)
+
+@@ j4 | proj | پروژه‌ی واحد ۴: شبیه‌ساز مونتی هال | Unit project: the Monty Hall simulator | 60
+# پروژه
+یک مسئله‌ی معروف که استادهای ریاضی را هم گول زد. سه در هست؛ پشت یکی ماشین و پشت دو تای دیگر بز. تو یک در را انتخاب می‌کنی. مجری (که می‌داند ماشین کجاست) یکی از **درهای دیگر** را که بز دارد باز می‌کند و می‌پرسد: در را عوض می‌کنی؟
+
+اول با حس خودت جواب بده. بعد شبیه‌سازی کن.
+
+# چرا عوض کردن بهتر است؟
+انتخاب اولت با احتمال `1/3` درست بود. اگر درست بوده، عوض کردن می‌بازد. ولی با احتمال `2/3` غلط بوده، و چون مجری بز دیگر را نشان داده، در باقی‌مانده **حتماً** ماشین است. پس عوض کردن `2/3` برنده است.
+
+@code c1 | مونتی هال
+تابع `play(switch)` یک بازی انجام می‌دهد و `True` می‌دهد اگر ماشین را بردی. تابع `win_rate(switch, n)` نسبت برد در n بازی است.
+--- start
+import random
+random.seed(42)
+
+def play(switch):
+    return False
+
+def win_rate(switch, n):
+    return 0
+
+print(win_rate(True, 10000), win_rate(False, 10000))
+--- test
+t("win_rate(True, 6000)", 2/3, 0.035)
+t("win_rate(False, 6000)", 1/3, 0.035)
+t("play(True) in (True, False)", True)
+--- hint
+`doors = [0, 1, 2]`، ماشین و انتخاب را با `random.choice(doors)` بگیر. مجری دری را باز می‌کند که نه انتخاب توست نه ماشین. اگر switch بود، انتخاب تازه همان دری است که نه انتخاب قبلی است نه در بازشده.
+--- sol
+import random
+random.seed(42)
+
+def play(switch):
+    doors = [0, 1, 2]
+    car = random.choice(doors)
+    pick = random.choice(doors)
+    opened = random.choice([d for d in doors if d != pick and d != car])
+    if switch:
+        pick = [d for d in doors if d != pick and d != opened][0]
+    return pick == car
+
+def win_rate(switch, n):
+    wins = sum(1 for _ in range(n) if play(switch))
+    return wins / n
+
+print(win_rate(True, 10000), win_rate(False, 10000))
+
+@@ t4 | test | آزمون واحد ۴ | Unit test 4 | 30
+@quiz
+? `def f(a, b=3): return a - b` و بعد `f(b=1, a=5)` چند است؟
+= 4
+~ 5-1
+! با اسم، ترتیب مهم نیست.
+? تابعی که `print` می‌کند ولی `return` ندارد را در `x = f()` می‌گذاریم. x چیست؟
+* `None`
+- همان چیز چاپ‌شده
+- `0`
+! چاپ شدن با برگردانده شدن فرق دارد.
+? مشکل `def add(x, items=[])` چیست؟
+- خطای نحوی دارد
+* لیست پیش‌فرض بین صدا زدن‌ها مشترک است
+- کندتر است
+! از `None` استفاده کن.
+? `list(map(lambda x: x % 3, [3, 4, 5]))` چیست؟ (`map` تابع را روی هر عضو اعمال می‌کند)
+* `[0, 1, 2]`
+- `[1, 1, 1]`
+- `[3, 4, 5]`
+! باقی‌مانده‌ی هر عدد بر ۳.
+? تابع بازگشتی بدون حالت پایه چه می‌شود؟
+* `RecursionError`
+- صفر برمی‌گرداند
+- `None` برمی‌گرداند
+! آن‌قدر خودش را صدا می‌زند تا به سقف مجاز برسد.
+? `P(A) = 0.5`، `P(B) = 0.4` و مستقل‌اند. `P(A or B)` چند است؟
+= 0.7
+~ 0.5+0.4-0.2
+! `P(A and B) = 0.2`، پس `0.9 - 0.2`.
+? دو تاس می‌اندازیم. احتمال این‌که هر دو یکسان باشند؟
+= 0.167|1/6|6/36|0.17
+~ 6/36
+! شش جفت یکسان از ۳۶.
+? از ۶ نفر چند جور می‌شود کمیته‌ی ۴ نفره ساخت؟
+= 15
+~ comb(6,4)
+! همان `C(6, 2)`.
+? هر ایمیل با احتمال ۰٫۰۲ اسپم خطرناک است. احتمال دست‌کم یکی در ۵۰ ایمیل مستقل؟ (دو رقم)
+= 0.636|0.64
+~ 1-0.98**50
+! `1 - 0.98⁵⁰`.
+@code c1 | بزرگ‌ترین مقسوم‌علیه مشترک
+تابع `gcd(a, b)` با روش اقلیدس: تا وقتی b صفر نیست، `(a, b)` را با `(b, a % b)` عوض کن.
+--- start
+def gcd(a, b):
+    return 1
+--- test
+if "math" in src: raise Fail("خودت بنویس، بدون math.")
+t("gcd(48, 18)", 6)
+t("gcd(17, 5)", 1)
+t("gcd(10, 0)", 10)
+--- hint
+`while b: a, b = b, a % b`
+--- sol
+def gcd(a, b):
+    while b:
+        a, b = b, a % b
+    return a
+@code c2 | احتمال با شمردن
+سه تاس می‌اندازیم. `p` احتمال این‌که جمعشان دقیقاً ۱۰ شود، با شمردن همه‌ی حالت‌ها.
+--- start
+p = 0
+--- test
+t("p", 27/216)
+if "for" not in src: raise Fail("با شمردن همه‌ی حالت‌ها حساب کن.")
+--- hint
+سه حلقه‌ی تودرتو از ۱ تا ۶، شمردن حالت‌هایی با جمع ۱۰، تقسیم بر ۲۱۶.
+--- sol
+count = 0
+for a in range(1, 7):
+    for b in range(1, 7):
+        for c in range(1, 7):
+            if a + b + c == 10:
+                count += 1
+p = count / 216
+print(p)

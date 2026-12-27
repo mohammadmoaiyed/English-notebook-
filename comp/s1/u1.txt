@@ -1,0 +1,919 @@
+# واحد ۱ | شروع برنامه‌نویسی و زبان عددها | Week 1: First steps
+
+@@ p1 | py | برنامه‌نویسی یعنی چه؟ اولین برنامه | What is programming? Your first program | 50
+# هدف این درس
+آخر این درس می‌دانی کامپیوتر برنامه را چطور می‌خواند، اولین برنامه‌ات را می‌نویسی و از پیام خطا نمی‌ترسی.
+
+# برنامه چیست؟
+**برنامه** یک فهرست دستور است که کامپیوتر آن را **از بالا به پایین، خط به خط** اجرا می‌کند. مثل دستور پخت غذا: اول پیاز را خرد کن، بعد تفت بده. اگر ترتیب عوض شود، نتیجه هم عوض می‌شود.
+
+کامپیوتر خیلی سریع است ولی هیچ حدسی نمی‌زند. اگر یک پرانتز جا بماند، نمی‌گوید «منظورش را فهمیدم»؛ می‌ایستد و خطا می‌دهد. پس دو مهارت لازم داری: **دقیق نوشتن** و **خواندن پیام خطا**.
+
+# چرا پایتون؟
+- خواندنش شبیه انگلیسی ساده است، پس وقتت صرف فکر کردن به مسئله می‌شود، نه علامت‌ها.
+- زبان اصلی هوش مصنوعی و تحلیل داده است. NumPy، Pandas و PyTorch که در گام‌های بعد می‌خوانی همه در پایتون استفاده می‌شوند.
+- یک برنامه‌ی دیگر به نام **مفسر** (interpreter) کد تو را می‌خواند و اجرا می‌کند. همین مفسر داخل این دفتر هم هست، پس روی گوشی هم می‌توانی کد بزنی.
+
+# دستور print
+`print` چیزی را روی صفحه چاپ می‌کند. روی «اجرا» بزن و خروجی را ببین:
+
+```py
+print("Hello, world!")
+print("I am learning Python.")
+```
+```out
+Hello, world!
+I am learning Python.
+```
+
+حالا جزءبه‌جزء:
+- `print` اسم دستور است. دقیقاً با حروف کوچک؛ `Print` چیز دیگری است و خطا می‌دهد.
+- پرانتزها می‌گویند «این کار را انجام بده» و چیزی که داخلشان است ورودی دستور است.
+- `"Hello, world!"` یک متن است. متن همیشه داخل کوتیشن می‌آید، `"..."` یا `'...'`. خود کوتیشن چاپ نمی‌شود.
+- هر `print` به خط بعد می‌رود.
+
+# عدد با متن فرق دارد
+```py
+print(2 + 3)
+print("2 + 3")
+```
+```out
+5
+2 + 3
+```
+
+خط اول کوتیشن ندارد، پس پایتون **حساب می‌کند**. خط دوم متن است، پس عیناً چاپ می‌شود. این فرق را خوب یاد بگیر؛ خیلی از خطاهای روزهای اول از همین‌جاست.
+
+# چند چیز در یک print
+با ویرگول می‌توانی چند چیز را کنار هم چاپ کنی. پایتون بینشان یک فاصله می‌گذارد:
+
+```py
+print("Sum:", 2 + 3)
+print("a", "b", "c", sep="-")
+print("loading", end="...")
+print("done")
+```
+```out
+Sum: 5
+a-b-c
+loading...done
+```
+
+`sep` می‌گوید بین چیزها چه بیاید و `end` می‌گوید آخر خط چه بیاید (به‌جای رفتن به خط بعد).
+
+# توضیح داخل کد (comment)
+هر چیزی بعد از `#` را پایتون نادیده می‌گیرد. برای آدم‌هاست:
+
+```py
+# price of two coffees
+print(2 * 4)  # 4 euros each
+```
+```out
+8
+```
+
+کامنت خوب **دلیل** را می‌گوید، نه چیزی را که از خود کد معلوم است.
+
+# خطا دوست توست
+این کد عمداً غلط است:
+
+```py err
+print("start")
+print(hello)
+```
+```out
+start
+NameError: name 'hello' is not defined
+```
+
+پیام را از **خط آخر** بخوان:
+- `NameError` نوع خطاست: یعنی «اسمی را گفتی که نمی‌شناسم».
+- `name 'hello' is not defined`: پایتون فکر کرد `hello` اسم یک متغیر است، چون کوتیشن ندارد.
+- دقت کن `start` چاپ شد. یعنی پایتون تا خط خراب جلو رفت و آنجا ایستاد.
+
+:::tip روش کار با هر خطا
+۱) خط آخر پیام را بخوان. ۲) شماره‌ی خط را پیدا کن. ۳) همان خط و خط قبلش را نگاه کن. ۴) فقط **یک چیز** را عوض کن و دوباره اجرا کن.
+:::
+
+# چطور یاد بگیری که بماند
+- هر مثال را **اول حدس بزن** چه چاپ می‌کند، بعد اجرا کن.
+- بعد یک چیزش را عوض کن و دوباره حدس بزن. «✏️ تغییر» زیر هر مثال برای همین است.
+- جواب تمرین را فقط وقتی ببین که دست‌کم ده دقیقه خودت تلاش کرده باشی.
+
+@en
+A **program** is a list of instructions that the computer runs from top to bottom, one line at a time. In Python, `print()` shows something on the screen. Text must be inside quotation marks; without them Python thinks you mean a name or a calculation. Anything after `#` is a comment, and Python ignores it. When something goes wrong, Python stops and prints an error message. Read the last line first: it tells you the type of error and the reason. Errors are normal, and professional programmers see them every day.
+
+@terms
+program | برنامه | /ˈprəʊɡræm/ | a list of instructions for a computer
+run / execute | اجرا کردن | /ˈeksɪkjuːt/ | to make the computer follow the instructions
+interpreter | مفسر | /ɪnˈtɜːprɪtə/ | the software that reads and runs Python code
+output | خروجی | /ˈaʊtpʊt/ | what the program shows or gives back
+string | رشته، متن | /strɪŋ/ | text inside quotation marks
+comment | توضیح داخل کد | /ˈkɒment/ | a note that Python ignores
+bug | ایراد برنامه | /bʌɡ/ | a mistake in a program
+
+@quiz
+? این کد چه چاپ می‌کند؟ `print("3 + 4")`
+- `7`
+* `3 + 4`
+- `"3 + 4"`
+- خطا می‌دهد
+! چون داخل کوتیشن است، متن است و حساب نمی‌شود. خود کوتیشن‌ها هم چاپ نمی‌شوند.
+? کدام خط درست است؟
+- `Print("hi")`
+- `print "hi"`
+* `print("hi")`
+- `print("hi)`
+! `print` با حروف کوچک، پرانتز لازم، و هر کوتیشنی که باز می‌شود باید بسته شود.
+? خروجی `print("a", "b", sep="*")` چیست؟
+= a*b
+! `sep` چیزی است که بین مقدارها می‌آید.
+? پیام `NameError: name 'salam' is not defined` بیشتر وقت‌ها یعنی چه؟
+- پایتون نصب نیست
+* اسمی را نوشته‌ای که تعریف نشده؛ شاید کوتیشن جا مانده
+- متن خیلی کوتاه است
+- پرانتز اضافه گذاشته‌ای
+! متن بدون کوتیشن را پایتون «اسم» می‌فهمد و دنبالش می‌گردد.
+? کد زیر چند خط چاپ می‌کند؟ خط اول `print("A", end="")` و خط دوم `print("B")`
+* یک خط: `AB`
+- دو خط
+- هیچ خطی
+! `end=""` نمی‌گذارد بعد از A به خط بعد برود، پس B کنارش می‌آید.
+? پایتون با خطی که با `#` شروع می‌شود چه می‌کند؟
+- چاپش می‌کند
+- خطا می‌دهد
+* نادیده‌اش می‌گیرد
+! کامنت فقط برای آدم‌هاست.
+
+@code c1 | معرفی خودت
+سه خط چاپ کن: خط اول `Hello!`، خط دوم `My name is Ada.` و خط سوم `I start today.`
+--- start
+print("Hello!")
+--- test
+oeq("Hello!\nMy name is Ada.\nI start today.")
+--- hint
+برای هر خط یک `print` جدا بنویس. به نقطه و علامت تعجب هم دقت کن؛ مقایسه دقیق است.
+--- sol
+print("Hello!")
+print("My name is Ada.")
+print("I start today.")
+@code c2 | دقیقه‌های یک هفته
+بگذار پایتون حساب کند یک هفته چند دقیقه است و چاپ کند: `Minutes: ` و بعد عدد. عدد را خودت حساب نکن.
+--- start
+print("Minutes:")
+--- test
+uses("BinOp", "بگذار پایتون ضرب کند، عدد آماده ننویس.")
+oeq("Minutes: 10080")
+--- hint
+۷ روز، هر روز ۲۴ ساعت، هر ساعت ۶۰ دقیقه. ضرب در پایتون `*` است.
+--- sol
+print("Minutes:", 7 * 24 * 60)
+@code c3 | سه خطا را پیدا کن
+این برنامه سه ایراد دارد. درستش کن تا دقیقاً این را چاپ کند:
+
+`Python is fun`
+
+`10`
+--- start
+Print("Python is fun)
+print(5 + five)
+--- test
+oeq("Python is fun\n10")
+--- hint
+یکی حرف بزرگ است، یکی کوتیشنی که بسته نشده، یکی هم عددی که با حروف نوشته شده.
+--- sol
+print("Python is fun")
+print(5 + 5)
+
+@@ p2 | py | متغیرها و عددها | Variables and numbers | 60
+# هدف این درس
+یاد می‌گیری مقدارها را نگه داری، با آن‌ها حساب کنی و فرق نوع‌های عددی را بدانی.
+
+# متغیر: اسمی برای یک مقدار
+```py
+price = 12
+count = 3
+total = price * count
+print(total)
+```
+```out
+36
+```
+
+علامت `=` در پایتون **مساوی ریاضی نیست**؛ یعنی «سمت راست را حساب کن و اسم سمت چپ را رویش بگذار». برای همین این خط در ریاضی بی‌معنی ولی در پایتون کاملاً عادی است:
+
+```py
+score = 10
+score = score + 5
+print(score)
+score += 5
+print(score)
+```
+```out
+15
+20
+```
+
+قدم‌به‌قدم: `score + 5` می‌شود ۱۵، بعد اسم `score` روی ۱۵ می‌رود. `score += 5` همان کار را کوتاه‌تر می‌نویسد. `-=` و `*=` و `/=` هم داریم.
+
+# متغیر خودش به‌روز نمی‌شود
+```py
+price = 10
+total = price * 2
+price = 100
+print(total)
+```
+```out
+20
+```
+
+`total` همان لحظه حساب شد و ۲۰ ماند. اگر بخواهی با قیمت تازه حساب شود، باید خط `total = ...` دوباره اجرا شود. این با اکسل فرق دارد.
+
+# اسم خوب
+- فقط حرف، عدد و `_`؛ با عدد شروع نمی‌شود: `item2` درست، `2item` غلط.
+- حروف بزرگ و کوچک فرق دارند: `age` و `Age` دو متغیر جدا هستند.
+- رسم پایتون `snake_case` است: `total_price`، نه `totalPrice`.
+- اسم باید معنی بدهد: `minutes_per_day` بهتر از `x`.
+- کلمه‌های خود پایتون مثل `if` و `for` و `class` را نمی‌شود اسم گذاشت. اسم‌هایی مثل `print` و `sum` و `list` را هم نگذار، چون خود آن دستور از دستت می‌رود.
+
+# عمل‌های ریاضی
+| علامت | کار | مثال | جواب |
+| `+` `-` `*` | جمع، تفریق، ضرب | `7 * 3` | 21 |
+| `/` | تقسیم، همیشه اعشاری | `6 / 3` | 2.0 |
+| `//` | تقسیم و گرد به پایین | `7 // 2` | 3 |
+| `%` | باقی‌مانده | `7 % 2` | 1 |
+| `**` | توان | `2 ** 5` | 32 |
+
+ترتیب مثل ریاضی است: اول پرانتز، بعد توان، بعد ضرب و تقسیم، بعد جمع و تفریق.
+
+```py
+print(2 + 3 * 4)
+print((2 + 3) * 4)
+print(2 ** 3 ** 2)
+print(-7 // 2)
+```
+```out
+14
+20
+512
+-4
+```
+
+دو نکته‌ی ظریف: توان از **راست** حساب می‌شود (`3 ** 2` اول)، و `//` همیشه به سمت **پایین** گرد می‌کند، پس `-7 // 2` می‌شود `-4`.
+
+# باقی‌مانده به چه درد می‌خورد؟
+`%` یکی از پرکاربردترین عمل‌هاست:
+
+```py
+minutes = 135
+print(minutes // 60, "hours and", minutes % 60, "minutes")
+print(10 % 2, 11 % 2)
+```
+```out
+2 hours and 15 minutes
+0 1
+```
+
+اگر `n % 2` صفر باشد، عدد زوج است. رقم آخر هر عدد مثبت هم `n % 10` است.
+
+# نوع عددها: int و float
+```py
+print(type(5), type(5.0))
+print(5 / 1)
+print(int(3.9), round(3.9))
+print(round(3.14159, 2))
+```
+```out
+<class 'int'> <class 'float'>
+5.0
+3 4
+3.14
+```
+
+`int` عدد صحیح است و `float` عدد اعشاری. `int(3.9)` گرد **نمی‌کند**؛ قسمت اعشار را می‌برد. برای گرد کردن `round` را داری.
+
+# یک واقعیت عجیب درباره‌ی اعشار
+```py
+print(0.1 + 0.2)
+print(0.1 + 0.2 == 0.3)
+print(round(0.1 + 0.2, 10) == 0.3)
+```
+```out
+0.30000000000000004
+False
+True
+```
+
+کامپیوتر عددها را در مبنای ۲ نگه می‌دارد و `0.1` در مبنای ۲ تمام نمی‌شود، مثل ۱/۳ در مبنای ۱۰. پس یک خطای خیلی کوچک می‌ماند. نتیجه‌ی عملی: دو `float` را مستقیم با `==` مقایسه نکن. راه درست `math.isclose(a, b)` است که در درس ماژول‌ها می‌بینی.
+
+:::warn پول
+برای پول، مبلغ را به کوچک‌ترین واحد (مثلاً سنت) و با عدد صحیح نگه دار تا خطای اعشار جمع نشود.
+:::
+
+@en
+A **variable** is a name for a value. `x = 5` means "work out the right side, then attach the name x to it"; it is not an equation. Python has whole numbers (`int`) and decimal numbers (`float`). `/` always gives a float, `//` rounds down, and `%` gives the remainder. The remainder is useful for checking even numbers and for splitting minutes into hours. Because computers store decimals in base 2, `0.1 + 0.2` is not exactly `0.3`, so never compare floats with `==`.
+
+@terms
+variable | متغیر | /ˈveəriəbl/ | a name for a value
+assign | مقدار دادن | /əˈsaɪn/ | to give a value to a variable
+integer (int) | عدد صحیح | /ˈɪntɪdʒə/ | a whole number
+float | عدد اعشاری | /fləʊt/ | a number with a decimal point
+remainder | باقی‌مانده | /rɪˈmeɪndə/ | what is left after division
+operator | عملگر | /ˈɒpəreɪtə/ | a symbol such as + or %
+value | مقدار | /ˈvæljuː/ | the data that a name refers to
+
+@quiz
+? بعد از `x = 4` و `x = x * 2` و `x -= 3` مقدار `x` چند است؟
+= 5
+~ 4*2-3
+! ۴ ضربدر ۲ می‌شود ۸ و منهای ۳ می‌شود ۵.
+? جواب `17 % 5` چند است؟
+= 2
+~ 17 % 5
+! ۱۷ سه تا ۵ دارد (۱۵) و ۲ باقی می‌ماند.
+? جواب `8 / 2` در پایتون چیست؟
+- `4`
+* `4.0`
+- `4,0`
+! `/` همیشه `float` می‌دهد، حتی وقتی بخش‌پذیر باشد.
+? جواب `2 + 6 // 4 * 3` چند است؟
+= 5
+~ 2 + 6 // 4 * 3
+! `//` و `*` هم‌ردیف‌اند و از چپ حساب می‌شوند: `6 // 4` می‌شود ۱، ضربدر ۳ می‌شود ۳، به‌علاوه‌ی ۲ می‌شود ۵.
+? کدام اسم برای متغیر مجاز است؟
+- `2nd_price`
+- `total-price`
+* `total_price2`
+- `class`
+! با عدد شروع نمی‌شود، خط تیره یعنی منها، و `class` کلمه‌ی خود پایتون است.
+? بعد از `a = 3`، `b = a`، `a = 10` مقدار `b` چند است؟
+= 3
+! `b` همان لحظه روی ۳ گذاشته شد. عوض شدن `a` در آینده روی آن اثری ندارد.
+? `int(7.99)` چند است؟
+= 7
+~ int(7.99)
+! `int` گرد نمی‌کند، اعشار را می‌برد.
+
+@code c1 | ثانیه به ساعت و دقیقه
+متغیر `seconds` را داری. سه متغیر `h` و `m` و `s` بساز که ساعت، دقیقه‌ی باقی‌مانده و ثانیه‌ی باقی‌مانده باشند. مثلاً ۳۷۲۵ ثانیه می‌شود ۱ ساعت و ۲ دقیقه و ۵ ثانیه.
+--- start
+seconds = 3725
+h = 0
+m = 0
+s = 0
+print(h, m, s)
+--- test
+t("(h, m, s)", (1, 2, 5))
+import re
+src2 = re.sub(r"seconds\s*=\s*\d+", "seconds = 7384", src, count=1)
+n = {}
+exec(src2, n)
+if (n["h"], n["m"], n["s"]) != (2, 3, 4): raise Fail("برای ۷۳۸۴ ثانیه باید 2 3 4 بیاید. از خود متغیر seconds حساب کن، نه عدد آماده.")
+--- hint
+هر ساعت ۳۶۰۰ ثانیه است: `h = seconds // 3600`. باقی‌مانده را با `% 3600` بگیر و همان کار را با ۶۰ تکرار کن.
+--- sol
+seconds = 3725
+h = seconds // 3600
+rest = seconds % 3600
+m = rest // 60
+s = rest % 60
+print(h, m, s)
+@code c2 | قیمت با تخفیف
+قیمت ۸۰ یورو است و ۱۵ درصد تخفیف دارد. متغیر `final` را حساب کن و تا دو رقم اعشار چاپ کن.
+--- start
+price = 80
+discount = 15
+final = price
+print(final)
+--- test
+t("final", 68.0)
+uses("BinOp", "از price و discount حساب کن.")
+o("68.0")
+--- hint
+۱۵ درصد از قیمت یعنی `price * discount / 100`. آن را از قیمت کم کن.
+--- sol
+price = 80
+discount = 15
+final = price - price * discount / 100
+print(round(final, 2))
+@code c3 | جابه‌جا کردن
+مقدار `a` و `b` را با هم عوض کن، بدون این‌که عددها را دوباره بنویسی.
+--- start
+a = 5
+b = 9
+# your code here
+
+print(a, b)
+--- test
+t("(a, b)", (9, 5))
+if src.count("9") > 1 or src.count("5") > 1: raise Fail("عددها را دوباره ننویس؛ خود متغیرها را جابه‌جا کن.")
+--- hint
+اگر بنویسی `a = b`، مقدار قبلی `a` گم می‌شود. اول آن را در یک متغیر سوم نگه دار. پایتون راه کوتاه هم دارد: `a, b = b, a`.
+--- sol
+a = 5
+b = 9
+a, b = b, a
+print(a, b)
+
+@@ p3 | py | متن‌ها، ورودی و f-string | Strings, input and f-strings | 60
+# هدف این درس
+برنامه‌ات از کاربر چیزی می‌پرسد، متن را تکه و تمیز می‌کند و جواب مرتب چاپ می‌کند.
+
+# ساختن و چسباندن متن
+```py
+first = "Ada"
+last = "Lovelace"
+full = first + " " + last
+print(full)
+print("ha" * 3)
+print(len(full))
+```
+```out
+Ada Lovelace
+hahaha
+12
+```
+
+`+` دو متن را می‌چسباند، `*` متن را تکرار می‌کند، `len` تعداد نویسه‌ها را می‌دهد (فاصله هم یک نویسه است).
+
+# متن و عدد با هم جمع نمی‌شوند
+```py err
+age = 25
+print("Age: " + age)
+```
+```out
+TypeError: can only concatenate str (not "int") to str
+```
+
+`TypeError` یعنی نوع‌ها به هم نمی‌خورند. باید تبدیل کنی: `str(25)` متن می‌سازد، `int("25")` عدد صحیح و `float("2.5")` عدد اعشاری.
+
+```py
+print("5" + "5")
+print(int("5") + int("5"))
+```
+```out
+55
+10
+```
+
+# f-string: بهترین راه برای ساختن متن
+قبل از کوتیشن یک `f` بگذار و هر چه داخل `{ }` باشد حساب می‌شود:
+
+```py
+name = "Ada"
+score = 17.456
+print(f"{name} got {score:.1f} out of 20")
+print(f"Next year: {2026 + 1}")
+print(f"{1234567:,}")
+print(f"{0.256:.1%}")
+```
+```out
+Ada got 17.5 out of 20
+Next year: 2027
+1,234,567
+25.6%
+```
+
+بعد از `:` شکل نمایش می‌آید: `.1f` یعنی یک رقم اعشار، `,` یعنی جداکننده‌ی هزار، `.1%` یعنی درصد با یک رقم اعشار.
+
+# گرفتن ورودی
+```py in=Ada|24
+name = input("Your name: ")
+age = int(input("Your age: "))
+print(f"{name}, in 10 years you will be {age + 10}.")
+```
+```out
+Your name: Ada
+Your age: 24
+Ada, in 10 years you will be 34.
+```
+
+:::warn نکته‌ی مهم
+`input` **همیشه متن** می‌دهد، حتی اگر کاربر عدد بنویسد. اگر `int(...)` را برداری، `age + 10` خطا می‌دهد.
+:::
+
+در این دفتر، قبل از اجرا ورودی‌ها را در کادر «ورودی‌ها» می‌نویسی؛ هر خط یک جواب.
+
+# دسترسی به حرف‌ها: شماره از صفر
+| حرف | P | y | t | h | o | n |
+| شماره | 0 | 1 | 2 | 3 | 4 | 5 |
+| از آخر | -6 | -5 | -4 | -3 | -2 | -1 |
+
+```py
+w = "Python"
+print(w[0], w[-1])
+print(w[0:3])
+print(w[2:])
+print(w[::-1])
+```
+```out
+P n
+Pyt
+thon
+nohtyP
+```
+
+برش `w[a:b]` از شماره‌ی a شروع می‌شود و **قبل از** b تمام می‌شود. پس `w[0:3]` سه حرف است: ۰ و ۱ و ۲. فایده‌اش این است که طول برش می‌شود `b - a`. `[::-1]` متن را برعکس می‌کند.
+
+# متدهای پرکاربرد
+متد یعنی دستوری که به خود مقدار وصل است و با نقطه صدا می‌زنی:
+
+```py
+s = "  Data Science  "
+print(s.strip())
+print(s.strip().lower())
+print("a,b,c".split(","))
+print("-".join(["a", "b", "c"]))
+print("banana".count("a"), "banana".replace("a", "o"))
+print("python".find("th"), "th" in "python")
+```
+```out
+Data Science
+data science
+['a', 'b', 'c']
+a-b-c
+3 bonono
+2 True
+```
+
+# متن عوض نمی‌شود
+```py
+name = "ada"
+name.upper()
+print(name)
+name = name.upper()
+print(name)
+```
+```out
+ada
+ADA
+```
+
+متن در پایتون **تغییرناپذیر** (immutable) است. `upper()` یک متن تازه می‌سازد؛ اگر نگهش نداری، گم می‌شود. این یکی از رایج‌ترین اشتباه‌های شروع کار است.
+
+@en
+A **string** is text. Strings can be joined with `+`, but only with other strings, so convert numbers with `str()` or, better, use an **f-string**: `f"Total: {x:.2f}"`. `input()` always returns a string; use `int()` or `float()` when you need a number. Positions (indexes) start at 0, and a slice `s[a:b]` stops just before b. Strings are **immutable**: methods such as `upper()` and `strip()` return a new string, so you have to save the result.
+
+@terms
+string | رشته، متن | /strɪŋ/ | text data
+input | ورودی | /ˈɪnpʊt/ | data given to the program
+index | شماره‌ی جایگاه | /ˈɪndeks/ | the position of an item, starting at 0
+slice | برش | /slaɪs/ | a part of a string or list
+method | متد | /ˈmeθəd/ | a function that belongs to a value
+immutable | تغییرناپذیر | /ɪˈmjuːtəbl/ | cannot be changed after it is made
+convert | تبدیل کردن | /kənˈvɜːt/ | to change from one type to another
+
+@quiz
+? `"4" + "2"` چه می‌شود؟
+- `6`
+* `"42"`
+- خطا
+! هر دو متن‌اند، پس به هم می‌چسبند.
+? اگر `w = "machine"` باشد، `w[1:4]` چیست؟
+= ach
+~ "machine"[1:4]
+! از شماره‌ی ۱ (حرف a) تا قبل از شماره‌ی ۴.
+? نوع چیزی که `input()` برمی‌گرداند چیست؟
+- همیشه `int`
+- بستگی به چیزی دارد که کاربر می‌نویسد
+* همیشه `str`
+! حتی اگر کاربر 12 بنویسد، متن `"12"` می‌گیری.
+? `len("hi there")` چند است؟
+= 8
+~ len("hi there")
+! فاصله هم شمرده می‌شود.
+? خروجی `f"{3.14159:.2f}"` چیست؟
+= 3.14
+~ f"{3.14159:.2f}"
+! `.2f` یعنی دو رقم بعد از اعشار.
+? بعد از `s = "ab"` و `s.replace("a", "x")` مقدار `s` چیست؟
+* هنوز `"ab"`
+- `"xb"`
+- خالی
+! متد متن تازه می‌سازد و خود `s` عوض نمی‌شود. باید بنویسی `s = s.replace(...)`.
+? برای `"2.5"` کدام خطا می‌دهد؟
+- `float("2.5")`
+* `int("2.5")`
+- `str("2.5")`
+! `int` متن اعشاری را قبول نمی‌کند. باید بنویسی `int(float("2.5"))`.
+
+@code c1 | سلام با سن
+با `input` اول اسم و بعد سال تولد را بگیر و چاپ کن: `Hi Ada, you turn 26 in 2026.` (اسم و عدد از ورودی حساب شوند؛ سال جاری ۲۰۲۶.)
+--- start in=Ada|2000
+name = input()
+year = input()
+print(name, year)
+--- test
+r(["Ada", "2000"], "Hi Ada, you turn 26 in 2026.")
+r(["Mina", "1990"], "Hi Mina, you turn 36 in 2026.")
+--- hint
+سال را با `int(...)` به عدد تبدیل کن، بعد `2026 - year` را داخل f-string بگذار.
+--- sol
+name = input()
+year = int(input())
+print(f"Hi {name}, you turn {2026 - year} in 2026.")
+@code c2 | ایمیل تمیز
+متن `raw` فاصله و حرف بزرگ اضافه دارد. متغیر `email` را بساز که تمیز و کوچک باشد، و `user` را که قسمت قبل از `@` است.
+--- start
+raw = "  Ada.Dev@Mail.COM "
+email = raw
+user = ""
+print(email, user)
+--- test
+t("email", "ada.dev@mail.com")
+t("user", "ada.dev")
+--- hint
+`strip()` و بعد `lower()`. برای قسمت اول، `split("@")` یک فهرست می‌دهد که خانه‌ی `[0]` آن را می‌خواهی.
+--- sol
+raw = "  Ada.Dev@Mail.COM "
+email = raw.strip().lower()
+user = email.split("@")[0]
+print(email, user)
+@code c3 | واروخوان
+با `input` یک کلمه بگیر و چاپ کن `True` اگر از دو طرف یکسان خوانده شود (مثل `level`)، وگرنه `False`. حروف بزرگ و کوچک فرقی نکنند.
+--- start in=Level
+w = input()
+print(w)
+--- test
+r(["Level"], "True")
+r(["python"], "False")
+r(["Noon"], "True")
+--- hint
+`w == w[::-1]` خودش `True` یا `False` است. اول همه را کوچک کن.
+--- sol
+w = input().lower()
+print(w == w[::-1])
+
+@@ s1 | st | آمار چیست؟ داده، درصد و علامت Σ | What is statistics? Data, percentages and sigma | 50
+# هدف این درس
+نوع داده‌ها را می‌شناسی، با درصد اشتباه نمی‌کنی و علامت Σ را می‌خوانی. این‌ها پایه‌ی همه‌ی درس‌های بعدی آمارند.
+
+# چرا آمار برای هوش مصنوعی؟
+مدل هوش مصنوعی از **داده** یاد می‌گیرد و جوابش تقریباً همیشه «با چه احتمالی» است. بدون آمار نمی‌فهمی مدل واقعاً خوب است یا شانس آورده.
+
+# جامعه و نمونه
+- **جامعه** (population): همه‌ی چیزهایی که درباره‌شان سؤال داری. مثلاً همه‌ی دانشجوهای آلمان.
+- **نمونه** (sample): بخشی که واقعاً اندازه گرفته‌ای. مثلاً ۵۰۰ دانشجو.
+
+بیشتر وقت‌ها فقط نمونه داری و می‌خواهی درباره‌ی جامعه حرف بزنی. اگر نمونه یک‌طرفه باشد (مثلاً فقط دانشجوهای یک شهر)، نتیجه هم یک‌طرفه می‌شود. به این **سوگیری** (bias) می‌گویند، و بزرگ‌تر کردن نمونه آن را درست نمی‌کند.
+
+# نوع داده‌ها
+| نوع | معنی | مثال | چه حسابی معنی دارد؟ |
+| Nominal | اسم، بدون ترتیب | شهر، رنگ | فقط شمردن |
+| Ordinal | ترتیب دارد، فاصله نامعلوم | سطح A1 تا C2 | شمردن، میانه |
+| Discrete | عددی، شمردنی | تعداد خواهر و برادر | همه |
+| Continuous | عددی، اندازه‌گرفتنی | قد، زمان | همه |
+
+:::warn دام رایج
+هر چیزی که با عدد نوشته می‌شود داده‌ی عددی نیست. کد پستی عدد است، ولی میانگین کد پستی هیچ معنایی ندارد؛ آن داده Nominal است.
+:::
+
+# کسر، اعشار، درصد
+این سه یک چیزند: `1/4 = 0.25 = 25%`. برای تبدیل اعشار به درصد ضربدر ۱۰۰ کن.
+
+درصدِ یک مقدار: ۱۵ درصدِ ۲۴۰ یعنی `0.15 × 240 = 36`.
+
+# درصد تغییر
+```math
+change = (new - old) / old × 100%
+```
+
+حقوق از ۲۰۰۰ به ۲۳۰۰ رسید: `300 / 2000 = 0.15`، یعنی ۱۵٪ بیشتر. همیشه بر مقدار **قدیم** تقسیم می‌کنی.
+
+دو دام معروف:
+- **۵۰٪ کم و بعد ۵۰٪ زیاد شدن به جای اول برنمی‌گردد.** ۱۰۰ می‌شود ۵۰ و بعد ۷۵. درصدها ضرب می‌شوند: `0.5 × 1.5 = 0.75`.
+- **درصد با «واحد درصد» فرق دارد.** اگر سود از ۴٪ به ۶٪ برود، ۲ **واحد درصد** (percentage points) زیاد شده، ولی خودش ۵۰٪ بزرگ‌تر شده.
+
+```py
+old, new = 2000, 2300
+print(f"{(new - old) / old:.1%}")
+print(100 * 0.5 * 1.5)
+```
+```out
+15.0%
+75.0
+```
+
+# فراوانی و فراوانی نسبی
+نمره‌ی ۱۰ نفر: ۱۸، ۱۵، ۱۵، ۲۰، ۱۸، ۱۵، ۱۲، ۱۸، ۱۵، ۲۰
+
+| نمره | فراوانی | نسبی |
+| 12 | 1 | 10% |
+| 15 | 4 | 40% |
+| 18 | 3 | 30% |
+| 20 | 2 | 20% |
+
+فراوانی نسبی یعنی «چه کسری از کل». جمعش همیشه ۱ (۱۰۰٪) است. وقتی دو گروه اندازه‌ی متفاوت دارند، نسبی را مقایسه کن نه تعداد را.
+
+```bars نمره‌ی ۱۰ نفر (تعداد)
+12=1
+15=4
+18=3
+20=2
+```
+
+# علامت Σ (سیگما)
+Σ فقط یعنی «همه را جمع کن»:
+
+```math
+Σ xᵢ = x₁ + x₂ + … + xₙ
+```
+
+`xᵢ` یعنی «داده‌ی شماره‌ی i» و `n` تعداد داده‌هاست. برای ۲ و ۵ و ۸:
+- `Σ x = 2 + 5 + 8 = 15`
+- `Σ x² = 4 + 25 + 64 = 93` (اول توان، بعد جمع)
+- `(Σ x)² = 15² = 225` (اول جمع، بعد توان)
+
+پس `Σ x²` با `(Σ x)²` **یکی نیست**. این اشتباه را در فرمول واریانس زیاد می‌بینی.
+
+```py
+data = [2, 5, 8]
+print(sum(data))
+print(sum(x**2 for x in data))
+print(sum(data) ** 2)
+```
+```out
+15
+93
+225
+```
+
+خط دوم را هنوز کامل نخوانده‌ای (واحد ۳)، ولی ببین چقدر شبیه خود فرمول است: «جمع `x**2` برای هر x در data».
+
+@en
+**Statistics** helps us learn from data. The whole group we care about is the **population**; the part we measure is the **sample**. A biased sample gives a biased answer, even if it is large. Data can be categorical (nominal, ordinal) or numerical (discrete, continuous). A percentage change is always divided by the **old** value. Going from 4% to 6% is a rise of 2 percentage points, but of 50 per cent. The symbol **Σ** simply means "add them all up", and Σx² is not the same as (Σx)².
+
+@terms
+population | جامعه‌ی آماری | /ˌpɒpjuˈleɪʃn/ | everything we want to know about
+sample | نمونه | /ˈsɑːmpl/ | the part we measured
+bias | سوگیری | /ˈbaɪəs/ | a systematic push in one direction
+frequency | فراوانی | /ˈfriːkwənsi/ | how many times a value appears
+categorical | دسته‌ای | /ˌkætəˈɡɒrɪkl/ | in groups, not numbers
+continuous | پیوسته | /kənˈtɪnjuəs/ | measured, can take any value
+percentage point | واحد درصد | /pəˈsentɪdʒ pɔɪnt/ | the difference between two percentages
+
+@quiz
+? «سطح زبان: A1، A2، B1» چه نوع داده‌ای است؟
+- Nominal
+* Ordinal
+- Continuous
+! ترتیب دارد، ولی فاصله‌ی A1 تا A2 با A2 تا B1 لزوماً برابر نیست.
+? قیمت از ۸۰ به ۱۰۰ رسید. چند درصد زیاد شد؟
+= 25|25%
+~ (100-80)/80*100
+! ۲۰ تقسیم بر مقدار قدیم (۸۰) می‌شود ۰٫۲۵.
+? قیمتی اول ۲۰٪ زیاد و بعد ۲۰٪ کم شد. نسبت به اول چه شد؟
+- فرقی نکرد
+* ۴٪ کمتر شد
+- ۴٪ بیشتر شد
+! `1.2 × 0.8 = 0.96`، یعنی ۹۶٪ مقدار اول.
+? بیکاری از ۵٪ به ۷٪ رفت. کدام جمله درست است؟
+- بیکاری ۲ درصد زیاد شد
+* بیکاری ۲ واحد درصد زیاد شد
+- بیکاری ۷ واحد درصد زیاد شد
+! تفاوت دو درصد را «واحد درصد» می‌گویند. به درصد، افزایش ۴۰٪ است (`2/5`).
+? برای داده‌های ۱، ۳، ۶ مقدار `Σ x²` چند است؟
+= 46
+~ 1+9+36
+! ۱ + ۹ + ۳۶.
+? از ۴۰ نفر، ۶ نفر جواب A داده‌اند. فراوانی نسبی A چند درصد است؟
+= 15|15%
+~ 6/40*100
+! ۶ تقسیم بر ۴۰ می‌شود ۰٫۱۵.
+? می‌خواهیم بدانیم مردم شهر چقدر ورزش می‌کنند و از ۱۰ هزار نفر جلوی باشگاه‌ها می‌پرسیم. مشکل چیست؟
+- نمونه کوچک است
+* نمونه سوگیری دارد
+- مشکلی ندارد
+! آدم‌های جلوی باشگاه بیشتر ورزش می‌کنند. نمونه‌ی بزرگ این را درست نمی‌کند.
+
+@code c1 | درصد تغییر
+با `input` مقدار قدیم و بعد مقدار تازه را بگیر و درصد تغییر را با یک رقم اعشار چاپ کن، مثل `15.0%` یا `-20.0%`.
+--- start in=2000|2300
+old = float(input())
+new = float(input())
+--- test
+r(["2000", "2300"], "15.0%")
+r(["50", "40"], "-20.0%")
+r(["80", "100"], "25.0%")
+--- hint
+`(new - old) / old` را با `:.1%` در f-string چاپ کن؛ خودش ضربدر ۱۰۰ می‌کند.
+--- sol
+old = float(input())
+new = float(input())
+print(f"{(new - old) / old:.1%}")
+@code c2 | رشد پشت سر هم
+سرمایه‌ی ۱۰۰۰ یورویی سال اول ۱۰٪ رشد، سال دوم ۲۰٪ افت و سال سوم ۳۰٪ رشد می‌کند. متغیر `final` (سرمایه‌ی آخر) و `total` (درصد تغییر کل، مثلاً 5 یعنی ۵ درصد) را حساب کن.
+--- start
+money = 1000
+final = 0
+total = 0
+print(final, total)
+--- test
+t("final", 1144.0, 0.01)
+t("total", 14.4, 0.01)
+--- hint
+درصدها ضرب می‌شوند: `1000 * 1.1 * 0.8 * 1.3`. بعد درصد تغییر را نسبت به ۱۰۰۰ حساب کن. جمع ساده‌ی درصدها (۲۰) غلط است.
+--- sol
+money = 1000
+final = money * 1.10 * 0.80 * 1.30
+total = (final - money) / money * 100
+print(round(final, 2), round(total, 2))
+
+@@ j1 | proj | پروژه‌ی واحد ۱: ماشین‌حساب خرید | Unit project: shopping calculator | 45
+# پروژه
+حالا همه‌ی چیزهای این واحد را در یک برنامه‌ی کوچک و واقعی کنار هم می‌گذاری. اول روی کاغذ بنویس: ورودی چیست؟ چه حسابی لازم است؟ خروجی چه شکلی است؟ این عادت در برنامه‌های بزرگ نجاتت می‌دهد.
+
+@code c1 | رسید خرید
+برنامه به ترتیب این‌ها را می‌گیرد: اسم کالا، قیمت یک عدد (اعشاری)، تعداد (صحیح)، درصد تخفیف. بعد این چهار خط را چاپ می‌کند (مثال برای `Book`، `12.5`، `4`، `10`):
+
+`Item: Book`
+
+`Subtotal: 50.00`
+
+`Discount: 5.00`
+
+`Total: 45.00`
+--- start in=Book|12.5|4|10
+item = input()
+--- test
+r(["Book", "12.5", "4", "10"], "Item: Book", "Subtotal: 50.00", "Discount: 5.00", "Total: 45.00")
+r(["Pen", "1.2", "3", "0"], "Item: Pen", "Subtotal: 3.60", "Discount: 0.00", "Total: 3.60")
+--- hint
+قدم‌ها: ورودی‌ها را با `float` و `int` بگیر، بعد `subtotal = price * count`، بعد `discount = subtotal * percent / 100`. برای دو رقم اعشار از `:.2f` استفاده کن.
+--- sol
+item = input()
+price = float(input())
+count = int(input())
+percent = float(input())
+subtotal = price * count
+discount = subtotal * percent / 100
+print(f"Item: {item}")
+print(f"Subtotal: {subtotal:.2f}")
+print(f"Discount: {discount:.2f}")
+print(f"Total: {subtotal - discount:.2f}")
+
+@@ t1 | test | آزمون واحد ۱ | Unit test 1 | 25
+@quiz
+? خروجی `print("5" * 3)` چیست؟
+= 555
+~ "5" * 3
+! متن سه بار تکرار می‌شود.
+? `29 // 6` چند است؟
+= 4
+~ 29 // 6
+! ۲۴ چهار تا ۶ است و ۵ باقی می‌ماند.
+? اگر `s = "statistics"` باشد `s[-3]` چیست؟
+= i
+~ "statistics"[-3]
+! از آخر: s شماره‌ی ‎-1، c شماره‌ی ‎-2، i شماره‌ی ‎-3.
+? بعد از `x = 7` و `y = x` و `x += 1` چه درست است؟
+- x و y هر دو 8
+* x برابر 8 و y برابر 7
+- x برابر 7 و y برابر 8
+! `y` روی ۷ مانده است.
+? کدام کد بدون خطا `Total: 5` چاپ می‌کند؟
+- `print("Total: " + 5)`
+* `print("Total:", 5)`
+- `print(Total: 5)`
+! با ویرگول، پایتون خودش عدد را تبدیل می‌کند و فاصله می‌گذارد.
+? کالایی بعد از ۲۵٪ تخفیف ۶۰ یورو شده. قیمت اول چند بوده؟
+= 80
+~ 60/0.75
+! ۶۰ برابر ۷۵٪ قیمت اول است: `60 / 0.75`. اضافه کردن ۲۵٪ به ۶۰ جواب غلط ۷۵ می‌دهد.
+? «شماره‌ی پیراهن فوتبالیست‌ها» چه نوع داده‌ای است؟
+- Discrete
+- Continuous
+* Nominal
+! عدد فقط اسم بازیکن است؛ میانگینش معنایی ندارد.
+? برای ۲، ۴، ۴ مقدار `(Σ x)²` منهای `Σ x²` چند است؟
+= 64
+~ 10**2 - (4+16+16)
+! `(Σ x)² = 100` و `Σ x² = 36`.
+? نتیجه‌ی `int("12") + float("0.5")` چیست؟
+= 12.5
+~ int("12") + float("0.5")
+! جمع int و float همیشه float است.
+@code c1 | واحد پول
+با `input` مبلغ به سنت (عدد صحیح) را بگیر و چاپ کن، مثل `12 euros and 5 cents` برای 1205.
+--- start in=1205
+cents = int(input())
+--- test
+r(["1205"], "12 euros and 5 cents")
+r(["99"], "0 euros and 99 cents")
+--- hint
+`// 100` و `% 100`.
+--- sol
+cents = int(input())
+print(f"{cents // 100} euros and {cents % 100} cents")
+@code c2 | حرف اول‌ها
+با `input` یک اسم کامل دو کلمه‌ای بگیر و حرف‌های اولش را بزرگ و با نقطه چاپ کن: `ada lovelace` می‌شود `A.L.`
+--- start in=ada lovelace
+name = input()
+--- test
+r(["ada lovelace"], "A.L.")
+r(["Alan Turing"], "A.T.")
+--- hint
+`split()` بدون ورودی، متن را از فاصله‌ها جدا می‌کند. بعد حرف `[0]` هر کلمه.
+--- sol
+parts = input().upper().split()
+print(f"{parts[0][0]}.{parts[1][0]}.")
