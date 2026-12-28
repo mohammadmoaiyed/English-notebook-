@@ -526,8 +526,58 @@ working folder  --git add-->  staging area  --git commit-->  history
 
 چرا دو مرحله؟ شاید پنج فایل عوض کرده‌ای ولی فقط دو تا به یک موضوع مربوط‌اند. هر commit باید **یک کار** باشد.
 
+# نصب Git روی کامپیوتر خودت
+این کار فقط یک بار لازم است. اگر الان لپ‌تاپ نداری، از این بخش رد شو؛ تمرین‌های این درس در ترمینال داخل دفتر انجام می‌شوند.
+
+**ویندوز**
+- ۱. به `git-scm.com/install/windows` برو و نصب‌کننده‌ی x64 را بگیر (لپ‌تاپ‌های با پردازنده‌ی ARM: نسخه‌ی ARM64).
+- ۲. فایل را باز کن و گزینه‌ها را همان‌طور که هستند بگذار و Next بزن. فقط دو جا دقت کن: برای ویرایشگر، **Visual Studio Code** را انتخاب کن؛ و اگر اسم شاخه‌ی اول را پرسید، `main` را انتخاب کن.
+- ۳. PowerShell و VS Code را ببند و دوباره باز کن تا Git را بشناسند.
+
+راه کوتاه‌تر، با یک دستور در PowerShell:
+
+```txt
+winget install --id Git.Git -e --source winget
+```
+
+**مک**: در Terminal این را بزن و در پنجره‌ای که باز می‌شود Install را بزن:
+
+```txt
+xcode-select --install
+```
+
+**لینوکس (اوبونتو)**:
+
+```txt
+sudo apt update
+sudo apt install git
+```
+
+**بررسی**: روی هر سه سیستم یکی است. اگر شماره‌ی نسخه آمد (مثلاً `git version 2.56.1`)، نصب درست است. شماره‌ی تو ممکن است فرق کند.
+
+```txt
+git --version
+```
+
+:::warn نوشت git شناخته نشد؟
+مثلاً `git is not recognized` یا `command not found`. اول ترمینال را ببند و دوباره باز کن. اگر باز هم نشد، نصب را یک بار دیگر انجام بده و گزینه‌ی مربوط به PATH را دست نزن.
+:::
+
+# معرفی خودت به Git
+این هم یک بار برای همیشه. اسم و ایمیلت کنار هر commit ثبت می‌شود:
+
+```txt
+git config --global user.name "Your Name"
+git config --global user.email "you@example.com"
+git config --global init.defaultBranch main
+git config --global --list
+```
+
+خط سوم اسم شاخه‌ی اول را `main` می‌گذارد، مثل GitHub و مثل همین دفتر. خط آخر نشان می‌دهد چه چیزهایی ذخیره شده.
+
+اگر پروژه‌ات در GitHub عمومی باشد، این ایمیل را همه می‌بینند. GitHub در Settings و بعد Emails یک آدرس `noreply` می‌دهد که می‌توانی به‌جای ایمیل خودت بگذاری.
+
 # اولین مخزن
-روی کامپیوتر واقعی، یک بار خودت را معرفی کن: `git config --global user.name "..."` و `git config --global user.email "..."`.
 
 ```sh
 % mkdir notes
@@ -652,6 +702,9 @@ untracked | دنبال‌نشده | /ʌnˈtrækt/ | not yet known to Git
 * `.venv/`
 - `README.md`
 ! از روی `requirements.txt` دوباره ساخته می‌شود.
+? چه دستوری نشان می‌دهد Git درست نصب شده؟
+= git --version|git -v|git version
+! اگر شماره‌ی نسخه آمد، نصب درست است.
 
 @term c1 | اولین مخزن
 در پوشه‌ی `app` (که از قبل هست) مخزن Git بساز، همه‌ی فایل‌ها را اضافه کن و با پیام `First version` ثبت کن.
@@ -778,7 +831,7 @@ git clone https://github.com/you/app.git                 copy a repo to this com
 
 - `origin` فقط اسم قراردادی آن آدرس است.
 - هر روز: اول `git pull`، کار، commit، بعد `git push`.
-- برای ورود، GitHub رمز معمولی را قبول نمی‌کند؛ از کلید SSH یا ابزار GitHub CLI (`gh auth login`) استفاده کن.
+- برای ورود، GitHub رمز معمولی را در ترمینال قبول نمی‌کند. روی **ویندوز**، اولین `git push` خودش مرورگر را باز می‌کند تا وارد حسابت شوی. روی **مک و لینوکس**، ابزار GitHub CLI را از `cli.github.com` نصب کن، `gh auth login` را بزن، HTTPS را انتخاب کن و به سؤال «Authenticate Git» جواب بله بده.
 
 # Pull request: روش کار تیمی
 - ۱. شاخه بساز.
