@@ -293,6 +293,7 @@ my_project/
 - پایتون و VS Code را نصب کن.
 - پوشه‌ی `ai-path` و داخلش یک محیط مجازی بساز.
 - یکی از پروژه‌های این دفتر را در فایل بگذار و اجرا کن.
+- نصب Git می‌ماند برای واحد ۱۰، درس «Git: تاریخچه‌ی کد».
 
 @en
 On your own computer you need three things: Python, an editor such as VS Code, and the terminal. Create a **virtual environment** for every project with `python -m venv .venv` and activate it before you install anything, so that projects cannot break each other. Install packages with `pip`, and save the list in `requirements.txt` so that other people can build the same environment. Never share the `.venv` folder itself. Notebooks are great for exploring data, but restart and run all cells before you trust the result.
