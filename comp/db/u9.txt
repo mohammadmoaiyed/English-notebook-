@@ -1,0 +1,1518 @@
+# فصل ۹ | تکمیلی: چیزهایی که در جزوه نیست | Chapter 9: Beyond the handout
+
+@@ db40 | db | JOIN امروزی: INNER و LEFT | Modern joins | 45
+➕ تکمیلی: در جزوه نیست، ولی در کار واقعی هر روز لازم است.
+
+# همان پیوند، نوشتن تازه
+در فصل ۵ شرط پیوند را در `WHERE` نوشتیم. شکل امروزی، پیوند را از صافی جدا می‌کند:
+
+```sql
+SELECT Sname, Clgname
+FROM STUD
+INNER JOIN CLG ON STUD.Clgno = CLG.Clgno
+WHERE Avg >= 16;
+```
+```out
+| Sname | Clgname |
+| Arman | Computer |
+| Nika | Computer |
+| Sahar | Math |
+| Laleh | Physics |
+(4 rows)
+```
+
+- `ON`: دو جدول **چطور** به هم وصل می‌شوند.
+- `WHERE`: کدام سطرها را **می‌خواهم**.
+- `JOIN` تنها همان `INNER JOIN` است.
+
+فایده: اگر `ON` را جا بیندازی، بیشتر پایگاه‌ها خطا می‌دهند (SQLite و MySQL نه).
+
+# چند جدول، زنجیره‌ای
+```sql
+SELECT Sname, Cname, Score
+FROM STUD s
+JOIN SEC e ON e.Sno = s.Sno
+JOIN CRS c ON c.Cno = e.Cno
+WHERE Term = 4042
+ORDER BY Sname, Cname;
+```
+```out
+| Sname | Cname | Score |
+| Arman | Academic Writing | 14 |
+| Arman | Academic Writing | 19 |
+| Arman | Logic Circuits | 16 |
+| Dina | Programming | NULL |
+| Nika | Logic Circuits | 20 |
+| Omid | Calculus | 11 |
+| Sahar | Linear Algebra | 18 |
+(7 rows)
+```
+
+# مشکل INNER: گم شدن بی‌جفت‌ها
+«هر دانشکده با تعداد دانشجویش»:
+
+```sql
+SELECT Clgname, COUNT(*) AS n
+FROM CLG JOIN STUD ON STUD.Clgno = CLG.Clgno
+GROUP BY CLG.Clgno, Clgname;
+```
+```out
+| Clgname | n |
+| Math | 2 |
+| Physics | 2 |
+| Languages | 1 |
+| Computer | 4 |
+| Chemistry | 1 |
+(5 rows)
+```
+
+Music کجاست؟ دانشجو ندارد، پس جفتی پیدا نکرد و **حذف شد**.
+
+# LEFT JOIN: همه‌ی چپی‌ها بمانند
+`LEFT JOIN` همه‌ی سطرهای جدول چپ را نگه می‌دارد؛ اگر جفت نداشتند، ستون‌های راست `NULL` می‌شوند.
+
+```sql
+SELECT Clgname, Sname
+FROM CLG LEFT JOIN STUD ON STUD.Clgno = CLG.Clgno
+WHERE CLG.Clgno >= 5;
+```
+```out
+| Clgname | Sname |
+| Chemistry | Bahar |
+| Music | NULL |
+(2 rows)
+```
+
+حالا شمارش درست:
+
+```sql
+SELECT Clgname, COUNT(STUD.Sno) AS n
+FROM CLG LEFT JOIN STUD ON STUD.Clgno = CLG.Clgno
+GROUP BY CLG.Clgno, Clgname;
+```
+```out
+| Clgname | n |
+| Chemistry | 1 |
+| Computer | 4 |
+| Languages | 1 |
+| Math | 2 |
+| Music | 0 |
+| Physics | 2 |
+(6 rows)
+```
+
+:::warn COUNT(*) یا COUNT(ستون)؟
+با LEFT JOIN برای Music **یک سطر** با NULL ساخته می‌شود. `COUNT(*)` آن را ۱ می‌شمارد! `COUNT(STUD.Sno)` درست می‌دهد: ۰.
+:::
+
+# پیدا کردن بی‌جفت‌ها
+الگوی معروف: LEFT JOIN و بعد `IS NULL`. «استادهایی که هیچ کلاسی ندارند»:
+
+```sql
+SELECT PROF.Pname
+FROM PROF LEFT JOIN SEC ON SEC.Pname = PROF.Pname
+WHERE SEC.Pname IS NULL;
+```
+```out
+| Pname |
+| Nouri |
+(1 row)
+```
+
+# شرط در ON یا WHERE؟
+در INNER فرقی ندارد. در LEFT **خیلی** فرق دارد:
+
+```sql
+SELECT Cname, Sno
+FROM CRS LEFT JOIN SEC ON SEC.Cno = CRS.Cno AND Term = 4042
+WHERE Clgno = 4;
+SELECT Cname, Sno
+FROM CRS LEFT JOIN SEC ON SEC.Cno = CRS.Cno
+WHERE Clgno = 4 AND Term = 4042;
+```
+```out
+| Cname | Sno |
+| Databases | NULL |
+| Programming | 1010 |
+| Logic Circuits | 1001 |
+| Logic Circuits | 1002 |
+(4 rows)
+| Cname | Sno |
+| Programming | 1010 |
+| Logic Circuits | 1001 |
+| Logic Circuits | 1002 |
+(3 rows)
+```
+
+در دومی `Term` برای بی‌جفت‌ها NULL است و WHERE آن‌ها را بیرون می‌اندازد؛ LEFT عملاً INNER شد. قاعده: شرط روی جدول **راست** را در `ON` بنویس.
+
+# بقیه‌ی پیوندها
+| پیوند | چه می‌ماند |
+| INNER JOIN | فقط جفت‌دارها |
+| LEFT JOIN | همه‌ی چپ + جفت‌ها |
+| RIGHT JOIN | همه‌ی راست؛ با عوض کردن جای جدول‌ها همان LEFT است |
+| FULL JOIN | همه از هر دو |
+| CROSS JOIN | ضرب دکارتی |
+
+@en
+Modern SQL writes the join condition after ON and keeps WHERE for filters. INNER JOIN keeps only the rows that have a match. LEFT JOIN keeps every row of the left table and fills the missing part with NULL. Use COUNT(column), not COUNT(*), after a LEFT JOIN. To find rows without a match, use LEFT JOIN and then IS NULL. Put conditions on the right table in ON.
+
+@terms
+inner join | پیوند درونی | /ˈɪnə dʒɔɪn/ | keeps only matching rows
+left join | پیوند چپ | /left dʒɔɪn/ | keeps all rows of the left table
+match | جفت، تطبیق | /mætʃ/ | a row that fits
+unmatched | بی‌جفت | /ʌnˈmætʃt/ | having no fitting row
+
+@quiz
+? کدام همه‌ی دانشکده‌ها را حتی بدون دانشجو نشان می‌دهد؟
+- `CLG JOIN STUD`
+* `CLG LEFT JOIN STUD`
+- `STUD LEFT JOIN CLG`
+! CLG باید سمت چپ باشد.
+? در LEFT JOIN، ستون‌های راست برای بی‌جفت‌ها چه می‌شوند؟
+- صفر
+* NULL
+- متن خالی
+! مقداری نیست.
+? `COUNT(*)` بعد از LEFT JOIN برای گروه بی‌جفت چند می‌دهد؟
+= 1
+! یک سطر پر از NULL هست.
+~ ask("select count(*) from CLG left join STUD on STUD.Clgno=CLG.Clgno where Clgname='Music'")
+? شرط روی جدول راست در LEFT JOIN کجا بیاید تا بی‌جفت‌ها بمانند؟
+* ON
+- WHERE
+- HAVING
+! در WHERE آن‌ها را حذف می‌کند.
+? `A RIGHT JOIN B` معادل است با:
+- `A LEFT JOIN B`
+* `B LEFT JOIN A`
+- `A INNER JOIN B`
+! همه‌ی B بماند.
+
+@db sql c1 | با JOIN بنویس
+نام استاد، نام دانشکده و شهر دانشکده برای همه‌ی استادها، با `JOIN … ON`.
+--- start
+SELECT PROF.Pname, Clgname, City
+FROM PROF, CLG
+WHERE PROF.Clgno = CLG.Clgno;
+--- test
+uses JOIN
+--- hint
+ویرگول می‌شود JOIN و WHERE می‌شود ON.
+--- sol
+SELECT PROF.Pname, Clgname, City
+FROM PROF
+JOIN CLG ON PROF.Clgno = CLG.Clgno;
+@db sql c2 | هیچ‌کس جا نماند
+نام **همه‌ی** درس‌ها با تعداد ثبت‌نامی‌هایشان در ترم 4042، حتی صفرها.
+--- start
+SELECT Cname, COUNT(*)
+FROM CRS JOIN SEC ON SEC.Cno = CRS.Cno
+--- hint
+LEFT JOIN، شرط ترم در ON، و `COUNT(SEC.Sno)`.
+--- sol
+SELECT Cname, COUNT(SEC.Sno)
+FROM CRS LEFT JOIN SEC ON SEC.Cno = CRS.Cno AND Term = 4042
+GROUP BY CRS.Cno, Cname;
+@db sql c3 | بی‌جفت‌ها
+نام دانشکده‌هایی که هیچ درسی ندارند، با `LEFT JOIN`.
+--- start
+SELECT Clgname
+FROM CLG LEFT JOIN CRS ON CRS.Clgno = CLG.Clgno
+--- test
+uses LEFT
+--- hint
+`WHERE CRS.Cno IS NULL`.
+--- sol
+SELECT Clgname
+FROM CLG LEFT JOIN CRS ON CRS.Clgno = CLG.Clgno
+WHERE CRS.Cno IS NULL;
+
+@@ db41 | db | CASE و WITH | CASE and WITH | 40
+➕ تکمیلی
+
+# CASE: اگر… آنگاه… در SQL
+```sql
+SELECT Sname, Avg,
+       CASE WHEN Avg >= 17 THEN 'A'
+            WHEN Avg >= 14 THEN 'B'
+            WHEN Avg >= 12 THEN 'C'
+            ELSE 'F' END AS Grade
+FROM STUD
+WHERE Avg IS NOT NULL;
+```
+```out
+| Sname | Avg | Grade |
+| Arman | 17.5 | A |
+| Nika | 18.25 | A |
+| Kian | 14 | B |
+| Sahar | 16.4 | B |
+| Omid | 11.5 | F |
+| Laleh | 17 | A |
+| Bahar | 15.75 | B |
+| Pouya | 9.5 | F |
+| Arman | 13.2 | C |
+(9 rows)
+```
+
+- شرط‌ها **به ترتیب** بررسی می‌شوند و اولی که درست بود جواب است.
+- اگر `ELSE` ننویسی و هیچ‌کدام درست نبود، `NULL` می‌شود.
+- NULL در مقایسه‌ها نامعلوم است و به `ELSE` می‌افتد؛ برای همین Dina را کنار گذاشتیم.
+
+# جدول چرخشی (pivot)
+CASE داخل تابع آماری: هر ترم یک **ستون**.
+
+```sql
+SELECT Cno,
+       SUM(CASE WHEN Term = 4041 THEN 1 ELSE 0 END) AS t4041,
+       SUM(CASE WHEN Term = 4042 THEN 1 ELSE 0 END) AS t4042
+FROM SEC
+GROUP BY Cno;
+```
+```out
+| Cno | t4041 | t4042 |
+| 101 | 3 | 1 |
+| 102 | 0 | 1 |
+| 201 | 2 | 0 |
+| 301 | 0 | 2 |
+| 401 | 3 | 0 |
+| 402 | 2 | 1 |
+| 403 | 0 | 2 |
+| 501 | 1 | 0 |
+(8 rows)
+```
+
+# CASE در UPDATE
+مسئله‌ی «سقف ۲۰» که در فصل ۵ دو دستور و یک تراکنش می‌خواست، با یک دستور:
+
+```sql
+UPDATE SEC
+SET Score = CASE WHEN Score >= 19 THEN 20 ELSE Score + 1 END;
+SELECT Sno, Cno, Score FROM SEC WHERE Score > 18.4;
+```
+```out
+UPDATE: 18 rows
+| Sno | Cno | Score |
+| 1001 | 401 | 19 |
+| 1002 | 401 | 20 |
+| 1002 | 403 | 20 |
+| 1002 | 101 | 18.5 |
+| 1004 | 102 | 19 |
+| 1001 | 301 | 20 |
+(6 rows)
+```
+
+# WITH: گام به گام
+`WITH` به یک زیرپرسش **اسم** می‌دهد؛ همان ← جبر رابطه‌ای، ولی فقط تا آخر همین دستور. به آن **CTE** هم می‌گویند.
+
+«دانشکده‌هایی که میانگین معدلشان از میانگین کل بیشتر است»:
+
+```sql
+WITH clg_avg AS (
+  SELECT Clgno, AVG(Avg) AS a
+  FROM STUD
+  GROUP BY Clgno
+),
+total AS (
+  SELECT AVG(Avg) AS a FROM STUD
+)
+SELECT Clgname, clg_avg.a
+FROM clg_avg
+JOIN CLG ON CLG.Clgno = clg_avg.Clgno
+WHERE clg_avg.a > (SELECT a FROM total);
+```
+```out
+| Clgname | a |
+| Computer | 16.5833 |
+| Chemistry | 15.75 |
+(2 rows)
+```
+
+- چند گام با ویرگول؛ هر گام می‌تواند از گام‌های قبل استفاده کند.
+- به‌جای پرسش تودرتوی سه‌طبقه، از بالا به پایین خوانده می‌شود.
+
+# WITH RECURSIVE (آشنایی)
+گامی که خودش را صدا می‌زند؛ برای ساختن دنباله یا رفتن در درخت (رئیسِ رئیسِ رئیس):
+
+```sql
+WITH RECURSIVE n(x) AS (
+  SELECT 1
+  UNION ALL
+  SELECT x + 1 FROM n WHERE x < 5
+)
+SELECT x, x * x AS square FROM n;
+```
+```out
+| x | square |
+| 1 | 1 |
+| 2 | 4 |
+| 3 | 9 |
+| 4 | 16 |
+| 5 | 25 |
+(5 rows)
+```
+
+بخش اول شروع است و بخش دوم تا وقتی سطر تازه بدهد تکرار می‌شود. شرط پایان را فراموش نکن!
+
+@en
+CASE is the "if" of SQL: the first true condition gives the value, and ELSE catches the rest. Inside SUM it can turn rows into columns. WITH gives a name to a subquery, so you can write a long query step by step. WITH RECURSIVE repeats a step until it gives no new rows.
+
+@terms
+expression | عبارت | /ɪkˈspreʃn/ | something that gives a value
+CTE | زیرپرسش نام‌دار | /ˌsiː tiː ˈiː/ | common table expression, made with WITH
+pivot | چرخاندن سطر به ستون | /ˈpɪvət/ | to turn rows into columns
+recursive | بازگشتی | /rɪˈkɜːsɪv/ | calling itself
+
+@quiz
+? `CASE WHEN 5 > 3 THEN 'a' WHEN 5 > 1 THEN 'b' END` چه می‌دهد؟
+= a
+! اولین شرط درست.
+~ ask("select CASE WHEN 5 > 3 THEN 'a' WHEN 5 > 1 THEN 'b' END")
+? بدون ELSE و بدون شرط درست:
+- خطا
+* NULL
+- صفر
+! پیش‌فرض NULL است.
+? گام دوم در WITH می‌تواند از گام اول استفاده کند؟
+* بله
+- نه
+- فقط با RECURSIVE
+! از گام‌های قبل از خودش.
+? اسمی که با WITH ساختی تا کی هست؟
+- همیشه
+* تا آخر همان دستور
+- تا بستن برنامه
+! برای همیشگی بودن، VIEW.
+? خروجی چند سطر دارد اگر در مثال بالا `x < 5` را `x < 8` کنیم؟
+= 8
+! از ۱ تا ۸.
+~ len(ask("WITH RECURSIVE n(x) AS (SELECT 1 UNION ALL SELECT x+1 FROM n WHERE x<8) SELECT x FROM n"))
+
+@db sql c1 | قبول یا مردود
+برای ثبت‌نام‌هایی که نمره دارند: شماره‌ی دانشجو، شماره‌ی درس و `'pass'` اگر نمره ۱۰ یا بیشتر بود، وگرنه `'fail'`.
+--- start
+SELECT Sno, Cno,
+FROM SEC
+--- hint
+`CASE WHEN Score >= 10 THEN 'pass' ELSE 'fail' END` و `WHERE Score IS NOT NULL`.
+--- sol
+SELECT Sno, Cno, CASE WHEN Score >= 10 THEN 'pass' ELSE 'fail' END AS Result
+FROM SEC
+WHERE Score IS NOT NULL;
+@db sql c2 | گام به گام
+با `WITH`: اول جمع واحد هر دانشجو (در همه‌ی ترم‌ها)، بعد **نام** دانشجوهایی که ۱۰ واحد یا بیشتر گرفته‌اند با جمع واحدشان.
+--- start
+WITH total AS (
+  SELECT Sno, SUM(Unit) AS u
+  FROM SEC JOIN CRS ON CRS.Cno = SEC.Cno
+)
+SELECT Sname, u
+--- test
+uses WITH
+--- hint
+در گام اول `GROUP BY Sno`؛ در آخر پیوند total با STUD.
+--- sol
+WITH total AS (
+  SELECT Sno, SUM(Unit) AS u
+  FROM SEC JOIN CRS ON CRS.Cno = SEC.Cno
+  GROUP BY Sno
+)
+SELECT Sname, u
+FROM total JOIN STUD ON STUD.Sno = total.Sno
+WHERE u >= 10;
+@db sql c3 | چرخش
+برای هر شماره‌ی دانشکده: تعداد استادهای PhD و تعداد استادهای MSc، در دو ستون.
+--- start
+SELECT Clgno,
+FROM PROF
+GROUP BY Clgno;
+--- hint
+`SUM(CASE WHEN Degree = 'PhD' THEN 1 ELSE 0 END)`.
+--- sol
+SELECT Clgno,
+       SUM(CASE WHEN Degree = 'PhD' THEN 1 ELSE 0 END) AS phd,
+       SUM(CASE WHEN Degree = 'MSc' THEN 1 ELSE 0 END) AS msc
+FROM PROF
+GROUP BY Clgno;
+
+@@ db42 | db | توابع پنجره‌ای | Window functions | 45
+➕ تکمیلی. در مصاحبه‌های کاری داده خیلی پرسیده می‌شود.
+
+# مشکل GROUP BY
+`GROUP BY` سطرها را **جمع می‌کند** و جزئیات از دست می‌رود. اگر بخواهیم **کنار هر دانشجو** میانگین دانشکده‌اش را ببینیم، تابع پنجره‌ای:
+
+```sql
+SELECT Sname, Clgno, Avg,
+       AVG(Avg) OVER (PARTITION BY Clgno) AS clg_avg
+FROM STUD
+ORDER BY Clgno, Avg DESC;
+```
+```out
+| Sname | Clgno | Avg | clg_avg |
+| Sahar | 1 | 16.4 | 13.95 |
+| Omid | 1 | 11.5 | 13.95 |
+| Laleh | 2 | 17 | 13.25 |
+| Pouya | 2 | 9.5 | 13.25 |
+| Arman | 3 | 13.2 | 13.2 |
+| Nika | 4 | 18.25 | 16.5833 |
+| Arman | 4 | 17.5 | 16.5833 |
+| Kian | 4 | 14 | 16.5833 |
+| Dina | 4 | NULL | 16.5833 |
+| Bahar | 5 | 15.75 | 15.75 |
+(10 rows)
+```
+
+- `OVER (…)` تابع را پنجره‌ای می‌کند: سطرها **می‌مانند**.
+- `PARTITION BY Clgno`: پنجره‌ی هر سطر، سطرهای هم‌دانشکده‌اش است.
+- `OVER ()` خالی یعنی کل جدول.
+
+# رتبه
+```sql
+SELECT Sname, Score,
+       ROW_NUMBER() OVER (ORDER BY Score DESC) AS rn,
+       RANK()       OVER (ORDER BY Score DESC) AS rk,
+       DENSE_RANK() OVER (ORDER BY Score DESC) AS dr
+FROM (SELECT 'Ava' AS Sname, 18 AS Score UNION ALL SELECT 'Ben', 17
+      UNION ALL SELECT 'Cam', 17 UNION ALL SELECT 'Dan', 15);
+```
+```out
+| Sname | Score | rn | rk | dr |
+| Ava | 18 | 1 | 1 | 1 |
+| Ben | 17 | 2 | 2 | 2 |
+| Cam | 17 | 3 | 2 | 2 |
+| Dan | 15 | 4 | 4 | 3 |
+(4 rows)
+```
+
+فرقشان در **تساوی** است:
+- `ROW_NUMBER`: ۱، ۲، ۳، ۴ (در تساوی یکی دلخواه جلو می‌افتد)
+- `RANK`: ۱، ۲، ۲، **۴** (بعد از تساوی جا می‌اندازد، مثل مسابقه)
+- `DENSE_RANK`: ۱، ۲، ۲، **۳**
+
+# نفرات برتر هر گروه
+سؤال معروف: «دو دانشجوی برتر هر دانشکده». تابع پنجره‌ای در `WHERE` مجاز نیست (بعد از WHERE حساب می‌شود)، پس اول در یک گام می‌سازیم:
+
+```sql
+WITH ranked AS (
+  SELECT Clgno, Sname, Avg,
+         ROW_NUMBER() OVER (PARTITION BY Clgno ORDER BY Avg DESC) AS rn
+  FROM STUD
+  WHERE Avg IS NOT NULL
+)
+SELECT Clgno, Sname, Avg
+FROM ranked
+WHERE rn <= 2;
+```
+```out
+| Clgno | Sname | Avg |
+| 1 | Sahar | 16.4 |
+| 1 | Omid | 11.5 |
+| 2 | Laleh | 17 |
+| 2 | Pouya | 9.5 |
+| 3 | Arman | 13.2 |
+| 4 | Nika | 18.25 |
+| 4 | Arman | 17.5 |
+| 5 | Bahar | 15.75 |
+(8 rows)
+```
+
+# جمع انباشته و سطر قبلی
+با `ORDER BY` داخل `OVER`، جمع از اول تا همین سطر حساب می‌شود. `LAG` مقدار سطر **قبلی** و `LEAD` بعدی را می‌دهد.
+
+```sql
+WITH sales(day, amount) AS (VALUES (1, 50), (2, 80), (3, 30), (4, 90))
+SELECT day, amount,
+       SUM(amount) OVER (ORDER BY day) AS running,
+       amount - LAG(amount) OVER (ORDER BY day) AS change
+FROM sales;
+```
+```out
+| day | amount | running | change |
+| 1 | 50 | 50 | NULL |
+| 2 | 80 | 130 | 30 |
+| 3 | 30 | 160 | -50 |
+| 4 | 90 | 250 | 60 |
+(4 rows)
+```
+
+روز اول قبلی ندارد، پس `change` تهی است.
+
+@en
+A window function calculates a value from many rows but keeps every row. PARTITION BY divides the rows into groups and ORDER BY inside OVER gives the order. ROW_NUMBER, RANK and DENSE_RANK are different only when values are equal. To find the top rows of each group, number them in a WITH step and then filter. SUM with ORDER BY gives a running total; LAG reads the previous row.
+
+@terms
+window function | تابع پنجره‌ای | /ˈwɪndəʊ ˈfʌŋkʃn/ | a function over related rows
+partition | بخش کردن | /pɑːˈtɪʃn/ | to divide into groups
+rank | رتبه | /ræŋk/ | the position in an order
+running total | جمع انباشته | /ˈrʌnɪŋ ˈtəʊtl/ | the sum up to this row
+tie | تساوی | /taɪ/ | equal values
+
+@quiz
+? بعد از `AVG(x) OVER (PARTITION BY g)` تعداد سطرها:
+* همان می‌ماند
+- برابر تعداد گروه‌ها می‌شود
+- یک می‌شود
+! فرق اصلی با GROUP BY.
+? نمره‌ها ۲۰، ۲۰، ۱۸. `RANK` نفر سوم؟
+= 3
+! ۱، ۱، ۳.
+? و `DENSE_RANK` او؟
+= 2
+! ۱، ۱، ۲.
+? چرا `WHERE rn <= 2` را مستقیم کنار ROW_NUMBER نمی‌نویسیم؟
+* چون پنجره بعد از WHERE حساب می‌شود
+- چون rn عدد نیست
+- چون خیلی کند است
+! پس در WITH یا زیرپرسش.
+? مقدار سطر قبلی را کدام می‌دهد؟
+- LEAD
+* LAG
+- FIRST
+! lag یعنی عقب ماندن.
+? جمع انباشته‌ی ۵، ۱۰، ۲۰ در سطر سوم؟
+= 35
+! ۵ + ۱۰ + ۲۰.
+~ 5+10+20
+
+@db sql c1 | رتبه در درس
+شماره‌ی درس، شماره‌ی دانشجو، نمره و `RANK` او **در همان درس** (بالاترین نمره = ۱). فقط نمره‌دارها.
+--- start
+SELECT Cno, Sno, Score,
+FROM SEC
+--- hint
+`RANK() OVER (PARTITION BY Cno ORDER BY Score DESC)`.
+--- sol
+SELECT Cno, Sno, Score, RANK() OVER (PARTITION BY Cno ORDER BY Score DESC) AS rk
+FROM SEC
+WHERE Score IS NOT NULL;
+@db sql c2 | شاگرد اول هر درس
+نام درس، نام دانشجو و نمره‌ی **بالاترین** نمره‌ی هر درس (در تساوی همه بیایند).
+--- start
+WITH r AS (
+  SELECT Cno, Sno, Score
+  FROM SEC
+)
+SELECT Cname, Sname, Score
+--- hint
+RANK در گام اول، `WHERE rk = 1` در آخر، با دو JOIN.
+--- sol
+WITH r AS (
+  SELECT Cno, Sno, Score, RANK() OVER (PARTITION BY Cno ORDER BY Score DESC) AS rk
+  FROM SEC
+  WHERE Score IS NOT NULL
+)
+SELECT Cname, Sname, Score
+FROM r
+JOIN CRS ON CRS.Cno = r.Cno
+JOIN STUD ON STUD.Sno = r.Sno
+WHERE rk = 1;
+@db sql c3 | فاصله از میانگین
+نام، معدل و «معدل منهای میانگین دانشکده‌ی خودش» برای دانشجوهای معدل‌دار، با تابع پنجره‌ای.
+--- start
+SELECT Sname, Avg
+FROM STUD
+--- test
+uses OVER
+--- hint
+`Avg - AVG(Avg) OVER (PARTITION BY Clgno)`.
+--- sol
+SELECT Sname, Avg, Avg - AVG(Avg) OVER (PARTITION BY Clgno) AS diff
+FROM STUD
+WHERE Avg IS NOT NULL;
+
+@@ db43 | db | ایندکس و سرعت | Indexes and speed | 35
+➕ تکمیلی
+
+# کتاب بدون فهرست
+برای پیدا کردن یک کلمه در کتابی بدون فهرست، باید **همه‌ی** صفحه‌ها را بخوانی. **ایندکس** فهرست آخر کتاب است: مرتب، با شماره‌ی صفحه.
+
+بیشتر ایندکس‌ها **B-tree** هستند: درختی پهن و کوتاه که در هر گام بخش بزرگی را کنار می‌گذارد. در یک میلیون سطر، به‌جای یک میلیون بررسی، حدود سه چهار گام روی دیسک.
+
+```dia هر گام یک شاخه را انتخاب می‌کند: جستجوی ۴۷ | 360 200
+n r rect 180 30 30,60
+n a rect 65 100 10,20
+n b rect 180 100 40,50
+n c rect 295 100 70,80
+n x box 105 170 31..39
+n y box 180 170 41..49
+n z box 255 170 51..59
+e r a -
+e r b >
+e r c -
+e b x -
+e b y >
+e b z -
+```
+
+# ببین چه می‌کند
+`EXPLAIN QUERY PLAN` نقشه‌ی اجرا را نشان می‌دهد بدون اینکه پرسش را اجرا کند:
+
+```sql
+EXPLAIN QUERY PLAN SELECT * FROM SEC WHERE Term = 4041;
+CREATE INDEX idx_term ON SEC (Term);
+EXPLAIN QUERY PLAN SELECT * FROM SEC WHERE Term = 4041;
+```
+```out
+| plan |
+| SCAN SEC |
+(1 row)
+CREATE: OK
+| plan |
+| SEARCH SEC USING INDEX idx_term (Term=?) |
+(1 row)
+```
+
+- `SCAN`: خواندن همه‌ی جدول.
+- `SEARCH … USING INDEX`: رفتن مستقیم با ایندکس.
+
+(در PostgreSQL و MySQL دستورش `EXPLAIN` است.)
+
+# کلید اصلی خودش ایندکس دارد
+```sql
+EXPLAIN QUERY PLAN SELECT * FROM STUD WHERE Sno = 1004;
+```
+```out
+| plan |
+| SEARCH STUD USING INTEGER PRIMARY KEY (rowid=?) |
+(1 row)
+```
+
+`PRIMARY KEY` و `UNIQUE` ایندکس خودکار دارند، چون بدون آن بررسی یکتایی کند می‌شد. ولی **کلید خارجی** در بیشتر پایگاه‌ها ایندکس خودکار **ندارد**؛ معمولاً خودت بساز، چون در پیوندها زیاد استفاده می‌شود.
+
+# ایندکس چندستونی
+ترتیب مهم است: `(Pname, Score)` مثل دفتر تلفن بر اساس «فامیل، بعد نام» است. برای جستجوی Pname تنها هم کمک می‌کند، برای Score تنها نه:
+
+```sql
+CREATE INDEX idx_ps ON SEC (Pname, Score);
+EXPLAIN QUERY PLAN SELECT * FROM SEC WHERE Pname = 'Azad' AND Score > 17;
+EXPLAIN QUERY PLAN SELECT * FROM SEC WHERE Score > 17;
+```
+```out
+CREATE: OK
+| plan |
+| SEARCH SEC USING INDEX idx_ps (Pname=? AND Score>?) |
+(1 row)
+| plan |
+| SCAN SEC |
+(1 row)
+```
+
+# وقتی ایندکس استفاده نمی‌شود
+ستون داخل تابع یا حساب باشد، فهرست مرتب به درد نمی‌خورد:
+
+```sql
+CREATE INDEX idx_term ON SEC (Term);
+EXPLAIN QUERY PLAN SELECT * FROM SEC WHERE Term + 0 = 4041;
+```
+```out
+CREATE: OK
+| plan |
+| SCAN SEC |
+(1 row)
+```
+
+`LIKE '%an'` هم همین‌طور: وقتی اول کلمه را نمی‌دانی، ترتیب الفبایی کمکی نمی‌کند.
+
+# هزینه‌ی ایندکس
+- جا می‌گیرد.
+- هر `INSERT`، `UPDATE` و `DELETE` باید ایندکس‌ها را هم درست کند، پس **نوشتن کندتر** می‌شود.
+
+بساز برای: ستون‌هایی که زیاد در `WHERE`، `JOIN` و `ORDER BY` می‌آیند و مقدارهای متنوع دارند. نساز برای: جدول‌های کوچک یا ستونی با دو سه مقدار.
+
+@en
+An index is like the index of a book: a sorted list that points to the rows. With it the DBMS can search instead of scanning the whole table. Primary keys and UNIQUE columns get an index automatically; foreign keys usually do not. In an index on two columns the order matters. Indexes make reading faster but writing slower, so create them only where they help. EXPLAIN shows the plan.
+
+@terms
+index | ایندکس، نمایه | /ˈɪndeks/ | a sorted structure for fast search
+scan | خواندن همه | /skæn/ | reading every row
+query plan | نقشه‌ی اجرای پرسش | /ˈkwɪəri plæn/ | how the DBMS will run a query
+trade-off | بده‌بستان | /ˈtreɪd ɒf/ | gaining one thing and losing another
+
+@quiz
+? `SCAN SEC` یعنی:
+* همه‌ی سطرها خوانده می‌شوند
+- از ایندکس استفاده می‌شود
+- جدول خالی است
+! کند برای جدول بزرگ.
+? ایندکس کدام را کندتر می‌کند؟
+- SELECT با WHERE
+* INSERT
+- JOIN
+! ایندکس هم باید به‌روز شود.
+? ایندکس `(City, Avg)` برای کدام کمک می‌کند؟
+* `WHERE City = 'Tehran'`
+- `WHERE Avg > 15`
+- هیچ‌کدام
+! ستون اول لازم است.
+? کدام ایندکس خودکار دارد؟
+* کلید اصلی
+- هر ستون
+- هر کلید خارجی، در همه‌ی پایگاه‌ها
+! برای بررسی یکتایی.
+? چرا `WHERE UPPER(Sname) = 'ARMAN'` از ایندکس معمولی Sname استفاده نمی‌کند؟
+- چون متن است
+* چون ستون داخل تابع است
+- چون حروف بزرگ است
+! ایندکس روی خود Sname مرتب است نه UPPER آن. (می‌شود ایندکس روی عبارت ساخت.)
+
+@db sql c1 | ایندکس بساز
+ایندکسی به نام `idx_city` روی ستون `City` جدول `STUD` بساز، و بعد نقشه‌ی اجرای `SELECT * FROM STUD WHERE City = 'Tabriz'` را نشان بده.
+--- start
+EXPLAIN QUERY PLAN SELECT * FROM STUD WHERE City = 'Tabriz';
+--- hint
+`CREATE INDEX نام ON جدول (ستون);` و بعد EXPLAIN.
+--- sol
+CREATE INDEX idx_city ON STUD (City);
+EXPLAIN QUERY PLAN SELECT * FROM STUD WHERE City = 'Tabriz';
+
+@@ db44 | db | تراکنش در عمل: COMMIT و ROLLBACK | Transactions in practice | 40
+➕ تکمیلی. فصل ۱ تراکنش را تعریف کرد؛ اینجا واقعاً اجرا می‌کنیم.
+
+# پشیمان شدن با ROLLBACK
+```sql
+BEGIN;
+DELETE FROM SEC;
+SELECT COUNT(*) FROM SEC;
+ROLLBACK;
+SELECT COUNT(*) FROM SEC;
+```
+```out
+BEGIN: OK
+DELETE: 18 rows
+| COUNT(*) |
+| 0 |
+(1 row)
+ROLLBACK: OK
+| COUNT(*) |
+| 18 |
+(1 row)
+```
+
+همه پاک شد، بعد همه برگشت. تا قبل از `COMMIT` هیچ چیز قطعی نیست؛ بعد از `COMMIT` دیگر `ROLLBACK` کاری نمی‌کند.
+
+:::tip عادت نجات‌بخش
+قبل از `UPDATE` یا `DELETE` مهم: `BEGIN;`، دستور، یک `SELECT` برای دیدن نتیجه، و بعد COMMIT یا ROLLBACK.
+:::
+
+اگر BEGIN ننویسی، هر دستور خودش یک تراکنش است و فوری قطعی می‌شود (**autocommit**).
+
+# انتقال پول
+```sql blank
+CREATE TABLE ACCOUNT (Id INTEGER PRIMARY KEY, Owner TEXT, Balance INTEGER CHECK (Balance >= 0));
+INSERT INTO ACCOUNT VALUES (1, 'Mina', 100), (2, 'Joe', 20);
+BEGIN;
+UPDATE ACCOUNT SET Balance = Balance - 30 WHERE Id = 1;
+UPDATE ACCOUNT SET Balance = Balance + 30 WHERE Id = 2;
+COMMIT;
+SELECT * FROM ACCOUNT;
+```
+```out
+CREATE: OK
+INSERT: 2 rows
+BEGIN: OK
+UPDATE: 1 row
+UPDATE: 1 row
+COMMIT: OK
+| Id | Owner | Balance |
+| 1 | Mina | 70 |
+| 2 | Joe | 50 |
+(2 rows)
+```
+
+اگر موجودی کافی نباشد، `CHECK` جلوی دستور اول را می‌گیرد. برنامه باید همان لحظه `ROLLBACK` کند تا دومی هم انجام نشود:
+
+```sql blank err
+CREATE TABLE ACCOUNT (Id INTEGER PRIMARY KEY, Owner TEXT, Balance INTEGER CHECK (Balance >= 0));
+INSERT INTO ACCOUNT VALUES (1, 'Mina', 100), (2, 'Joe', 20);
+BEGIN;
+UPDATE ACCOUNT SET Balance = Balance - 500 WHERE Id = 1;
+UPDATE ACCOUNT SET Balance = Balance + 500 WHERE Id = 2;
+COMMIT;
+```
+```out
+CREATE: OK
+INSERT: 2 rows
+BEGIN: OK
+CHECK constraint failed: Balance >= 0
+```
+
+# SAVEPOINT: برگشت تا وسط
+```sql
+BEGIN;
+UPDATE STUD SET City = 'Rey' WHERE Sno = 1001;
+SAVEPOINT step1;
+UPDATE STUD SET City = 'Rey';
+ROLLBACK TO step1;
+COMMIT;
+SELECT COUNT(*) FROM STUD WHERE City = 'Rey';
+```
+```out
+BEGIN: OK
+UPDATE: 1 row
+SAVEPOINT: OK
+UPDATE: 10 rows
+ROLLBACK: OK
+COMMIT: OK
+| COUNT(*) |
+| 1 |
+(1 row)
+```
+
+کار اول ماند و فقط کار دوم برگشت.
+
+# چند نفر هم‌زمان: سطح‌های انزوا
+در فصل ۱ دیدیم اجرای هم‌روند چه دردسرهایی دارد. SQL چهار **سطح انزوا** دارد؛ هر چه بالاتر، امن‌تر و کندتر:
+
+| سطح | خواندن کثیف | خواندن تکرارناپذیر | سطر شبح |
+| READ UNCOMMITTED | ممکن | ممکن | ممکن |
+| READ COMMITTED | نه | ممکن | ممکن |
+| REPEATABLE READ | نه | نه | ممکن |
+| SERIALIZABLE | نه | نه | نه |
+
+- **خواندن کثیف (dirty read):** دیدن داده‌ای که دیگری هنوز commit نکرده.
+- **تکرارناپذیر:** دو بار خواندن **یک سطر** و دیدن دو مقدار.
+- **شبح (phantom):** دو بار یک پرسش و ظاهر شدن **سطرهای تازه**.
+
+پیش‌فرض PostgreSQL و Oracle سطح `READ COMMITTED` است و MySQL (InnoDB) `REPEATABLE READ`.
+
+**بن‌بست (deadlock):** تراکنش ۱ سطر A را قفل کرده و منتظر B است؛ تراکنش ۲ برعکس. هیچ‌کدام جلو نمی‌رود. DBMS یکی را rollback می‌کند و برنامه باید دوباره امتحانش کند. پیشگیری: همه جدول‌ها و سطرها را به **یک ترتیب** قفل کنند.
+
+@en
+BEGIN starts a transaction, COMMIT makes the changes final and ROLLBACK cancels them. A SAVEPOINT lets you cancel only a part. Without BEGIN every command is its own transaction. SQL has four isolation levels; higher levels are safer but slower. A deadlock happens when two transactions wait for each other, and the DBMS cancels one of them.
+
+@terms
+commit | قطعی کردن | /kəˈmɪt/ | to make changes final
+rollback | برگرداندن | /ˈrəʊlbæk/ | to cancel changes
+isolation level | سطح انزوا | /ˌaɪsəˈleɪʃn ˈlevl/ | how separate transactions are
+dirty read | خواندن کثیف | /ˈdɜːti riːd/ | reading uncommitted data
+deadlock | بن‌بست | /ˈdedlɒk/ | two transactions waiting for each other
+autocommit | قطعی‌شدن خودکار | /ˈɔːtəʊ kəˈmɪt/ | each command is final at once
+
+@quiz
+? بعد از COMMIT، دستور ROLLBACK:
+- همه را برمی‌گرداند
+* دیگر آن تغییرها را برنمی‌گرداند
+- نصف را برمی‌گرداند
+! پایایی (D در ACID).
+? برای برگشت فقط تا وسط:
+* SAVEPOINT
+- COMMIT
+- CHECK
+! `ROLLBACK TO name`.
+? کدام سطح همه‌ی مشکل‌ها را می‌بندد؟
+- READ COMMITTED
+* SERIALIZABLE
+- READ UNCOMMITTED
+! ولی کندترین است.
+? دو بار `COUNT(*)` می‌گیری و بار دوم یک سطر بیشتر است:
+- خواندن کثیف
+* شبح
+- بن‌بست
+! سطر تازه ظاهر شده.
+? DBMS با بن‌بست چه می‌کند؟
+* یکی از تراکنش‌ها را برمی‌گرداند
+- هر دو را commit می‌کند
+- صبر می‌کند تا برق برود
+! و برنامه باید دوباره تلاش کند.
+
+@db sql c1 | نجات بده
+در این تراکنش اشتباهی همه‌ی معدل‌ها صفر شد. با `SAVEPOINT` کاری کن که فقط تغییر **اول** (شهر دانشجوی 1003 به Karaj) بماند.
+--- start
+BEGIN;
+UPDATE STUD SET City = 'Karaj' WHERE Sno = 1003;
+UPDATE STUD SET Avg = 0;
+COMMIT;
+--- test
+uses SAVEPOINT
+? SELECT Sno, City, Avg FROM STUD ORDER BY Sno
+--- hint
+بین دو UPDATE یک SAVEPOINT بگذار و قبل از COMMIT به آن برگرد.
+--- sol
+BEGIN;
+UPDATE STUD SET City = 'Karaj' WHERE Sno = 1003;
+SAVEPOINT ok;
+UPDATE STUD SET Avg = 0;
+ROLLBACK TO ok;
+COMMIT;
+@db sql c2 | انتقال ظرفیت
+در یک تراکنش: یک واحد از درس 101 کم کن و به درس 102 اضافه کن، و قطعی‌اش کن.
+--- start
+UPDATE CRS SET Unit = Unit - 1 WHERE Cno = 101;
+--- test
+uses BEGIN
+uses COMMIT
+? SELECT Cno, Unit FROM CRS ORDER BY Cno
+--- hint
+BEGIN، دو UPDATE، COMMIT.
+--- sol
+BEGIN;
+UPDATE CRS SET Unit = Unit - 1 WHERE Cno = 101;
+UPDATE CRS SET Unit = Unit + 1 WHERE Cno = 102;
+COMMIT;
+
+@@ db45 | db | پایتون و پایگاه داده | Python and databases | 50
+➕ تکمیلی. اگر پایتون بلد نیستی، اول گام ۱ بخش کامپیوتر را بخوان؛ این درس را می‌توانی برای بعد بگذاری.
+
+# وصل شدن
+پایتون کتابخانه‌ی `sqlite3` را همراه خودش دارد. چهار قدم: **وصل شو، اجرا کن، بگیر، ببند.**
+
+```py
+import sqlite3
+con = sqlite3.connect(":memory:")
+con.execute("CREATE TABLE book (id INTEGER PRIMARY KEY, title TEXT, price REAL)")
+con.execute("INSERT INTO book (title, price) VALUES ('Rivers', 12.5)")
+con.commit()
+for row in con.execute("SELECT * FROM book"):
+    print(row)
+con.close()
+```
+```out
+(1, 'Rivers', 12.5)
+```
+
+- `":memory:"` پایگاه موقت در حافظه است. با `"shop.db"` یک **فایل** ساخته می‌شود و می‌ماند.
+- هر سطر یک `tuple` است.
+- بدون `commit()` تغییرها در فایل نمی‌مانند.
+
+# گرفتن نتیجه
+برای تمرین، `connect()` از ماژول `db` همین دفتر، دانشگاه نمونه را می‌دهد:
+
+```py
+from db import connect
+con = connect()
+print(con.execute("SELECT COUNT(*) FROM STUD").fetchone())
+rows = con.execute("SELECT Sname, Avg FROM STUD WHERE Clgno = 1").fetchall()
+print(rows)
+names = [name for (name, avg) in rows]
+print(names)
+```
+```out
+(10,)
+[('Sahar', 16.4), ('Omid', 11.5)]
+['Sahar', 'Omid']
+```
+
+- `fetchone()`: یک سطر، یا `None` اگر سطری نباشد.
+- `fetchall()`: فهرست همه.
+- `NULL` در پایتون `None` می‌شود.
+
+# مهم‌ترین قانون: پارامتر، نه چسباندن متن
+مقدار کاربر را **هرگز** با f-string داخل SQL نگذار:
+
+```py
+from db import connect
+con = connect()
+
+def find_bad(name):
+    return con.execute(f"SELECT Sno, Sname FROM STUD WHERE Sname = '{name}'").fetchall()
+
+def find_good(name):
+    return con.execute("SELECT Sno, Sname FROM STUD WHERE Sname = ?", (name,)).fetchall()
+
+evil = "x' OR '1'='1"
+print(find_good("Nika"))
+print(len(find_bad(evil)))
+print(len(find_good(evil)))
+```
+```out
+[(1002, 'Nika')]
+10
+0
+```
+
+ورودی «بدجنس» در نسخه‌ی بد شرط را عوض کرد و **همه‌ی** دانشجوها لو رفتند. به این حمله **SQL injection** می‌گویند و هنوز از رایج‌ترین مشکل‌های امنیتی است. با `?` مقدار همیشه فقط **داده** است، نه دستور.
+
+:::warn ویرگول تاپل یک‌عضوی
+`(name,)` ویرگول دارد. `(name)` فقط همان متن است و خطا می‌گیری.
+:::
+
+# چند سطر و تراکنش
+`executemany` فهرستی را درج می‌کند. `with con:` یک تراکنش است: اگر همه خوب بود commit، اگر خطایی آمد rollback:
+
+```py
+import sqlite3
+con = sqlite3.connect(":memory:")
+con.execute("CREATE TABLE account (id INTEGER PRIMARY KEY, balance INTEGER CHECK (balance >= 0))")
+with con:
+    con.executemany("INSERT INTO account VALUES (?, ?)", [(1, 100), (2, 20)])
+
+def transfer(a, b, amount):
+    try:
+        with con:
+            con.execute("UPDATE account SET balance = balance + ? WHERE id = ?", (amount, b))
+            con.execute("UPDATE account SET balance = balance - ? WHERE id = ?", (amount, a))
+        return "done"
+    except sqlite3.IntegrityError as e:
+        return f"cancelled: {e}"
+
+print(transfer(1, 2, 30))
+print(transfer(1, 2, 500))
+print(con.execute("SELECT * FROM account").fetchall())
+```
+```out
+done
+cancelled: CHECK constraint failed: balance >= 0
+[(1, 70), (2, 50)]
+```
+
+در انتقال دوم اول ۵۰۰ به حساب ۲ رفت، بعد کم کردن از حساب ۱ رد شد و `with` **هر دو** را برگرداند.
+
+# SQL حساب کند یا پایتون؟
+```py
+from db import connect
+con = connect()
+q = "SELECT Clgno, ROUND(AVG(Avg), 2) FROM STUD GROUP BY Clgno"
+print(dict(con.execute(q).fetchall()))
+```
+```out
+{1: 13.95, 2: 13.25, 3: 13.2, 4: 16.58, 5: 15.75}
+```
+
+فیلتر، جمع و پیوند را به **SQL** بسپار؛ به‌جای آوردن یک میلیون سطر به پایتون، فقط جواب می‌آید. پایتون برای نمایش، منطق برنامه و یادگیری ماشین.
+
+# پایگاه‌های دیگر و ORM
+برای PostgreSQL کتابخانه‌ی `psycopg` و برای MySQL مثلاً `mysql-connector-python` هست. شکل کار همین است (استاندارد DB-API)، فقط علامت پارامتر `%s` است نه `?`. **ORM** مثل SQLAlchemy جدول‌ها را به کلاس پایتون تبدیل می‌کند؛ ولی برای خوب استفاده کردنش باید همین SQL را بلد باشی.
+
+@en
+Python can talk to a database with the sqlite3 module: connect, execute, fetch and commit. Never put user input into the SQL text; pass it as a parameter with ?. This stops SQL injection. "with con:" makes a transaction: commit if everything is fine, rollback if there is an error. Let the database filter and add, and use Python for the rest.
+
+@terms
+connection | اتصال | /kəˈnekʃn/ | the link to a database
+fetch | گرفتن نتیجه | /fetʃ/ | to get the rows
+parameter | پارامتر | /pəˈræmɪtə/ | a value sent separately from the SQL
+SQL injection | تزریق SQL | /ɪnˈdʒekʃn/ | an attack that puts SQL into the input
+ORM | نگاشت جدول به کلاس | /ˌəʊ ɑːr ˈem/ | a tool that maps tables to classes
+
+@quiz
+? کدام امن است؟
+- `con.execute(f"... WHERE id = {x}")`
+* `con.execute("... WHERE id = ?", (x,))`
+- `con.execute("... WHERE id = " + x)`
+! مقدار جدا فرستاده می‌شود.
+? `fetchone()` وقتی سطری نیست:
+- خطا
+* None
+- لیست خالی
+! پس قبل از `[0]` بررسی کن.
+? اگر داخل `with con:` خطا بیاید:
+* rollback می‌شود
+- commit می‌شود
+- پایگاه حذف می‌شود
+! و خود خطا هم بالا می‌رود تا آن را بگیری.
+? `NULL` در پایتون:
+= None
+! نه صفر و نه متن خالی.
+? میانگین فروش یک میلیون سطر را بهتر است کجا حساب کنی؟
+* در SQL با AVG
+- در پایتون بعد از fetchall
+- فرقی ندارد
+! فقط یک عدد جابه‌جا می‌شود.
+
+@code c1 | جستجو با شهر
+تابع `students(con, city)` بنویس که فهرست نام دانشجوهای آن شهر را به ترتیب `Sno` برگرداند (فهرست متن، نه تاپل). با پارامتر.
+--- start
+def students(con, city):
+    return []
+--- test
+from db import connect
+ns["con"] = connect()
+t('students(con, "Tehran")', ["Arman", "Omid", "Bahar"])
+t('students(con, "Paris")', [])
+t('''students(con, "x' OR '1'='1")''', [])
+ns["con"] = connect(2)
+want = [r[0] for r in ns["con"].execute("SELECT Sname FROM STUD WHERE City='Shiraz' ORDER BY Sno")]
+t('students(con, "Shiraz")', want)
+--- hint
+`rows = con.execute("SELECT Sname FROM STUD WHERE City = ? ORDER BY Sno", (city,))` و بعد `[r[0] for r in rows]`.
+--- sol
+def students(con, city):
+    rows = con.execute("SELECT Sname FROM STUD WHERE City = ? ORDER BY Sno", (city,))
+    return [r[0] for r in rows]
+@code c2 | معدل ترم
+تابع `gpa(con, sno, term)` بنویس که معدل وزن‌دار را با دو رقم اعشار برگرداند؛ اگر دانشجو در آن ترم نمره‌ای ندارد، `None`.
+--- start
+def gpa(con, sno, term):
+    pass
+--- test
+from db import connect
+ns["con"] = connect()
+t("gpa(con, 1001, 4041)", 17.43)
+t("gpa(con, 1002, 4042)", 20.0)
+t("gpa(con, 1010, 4042)", None)
+t("gpa(con, 9999, 4041)", None)
+--- hint
+`SUM(Unit * Score) / SUM(Unit)` با `Score IS NOT NULL`. روی گروه خالی، SUM تهی می‌دهد و در پایتون None است؛ قبل از `round` بررسی‌اش کن.
+--- sol
+def gpa(con, sno, term):
+    q = """SELECT SUM(Unit * Score) / SUM(Unit)
+           FROM SEC JOIN CRS ON CRS.Cno = SEC.Cno
+           WHERE Sno = ? AND Term = ? AND Score IS NOT NULL"""
+    value = con.execute(q, (sno, term)).fetchone()[0]
+    return None if value is None else round(value, 2)
+
+@@ db46 | db | NoSQL: آشنایی | A short introduction to NoSQL | 30
+➕ تکمیلی
+
+# چرا چیز دیگری؟
+پایگاه رابطه‌ای برای بیشتر کارها بهترین انتخاب است. ولی گاهی:
+- شکل داده مدام عوض می‌شود یا تودرتوست،
+- حجم آن‌قدر زیاد است که باید روی ده‌ها سرور **پخش** شود،
+- فقط به خواندن خیلی سریع با یک کلید نیاز داری.
+
+**NoSQL** یعنی «نه فقط SQL»: خانواده‌ای از پایگاه‌های غیررابطه‌ای.
+
+# چهار خانواده
+| نوع | داده چه شکلی است؟ | نمونه | برای |
+| کلید-مقدار | کلید ← مقدار | Redis | حافظه‌ی موقت (cache)، نشست کاربر |
+| سندی | سندهای شبیه JSON | MongoDB | محتوا، کاتالوگ |
+| ستون‌خانواده | سطرهای خیلی پهن، پخش روی سرورها | Cassandra | رویداد و لاگ حجیم |
+| گراف | گره و یال | Neo4j | شبکه‌ی اجتماعی، پیشنهاد دوست |
+
+و خانواده‌ی تازه‌تر **پایگاه برداری** (مثل pgvector، افزونه‌ی PostgreSQL): متن و تصویر را به بردار تبدیل می‌کنند و **شبیه‌ترین‌ها** را پیدا می‌کند؛ پایه‌ی جستجوی معنایی در برنامه‌های هوش مصنوعی. در گام ۶ نقشه‌ی راه به آن می‌رسی.
+
+# یک سند به‌جای سه جدول
+```py
+import json
+student = {
+    "sno": 1001,
+    "name": "Arman",
+    "courses": [
+        {"name": "Databases", "score": 18},
+        {"name": "Programming", "score": 17},
+    ],
+}
+print(json.dumps(student, indent=2))
+print(sum(c["score"] for c in student["courses"]) / len(student["courses"]))
+```
+```out
+{
+  "sno": 1001,
+  "name": "Arman",
+  "courses": [
+    {
+      "name": "Databases",
+      "score": 18
+    },
+    {
+      "name": "Programming",
+      "score": 17
+    }
+  ]
+}
+17.5
+```
+
+- **خوبی:** همه‌ی اطلاعات یک دانشجو با یک خواندن می‌آید، بدون پیوند.
+- **بدی:** نام درس در سند **هر** دانشجو تکرار شده: همان افزونگی فصل ۷! نام درس عوض شود، باید همه‌ی سندها را بگردی.
+
+پس نرمال‌سازی و سندی دو سر یک بده‌بستان‌اند: **نوشتن ساده و سازگار** در برابر **خواندن سریع**.
+
+# CAP و BASE
+وقتی داده روی چند سرور پخش است و ارتباط بینشان **قطع** می‌شود (P)، باید انتخاب کنی:
+- **C، سازگاری:** همه همان آخرین مقدار را ببینند، حتی اگر بعضی درخواست‌ها رد شوند. برای بانک.
+- **A، دسترس‌پذیری:** همیشه جواب بده، حتی اگر کمی قدیمی باشد. برای تعداد لایک.
+
+بعضی NoSQLها به‌جای ACID سراغ **سازگاری نهایی** (eventual consistency) می‌روند: کمی بعد همه یکی می‌شوند. ولی این قانون کلی نیست؛ مثلاً MongoDB هم تراکنش چندسندی ACID دارد.
+
+# چه انتخاب کنم؟
+- شک داری؟ **رابطه‌ای** (PostgreSQL). حتی ستون JSON هم دارد.
+- رابطه‌های زیاد، گزارش، پول: رابطه‌ای.
+- کش و شمارنده‌ی سریع: Redis کنار پایگاه اصلی.
+- خیلی از سیستم‌های واقعی **چند نوع** را با هم دارند.
+
+@en
+NoSQL means "not only SQL": key-value, document, wide-column and graph databases. A document keeps everything about one thing together, so reading is fast, but data may be repeated. When the network between servers fails, a distributed system must choose between consistency and availability; this is the CAP theorem. If you are not sure, start with a relational database such as PostgreSQL.
+
+@terms
+document database | پایگاه سندی | /ˈdɒkjumənt/ | stores JSON-like documents
+key-value store | انبار کلید-مقدار | /kiː ˈvæljuː/ | finds a value by its key
+cache | حافظه‌ی موقت سریع | /kæʃ/ | a fast copy of data
+distributed | پخش روی چند سرور | /dɪˈstrɪbjuːtɪd/ | on many computers
+availability | دسترس‌پذیری | /əˌveɪləˈbɪləti/ | always giving an answer
+eventual consistency | سازگاری نهایی | /ɪˈventʃuəl/ | all copies agree after some time
+
+@quiz
+? Redis بیشتر چه نوعی است؟
+* کلید-مقدار
+- گراف
+- رابطه‌ای
+! خیلی سریع، معمولاً در حافظه.
+? «دوستِ دوست‌هایم که به این گروه علاقه دارند» به کدام می‌خورد؟
+- کلید-مقدار
+* گراف
+- ستون‌خانواده
+! پیمایش رابطه‌ها.
+? عیب اصلی گذاشتن نام درس داخل سند هر دانشجو؟
+- نمی‌شود خواند
+* افزونگی و ناهنجاری به‌روزرسانی
+- NULL می‌شود
+! همان مشکل جدول نرمال‌نشده.
+? در CAP، وقتی ارتباط سرورها قطع است بانک معمولاً کدام را نگه می‌دارد؟
+* سازگاری
+- دسترس‌پذیری
+- هیچ‌کدام
+! موجودی غلط بدتر از «بعداً تلاش کنید» است.
+? برای پروژه‌ی تازه‌ای که مطمئن نیستی:
+* رابطه‌ای
+- گراف
+- همه با هم
+! انعطاف و امنیت داده‌ی بیشتر.
+
+@@ dbp1 | proj | پروژه‌ی پایانی: پایگاه داده‌ی یک درمانگاه | Final project: a clinic database | 180
+# مأموریت
+همه‌ی فصل‌ها را در یک پروژه کنار هم بگذار: از داستان به وابستگی، نرمال‌سازی، جدول‌ها، پرسش‌ها و پایتون. هر گام خودکار تصحیح می‌شود.
+
+# داستان
+درمانگاهی می‌خواهد نوبت‌هایش را مدیریت کند:
+- هر **پزشک** کد، نام و تخصص دارد. تخصص می‌تواند نامعلوم باشد.
+- هر **بیمار** کد، نام و شهر دارد.
+- هر **نوبت** کد، تاریخ، هزینه، یک پزشک و یک بیمار دارد. هزینه منفی نمی‌شود.
+- هر **دارو** کد و نام یکتا دارد.
+- در هر نوبت چند دارو با **تعداد** نوشته می‌شود؛ هر دارو در هر نوبت یک بار.
+
+```dia نمودار ER | 360 250
+n doc rect 60 40 پزشک
+n vis rect 180 125 نوبت
+n pat rect 300 40 بیمار
+n med rect 60 215 دارو
+n a dia 60 125 دارد
+n b dia 300 125 می‌گیرد
+n c dia 180 215 نسخه
+n q oval 300 215 تعداد
+e doc a - 1
+e a vis - N
+e pat b - 1
+e b vis - N
+e vis c - N
+e c med - M
+e c q -
+```
+
+قبل از شروع، روی کاغذ جدول‌ها و کلیدها را بنویس. رابطه‌ی N:M نوبت و دارو یک جدول جدا می‌خواهد.
+
+@db fd c1 | گام ۱: نرمال‌سازی
+به 3NF بشکن. `Fee` هزینه‌ی نوبت است.
+--- start
+R(Visit, Date, Fee, Doc, DocName, Field, Pat, PatName, City, Med, MedName, Qty)
+F: Visit -> Date Fee Doc Pat, Doc -> DocName Field, Pat -> PatName City, Med -> MedName, Visit Med -> Qty
+keys
+split R1(Doc, DocName, Field)
+--- test
+level 3NF
+--- hint
+پنج جدول، یکی برای هر وابستگی.
+--- sol
+R(Visit, Date, Fee, Doc, DocName, Field, Pat, PatName, City, Med, MedName, Qty)
+F: Visit -> Date Fee Doc Pat, Doc -> DocName Field, Pat -> PatName City, Med -> MedName, Visit Med -> Qty
+keys
+split DOCTOR(Doc, DocName, Field) PATIENT(Pat, PatName, City) VISIT(Visit, Date, Fee, Doc, Pat) MEDICINE(Med, MedName) RX(Visit, Med, Qty)
+@db sql c2 | گام ۲: ساخت جدول‌ها
+این پنج جدول را با همین ترتیب ستون بساز: `DOCTOR(Doc, DocName, Field)`، `PATIENT(Pat, PatName, City)`، `VISIT(Visit, Date, Fee, Doc, Pat)`، `MEDICINE(Med, MedName)`، `RX(Visit, Med, Qty)`.
+- نام پزشک و بیمار و دارو غیرتهی؛ نام دارو یکتا.
+- `Fee` منفی نباشد؛ `Qty` غیرتهی و بیشتر از صفر.
+- پزشک و بیمار نوبت غیرتهی.
+- با حذف نوبت، نسخه‌هایش هم حذف شوند.
+--- start blank
+CREATE TABLE DOCTOR (
+  Doc INTEGER PRIMARY KEY,
+  DocName TEXT NOT NULL,
+  Field TEXT
+);
+--- test
+ok INSERT INTO DOCTOR VALUES (1, 'Sara', NULL)
+no INSERT INTO DOCTOR VALUES (2, NULL, 'Heart')
+ok INSERT INTO PATIENT VALUES (1, 'Ali', 'Rasht')
+no INSERT INTO PATIENT VALUES (2, NULL, 'Rasht')
+ok INSERT INTO MEDICINE VALUES (1, 'Aspirin')
+no INSERT INTO MEDICINE VALUES (2, 'Aspirin')
+no INSERT INTO MEDICINE VALUES (3, NULL)
+ok INSERT INTO VISIT VALUES (10, '2026-01-05', 50, 1, 1)
+no INSERT INTO VISIT VALUES (11, '2026-01-05', -5, 1, 1)
+no INSERT INTO VISIT VALUES (12, '2026-01-05', 50, 9, 1)
+no INSERT INTO VISIT VALUES (13, '2026-01-05', 50, 1, 9)
+no INSERT INTO VISIT VALUES (14, '2026-01-05', 50, NULL, 1)
+no INSERT INTO VISIT VALUES (15, '2026-01-05', 50, 1, NULL)
+ok INSERT INTO RX VALUES (10, 1, 2)
+no INSERT INTO RX VALUES (10, 1, 3)
+no INSERT INTO RX VALUES (10, 9, 1)
+no INSERT INTO RX VALUES (99, 1, 1)
+ok INSERT INTO MEDICINE VALUES (4, 'Vitamin C')
+no INSERT INTO RX VALUES (10, 4, 0)
+no INSERT INTO RX VALUES (10, 4, NULL)
+ok DELETE FROM VISIT WHERE Visit = 10
+ok INSERT INTO VISIT VALUES (10, '2026-01-06', 60, 1, 1)
+ok INSERT INTO RX VALUES (10, 1, 5)
+--- hint
+کلید RX مرکب است: `PRIMARY KEY (Visit, Med)`، و `Visit` در آن `ON DELETE CASCADE` دارد.
+--- sol
+CREATE TABLE DOCTOR (Doc INTEGER PRIMARY KEY, DocName TEXT NOT NULL, Field TEXT);
+CREATE TABLE PATIENT (Pat INTEGER PRIMARY KEY, PatName TEXT NOT NULL, City TEXT);
+CREATE TABLE VISIT (
+  Visit INTEGER PRIMARY KEY,
+  Date DATE,
+  Fee DECIMAL(8,2) CHECK (Fee >= 0),
+  Doc INTEGER NOT NULL REFERENCES DOCTOR(Doc),
+  Pat INTEGER NOT NULL REFERENCES PATIENT(Pat)
+);
+CREATE TABLE MEDICINE (Med INTEGER PRIMARY KEY, MedName TEXT NOT NULL UNIQUE);
+CREATE TABLE RX (
+  Visit INTEGER REFERENCES VISIT(Visit) ON DELETE CASCADE,
+  Med INTEGER REFERENCES MEDICINE(Med),
+  Qty INTEGER NOT NULL CHECK (Qty > 0),
+  PRIMARY KEY (Visit, Med)
+);
+@db sql c3 | گام ۳: درآمد هر پزشک
+جدول‌ها و داده آماده‌اند. **زیر** خط آخر بنویس: نام **همه‌ی** پزشک‌ها، تعداد نوبت و جمع هزینه (صفر اگر نوبت ندارند)، از درآمد بیشتر به کمتر.
+--- start blank
+CREATE TABLE DOCTOR (Doc INTEGER PRIMARY KEY, DocName TEXT);
+CREATE TABLE VISIT (Visit INTEGER PRIMARY KEY, Date TEXT, Fee INTEGER, Doc INTEGER, Pat INTEGER);
+INSERT INTO DOCTOR VALUES (1, 'Sara'), (2, 'Mehdi'), (3, 'Lena');
+INSERT INTO VISIT VALUES (10, '2026-01-05', 50, 1, 1), (11, '2026-01-06', 70, 2, 1), (12, '2026-02-01', 40, 1, 2);
+-- your query:
+--- hint
+LEFT JOIN، `COUNT(VISIT.Visit)` و `COALESCE(SUM(Fee), 0)`.
+--- sol
+CREATE TABLE DOCTOR (Doc INTEGER PRIMARY KEY, DocName TEXT);
+CREATE TABLE VISIT (Visit INTEGER PRIMARY KEY, Date TEXT, Fee INTEGER, Doc INTEGER, Pat INTEGER);
+INSERT INTO DOCTOR VALUES (1, 'Sara'), (2, 'Mehdi'), (3, 'Lena');
+INSERT INTO VISIT VALUES (10, '2026-01-05', 50, 1, 1), (11, '2026-01-06', 70, 2, 1), (12, '2026-02-01', 40, 1, 2);
+SELECT DocName, COUNT(VISIT.Visit) AS visits, COALESCE(SUM(Fee), 0) AS income
+FROM DOCTOR LEFT JOIN VISIT ON VISIT.Doc = DOCTOR.Doc
+GROUP BY DOCTOR.Doc, DocName
+ORDER BY income DESC;
+@db sql c4 | گام ۴: آخرین نوبت هر بیمار
+زیر خط آخر: نام هر بیمار با تاریخ و هزینه‌ی **آخرین** نوبتش. با تابع پنجره‌ای.
+--- start blank
+CREATE TABLE PATIENT (Pat INTEGER PRIMARY KEY, PatName TEXT);
+CREATE TABLE VISIT (Visit INTEGER PRIMARY KEY, Date TEXT, Fee INTEGER, Pat INTEGER);
+INSERT INTO PATIENT VALUES (1, 'Ali'), (2, 'Nora');
+INSERT INTO VISIT VALUES (10, '2026-01-05', 50, 1), (11, '2026-03-06', 70, 1), (12, '2026-02-01', 40, 2), (13, '2026-01-20', 90, 2);
+-- your query:
+--- test
+uses OVER
+--- hint
+`ROW_NUMBER() OVER (PARTITION BY Pat ORDER BY Date DESC)` در WITH، بعد `rn = 1`.
+--- sol
+CREATE TABLE PATIENT (Pat INTEGER PRIMARY KEY, PatName TEXT);
+CREATE TABLE VISIT (Visit INTEGER PRIMARY KEY, Date TEXT, Fee INTEGER, Pat INTEGER);
+INSERT INTO PATIENT VALUES (1, 'Ali'), (2, 'Nora');
+INSERT INTO VISIT VALUES (10, '2026-01-05', 50, 1), (11, '2026-03-06', 70, 1), (12, '2026-02-01', 40, 2), (13, '2026-01-20', 90, 2);
+WITH v AS (
+  SELECT Pat, Date, Fee, ROW_NUMBER() OVER (PARTITION BY Pat ORDER BY Date DESC) AS rn
+  FROM VISIT
+)
+SELECT PatName, Date, Fee
+FROM v JOIN PATIENT ON PATIENT.Pat = v.Pat
+WHERE rn = 1;
+@code c5 | گام ۵: ثبت نوبت با پایتون
+تابع `book(con, visit, date, fee, pat, meds)` بنویس. `meds` فهرست جفت‌های `(دارو، تعداد)` است. نوبت و همه‌ی داروهایش در **یک تراکنش** ثبت شوند: اگر همه خوب بود `True`، و اگر هر کدام رد شد هیچ چیز نماند و `False` برگردد. جدول‌ها: `VISIT(Visit, Date, Fee, Pat)` و `RX(Visit, Med, Qty)`.
+--- start
+import sqlite3
+
+def book(con, visit, date, fee, pat, meds):
+    con.execute("INSERT INTO VISIT VALUES (?, ?, ?, ?)", (visit, date, fee, pat))
+    return True
+--- test
+import sqlite3
+con = sqlite3.connect(":memory:")
+con.executescript("CREATE TABLE VISIT (Visit INTEGER PRIMARY KEY, Date TEXT, Fee INTEGER CHECK (Fee >= 0), Pat INTEGER); CREATE TABLE RX (Visit INTEGER, Med INTEGER, Qty INTEGER CHECK (Qty > 0), PRIMARY KEY (Visit, Med));")
+ns["con"] = con
+t('book(con, 1, "2026-01-05", 50, 7, [(1, 2), (2, 1)])', True)
+t('con.execute("SELECT COUNT(*) FROM RX").fetchone()[0]', 2)
+t('book(con, 2, "2026-01-06", 50, 7, [(1, 2), (2, 0)])', False)
+t('con.execute("SELECT COUNT(*) FROM VISIT").fetchone()[0]', 1)
+t('con.execute("SELECT COUNT(*) FROM RX").fetchone()[0]', 2)
+t('book(con, 1, "2026-01-07", 50, 7, [])', False)
+t('book(con, 3, "2026-01-07", 50, 7, [])', True)
+t('con.in_transaction', False)
+--- hint
+`try: with con: …` و `except sqlite3.IntegrityError: return False`. داروها با `executemany`.
+--- sol
+import sqlite3
+
+def book(con, visit, date, fee, pat, meds):
+    try:
+        with con:
+            con.execute("INSERT INTO VISIT VALUES (?, ?, ?, ?)", (visit, date, fee, pat))
+            con.executemany("INSERT INTO RX VALUES (?, ?, ?)", [(visit, m, q) for m, q in meds])
+        return True
+    except sqlite3.IntegrityError:
+        return False
+
+@@ dbt9 | test | آزمون فصل ۹ | Chapter 9 test | 50
+@quiz
+? «همه‌ی مشتری‌ها، حتی بی‌سفارش‌ها» کدام پیوند؟
+- INNER JOIN
+* `CUSTOMER LEFT JOIN ORDERS`
+- CROSS JOIN
+! چپی‌ها همه می‌مانند.
+? کدام سطرها را جمع **نمی‌کند**؟
+- `SUM(x) … GROUP BY g`
+* `SUM(x) OVER (PARTITION BY g)`
+- هیچ‌کدام
+! پنجره‌ای سطرها را نگه می‌دارد.
+? نمره‌ها ۱۹، ۱۷، ۱۷، ۱۵. `RANK` نفر آخر؟
+= 4
+! ۱، ۲، ۲، ۴.
+? در نقشه‌ی اجرا کدام سریع‌تر است (جدول بزرگ، یک سطر جواب)؟
+- SCAN
+* SEARCH USING INDEX
+- فرقی ندارد
+! مستقیم می‌رود.
+? «خواندن داده‌ی commit نشده‌ی دیگری»:
+* dirty read
+- phantom
+- deadlock
+! خواندن کثیف.
+? جلوی SQL injection را چه می‌گیرد؟
+- نوشتن با حروف بزرگ
+* پارامتر `?`
+- LEFT JOIN
+! مقدار هیچ‌وقت دستور نمی‌شود.
+? MongoDB از کدام خانواده است؟
+* سندی
+- گراف
+- رابطه‌ای
+! سندهای شبیه JSON.
+? `CASE` بدون `ELSE` و بدون شرط درست:
+= NULL
+! پیش‌فرض.
+@db sql c1 | گزارش استادها
+نام **همه‌ی** استادها با تعداد درس‌های متفاوتی که داده‌اند، حتی صفر؛ از زیاد به کم و بعد به ترتیب نام.
+--- start
+SELECT PROF.Pname
+FROM PROF
+--- hint
+LEFT JOIN با SEC و `COUNT(DISTINCT SEC.Cno)`.
+--- sol
+SELECT PROF.Pname, COUNT(DISTINCT SEC.Cno) AS n
+FROM PROF LEFT JOIN SEC ON SEC.Pname = PROF.Pname
+GROUP BY PROF.Pname
+ORDER BY n DESC, PROF.Pname;
+@db sql c2 | سه دسته
+تعداد دانشجوها در هر دسته: `'high'` (معدل ۱۶ و بیشتر)، `'low'` (کمتر از ۱۶)، `'none'` (بی‌معدل).
+--- start
+SELECT CASE
+FROM STUD
+--- hint
+اول `WHEN Avg IS NULL THEN 'none'`. همان CASE را در GROUP BY هم بیاور، یا با WITH.
+--- sol
+WITH g AS (
+  SELECT CASE WHEN Avg IS NULL THEN 'none' WHEN Avg >= 16 THEN 'high' ELSE 'low' END AS k
+  FROM STUD
+)
+SELECT k, COUNT(*) FROM g GROUP BY k;
+@db sql c3 | نفر دوم
+شماره‌ی درس، شماره‌ی دانشجو و نمره‌ی کسانی که در درسشان **دومین نمره‌ی متفاوت** را دارند.
+--- start
+SELECT Cno, Sno, Score
+FROM SEC
+--- hint
+«دومین نمره‌ی متفاوت» یعنی `DENSE_RANK() = 2`.
+--- sol
+WITH r AS (
+  SELECT Cno, Sno, Score, DENSE_RANK() OVER (PARTITION BY Cno ORDER BY Score DESC) AS d
+  FROM SEC
+  WHERE Score IS NOT NULL
+)
+SELECT Cno, Sno, Score FROM r WHERE d = 2;

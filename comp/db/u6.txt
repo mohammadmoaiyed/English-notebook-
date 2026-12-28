@@ -1,0 +1,1649 @@
+# فصل ۶ | SQL: پرسش‌های پیشرفته، امنیت و دید | Chapter 6: Advanced SQL
+
+@@ db25 | db | اجتماع، اشتراک، تفاضل و IN | UNION, INTERSECT, EXCEPT and IN | 40
+📄 جزوه: صفحه‌های ۱۵۷ تا ۱۶۱
+
+# سه عمل مجموعه‌ای
+| SQL | جبر | یعنی |
+| UNION | ∪ | در یکی از دو تا |
+| INTERSECT | ∩ | در هر دو |
+| EXCEPT (در Oracle: MINUS) | − | در اولی و نه در دومی |
+
+شرط همان **همتایی** است: تعداد ستون‌ها برابر و نوعشان سازگار. برخلاف SELECT ساده، این سه **تکراری‌ها را حذف می‌کنند**.
+
+**همه‌ی نام‌ها (دانشجو و استاد):**
+
+```sql
+SELECT Sname FROM STUD
+UNION
+SELECT Pname FROM PROF;
+```
+```out
+| Sname |
+| Arman |
+| Azad |
+| Bahar |
+| Dina |
+| Karami |
+| Kian |
+| Laleh |
+| Moradi |
+| Navid |
+| Nika |
+| Nouri |
+| Omid |
+| Pouya |
+| Rahimi |
+| Sahar |
+| Sohrabi |
+(16 rows)
+```
+
+۱۰ دانشجو و ۸ استاد داریم ولی ۱۶ سطر آمد: `Arman` دو بار بین دانشجوها بود و `Bahar` هم دانشجو و هم استاد. اگر تکراری‌ها را می‌خواهی: `UNION ALL` (سریع‌تر هم هست).
+
+**نام‌هایی که هم دانشجو دارند هم استاد:**
+
+```sql
+SELECT Sname FROM STUD
+INTERSECT
+SELECT Pname FROM PROF;
+```
+```out
+| Sname |
+| Bahar |
+(1 row)
+```
+
+**نام دانشجوهایی که استاد هم‌نام ندارند:**
+
+```sql
+SELECT Sname FROM STUD
+EXCEPT
+SELECT Pname FROM PROF;
+```
+```out
+| Sname |
+| Arman |
+| Dina |
+| Kian |
+| Laleh |
+| Nika |
+| Omid |
+| Pouya |
+| Sahar |
+(8 rows)
+```
+
+# درس‌های ارائه‌شده و ارائه‌نشده
+```sql
+SELECT Cno FROM CRS
+EXCEPT
+SELECT Cno FROM SEC WHERE Term = 4042;
+```
+```out
+| Cno |
+| 201 |
+| 401 |
+| 501 |
+(3 rows)
+```
+
+# IN: عضو بودن
+به‌جای چند `OR` پشت هم:
+
+```sql
+SELECT Sname, City
+FROM STUD
+WHERE City IN ('Tehran', 'Shiraz', 'Yazd');
+```
+```out
+| Sname | City |
+| Arman | Tehran |
+| Nika | Shiraz |
+| Omid | Tehran |
+| Laleh | Shiraz |
+| Bahar | Tehran |
+| Dina | Yazd |
+(6 rows)
+```
+
+`NOT IN` برعکس است. داخل پرانتز می‌تواند یک **SELECT دیگر** باشد، و قدرت اصلی‌اش همین است.
+
+# یک پرسش، دو راه
+**«دانشجوهایی که دانشکده‌شان در Tehran است.»**
+
+راه ۱، با پیوند:
+
+```sql
+SELECT Sno, Sname
+FROM STUD, CLG
+WHERE STUD.Clgno = CLG.Clgno
+  AND CLG.City = 'Tehran';
+```
+```out
+| Sno | Sname |
+| 1001 | Arman |
+| 1002 | Nika |
+| 1003 | Kian |
+| 1004 | Sahar |
+| 1005 | Omid |
+| 1010 | Dina |
+(6 rows)
+```
+
+راه ۲، با IN: اول شماره‌ی دانشکده‌های Tehran، بعد دانشجوهایی که شماره‌ی دانشکده‌شان بین آن‌هاست:
+
+```sql
+SELECT Sno, Sname
+FROM STUD
+WHERE Clgno IN (SELECT Clgno
+                FROM CLG
+                WHERE City = 'Tehran');
+```
+```out
+| Sno | Sname |
+| 1001 | Arman |
+| 1002 | Nika |
+| 1003 | Kian |
+| 1004 | Sahar |
+| 1005 | Omid |
+| 1010 | Dina |
+(6 rows)
+```
+
+:::tip کی کدام؟
+اگر از جدول دوم **ستونی در خروجی** می‌خواهی، باید پیوند بزنی. اگر جدول دوم فقط برای **شرط** است، IN خواناتر است و سطر تکراری هم نمی‌سازد.
+:::
+
+# CONTAINS در جزوه
+جزوه از `A CONTAINS B` (مجموعه‌ی A شامل همه‌ی B) نام می‌برد. این در نسخه‌های اولیه‌ی SQL بود و در SQL امروز **نیست**. همان کار (تقسیم) را در درس ۲۷ با `NOT EXISTS` می‌کنیم.
+
+@en
+UNION, INTERSECT and EXCEPT work like the set operations of relational algebra. The two queries must have the same number of columns, and duplicates are removed. UNION ALL keeps the duplicates. IN tests whether a value is in a list or in the result of another SELECT. If you need columns from the second table, use a join; if it is only a condition, IN is clearer.
+
+@terms
+set operation | عمل مجموعه‌ای | /set ˌɒpəˈreɪʃn/ | union, intersection or difference
+except | به‌جز | /ɪkˈsept/ | in the first but not in the second
+membership | عضویت | /ˈmembəʃɪp/ | being in a set
+subquery | زیرپرسش | /ˈsʌbkwɪəri/ | a SELECT inside another command
+
+@quiz
+? کدام تکراری‌ها را نگه می‌دارد؟
+- UNION
+* UNION ALL
+- INTERSECT
+! ALL یعنی همه بمانند.
+? «شهرهایی که دانشجو از آنجا داریم ولی دانشکده‌ای در آنجا نداریم»:
+- UNION
+- INTERSECT
+* EXCEPT
+! در اولی و نه در دومی.
+? و جوابش چند شهر است؟
+= 2
+! Mashhad و Yazd.
+~ len(ask("select City from STUD except select City from CLG"))
+? در Oracle به‌جای EXCEPT می‌نویسند:
+= MINUS|minus
+! همان تفاضل.
+? `WHERE Unit IN (2, 3)` برابر است با:
+- `Unit = 2 AND Unit = 3`
+* `Unit = 2 OR Unit = 3`
+- `Unit BETWEEN 2 AND 3` برای هر نوع عددی
+! در عددهای اعشاری BETWEEN مقدار ۲٫۵ را هم می‌پذیرد.
+? نام دانشجو و **نام دانشکده‌اش** را می‌خواهی. کدام راه؟
+* پیوند
+- IN
+- EXCEPT
+! ستون خروجی از جدول دوم است.
+
+@db sql c1 | شهرها
+فهرست همه‌ی شهرها، چه شهر دانشجو و چه شهر دانشکده، بدون تکرار.
+--- start
+SELECT City FROM STUD
+--- hint
+UNION خودش تکراری‌ها را حذف می‌کند.
+--- sol
+SELECT City FROM STUD
+UNION
+SELECT City FROM CLG;
+@db sql c2 | استادهای بی‌کلاس
+نام استادهایی که در `SEC` هیچ کلاسی ندارند.
+--- start
+SELECT Pname FROM PROF
+--- hint
+همه‌ی استادها منهای استادهای داخل SEC.
+--- sol
+SELECT Pname FROM PROF
+EXCEPT
+SELECT Pname FROM SEC;
+@db sql c3 | هم این، هم آن
+شماره‌ی دانشجوهایی که **هم** درس 401 و **هم** درس 402 را گرفته‌اند.
+--- start
+SELECT Sno FROM SEC WHERE Cno = 401 AND Cno = 402;
+--- hint
+`Cno = 401 AND Cno = 402` همیشه غلط است، چون یک سطر فقط یک Cno دارد. INTERSECT.
+--- sol
+SELECT Sno FROM SEC WHERE Cno = 401
+INTERSECT
+SELECT Sno FROM SEC WHERE Cno = 402;
+@db sql c4 | با IN
+نام دانشجوهایی که دست‌کم یک درس با استاد Azad داشته‌اند. با `IN` بنویس.
+--- start
+SELECT Sname
+FROM STUD
+WHERE Sno IN (
+--- test
+uses IN
+--- hint
+داخل پرانتز: `SELECT Sno FROM SEC WHERE Pname = 'Azad'`.
+--- sol
+SELECT Sname
+FROM STUD
+WHERE Sno IN (SELECT Sno
+              FROM SEC
+              WHERE Pname = 'Azad');
+
+@@ db26 | db | پرسش تودرتو | Nested queries | 45
+📄 جزوه: صفحه‌های ۱۶۲ تا ۱۶۵
+
+# مادر و فرزند
+وقتی یک SELECT داخل دیگری است، بیرونی را **مادر** و درونی را **فرزند** می‌گوییم. بیشتر وقت‌ها فرزند در `WHERE` است، ولی در `FROM` و `SELECT` هم می‌آید.
+
+دو نوع داریم:
+- **مستقل:** فرزند به‌تنهایی قابل اجراست.
+- **وابسته (correlated):** فرزند از ستونی از مادر استفاده می‌کند.
+
+# مستقل
+```sql
+SELECT Sname
+FROM STUD
+WHERE Sno IN (SELECT Sno
+              FROM SEC
+              WHERE Cno = 403);
+```
+```out
+| Sname |
+| Arman |
+| Nika |
+(2 rows)
+```
+
+اجرا: فرزند **یک بار** اجرا می‌شود و جوابش در یک جدول میانی می‌ماند؛ بعد مادر از آن استفاده می‌کند.
+
+# وابسته
+**«دانشجوهایی که در شهر محل تولدشان درس می‌خوانند.»** یعنی شهر دانشکده = شهر خودش:
+
+```sql
+SELECT Sname, City
+FROM STUD
+WHERE City = (SELECT City
+              FROM CLG
+              WHERE CLG.Clgno = STUD.Clgno);
+```
+```out
+| Sname | City |
+| Arman | Tehran |
+| Omid | Tehran |
+| Laleh | Shiraz |
+| Arman | Tabriz |
+(4 rows)
+```
+
+فرزند `STUD.Clgno` را از مادر می‌گیرد. پس برای **هر سطر** مادر یک بار اجرا می‌شود (از نظر معنی؛ خود DBMS ممکن است هوشمندانه به پیوند تبدیلش کند).
+
+| سطر STUD | فرزند | مقایسه |
+| Arman, Tehran, 4 | Tehran | برابر ✓ |
+| Nika, Shiraz, 4 | Tehran | نابرابر |
+| Laleh, Shiraz, 2 | Shiraz | برابر ✓ |
+
+# اسم‌ها از کجا می‌آیند؟
+- فرزند اسم‌های مادر را **می‌بیند**.
+- مادر اسم‌های فرزند را **نمی‌بیند**.
+- اگر اسمی در هر دو باشد، **نزدیک‌ترین** برنده است.
+
+در مثال بالا `City` داخل فرزند یعنی `CLG.City` (نزدیک‌تر) و `City` بیرون یعنی `STUD.City`.
+
+```sql err
+SELECT Sname, Clgname
+FROM STUD
+WHERE Clgno IN (SELECT Clgno FROM CLG);
+```
+```out
+no such column: Clgname
+```
+
+`Clgname` مال فرزند است و مادر آن را نمی‌بیند.
+
+# باگ پنهان
+```sql
+SELECT Sname FROM STUD WHERE Clgno IN (SELECT Clgno FROM SEC);
+```
+```out
+| Sname |
+| Arman |
+| Nika |
+| Kian |
+| Sahar |
+| Omid |
+| Laleh |
+| Bahar |
+| Pouya |
+| Arman |
+| Dina |
+(10 rows)
+```
+
+:::warn چرا همه آمدند؟
+`SEC` ستون `Clgno` **ندارد**! ولی خطا نمی‌گیری: فرزند آن را از مادر برمی‌دارد و شرط همیشه درست می‌شود. راه امن: اسم جدول را جلوی ستون بنویس (`SEC.Clgno`)، آن وقت خطا می‌دهد.
+:::
+
+# = یا IN؟
+- `= (SELECT …)` فقط وقتی فرزند **یک مقدار** می‌دهد.
+- `IN (SELECT …)` برای چند مقدار.
+
+اگر با `=` چند سطر برگردد، PostgreSQL و Oracle و MySQL خطا می‌دهند. SQLite بی‌صدا فقط **اولی** را برمی‌دارد؛ پس حواست باشد.
+
+# مستقل یا وابسته؟
+**«دانشجوهایی که معدلشان از دانشجوی 1004 بیشتر است»**: مستقل.
+
+```sql
+SELECT Sname, Avg
+FROM STUD
+WHERE Avg > (SELECT Avg FROM STUD WHERE Sno = 1004);
+```
+```out
+| Sname | Avg |
+| Arman | 17.5 |
+| Nika | 18.25 |
+| Laleh | 17 |
+(3 rows)
+```
+
+اینجا `Avg` داخل فرزند مال `STUD` **خودش** است (نزدیک‌ترین)، پس وابسته نیست.
+
+@en
+A SELECT inside another SELECT is a nested query. An independent subquery runs once. A correlated subquery uses a column of the outer query, so it is evaluated for every outer row. The inner query can see the outer names, but the outer query cannot see the inner names; the nearest name wins. Use = when the subquery returns one value and IN when it returns many.
+
+@terms
+nested query | پرسش تودرتو | /ˈnestɪd ˈkwɪəri/ | a query inside a query
+outer / inner | بیرونی / درونی | /ˈaʊtə, ˈɪnə/ | the parent and the child
+correlated | وابسته به مادر | /ˈkɒrəleɪtɪd/ | using a value from the outer query
+independent | مستقل | /ˌɪndɪˈpendənt/ | able to run alone
+scope | محدوده‌ی دید اسم | /skəʊp/ | where a name can be used
+
+@quiz
+? فرزندی که به‌تنهایی اجرا می‌شود:
+* مستقل
+- وابسته
+- مادر
+! فرزند وابسته به ستون مادر نیاز دارد.
+? فرزند وابسته از نظر معنی چند بار حساب می‌شود؟
+- یک بار
+* برای هر سطر مادر یک بار
+- دو بار
+! چون مقدار مادر هر بار فرق دارد.
+? مادر می‌تواند ستون جدول فرزند را در SELECT بیاورد؟
+- بله
+* نه
+- فقط با DISTINCT
+! دید یک‌طرفه است.
+? کدام برای چند مقدار است؟
+- `=`
+* `IN`
+- `>`
+! `=` یک مقدار می‌خواهد.
+? چند دانشجو در شهر تولدشان درس می‌خوانند؟
+= 4
+! Arman، Omid، Laleh و Arman (تبریز).
+~ ask("select count(*) from STUD where City=(select City from CLG where CLG.Clgno=STUD.Clgno)")
+? `SELECT Sname FROM STUD WHERE Clgno IN (SELECT Clgno FROM SEC)` چند سطر می‌دهد؟
+= 10
+! SEC ستون Clgno ندارد، پس از مادر می‌آید و شرط همیشه درست است.
+~ len(ask("SELECT Sname FROM STUD WHERE Clgno IN (SELECT Clgno FROM SEC)"))
+
+@db sql c1 | هم‌دانشکده‌ای
+نام دانشجوهایی که با دانشجوی 1006 هم‌دانشکده‌ای‌اند (خود او هم بیاید).
+--- start
+SELECT Sname
+FROM STUD
+WHERE Clgno =
+--- hint
+`= (SELECT Clgno FROM STUD WHERE Sno = 1006)`
+--- sol
+SELECT Sname
+FROM STUD
+WHERE Clgno = (SELECT Clgno FROM STUD WHERE Sno = 1006);
+@db sql c2 | سه طبقه
+نام دانشجوهایی که دست‌کم یک درس ۴ واحدی گرفته‌اند. با `IN` تودرتوی دو طبقه.
+--- start
+SELECT Sname
+FROM STUD
+WHERE Sno IN (SELECT Sno
+              FROM SEC
+              WHERE Cno IN ( ));
+--- test
+uses IN
+--- hint
+درونی‌ترین: `SELECT Cno FROM CRS WHERE Unit = 4`.
+--- sol
+SELECT Sname
+FROM STUD
+WHERE Sno IN (SELECT Sno
+              FROM SEC
+              WHERE Cno IN (SELECT Cno
+                            FROM CRS
+                            WHERE Unit = 4));
+@db sql c3 | رئیس دانشکده‌ی خودش
+نام استادهایی که رئیس همان دانشکده‌ای هستند که در آن کار می‌کنند. با زیرپرسش وابسته.
+--- start
+SELECT Pname
+FROM PROF
+WHERE Pname = (SELECT CLG.Pname
+               FROM CLG
+--- hint
+`WHERE CLG.Clgno = PROF.Clgno`.
+--- sol
+SELECT Pname
+FROM PROF
+WHERE Pname = (SELECT CLG.Pname
+               FROM CLG
+               WHERE CLG.Clgno = PROF.Clgno);
+
+@@ db27 | db | EXISTS، ALL، ANY و پرسش‌های «همه» | EXISTS, ALL, ANY and "for all" | 50
+📄 جزوه: صفحه‌های ۱۶۶ تا ۱۶۸ و ۱۸۳ تا ۱۸۴
+
+# EXISTS: آیا چیزی هست؟
+`EXISTS (SELECT …)` درست است اگر فرزند **دست‌کم یک سطر** بدهد. `NOT EXISTS` درست است اگر هیچ سطری ندهد. مهم نیست چه ستونی انتخاب کرده‌ای، پس می‌نویسیم `SELECT *`.
+
+**«دانشکده‌هایی که هیچ درسی ارائه نمی‌کنند»:**
+
+```sql
+SELECT Clgname
+FROM CLG
+WHERE NOT EXISTS (SELECT *
+                  FROM CRS
+                  WHERE CRS.Clgno = CLG.Clgno);
+```
+```out
+| Clgname |
+| Music |
+(1 row)
+```
+
+خواندنش: «دانشکده‌ای که **وجود ندارد** درسی که مال آن باشد.» فرزند تقریباً همیشه **وابسته** است؛ اگر شرط ارتباط را فراموش کنی، جواب یا همه است یا هیچ.
+
+`EXISTS`، `IS NULL` و `IN` همگی جوابشان درست یا نادرست است و با AND, OR, NOT ترکیب می‌شوند.
+
+:::warn NOT IN و NULL
+اگر فهرست داخل `NOT IN` یک `NULL` داشته باشد، جواب **هیچ سطری** نیست! چون «آیا x با چیز نامعلوم فرق دارد؟» جوابش نامعلوم است. ببین:
+:::
+
+```sql
+SELECT Pname FROM PROF
+WHERE Pname NOT IN (SELECT Pname FROM CLG);
+SELECT Pname FROM PROF
+WHERE NOT EXISTS (SELECT * FROM CLG WHERE CLG.Pname = PROF.Pname);
+```
+```out
+| Pname |
+(0 rows)
+| Pname |
+| Bahar |
+| Navid |
+| Nouri |
+(3 rows)
+```
+
+رئیس دانشکده‌ی Music تهی است و پرسش اول خالی شد. `NOT EXISTS` درست جواب داد. قاعده: برای «ندارد» از `NOT EXISTS` استفاده کن.
+
+# ALL و ANY
+مقایسه با **همه** یا **یکی** از مقدارهای فرزند:
+
+```code
+-- students whose average is higher than ALL students of college 1
+SELECT Sname FROM STUD
+WHERE Avg > ALL (SELECT Avg FROM STUD WHERE Clgno = 1);
+
+-- students of an odd-numbered college
+SELECT Sname FROM STUD
+WHERE Clgno = ANY (1, 3, 5, 7, 9);
+```
+
+(شکل دوم از جزوه است؛ Oracle آن را دارد. در استاندارد داخل ANY یک SELECT می‌آید.)
+
+`SOME` همان `ANY` است. می‌شود همیشه بدون آن‌ها نوشت:
+
+| با ALL / ANY | معادل |
+| `> ALL (…)` | `> (SELECT MAX …)` |
+| `< ALL (…)` | `< (SELECT MIN …)` |
+| `> ANY (…)` | `> (SELECT MIN …)` |
+| `< ANY (…)` | `< (SELECT MAX …)` |
+| `= ANY (…)` | `IN (…)` |
+| `<> ALL (…)` | `NOT IN (…)` |
+
+SQLite این دو کلمه را ندارد، پس معادلش را اجرا می‌کنیم:
+
+```sql
+SELECT Sname, Avg
+FROM STUD
+WHERE Avg > (SELECT MAX(Avg) FROM STUD WHERE Clgno = 1);
+```
+```out
+| Sname | Avg |
+| Arman | 17.5 |
+| Nika | 18.25 |
+| Laleh | 17 |
+(3 rows)
+```
+
+:::tip فرق ریز
+اگر فرزند خالی باشد، `> ALL` درست است ولی `> (SELECT MAX…)` می‌شود مقایسه با NULL و سطری نمی‌آید. و اگر بین مقدارها NULL باشد، `> ALL` هیچ سطری نمی‌دهد ولی `MAX` تهی‌ها را کنار می‌گذارد. در حالت عادی یکی‌اند.
+:::
+
+# «همه» در SQL: دو بار NOT EXISTS
+**«دانشجوهایی که همه‌ی درس‌های دانشکده‌ی 4 را گرفته‌اند.»** همان تقسیم فصل ۳. چون SQL «برای همه» ندارد، با دو منفی می‌گوییم: دانشجویی که **وجود ندارد** درسی از دانشکده‌ی 4 که او **نگرفته باشد**.
+
+```sql
+SELECT Sname
+FROM STUD
+WHERE NOT EXISTS
+  (SELECT * FROM CRS
+   WHERE CRS.Clgno = 4
+     AND NOT EXISTS
+       (SELECT * FROM SEC
+        WHERE SEC.Cno = CRS.Cno
+          AND SEC.Sno = STUD.Sno));
+```
+```out
+| Sname |
+| Arman |
+(1 row)
+```
+
+گام به گام:
+- **۱)** یک دانشجو بگیر.
+- **۲)** بین درس‌های دانشکده‌ی 4 دنبال درسی بگرد که…
+- **۳)** …در SEC سطری برای این دانشجو و آن درس نباشد.
+- **۴)** اگر چنین درسی **پیدا نشد**، یعنی همه را گرفته.
+
+راه دیگر با `EXCEPT`: «درس‌های دانشکده‌ی 4 منهای درس‌های این دانشجو» خالی باشد.
+
+```sql
+SELECT Sname
+FROM STUD
+WHERE NOT EXISTS
+  (SELECT Cno FROM CRS WHERE Clgno = 4
+   EXCEPT
+   SELECT Cno FROM SEC WHERE SEC.Sno = STUD.Sno);
+```
+```out
+| Sname |
+| Arman |
+(1 row)
+```
+
+@en
+EXISTS is true when the subquery returns at least one row. NOT EXISTS is the safe way to say "does not have"; NOT IN returns nothing if the list contains a NULL. ALL and ANY compare a value with all or at least one of the values; you can replace them with MAX, MIN and IN. SQL has no "for all", so we write it with two NOT EXISTS: there is no course that the student has not taken.
+
+@terms
+exists | وجود دارد | /ɪɡˈzɪsts/ | there is at least one row
+for all | برای همه | /fər ɔːl/ | true for every item
+double negation | دو بار منفی | /ˈdʌbl nɪˈɡeɪʃn/ | "there is no … that is not …"
+equivalent | معادل | /ɪˈkwɪvələnt/ | having the same result
+
+@quiz
+? `EXISTS` کی درست است؟
+- وقتی فرزند خالی باشد
+* وقتی فرزند دست‌کم یک سطر بدهد
+- وقتی فرزند دقیقاً یک سطر بدهد
+! یک سطر کافی است.
+? `= ANY (SELECT …)` برابر است با:
+* IN
+- NOT IN
+- EXISTS
+! با یکی از آن‌ها برابر باشد.
+? `< ALL (…)` را با کدام می‌شود نوشت؟
+- `< (SELECT MAX …)`
+* `< (SELECT MIN …)`
+- `> (SELECT MIN …)`
+! از کوچک‌ترین هم کوچک‌تر.
+? `NOT IN` با فهرستی که NULL دارد چه می‌دهد؟
+- همه‌ی سطرها
+- خطا
+* هیچ سطری
+! مقایسه با NULL نامعلوم است.
+? «دانشکده‌هایی که همه‌ی استادهایشان PhD‌اند» یعنی:
+- وجود دارد استادی که PhD باشد
+* وجود ندارد استادی که PhD نباشد
+- وجود ندارد استادی که PhD باشد
+! دو بار منفی.
+? چند دانشجو همه‌ی درس‌های دانشکده‌ی 1 را گرفته‌اند؟ (101 و 102)
+= 1
+! فقط Sahar.
+~ ask("select count(*) from STUD where not exists(select Cno from CRS where Clgno=1 except select Cno from SEC where SEC.Sno=STUD.Sno)")
+
+@db sql c1 | درس‌های بی‌مشتری
+نام درس‌هایی که هیچ دانشجویی در ترم 4042 نگرفته، با `NOT EXISTS`.
+--- start
+SELECT Cname
+FROM CRS
+--- test
+uses EXISTS
+--- hint
+در فرزند دو شرط: ارتباط `SEC.Cno = CRS.Cno` و `Term = 4042`.
+--- sol
+SELECT Cname
+FROM CRS
+WHERE NOT EXISTS (SELECT *
+                  FROM SEC
+                  WHERE SEC.Cno = CRS.Cno
+                    AND SEC.Term = 4042);
+@db sql c2 | استادهای غیررئیس
+نام استادهایی که رئیس هیچ دانشکده‌ای نیستند. (حواست به NULL باشد.)
+--- start
+SELECT Pname FROM PROF
+WHERE Pname NOT IN (SELECT Pname FROM CLG);
+--- hint
+NOT EXISTS، یا داخل NOT IN شرط `WHERE Pname IS NOT NULL`.
+--- sol
+SELECT Pname
+FROM PROF
+WHERE NOT EXISTS (SELECT * FROM CLG WHERE CLG.Pname = PROF.Pname);
+@db sql c3 | همه‌ی درس‌های ریاضی
+نام دانشجوهایی که **همه‌ی** درس‌های دانشکده‌ی 1 را گرفته‌اند.
+--- start
+SELECT Sname
+FROM STUD
+WHERE NOT EXISTS
+--- hint
+همان الگوی درس با `CRS.Clgno = 1`.
+--- sol
+SELECT Sname
+FROM STUD
+WHERE NOT EXISTS
+  (SELECT * FROM CRS
+   WHERE CRS.Clgno = 1
+     AND NOT EXISTS
+       (SELECT * FROM SEC
+        WHERE SEC.Cno = CRS.Cno AND SEC.Sno = STUD.Sno));
+@db sql c4 | از همه بالاتر
+نام و معدل دانشجوهایی که معدلشان از **همه‌ی** دانشجوهای دانشکده‌ی 2 بیشتر است.
+--- start
+SELECT Sname, Avg
+FROM STUD
+WHERE Avg >
+--- hint
+`(SELECT MAX(Avg) FROM STUD WHERE Clgno = 2)`.
+--- sol
+SELECT Sname, Avg
+FROM STUD
+WHERE Avg > (SELECT MAX(Avg) FROM STUD WHERE Clgno = 2);
+
+@@ db28 | db | توابع آماری: COUNT، SUM، AVG، MIN، MAX | Aggregate functions | 45
+📄 جزوه: صفحه‌های ۱۶۹ تا ۱۷۴
+
+# پنج تابع
+یک ستون مقدار می‌گیرند و **یک عدد** می‌دهند.
+
+| تابع | کار | روی متن هم؟ |
+| COUNT | شمارش | بله |
+| SUM | جمع | نه |
+| AVG | میانگین | نه |
+| MIN , MAX | کمینه، بیشینه | بله (الفبایی) |
+
+```sql
+SELECT COUNT(*) AS n, MIN(Avg), MAX(Avg), AVG(Avg)
+FROM STUD
+WHERE Clgno = 4;
+```
+```out
+| n | MIN(Avg) | MAX(Avg) | AVG(Avg) |
+| 4 | 14 | 18.25 | 16.5833 |
+(1 row)
+```
+
+`n` شد ۴ ولی میانگین روی ۳ معدل است.
+
+# قانون NULL
+همه‌ی توابع، `NULL`ها را **قبل از محاسبه کنار می‌گذارند**. فقط `COUNT(*)` استثناست: **سطر** می‌شمارد، هر چه داخلش باشد.
+
+```sql
+SELECT COUNT(*), COUNT(Avg), COUNT(City), COUNT(DISTINCT City)
+FROM STUD;
+```
+```out
+| COUNT(*) | COUNT(Avg) | COUNT(City) | COUNT(DISTINCT City) |
+| 10 | 9 | 10 | 6 |
+(1 row)
+```
+
+- `COUNT(*)`: تعداد سطر.
+- `COUNT(Avg)`: تعداد معدل‌های غیرتهی.
+- `COUNT(DISTINCT City)`: تعداد شهرهای **متفاوت**.
+
+برای شمردن سطرها، `COUNT(کلید اصلی)` هم همان `COUNT(*)` است، چون کلید نه تهی است و نه تکراری.
+
+# DISTINCT داخل یا بیرون؟
+**«چند درس مختلف در ترم 4041 ارائه شد؟»**
+
+```sql
+SELECT COUNT(DISTINCT Cno) FROM SEC WHERE Term = 4041;
+SELECT DISTINCT COUNT(Cno) FROM SEC WHERE Term = 4041;
+```
+```out
+| COUNT(DISTINCT Cno) |
+| 5 |
+(1 row)
+| COUNT(Cno) |
+| 11 |
+(1 row)
+```
+
+دومی اول ۱۱ سطر را می‌شمارد و بعد از **یک عدد** تکراری‌ها را حذف می‌کند که کاری نمی‌کند. درست: `COUNT(DISTINCT …)`.
+
+- روی `MAX` و `MIN` تکراری بودن **بی‌اثر** است، پس DISTINCT نمی‌خواهند.
+- روی `SUM` و `AVG` تکراری معمولاً **باید بماند**: دو نفر با نمره‌ی ۱۵ هر دو حساب‌اند.
+
+# بالاترین معدل دانشکده‌ی کامپیوتر
+```sql
+SELECT MAX(Avg)
+FROM STUD, CLG
+WHERE STUD.Clgno = CLG.Clgno
+  AND Clgname = 'Computer';
+```
+```out
+| MAX(Avg) |
+| 18.25 |
+(1 row)
+```
+
+یا با IN:
+
+```sql
+SELECT MAX(Avg)
+FROM STUD
+WHERE Clgno IN (SELECT Clgno FROM CLG WHERE Clgname = 'Computer');
+```
+```out
+| MAX(Avg) |
+| 18.25 |
+(1 row)
+```
+
+# نام شاگرد اول
+تابع آماری در `WHERE` **مجاز نیست**:
+
+```sql err
+SELECT Sname FROM STUD WHERE Avg = MAX(Avg);
+```
+```out
+misuse of aggregate function MAX()
+```
+
+چون `WHERE` سطر به سطر بررسی می‌شود و هنوز گروهی نیست که بیشینه داشته باشد. باید زیرپرسش بنویسیم:
+
+```sql
+SELECT Sname, Avg
+FROM STUD
+WHERE Clgno = 4
+  AND Avg = (SELECT MAX(Avg)
+             FROM STUD
+             WHERE Clgno = 4);
+```
+```out
+| Sname | Avg |
+| Nika | 18.25 |
+(1 row)
+```
+
+:::warn شرط را دو بار بنویس
+اگر `Clgno = 4` را در **فرزند** ننویسی، بیشینه‌ی کل دانشگاه می‌آید. اگر در **مادر** ننویسی، دانشجوی دانشکده‌ی دیگری که اتفاقاً همان معدل را دارد هم می‌آید.
+:::
+
+# معدل ترم: میانگین وزن‌دار
+معدل = جمع (واحد × نمره) تقسیم بر جمع واحدها. برای دانشجوی 1001 در ترم 4041:
+
+```sql
+SELECT SUM(Unit * Score) / SUM(Unit) AS Gpa
+FROM SEC, CRS
+WHERE SEC.Cno = CRS.Cno
+  AND Sno = 1001
+  AND Term = 4041;
+```
+```out
+| Gpa |
+| 17.4286 |
+(1 row)
+```
+
+۳×۱۸ + ۴×۱۷ = ۱۲۲، و ۱۲۲ ÷ ۷ ≈ ۱۷٫۴۳. `AVG(Score)` می‌شد ۱۷٫۵ که غلط است، چون واحدها را نمی‌بیند.
+
+:::warn نمره‌ی تهی
+اگر نمره‌ای NULL باشد، از `SUM(Unit * Score)` حذف می‌شود ولی واحدش در `SUM(Unit)` می‌ماند و معدل پایین می‌آید. شرط `AND Score IS NOT NULL` را اضافه کن.
+:::
+
+@en
+Aggregate functions take many values and return one: COUNT, SUM, AVG, MIN and MAX. They ignore NULLs, but COUNT(*) counts rows. Use COUNT(DISTINCT x) to count different values. An aggregate is not allowed in WHERE, so to find the top student we compare with a subquery. A grade average must be weighted: SUM(Unit * Score) / SUM(Unit).
+
+@terms
+aggregate function | تابع آماری (تجمیعی) | /ˈæɡrɪɡət ˈfʌŋkʃn/ | many values in, one value out
+weighted average | میانگین وزن‌دار | /ˈweɪtɪd ˈævərɪdʒ/ | an average where some values count more
+maximum | بیشینه | /ˈmæksɪməm/ | the largest value
+count | شمردن | /kaʊnt/ | to find how many
+
+@quiz
+? در `STUD` ده دانشجو داریم و معدل یکی تهی است. `COUNT(Avg)`؟
+= 9
+! تهی‌ها شمرده نمی‌شوند.
+~ ask("select count(Avg) from STUD")
+? تعداد سطر با وجود تهی:
+- COUNT(Avg)
+* COUNT(*)
+- SUM(*)
+! سطر می‌شمارد.
+? DISTINCT روی کدام بی‌اثر است؟
+- SUM
+- COUNT
+* MAX
+! بیشینه با تکرار عوض نمی‌شود.
+? چرا `WHERE Avg = MAX(Avg)` خطاست؟
+- چون Avg اسم تابع است
+* چون WHERE سطر به سطر است و تابع آماری در آن مجاز نیست
+- چون باید `==` نوشت
+! راهش زیرپرسش است.
+? درس ۲ واحدی نمره‌ی ۲۰، درس ۴ واحدی نمره‌ی ۱۴. معدل وزن‌دار؟
+= 16
+! (۴۰ + ۵۶) ÷ ۶.
+~ (2*20+4*14)/6
+? میانگین ساده‌ی همان دو نمره؟
+= 17
+! پس فرق دارد.
+~ (20+14)/2
+
+@db sql c1 | آمار یک درس
+برای درس 401: تعداد دانشجو، کمترین نمره و بیشترین نمره.
+--- start
+SELECT
+FROM SEC
+--- hint
+`COUNT(*), MIN(Score), MAX(Score)`.
+--- sol
+SELECT COUNT(*), MIN(Score), MAX(Score)
+FROM SEC
+WHERE Cno = 401;
+@db sql c2 | چند دانشجو ثبت‌نام کرده‌اند؟
+تعداد دانشجوهای **متفاوتی** که در ترم 4042 دست‌کم یک درس دارند.
+--- start
+SELECT COUNT(Sno)
+FROM SEC
+--- hint
+یک دانشجو چند درس دارد؛ DISTINCT داخل پرانتز.
+--- sol
+SELECT COUNT(DISTINCT Sno)
+FROM SEC
+WHERE Term = 4042;
+@db sql c3 | بالاترین نمره‌ی درس
+نام دانشجوهایی که بالاترین نمره را در درس 402 گرفته‌اند، با نمره.
+--- start
+SELECT Sname, Score
+FROM STUD, SEC
+WHERE STUD.Sno = SEC.Sno
+--- hint
+شرط `Cno = 402` را هم در مادر و هم در فرزند بنویس.
+--- sol
+SELECT Sname, Score
+FROM STUD, SEC
+WHERE STUD.Sno = SEC.Sno
+  AND Cno = 402
+  AND Score = (SELECT MAX(Score) FROM SEC WHERE Cno = 402);
+@db sql c4 | معدل ترم
+معدل وزن‌دار دانشجوی 1002 در ترم 4041.
+--- start
+SELECT AVG(Score)
+FROM SEC, CRS
+--- hint
+`SUM(Unit * Score) / SUM(Unit)` و شرط join.
+--- sol
+SELECT SUM(Unit * Score) / SUM(Unit)
+FROM SEC, CRS
+WHERE SEC.Cno = CRS.Cno
+  AND Sno = 1002
+  AND Term = 4041;
+
+@@ db29 | db | GROUP BY و HAVING | Grouping | 45
+📄 جزوه: صفحه‌های ۱۷۵ تا ۱۷۹
+
+# چرا گروه؟
+`AVG` برای کل جدول یک عدد می‌دهد. اگر **برای هر دانشکده** یک عدد بخواهیم، اول سطرها را **دسته** می‌کنیم:
+
+```sql
+SELECT Clgno, COUNT(*), AVG(Avg)
+FROM STUD
+GROUP BY Clgno;
+```
+```out
+| Clgno | COUNT(*) | AVG(Avg) |
+| 1 | 2 | 13.95 |
+| 2 | 2 | 13.25 |
+| 3 | 1 | 13.2 |
+| 4 | 4 | 16.5833 |
+| 5 | 1 | 15.75 |
+(5 rows)
+```
+
+سطرهایی که `Clgno` یکسان دارند یک گروه شدند و هر گروه **یک سطر** خروجی داد.
+
+# جایش
+```code
+SELECT   ...
+FROM     ...
+WHERE    ...      -- filter rows
+GROUP BY ...      -- make groups
+HAVING   ...      -- filter groups
+ORDER BY ...
+```
+
+# قانون طلایی ستون‌های خروجی
+با `GROUP BY`، در `SELECT` فقط این‌ها مجازند:
+- ستون‌هایی که در `GROUP BY` آمده‌اند،
+- توابع آماری.
+
+(جزوه می‌گوید ستون گروه **باید** در خروجی بیاید. در استاندارد اجباری نیست، ولی بدون آن نمی‌فهمی هر عدد مال کدام گروه است، پس تقریباً همیشه بیاورش.)
+
+```code
+SELECT Clgno, Sname, AVG(Avg)   -- wrong: which Sname?
+FROM STUD
+GROUP BY Clgno;
+```
+
+هر گروه چند نام دارد؛ کدام چاپ شود؟ PostgreSQL و Oracle خطا می‌دهند. SQLite **خطا نمی‌دهد** و یکی را اتفاقی برمی‌دارد، پس خودت مراقب باش.
+
+# گروه روی چند جدول
+**«بالاترین معدل هر دانشکده با نام دانشکده»:**
+
+```sql
+SELECT Clgname, MAX(Avg) AS Best
+FROM STUD, CLG
+WHERE STUD.Clgno = CLG.Clgno
+GROUP BY Clgname
+ORDER BY Best DESC;
+```
+```out
+| Clgname | Best |
+| Computer | 18.25 |
+| Physics | 17 |
+| Math | 16.4 |
+| Chemistry | 15.75 |
+| Languages | 13.2 |
+(5 rows)
+```
+
+اگر دو دانشکده هم‌نام باشند، قاطی می‌شوند! امن‌تر: `GROUP BY CLG.Clgno, Clgname`.
+
+# گروه روی چند ستون
+معدل هر دانشجو در **هر ترم**: گروه = جفت (دانشجو، ترم).
+
+```sql
+SELECT Sno, Term, SUM(Unit * Score) / SUM(Unit) AS Gpa
+FROM SEC, CRS
+WHERE SEC.Cno = CRS.Cno
+  AND Score IS NOT NULL
+GROUP BY Sno, Term
+ORDER BY Sno, Term;
+```
+```out
+| Sno | Term | Gpa |
+| 1001 | 4041 | 17.4286 |
+| 1001 | 4042 | 17.2 |
+| 1002 | 4041 | 18.3571 |
+| 1002 | 4042 | 20 |
+| 1003 | 4041 | 12.7143 |
+| 1004 | 4041 | 15 |
+| 1004 | 4042 | 18 |
+| 1005 | 4041 | 9 |
+| 1005 | 4042 | 11 |
+| 1006 | 4041 | 16.5 |
+| 1007 | 4041 | 15.5 |
+| 1008 | 4041 | 8 |
+| 1009 | 4042 | 14 |
+(13 rows)
+```
+
+# HAVING: شرط روی گروه
+**«درس‌هایی که دست‌کم دو ثبت‌نامی دارند»:**
+
+```sql
+SELECT Cno, COUNT(*) AS n
+FROM SEC
+GROUP BY Cno
+HAVING COUNT(*) >= 2;
+```
+```out
+| Cno | n |
+| 101 | 4 |
+| 201 | 2 |
+| 301 | 2 |
+| 401 | 3 |
+| 402 | 3 |
+| 403 | 2 |
+(6 rows)
+```
+
+| | WHERE | HAVING |
+| روی چه؟ | سطر | گروه |
+| کی؟ | قبل از گروه‌بندی | بعد از گروه‌بندی |
+| تابع آماری؟ | نه | بله |
+
+# هر دو با هم
+**«در ترم 4041، درس‌هایی که بیش از ۲ دانشجو دارند، با نام درس»:**
+
+```sql
+SELECT Cname, COUNT(*) AS n
+FROM SEC, CRS
+WHERE SEC.Cno = CRS.Cno
+  AND Term = 4041
+GROUP BY CRS.Cno, Cname
+HAVING COUNT(*) > 2;
+```
+```out
+| Cname | n |
+| Calculus | 3 |
+| Databases | 3 |
+(2 rows)
+```
+
+`Term = 4041` شرط سطر است، پس در WHERE. تعداد، شرط گروه است، پس در HAVING.
+
+# ترتیب واقعی اجرا
+`FROM` ← `WHERE` ← `GROUP BY` ← `HAVING` ← `SELECT` ← `ORDER BY`
+
+به همین دلیل اسم تازه‌ای که با `AS` ساختی در `ORDER BY` هست ولی طبق استاندارد در `WHERE` نیست.
+
+@en
+GROUP BY puts rows with equal values into groups, and the aggregate functions give one result for each group. In SELECT you may use only the grouping columns and aggregates. WHERE filters rows before grouping; HAVING filters groups after grouping and may contain aggregates. The logical order is FROM, WHERE, GROUP BY, HAVING, SELECT, ORDER BY.
+
+@terms
+group | گروه، دسته | /ɡruːp/ | rows with the same value
+having | شرط روی گروه | /ˈhævɪŋ/ | the filter for groups
+per | به ازای هر | /pɜː/ | for each
+logical order | ترتیب منطقی اجرا | /ˈlɒdʒɪkl ˈɔːdə/ | the order in which clauses work
+
+@quiz
+? `SELECT Clgno, COUNT(*) FROM STUD GROUP BY Clgno` چند سطر می‌دهد؟
+= 5
+! پنج دانشکده دانشجو دارند (Music ندارد).
+~ len(ask("select Clgno,count(*) from STUD group by Clgno"))
+? شرط «میانگین گروه بیشتر از ۱۵» کجا می‌آید؟
+- WHERE
+* HAVING
+- ORDER BY
+! تابع آماری روی گروه.
+? شرط «فقط ترم 4041» بهتر است کجا باشد؟
+* WHERE
+- HAVING
+- GROUP BY
+! شرط سطر است و زودتر حذف می‌کند.
+? با `GROUP BY City` کدام در SELECT درست است؟
+- `City, Sname`
+* `City, COUNT(*)`
+- `Sname, COUNT(*)`
+! فقط ستون گروه و توابع آماری.
+? کدام ترتیب درست است؟
+- GROUP BY, WHERE, HAVING
+* WHERE, GROUP BY, HAVING, ORDER BY
+- WHERE, HAVING, GROUP BY, ORDER BY
+! HAVING همیشه بعد از GROUP BY است.
+? چند درس دست‌کم ۳ ثبت‌نامی دارند؟
+= 3
+! 101 چهار تا، 401 سه تا، 402 سه تا.
+~ len(ask("select Cno from SEC group by Cno having count(*)>=3"))
+
+@db sql c1 | تعداد استادها
+برای هر شماره‌ی دانشکده، تعداد استادهایش.
+--- start
+SELECT Clgno
+FROM PROF
+--- hint
+`GROUP BY Clgno`.
+--- sol
+SELECT Clgno, COUNT(*)
+FROM PROF
+GROUP BY Clgno;
+@db sql c2 | واحدهای هر دانشجو
+نام هر دانشجو و جمع واحدهایی که در ترم 4041 گرفته.
+--- start
+SELECT Sname, SUM(Unit)
+FROM STUD, SEC, CRS
+--- hint
+دو شرط join و شرط ترم. گروه روی `STUD.Sno, Sname` (دو Arman داریم!).
+--- sol
+SELECT Sname, SUM(Unit)
+FROM STUD, SEC, CRS
+WHERE STUD.Sno = SEC.Sno
+  AND SEC.Cno = CRS.Cno
+  AND Term = 4041
+GROUP BY STUD.Sno, Sname;
+@db sql c3 | استادهای پرکار
+نام استادهایی که **دو درس متفاوت یا بیشتر** داده‌اند.
+--- start
+SELECT Pname
+FROM SEC
+GROUP BY Pname
+--- hint
+`HAVING COUNT(DISTINCT Cno) >= 2`. بدون DISTINCT ثبت‌نام‌ها را می‌شماری.
+--- sol
+SELECT Pname
+FROM SEC
+GROUP BY Pname
+HAVING COUNT(DISTINCT Cno) >= 2;
+@db sql c4 | میانگین بالا
+شماره‌ی درس‌هایی که میانگین نمره‌شان بالای ۱۵ است، با میانگین، از زیاد به کم.
+--- start
+SELECT Cno, AVG(Score)
+FROM SEC
+--- hint
+GROUP BY، HAVING، ORDER BY، به همین ترتیب.
+--- sol
+SELECT Cno, AVG(Score) AS a
+FROM SEC
+GROUP BY Cno
+HAVING AVG(Score) > 15
+ORDER BY a DESC;
+
+@@ db30 | db | LIKE و دنیای NULL | LIKE and NULL | 35
+📄 جزوه: صفحه‌های ۱۸۰ تا ۱۸۷
+
+# LIKE: جستجوی الگو
+- `_` یعنی **دقیقاً یک** حرف.
+- `%` یعنی **صفر یا چند** حرف.
+
+| الگو | چه می‌گیرد |
+| 'A%' | شروع با A |
+| '%a' | تمام با a |
+| '%an%' | an جایی در وسط |
+| 'DB___' | با DB شروع و دقیقاً ۵ حرف |
+| '_a%' | حرف دوم a |
+
+```sql
+SELECT Sname FROM STUD WHERE Sname LIKE 'A%';
+SELECT Cname FROM CRS WHERE Cname LIKE '%ing';
+SELECT Sname FROM STUD WHERE Sname LIKE '_i%';
+```
+```out
+| Sname |
+| Arman |
+| Arman |
+(2 rows)
+| Cname |
+| Academic Writing |
+| Programming |
+(2 rows)
+| Sname |
+| Nika |
+| Kian |
+| Dina |
+(3 rows)
+```
+
+# بزرگی و کوچکی حروف
+دستورها به حروف حساس نیستند، ولی **داده** در بیشتر پایگاه‌ها هست: `'ali'` با `'Ali'` فرق دارد. راه مطمئن: هر دو طرف را بزرگ کن.
+
+```sql
+SELECT Cname
+FROM CRS
+WHERE UPPER(Cname) LIKE 'LOG%'
+   OR UPPER(Cname) LIKE 'D_T%';
+```
+```out
+| Cname |
+| Databases |
+| Logic Circuits |
+(2 rows)
+```
+
+همین فکر برای **کدهای نامرتب** هم به درد می‌خورد. اگر کد درس‌های شیءگرایی در داده به شکل `OO1`، `O-O1`، `O O1` یا `oo1` وارد شده باشد، شرط `UPPER(Cno) LIKE 'OO%' OR UPPER(Cno) LIKE 'O_O%'` همه را می‌گیرد: `_` جای خط تیره، فاصله یا هر حرف دیگری می‌نشیند.
+
+(در SQLite خودِ LIKE برای حروف انگلیسی حساس نیست؛ PostgreSQL و Oracle حساس‌اند.)
+
+# قانون‌های NULL
+`NULL` یعنی «نامعلوم». سه قانون:
+
+**۱) فقط با IS NULL و IS NOT NULL بررسی می‌شود.** `= NULL` هیچ‌وقت درست نیست:
+
+```sql
+SELECT Sname FROM STUD WHERE Avg = NULL;
+SELECT Sname FROM STUD WHERE Avg IS NULL;
+```
+```out
+| Sname |
+(0 rows)
+| Sname |
+| Dina |
+(1 row)
+```
+
+**۲) مقایسه با NULL نامعلوم است.** پس این دو روی هم **همه** را نمی‌دهند:
+
+```sql
+SELECT COUNT(*) FROM STUD WHERE Avg >= 15;
+SELECT COUNT(*) FROM STUD WHERE Avg < 15;
+```
+```out
+| COUNT(*) |
+| 5 |
+(1 row)
+| COUNT(*) |
+| 4 |
+(1 row)
+```
+
+۵ + ۴ = ۹، ولی ۱۰ دانشجو داریم. Dina در هیچ‌کدام نیست.
+
+**۳) حساب با NULL، NULL است.** `Avg + 1` برای Dina تهی است.
+
+# منطق سه‌ارزشی
+درست T، نادرست F، نامعلوم U. جزوه یک راه حفظ کردن قشنگ دارد: `F = 0`، `U = ½`، `T = 1`. آن وقت:
+- `AND` = **کمینه**
+- `OR` = **بیشینه**
+- `NOT x` = `1 − x`
+
+| x | y | x AND y | x OR y |
+| T | U | U | T |
+| F | U | F | U |
+| U | U | U | U |
+
+`WHERE` فقط سطرهایی را نگه می‌دارد که شرطشان **T** باشد؛ U هم حذف می‌شود.
+
+```sql
+SELECT 1 AND NULL AS t_and_u, 0 AND NULL AS f_and_u, 1 OR NULL AS t_or_u, 0 OR NULL AS f_or_u, NOT NULL AS not_u;
+```
+```out
+| t_and_u | f_and_u | t_or_u | f_or_u | not_u |
+| NULL | 0 | 1 | NULL | NULL |
+(1 row)
+```
+
+# جایگزین کردن NULL
+`COALESCE(a, b)`: اگر a تهی بود b را بده.
+
+```sql
+SELECT Sname, COALESCE(Avg, 0) AS Avg0
+FROM STUD
+WHERE Clgno = 4;
+```
+```out
+| Sname | Avg0 |
+| Arman | 17.5 |
+| Nika | 18.25 |
+| Kian | 14 |
+| Dina | 0 |
+(4 rows)
+```
+
+:::tip EXISTS و IS NULL را قاطی نکن
+`EXISTS` می‌پرسد «**سطری** هست؟» و `IS NULL` می‌پرسد «**خانه‌ای** خالی است؟».
+:::
+
+@en
+LIKE finds text by a pattern: _ is exactly one character and % is zero or more characters. Use UPPER on the column when case should not matter. NULL means unknown, so test it only with IS NULL or IS NOT NULL. A comparison with NULL is unknown and arithmetic with NULL is NULL. In three-valued logic AND is the minimum and OR is the maximum; WHERE keeps only the rows that are true.
+
+@terms
+pattern | الگو | /ˈpætn/ | a model to match text
+wildcard | حرف جانشین | /ˈwaɪldkɑːd/ | _ or % in LIKE
+unknown | نامعلوم | /ˌʌnˈnəʊn/ | neither true nor false
+case-sensitive | حساس به بزرگی حروف | /ˌkeɪs ˈsensətɪv/ | A and a are different
+
+@quiz
+? کدام الگو دقیقاً نام‌های چهارحرفی را می‌گیرد؟
+* `'____'`
+- `'%4'`
+- `'%%%%'`
+! چهار خط زیر. `%%%%` همان `%` است.
+? `'%'` با متن خالی `''` جور است؟
+* بله
+- نه
+- خطا می‌دهد
+! صفر حرف هم قبول است.
+? `F AND U` چیست؟
+* F
+- U
+- T
+! کمینه‌ی ۰ و ½.
+? `T OR U` چیست؟
+* T
+- U
+- F
+! بیشینه‌ی ۱ و ½.
+? `U OR NOT U` چیست؟
+- T
+* U
+- F
+! بیشینه‌ی ½ و ½. در منطق دوارزشی همیشه T بود!
+? چند دانشجو حرف اول نامشان A یا N است؟
+= 3
+! Arman دو بار و Nika.
+~ ask("select count(*) from STUD where Sname like 'A%' or Sname like 'N%'")
+? `NULL + 5` چیست؟
+- 5
+* NULL
+- خطا
+! نامعلوم به‌علاوه‌ی ۵، نامعلوم است.
+
+@db sql c1 | نام‌های با r
+نام استادهایی که در نامشان `ar` هست.
+--- start
+SELECT Pname
+FROM PROF
+--- hint
+`LIKE '%ar%'`.
+--- sol
+SELECT Pname
+FROM PROF
+WHERE Pname LIKE '%ar%';
+@db sql c2 | بی‌نمره‌ها
+نام دانشجو و نام درس برای ثبت‌نام‌هایی که هنوز نمره ندارند.
+--- start
+SELECT Sname, Cname
+FROM STUD, SEC, CRS
+--- hint
+دو شرط join و `Score IS NULL`.
+--- sol
+SELECT Sname, Cname
+FROM STUD, SEC, CRS
+WHERE STUD.Sno = SEC.Sno
+  AND SEC.Cno = CRS.Cno
+  AND Score IS NULL;
+@db sql c3 | زیر ۱۵ یا نامعلوم
+نام دانشجوهایی که معدلشان زیر ۱۵ است **یا معلوم نیست**.
+--- start
+SELECT Sname
+FROM STUD
+WHERE Avg < 15;
+--- hint
+`OR Avg IS NULL`.
+--- sol
+SELECT Sname
+FROM STUD
+WHERE Avg < 15 OR Avg IS NULL;
+
+@@ db31 | db | امنیت و دید (View) | Security and views | 40
+📄 جزوه: صفحه‌های ۱۸۸ تا ۱۹۲
+
+# هر کس، چه اجازه‌ای؟
+در DBMS هر کاربر فقط کارهایی را می‌تواند که **اجازه (privilege)** اش را دارد.
+
+| اجازه | یعنی |
+| SELECT | خواندن |
+| INSERT , DELETE , UPDATE | درج، حذف، تغییر |
+| REFERENCES | ساختن کلید خارجی به این جدول |
+| USAGE | استفاده از یک دامنه یا طرح |
+| ALL PRIVILEGES | همه |
+
+# دادن و گرفتن اجازه
+```code
+GRANT  privileges  ON table_or_view  TO users  [WITH GRANT OPTION];
+REVOKE privileges  ON table_or_view  FROM users;
+```
+
+```code
+GRANT SELECT ON CRS TO PUBLIC;
+GRANT SELECT, UPDATE (Score) ON SEC TO azad;
+GRANT ALL PRIVILEGES ON STUD TO registrar WITH GRANT OPTION;
+REVOKE UPDATE (Score) ON SEC FROM azad;
+```
+
+- `PUBLIC` یعنی همه‌ی کاربران.
+- `WITH GRANT OPTION`: گیرنده خودش هم می‌تواند به دیگران بدهد.
+- در `UPDATE (Score)` فقط همان ستون.
+- **حداقل دسترسی:** به هر کس فقط همان‌قدر بده که کارش لازم دارد.
+
+SQLite کاربر ندارد (یک فایل است)، پس GRANT و REVOKE اینجا اجرا نمی‌شوند. در PostgreSQL، MySQL و Oracle همین شکل است. به این بخش گاهی **DCL** (زبان کنترل داده) می‌گویند.
+
+# سه نوع جدول
+- **پایه (Base):** واقعاً روی دیسک است. با CREATE TABLE.
+- **میانی (Intermediate):** موقت، وسط اجرای یک پرسش.
+- **دید (View):** وجود فیزیکی **ندارد**؛ فقط **تعریفش** ذخیره می‌شود. ولی مثل جدول از آن می‌پرسی.
+
+# ساختن دید
+```sql
+CREATE VIEW VERYGOOD AS
+SELECT Sno, Sname, Avg
+FROM STUD
+WHERE Avg >= 17;
+SELECT * FROM VERYGOOD;
+```
+```out
+CREATE: OK
+| Sno | Sname | Avg |
+| 1001 | Arman | 17.5 |
+| 1002 | Nika | 18.25 |
+| 1006 | Laleh | 17 |
+(3 rows)
+```
+
+دید مثل **پنجره** به داده است، نه عکس. داده عوض شود، دید هم عوض می‌شود:
+
+```sql
+CREATE VIEW VERYGOOD AS SELECT Sno, Sname, Avg FROM STUD WHERE Avg >= 17;
+UPDATE STUD SET Avg = 19 WHERE Sno = 1008;
+SELECT * FROM VERYGOOD;
+```
+```out
+CREATE: OK
+UPDATE: 1 row
+| Sno | Sname | Avg |
+| 1001 | Arman | 17.5 |
+| 1002 | Nika | 18.25 |
+| 1006 | Laleh | 17 |
+| 1008 | Pouya | 19 |
+(4 rows)
+```
+
+# دید با نام ستون تازه
+**«برنامه‌ی کلاسی» بدون نمره:**
+
+```sql
+CREATE VIEW SCHEDULE (Course, Teacher, Semester) AS
+SELECT DISTINCT Cname, SEC.Pname, Term
+FROM SEC, CRS
+WHERE SEC.Cno = CRS.Cno;
+SELECT * FROM SCHEDULE WHERE Semester = 4042;
+```
+```out
+CREATE: OK
+| Course | Teacher | Semester |
+| Calculus | Rahimi | 4042 |
+| Linear Algebra | Rahimi | 4042 |
+| Academic Writing | Moradi | 4042 |
+| Programming | Bahar | 4042 |
+| Logic Circuits | Azad | 4042 |
+(5 rows)
+```
+
+اگر نام‌ها را ننویسی، همان نام ستون‌های SELECT می‌ماند.
+
+# دید به چه درد می‌خورد؟
+- **خلاصه کردن:** پرسش طولانی را یک بار می‌نویسی.
+- **امنیت:** به کاربر فقط دید می‌دهی، نه جدول: `GRANT SELECT ON SCHEDULE TO PUBLIC;` نمره‌ها پنهان می‌مانند.
+- **استقلال منطقی داده:** جدول‌ها عوض شوند، دید را بازتعریف می‌کنی و برنامه‌ها همان می‌مانند.
+
+# پرسش کوتاه‌تر با دید و alias
+«جفت دانشجوهای خیلی‌خوبی که هم‌دانشکده‌اند»:
+
+```sql
+CREATE VIEW VERYGOODSTUD AS SELECT * FROM STUD WHERE Avg >= 17;
+SELECT v.Sname, s.Sname
+FROM VERYGOODSTUD v, VERYGOODSTUD s
+WHERE v.Clgno = s.Clgno AND v.Sno < s.Sno;
+```
+```out
+CREATE: OK
+| Sname | Sname |
+| Arman | Nika |
+(1 row)
+```
+
+# می‌شود دید را به‌روز کرد؟
+دید ساده (یک جدول، بدون گروه‌بندی و DISTINCT، همراه کلید) طبق استاندارد **بله**؛ تغییر به جدول پایه می‌رود. دید روی چند جدول یا با تابع آماری معمولاً **نه**، چون معلوم نیست کدام سطر عوض شود. SQLite هیچ دیدی را مستقیم به‌روز نمی‌کند.
+
+`DROP VIEW VERYGOOD;` فقط تعریف را پاک می‌کند، نه داده را.
+
+@en
+GRANT gives a user privileges on a table or view and REVOKE takes them back. WITH GRANT OPTION lets the user pass them on. Give each user only what is needed. A base table is really stored; a view stores only its definition, and always shows the current data. Views make long queries short and hide private columns such as scores.
+
+@terms
+privilege | اجازه، امتیاز دسترسی | /ˈprɪvəlɪdʒ/ | the right to do something
+grant | دادن اجازه | /ɡrɑːnt/ | to give a right
+revoke | پس گرفتن اجازه | /rɪˈvəʊk/ | to take a right back
+view | دید | /vjuː/ | a saved query that acts like a table
+base table | جدول پایه | /beɪs ˈteɪbl/ | a table that is really stored
+least privilege | حداقل دسترسی | /liːst ˈprɪvəlɪdʒ/ | only the rights you need
+
+@quiz
+? پس گرفتن اجازه:
+- GRANT
+* REVOKE
+- DELETE
+! REVOKE … FROM.
+? کدام درست است؟
+- `GRANT SELECT TO ali ON CRS`
+* `GRANT SELECT ON CRS TO ali`
+- `GRANT CRS ON SELECT TO ali`
+! اجازه، روی چه، به چه کسی.
+? دید چه چیزی را ذخیره می‌کند؟
+- یک کپی از داده
+* فقط تعریف پرسش
+- هیچ چیز
+! داده همیشه تازه خوانده می‌شود.
+? بعد از `DROP VIEW` جدول پایه:
+- حذف می‌شود
+* دست نمی‌خورد
+- خالی می‌شود
+! فقط تعریف دید پاک شد.
+? برای اینکه گیرنده هم بتواند به دیگران اجازه بدهد:
+= WITH GRANT OPTION|with grant option
+! آخر GRANT نوشته می‌شود.
+? کدام دید معمولاً قابل به‌روزرسانی **نیست**؟
+- `SELECT Sno, Sname FROM STUD`
+* `SELECT Clgno, AVG(Avg) FROM STUD GROUP BY Clgno`
+- `SELECT * FROM STUD WHERE Clgno = 4`
+! میانگین را به کدام سطر برگرداند؟
+
+@db sql c1 | دید کارنامه
+دید `TRANSCRIPT(Student, Course, Mark)` را بساز: نام دانشجو، نام درس، نمره. ثبت‌نام‌های بی‌نمره نیایند.
+--- start
+CREATE VIEW TRANSCRIPT (Student, Course, Mark) AS
+--- test
+? SELECT Student, Course, Mark FROM TRANSCRIPT
+--- hint
+سه جدول، دو join و `Score IS NOT NULL`.
+--- sol
+CREATE VIEW TRANSCRIPT (Student, Course, Mark) AS
+SELECT Sname, Cname, Score
+FROM STUD, SEC, CRS
+WHERE STUD.Sno = SEC.Sno
+  AND SEC.Cno = CRS.Cno
+  AND Score IS NOT NULL;
+@db sql c2 | آمار دانشکده
+دید `STATS(College, Students)` را بساز: نام دانشکده و تعداد دانشجویش. (دانشکده‌ی بی‌دانشجو لازم نیست.)
+--- start
+CREATE VIEW STATS (College, Students) AS
+--- test
+? SELECT College, Students FROM STATS
+--- hint
+`GROUP BY CLG.Clgno, Clgname`.
+--- sol
+CREATE VIEW STATS (College, Students) AS
+SELECT Clgname, COUNT(*)
+FROM STUD, CLG
+WHERE STUD.Clgno = CLG.Clgno
+GROUP BY CLG.Clgno, Clgname;
+
+@@ dbt6 | test | آزمون فصل ۶ | Chapter 6 test | 60
+@quiz
+? `COUNT(*)` و `COUNT(Score)` در SEC چقدر فرق دارند؟
+= 1
+! یک نمره تهی است.
+~ ask("select count(*)-count(Score) from SEC")
+? کدام شرط روی گروه است؟
+- WHERE
+* HAVING
+- ON
+! بعد از GROUP BY.
+? `> ANY (…)` برابر است با:
+- `> (SELECT MAX …)`
+* `> (SELECT MIN …)`
+- `NOT IN (…)`
+! از یکی بزرگ‌تر باشد کافی است، یعنی از کوچک‌ترین.
+? کدام الگو «حرف آخر n و دست‌کم سه حرف» است؟
+- `'%n'`
+* `'__%n'`
+- `'__n%'`
+! دو حرف، هر چیز، و n.
+? کدام پرسش وابسته است؟
+- `WHERE Avg > (SELECT AVG(Avg) FROM STUD)`
+* `WHERE EXISTS (SELECT * FROM SEC WHERE SEC.Sno = STUD.Sno)`
+- `WHERE Clgno IN (SELECT Clgno FROM CLG)`
+! ستون STUD.Sno از مادر است.
+? نتیجه‌ی `NOT U` چیست؟
+- T
+- F
+* U
+! ۱ − ½.
+? دید امنیت را چطور بیشتر می‌کند؟
+- داده را رمز می‌کند
+* ستون‌ها و سطرهای خصوصی را نشان نمی‌دهد
+- جدول را پاک می‌کند
+! اجازه را روی دید می‌دهی نه جدول.
+@db sql c1 | شاگرد اول هر دانشکده
+شماره‌ی دانشکده، نام و معدل دانشجویی که بالاترین معدل دانشکده‌ی **خودش** را دارد.
+--- start
+SELECT Clgno, Sname, Avg
+FROM STUD s
+--- hint
+زیرپرسش وابسته: `(SELECT MAX(Avg) FROM STUD t WHERE t.Clgno = s.Clgno)`.
+--- sol
+SELECT Clgno, Sname, Avg
+FROM STUD s
+WHERE Avg = (SELECT MAX(Avg) FROM STUD t WHERE t.Clgno = s.Clgno);
+@db sql c2 | نام درس و میانگین
+نام درس و میانگین نمره، فقط درس‌هایی که دست‌کم ۲ نمره‌ی ثبت‌شده دارند، از میانگین بالا به پایین.
+--- start
+SELECT Cname, AVG(Score)
+FROM CRS, SEC
+--- hint
+`HAVING COUNT(Score) >= 2`.
+--- sol
+SELECT Cname, AVG(Score) AS a
+FROM CRS, SEC
+WHERE CRS.Cno = SEC.Cno
+GROUP BY CRS.Cno, Cname
+HAVING COUNT(Score) >= 2
+ORDER BY a DESC;
+@db sql c3 | هیچ‌وقت نیفتاده
+نام دانشجوهایی که دست‌کم یک درس گرفته‌اند و **هیچ** نمره‌ی زیر ۱۲ ندارند.
+--- start
+SELECT Sname
+FROM STUD
+--- hint
+یک EXISTS (درسی گرفته) و یک NOT EXISTS (نمره‌ی زیر ۱۲).
+--- sol
+SELECT Sname
+FROM STUD
+WHERE EXISTS (SELECT * FROM SEC WHERE SEC.Sno = STUD.Sno)
+  AND NOT EXISTS (SELECT * FROM SEC WHERE SEC.Sno = STUD.Sno AND Score < 12);
+@db sql c4 | همه‌ی درس‌های Azad
+نام دانشجوهایی که **همه‌ی** درس‌هایی را که استاد Azad داده (در هر ترمی) گرفته‌اند.
+--- start
+SELECT Sname
+FROM STUD
+WHERE NOT EXISTS
+--- hint
+درس‌های Azad منهای درس‌های این دانشجو خالی باشد.
+--- sol
+SELECT Sname
+FROM STUD
+WHERE NOT EXISTS
+  (SELECT Cno FROM SEC WHERE Pname = 'Azad'
+   EXCEPT
+   SELECT Cno FROM SEC x WHERE x.Sno = STUD.Sno);

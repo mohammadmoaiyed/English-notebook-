@@ -1,0 +1,65 @@
+[CLG]
+| Clgno | Clgname | City | Pname |
+| 1 | Math | Tehran | Rahimi |
+| 2 | Physics | Shiraz | Karami |
+| 3 | Languages | Tabriz | Moradi |
+| 4 | Computer | Tehran | Azad |
+| 5 | Chemistry | Isfahan | Sohrabi |
+| 6 | Music | Shiraz | NULL |
+(6 rows)
+[PROF]
+| Pname | Office | Esp | Degree | Clgno |
+| Rahimi | 101 | Algebra | PhD | 1 |
+| Karami | 204 | Optics | PhD | 2 |
+| Nouri | 204 | Mechanics | MSc | 2 |
+| Moradi | 110 | Linguistics | MSc | 3 |
+| Azad | 301 | Databases | PhD | 4 |
+| Navid | 301 | Networks | MSc | 4 |
+| Bahar | 305 | AI | PhD | 4 |
+| Sohrabi | 105 | Organic | PhD | 5 |
+(8 rows)
+[STUD]
+| Sno | Sname | City | Avg | Clgno |
+| 1001 | Arman | Tehran | 17.5 | 4 |
+| 1002 | Nika | Shiraz | 18.25 | 4 |
+| 1003 | Kian | Tabriz | 14 | 4 |
+| 1004 | Sahar | Isfahan | 16.4 | 1 |
+| 1005 | Omid | Tehran | 11.5 | 1 |
+| 1006 | Laleh | Shiraz | 17 | 2 |
+| 1007 | Bahar | Tehran | 15.75 | 5 |
+| 1008 | Pouya | Mashhad | 9.5 | 2 |
+| 1009 | Arman | Tabriz | 13.2 | 3 |
+| 1010 | Dina | Yazd | NULL | 4 |
+(10 rows)
+[CRS]
+| Cno | Cname | Unit | Clgno |
+| 101 | Calculus | 4 | 1 |
+| 102 | Linear Algebra | 3 | 1 |
+| 201 | Mechanics | 4 | 2 |
+| 301 | Academic Writing | 2 | 3 |
+| 401 | Databases | 3 | 4 |
+| 402 | Programming | 4 | 4 |
+| 403 | Logic Circuits | 3 | 4 |
+| 501 | Organic Chemistry | 3 | 5 |
+(8 rows)
+[SEC]
+| Secno | Cno | Sno | Term | Pname | Score |
+| 11 | 401 | 1001 | 4041 | Azad | 18 |
+| 11 | 401 | 1002 | 4041 | Azad | 19.5 |
+| 11 | 401 | 1003 | 4041 | Azad | 13 |
+| 12 | 402 | 1001 | 4041 | Navid | 17 |
+| 12 | 402 | 1003 | 4041 | Navid | 12.5 |
+| 13 | 403 | 1001 | 4042 | Azad | 16 |
+| 13 | 403 | 1002 | 4042 | Azad | 20 |
+| 14 | 101 | 1004 | 4041 | Rahimi | 15 |
+| 14 | 101 | 1005 | 4041 | Rahimi | 9 |
+| 14 | 101 | 1002 | 4041 | Rahimi | 17.5 |
+| 15 | 101 | 1005 | 4042 | Rahimi | 11 |
+| 16 | 102 | 1004 | 4042 | Rahimi | 18 |
+| 17 | 201 | 1006 | 4041 | Karami | 16.5 |
+| 17 | 201 | 1008 | 4041 | Karami | 8 |
+| 18 | 301 | 1009 | 4042 | Moradi | 14 |
+| 18 | 301 | 1001 | 4042 | Moradi | 19 |
+| 19 | 501 | 1007 | 4041 | Sohrabi | 15.5 |
+| 20 | 402 | 1010 | 4042 | Bahar | NULL |
+(18 rows)

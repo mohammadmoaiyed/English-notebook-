@@ -1,0 +1,930 @@
+# فصل ۴ | حساب دامنه‌ای و QBE | Chapter 4: Domain calculus and QBE
+
+@@ db16 | db | حساب دامنه‌ای رابطه‌ای (۱) | Domain relational calculus (1) | 45
+📄 جزوه: صفحه‌های ۱۰۱ تا ۱۰۷
+
+# «چطور» در برابر «چه»
+- در **جبر رابطه‌ای** می‌گویی **چطور** به جواب برسیم: اول این، بعد آن. به آن زبان **رویه‌ای** (procedural) می‌گویند.
+- در **حساب دامنه‌ای** (domain relational calculus) فقط می‌گویی جواب **چه شرطی** دارد. زبان **توصیفی** (declarative). SQL هم از همین خانواده است.
+
+(روی جلد این فصل در جزوه نوشته Domain Relational **Algebra**؛ درستش **Calculus** است.)
+
+# شکل کلی
+```math
+{ <خروجی‌ها> | شرط }
+```
+
+بخوان: «مجموعه‌ی همه‌ی **چندتایی‌هایی** که **شرط** برایشان درست است.» متغیرها روی **دامنه‌ی ستون‌ها** حرکت می‌کنند، یعنی هر متغیر جای **یک خانه** است.
+
+«مشخصات دانشجوهای با معدل دست‌کم ۱۷»:
+
+```drc
+{<s, sn, ci, a, cl> | <s, sn, ci, a, cl> ∈ STUD ∧ a ≥ 17}
+```
+```out
+| s | sn | ci | a | cl |
+| 1001 | Arman | Tehran | 17.5 | 4 |
+| 1002 | Nika | Shiraz | 18.25 | 4 |
+| 1006 | Laleh | Shiraz | 17 | 2 |
+(3 rows)
+```
+
+- `<s, sn, ci, a, cl> ∈ STUD` یعنی این پنج مقدار **یک سطر** از `STUD` هستند. **ترتیب** مهم است: متغیر چهارم همیشه معدل است.
+- `a ≥ 17` شرط روی معدل.
+
+# وقتی همه‌ی ستون‌ها را نمی‌خواهیم: ∃
+خروجی فقط `<c, cn>` است، ولی برای وصل شدن به `CRS` چهار متغیر لازم داریم. متغیرهای اضافه را با **∃** (وجود دارد) معرفی می‌کنیم. «شماره و نام درس‌های ۴ واحدی»:
+
+```drc
+{<c, cn> | ∃ u, cl (<c, cn, u, cl> ∈ CRS ∧ u = 4)}
+```
+```out
+| c | cn |
+| 101 | Calculus |
+| 201 | Mechanics |
+| 402 | Programming |
+(3 rows)
+```
+
+بخوان: «همه‌ی c و cn هایی که u و cl ای **وجود دارد** که این چهار تا سطری از CRS باشند و u برابر ۴ باشد.»
+
+# روش نوشتن، قدم‌به‌قدم
+همین مثال به ترتیبی که باید بنویسی:
+- **۱)** آکولاد و خط: `{ | }`
+- **۲)** جدول: `<c, cn, u, cl> ∈ CRS`
+- **۳)** شرط: `∧ u = 4`
+- **۴)** خروجی: `<c, cn>`
+- **۵)** هر متغیری که در خروجی نیست، با ∃: `∃ u, cl ( … )`
+
+# هفت قانون
+- **۱)** خروجی، سطرهایی از مقدارهای متغیرهای خروجی است.
+- **۲)** برای وصل کردن متغیر به جدول فقط از ∈ استفاده می‌شود.
+- **۳)** شرط‌ها با ∧ و ∨ و ¬ ترکیب می‌شوند.
+- **۴)** ثابت هم می‌شود گذاشت، به شرطی که در **دامنه‌ی** همان ستون باشد.
+- **۵)** متغیر غیرخروجی باید با ∃ یا ∀ معرفی شود.
+- **۶)** **پیوند** جدول‌ها با **متغیر هم‌نام** انجام می‌شود.
+- **۷)** اسم جدول‌ها و ستون‌ها را نمی‌شود اسم متغیر گذاشت.
+
+ثابت داخل چندتایی (قانون ۴)، «نام و معدل متولدان Tehran»:
+
+```drc
+{<sn, a> | ∃ s, cl (<s, sn, 'Tehran', a, cl> ∈ STUD)}
+```
+```out
+| sn | a |
+| Arman | 17.5 |
+| Omid | 11.5 |
+| Bahar | 15.75 |
+(3 rows)
+```
+
+# خواندن یک عبارت
+این یعنی چه؟
+
+```drc
+{<s, sn> | ∃ ci, a, cl (<s, sn, ci, a, cl> ∈ STUD ∧ (a ≥ 17 ∨ ci = 'Yazd'))}
+```
+```out
+| s | sn |
+| 1001 | Arman |
+| 1002 | Nika |
+| 1006 | Laleh |
+| 1010 | Dina |
+(4 rows)
+```
+
+«شماره و نام دانشجوهایی که معدلشان دست‌کم ۱۷ است **یا** متولد Yazd هستند.» پرانتز لازم است، چون ∧ قبل از ∨ حساب می‌شود.
+
+# پیوند با متغیر هم‌نام
+«نام هر دانشجو و نام دانشکده‌اش»: متغیر `cl` در هر دو چندتایی **یکی** است، پس خودبه‌خود شرط join می‌شود. متغیر شهر را عمداً `ci` و `ci2` گذاشتیم که برابر **نشوند**:
+
+```drc
+{<sn, cln> | ∃ s, ci, a, cl, ci2, p (<s, sn, ci, a, cl> ∈ STUD ∧ <cl, cln, ci2, p> ∈ CLG)}
+```
+```out
+| sn | cln |
+| Arman | Computer |
+| Nika | Computer |
+| Kian | Computer |
+| Sahar | Math |
+| Omid | Math |
+| Laleh | Physics |
+| Bahar | Chemistry |
+| Pouya | Physics |
+| Arman | Languages |
+| Dina | Computer |
+(10 rows)
+```
+
+:::warn همان تله‌ی پیوند طبیعی
+اگر در هر دو `ci` بنویسی، یعنی «شهر تولد = شهر دانشکده». هر بار اسم متغیر تکرار می‌شود، از خودت بپرس: واقعاً می‌خواهم این دو برابر باشند؟
+:::
+
+@en
+In **domain calculus** we describe what the answer looks like, not how to compute it. The form is { <output> | condition }. Each variable stands for one column value. We connect variables to a table with ∈. Variables that are not in the output need ∃ ("there exists"). To join two tables, use the same variable in both. Table and column names cannot be variable names.
+
+@terms
+calculus | حساب | /ˈkælkjələs/ | here: a language of logical conditions
+declarative | توصیفی | /dɪˈklærətɪv/ | you say what you want
+procedural | رویه‌ای | /prəˈsiːdʒərəl/ | you say how to do it
+variable | متغیر | /ˈveəriəbl/ | a name for a changing value
+existential quantifier (∃) | سور وجودی | /ˌeɡzɪˈstenʃl/ | there is at least one
+belongs to (∈) | عضو … است | /bɪˈlɒŋz tə/ | is a member of the set
+
+@quiz
+? حساب دامنه‌ای چه نوع زبانی است؟
+- رویه‌ای
+* توصیفی
+- گرافیکی
+! شرط جواب را می‌گویی، نه روش را.
+? هر متغیر در حساب **دامنه‌ای** جای چه چیزی است؟
+* مقدار یک ستون
+- یک سطر کامل
+- یک جدول
+! (در حساب **تاپلی** هر متغیر جای یک سطر است.)
+? برای `<…> ∈ SEC` چند جزء لازم است؟
+= 6
+! SEC شش ستون دارد.
+~ len(db.connect().execute("select * from SEC").description)
+? در `{<cn> | ∃ c, cl (<c, cn, u, cl> ∈ CRS ∧ u = 4)}` چه اشکالی هست؟
+- cn نباید در خروجی باشد
+* u معرفی نشده
+- CRS چهار ستون ندارد
+! هر متغیر غیرخروجی باید زیر ∃ یا ∀ بیاید.
+? پیوند دو جدول در حساب دامنه‌ای چطور است؟
+- با ⋈
+* با متغیر هم‌نام
+- با ∪
+! قانون ۶.
+? کدام اسم متغیر مجاز **نیست**؟
+- `x`
+- `sn`
+* `City`
+! اسم ستون است (قانون ۷).
+
+@db drc c1 | استادهای یک اتاق
+نام و تخصص استادهایی که در اتاق 301 هستند. ستون‌های `PROF`: نام، اتاق، تخصص، مدرک، دانشکده.
+--- start
+{<p, e> |  }
+--- hint
+`∃ o, d, cl (<p, o, e, d, cl> ∈ PROF ∧ o = 301)`.
+--- sol
+{<p, e> | ∃ o, d, cl (<p, o, e, d, cl> ∈ PROF ∧ o = 301)}
+@db drc c2 | نمره‌ی بالا
+شماره‌ی دانشجو، شماره‌ی درس و نمره، برای نمره‌های بالای ۱۷ در ترم 4041.
+--- start
+{<s, c, g> | ∃ x, t, p (<x, c, s, t, p, g> ∈ SEC)}
+--- hint
+فقط دو شرط به آخر اضافه کن: `∧ t = 4041 ∧ g > 17`.
+--- sol
+{<s, c, g> | ∃ x, t, p (<x, c, s, t, p, g> ∈ SEC ∧ t = 4041 ∧ g > 17)}
+@db drc c3 | پیوند
+نام درس‌ها و نام دانشکده‌ی ارائه‌دهنده، فقط برای درس‌های ۳ واحدی.
+--- start
+{<cn, cln> |  }
+--- hint
+متغیر `cl` را در `<c, cn, u, cl> ∈ CRS` و `<cl, cln, ci, p> ∈ CLG` مشترک بگذار.
+--- sol
+{<cn, cln> | ∃ c, u, cl, ci, p (<c, cn, u, cl> ∈ CRS ∧ <cl, cln, ci, p> ∈ CLG ∧ u = 3)}
+
+@@ db17 | db | حساب دامنه‌ای (۲): ∀ و خطر بی‌نهایت | Domain calculus (2): ∀ and safety | 40
+📄 جزوه: صفحه‌های ۱۰۸ و ۱۰۹
+
+# ∀ : برای همه
+«نام دانشکده‌هایی که معدل **همه‌ی** دانشجوهایشان دست‌کم ۱۳ است.»
+
+راه ذهنی درست: «برای هر دانشجو، **اگر** مال این دانشکده است، **آنگاه** معدلش ≥ ۱۳ است.» کلمه‌ی «اگر … آنگاه» یعنی علامت →.
+
+```drc
+{<cln> | ∃ cl, ci, p (<cl, cln, ci, p> ∈ CLG ∧ ∀ s, sn, ci2, a (<s, sn, ci2, a, cl> ∈ STUD → a ≥ 13))}
+```
+```out
+| cln |
+| Languages |
+| Computer |
+| Chemistry |
+| Music |
+(4 rows)
+```
+
+:::warn با ∀ از → استفاده کن، نه ∧
+جزوه در صفحه‌ی ۱۰۸ بعد از ∀ علامت ∧ گذاشته. از نظر منطق، `∀ s … (… ∈ STUD ∧ a ≥ 17)` یعنی «هر چهار مقداری که در دنیا هست سطری از STUD است و معدلش ≥ ۱۷»، که هیچ‌وقت درست نیست. قاعده:
+**∃ با ∧ می‌آید** و **∀ با → می‌آید**.
+اگر استادت شکل جزوه را می‌خواهد همان را بنویس، ولی معنی درست این است.
+:::
+
+اگر شکل جزوه را اجرا کنی:
+
+```drc err
+{<cln> | ∃ cl, ci, p (<cl, cln, ci, p> ∈ CLG ∧ ∀ s, sn, ci2, a (<s, sn, ci2, a, cl> ∈ STUD ∧ a ≥ 13))}
+```
+```out
+متغیر a, ci2, s, sn به هیچ جدولی وصل نیست، پس بی‌نهایت مقدار می‌تواند بگیرد. آن را با ∈ به یک جدول وصل کن. (برای «همه» از شکل ∀ x (… ∈ T → شرط) استفاده کن.)
+```
+
+# چرا Music هم در جواب است؟
+Music هیچ دانشجویی ندارد. «همه‌ی دانشجوهایش معدل خوب دارند» برای مجموعه‌ی خالی **درست** است، چون مثال نقضی نیست. به این **درستی تهی** (vacuous truth) می‌گویند. Computer هم هست، با اینکه Dina معدل ندارد: معدل نامعلوم مثال نقض حساب نمی‌شود.
+
+اگر دانشکده‌های بی‌دانشجو را نمی‌خواهی، شرط وجود هم اضافه کن:
+
+```drc
+{<cln> | ∃ cl, ci, p (<cl, cln, ci, p> ∈ CLG ∧ ∃ s, sn, c1, a (<s, sn, c1, a, cl> ∈ STUD) ∧ ∀ s, sn, c2, a (<s, sn, c2, a, cl> ∈ STUD → a ≥ 13))}
+```
+```out
+| cln |
+| Languages |
+| Computer |
+| Chemistry |
+(3 rows)
+```
+
+# تبدیل ∀ به ∃
+«همه خوب‌اند» = «**هیچ** بدی وجود ندارد»:
+
+```math
+∀ x (P → Q)   =   ¬ ∃ x (P ∧ ¬Q)
+```
+
+SQL علامت ∀ ندارد، پس همین تبدیل در فصل ۶ (NOT EXISTS) به کارت می‌آید.
+
+```drc
+{<cln> | ∃ cl, ci, p (<cl, cln, ci, p> ∈ CLG ∧ ¬ ∃ s, sn, ci2, a (<s, sn, ci2, a, cl> ∈ STUD ∧ a < 13))}
+```
+```out
+| cln |
+| Languages |
+| Computer |
+| Chemistry |
+| Music |
+(4 rows)
+```
+
+# «هیچ» با ¬∃
+«نام دانشکده‌هایی که هیچ درسی ارائه نمی‌کنند»:
+
+```drc
+{<cln> | ∃ cl, ci, p (<cl, cln, ci, p> ∈ CLG ∧ ¬ ∃ c, cn, u (<c, cn, u, cl> ∈ CRS))}
+```
+```out
+| cln |
+| Music |
+(1 row)
+```
+
+# خطر حلقه‌ی بی‌پایان
+حساب دامنه‌ای فقط شرط را می‌گوید، پس ممکن است چیزی بنویسی که **بی‌نهایت** جواب دارد.
+
+**۱) خروجی بی‌نهایت:** «همه‌ی x هایی که بزرگ‌تر از ۱۷ اند». کدام x؟ همه‌ی عددهای دنیا؟
+
+```drc err
+{<x> | x > 17}
+```
+```out
+متغیر x به هیچ جدولی وصل نیست، پس بی‌نهایت مقدار می‌تواند بگیرد. آن را با ∈ به یک جدول وصل کن. (برای «همه» از شکل ∀ x (… ∈ T → شرط) استفاده کن.)
+```
+
+یا «همه‌ی چیزهایی که در جدول **نیستند**»:
+
+```drc err
+{<c, cn, u, cl> | ¬(<c, cn, u, cl> ∈ CRS)}
+```
+```out
+متغیر c, cl, cn, u به هیچ جدولی وصل نیست، پس بی‌نهایت مقدار می‌تواند بگیرد. آن را با ∈ به یک جدول وصل کن. (برای «همه» از شکل ∀ x (… ∈ T → شرط) استفاده کن.)
+```
+
+**۲) شرط بی‌نهایت:** برای بررسی شرط باید بی‌نهایت مقدار امتحان شود. مثل ∀ بالا با ∧.
+
+**راه امن بودن** (safe expression): هر متغیر باید دست‌کم در یک چندتاییِ **مثبت** (بدون ¬) با ∈ به یک جدول وصل باشد. آن‌وقت مقدارهایش فقط از داخل جدول‌ها می‌آید.
+
+@en
+**∀** means "for all". Use it with an arrow: for every student, **if** the student is in this college, **then** the average is at least 13. A statement about all members of an empty set is true. ∀x(P→Q) is the same as ¬∃x(P∧¬Q). An expression is **unsafe** if it can have infinitely many answers. To make it safe, connect every variable to a table with ∈.
+
+@terms
+universal quantifier (∀) | سور عمومی | /ˌjuːnɪˈvɜːsl/ | for all
+implication (→) | استلزام، اگر … آنگاه | /ˌɪmplɪˈkeɪʃn/ | if … then
+counterexample | مثال نقض | /ˈkaʊntərɪɡˌzɑːmpl/ | a case that shows it is false
+vacuously true | درستِ تهی | /ˈvækjuəsli/ | true because there is nothing to check
+safe expression | عبارت امن | /seɪf ɪkˈspreʃn/ | with a finite answer
+infinite | بی‌نهایت | /ˈɪnfɪnət/ | without an end
+
+@quiz
+? بعد از ∀ معمولاً کدام می‌آید؟
+- ∧
+* →
+- ∈
+! ∀ با → و ∃ با ∧.
+? `∀x (P → Q)` معادل است با:
+- `∃x (P ∧ Q)`
+* `¬∃x (P ∧ ¬Q)`
+- `¬∃x (P ∧ Q)`
+! هیچ x ای نیست که P باشد و Q نباشد.
+? یک کتابخانه هیچ کتاب آلمانی ندارد. «همه‌ی کتاب‌های آلمانی این کتابخانه جدیدند»:
+* درست
+- نادرست
+- نامعلوم
+! درستی تهی؛ مثال نقضی نیست.
+? کدام امن **نیست**؟
+- `{<s> | ∃ n,c,a,k (<s,n,c,a,k> ∈ STUD)}`
+* `{<s, x> | ∃ n,c,a,k (<s,n,c,a,k> ∈ STUD)}`
+- `{<k> | ∃ s,n,c,a (<s,n,c,a,k> ∈ STUD ∧ a > 17)}`
+! x به هیچ جدولی وصل نیست.
+? خطر دوم جزوه غیر از «خروجی بی‌نهایت»:
+* شرط بی‌نهایت
+- متغیر بی‌نهایت
+- جدول بی‌نهایت
+! بررسی شرط هیچ‌وقت تمام نمی‌شود.
+
+@db drc c1 | درس بی‌ثبت‌نام در یک ترم
+نام درس‌هایی که در ترم 4042 **هیچ** ثبت‌نامی ندارند.
+--- start
+{<cn> | ∃ c, u, cl (<c, cn, u, cl> ∈ CRS)}
+--- hint
+`∧ ¬ ∃ x, s, p, g (<x, c, s, 4042, p, g> ∈ SEC)`.
+--- sol
+{<cn> | ∃ c, u, cl (<c, cn, u, cl> ∈ CRS ∧ ¬ ∃ x, s, p, g (<x, c, s, 4042, p, g> ∈ SEC))}
+@db drc c2 | همه قبول
+شماره و نام دانشجوهایی که نمره‌ی **همه‌ی** درس‌هایشان دست‌کم ۱۵ است.
+--- start
+{<s, sn> | ∃ ci, a, cl (<s, sn, ci, a, cl> ∈ STUD ∧ ∃ x, c, t, p, g (<x, c, s, t, p, g> ∈ SEC ∧ g ≥ 15))}
+--- hint
+∃ یعنی «دست‌کم یکی». بنویس `∀ x, c, t, p, g (<x, c, s, t, p, g> ∈ SEC → g ≥ 15)`.
+--- sol
+{<s, sn> | ∃ ci, a, cl (<s, sn, ci, a, cl> ∈ STUD ∧ ∀ x, c, t, p, g (<x, c, s, t, p, g> ∈ SEC → g ≥ 15))}
+@db drc c3 | بالاترین معدل
+نام و معدل دانشجو(ها)یی که هیچ دانشجویی معدل بالاتر از آن‌ها ندارد.
+--- start
+{<sn, a> | ∃ s, ci, cl (<s, sn, ci, a, cl> ∈ STUD ∧ a ≥ 0)}
+--- hint
+`¬ ∃ s2, n2, c2, a2, k2 (<s2, n2, c2, a2, k2> ∈ STUD ∧ a2 > a)`. شرط `a ≥ 0` را نگه دار تا معدل تهی نیاید.
+--- sol
+{<sn, a> | ∃ s, ci, cl (<s, sn, ci, a, cl> ∈ STUD ∧ a ≥ 0 ∧ ¬ ∃ s2, n2, c2, a2, k2 (<s2, n2, c2, a2, k2> ∈ STUD ∧ a2 > a))}
+
+@@ db18 | db | QBE (۱): پرسیدن با پر کردن جدول | QBE (1): asking by filling a table | 45
+📄 جزوه: صفحه‌های ۱۱۰ تا ۱۱۸
+
+# ایده
+**QBE** (Query By Example) یعنی به‌جای نوشتن جمله، یک **جدول خالی** می‌گیری و در خانه‌ها **نمونه‌ی جواب** را می‌نویسی. همان حساب دامنه‌ای است، به شکل جدول. محیط طراحی پرس‌وجو در Microsoft Access از همین ایده آمده.
+
+در این دفتر جدول را با `|` می‌نویسیم. خانه‌ی اول هر سطر، خانه‌ی **زیر اسم جدول** است. لازم نیست خط‌ها مرتب باشند.
+
+# سه معنی یک حرف
+| شکل | معنی |
+| p | یک **متغیر** (نمونه) |
+| 'p' | یک **ثابت** متنی |
+| P. | یک **دستور** (با نقطه)، یعنی چاپ کن (Print) |
+
+حرف p فقط مثال است و برای حرف‌های دیگر هم همین است. دستورها: `P.` چاپ، `I.` درج، `D.` حذف، `U.` به‌روزرسانی.
+
+# چاپ کل سطر
+`P.` زیر **اسم جدول** همه‌ی ستون‌ها را چاپ می‌کند. شرط‌های **یک سطر** با هم **و** (AND) می‌شوند. «مشخصات متولدان Tehran با معدل دست‌کم ۱۵»:
+
+```qbe
+STUD | Sno | Sname | City     | Avg   | Clgno
+P.   |     |       | 'Tehran' | >= 15 |
+```
+```out
+| Sno | Sname | City | Avg | Clgno |
+| 1001 | Arman | Tehran | 17.5 | 4 |
+| 1007 | Bahar | Tehran | 15.75 | 5 |
+(2 rows)
+```
+
+# چاپ چند ستون
+`P.` را زیر همان ستون‌ها بگذار. اگر ستون هم چاپ می‌شود هم شرط دارد: `P. >= 17`.
+
+```qbe
+STUD | Sno | Sname | City     | Avg      | Clgno
+     | P.  | P.    | 'Shiraz' | P. >= 17 | P.
+```
+```out
+| Sno | Sname | Avg | Clgno |
+| 1002 | Nika | 18.25 | 4 |
+| 1006 | Laleh | 17 | 2 |
+(2 rows)
+```
+
+# یا (OR) = دو سطر جدا
+«شماره و نام کسانی که معدل ≥ ۱۷ دارند **یا** زیر ۱۲ (مشروط)»:
+
+```qbe
+STUD | Sno | Sname | City | Avg   | Clgno
+     | P.  | P.    |      | >= 17 |
+     | P.  | P.    |      | < 12  |
+```
+```out
+| Sno | Sname |
+| 1001 | Arman |
+| 1002 | Nika |
+| 1006 | Laleh |
+| 1005 | Omid |
+| 1008 | Pouya |
+(5 rows)
+```
+
+# و (AND) روی یک ستون = متغیر مشترک
+«معدل بین ۱۴ و ۱۷». در یک خانه دو شرط جا نمی‌شود، پس دو سطر می‌نویسیم و با متغیر X می‌گوییم **هر دو سطر درباره‌ی یک دانشجو** است:
+
+```qbe
+STUD | Sno | Sname | City | Avg   | Clgno
+     | P.X | P.    |      | >= 14 |
+     | X   |       |      | < 17  |
+```
+```out
+| Sno | Sname |
+| 1003 | Kian |
+| 1004 | Sahar |
+| 1007 | Bahar |
+(3 rows)
+```
+
+:::tip تفاوت را ببین
+دو سطر **بدون** متغیر مشترک = یا. دو سطر **با** کلید مشترک = و. (در صفحه‌ی ۱۱۳ جزوه زیر `Sname` هم باید `P.` باشد، چون نام هم خواسته شده.)
+:::
+
+راه دوم: **جدول شرط** (condition box). به معدل یک متغیر می‌دهیم و شرط‌ها را جدا می‌نویسیم:
+
+```qbe
+STUD | Sno | Sname | City | Avg | Clgno
+     | P.  | P.    |      | A   |
+
+CONDITIONS
+| A >= 14 AND A < 17
+```
+```out
+| Sno | Sname |
+| 1003 | Kian |
+| 1004 | Sahar |
+| 1007 | Bahar |
+(3 rows)
+```
+
+# پیوند دو جدول
+متغیر یکسان در کلید خارجی و کلید اصلی. «شماره و نام دانشجوهای دانشکده‌ی Physics»:
+
+```qbe
+STUD | Sno | Sname | City | Avg | Clgno
+     | P.  | P.    |      |     | X
+
+CLG  | Clgno | Clgname   | City | Pname
+     | X     | 'Physics' |      |
+```
+```out
+| Sno | Sname |
+| 1006 | Laleh |
+| 1008 | Pouya |
+(2 rows)
+```
+
+# سه نوع جدول در QBE
+- **جدول اصلی**: در پایگاه داده هست، مثل `STUD`.
+- **جدول شرط**: `CONDITIONS`، جای شرط‌ها.
+- **جدول خروجی**: وقتی ستون‌های جواب از **چند جدول** می‌آیند.
+
+«شماره و نام دانشجوهای معدل ≥ ۱۷ همراه نام دانشکده»: خروجی ستون‌هایی از دو جدول دارد، پس یک جدول تازه با اسم و ستون‌های **دلخواه** می‌سازیم و `P.` را زیر اسم آن می‌گذاریم:
+
+```qbe
+STUD   | Sno | Sname | City | Avg   | Clgno
+       | A   | B     |      | >= 17 | X
+
+CLG    | Clgno | Clgname | City | Pname
+       | X     | C       |      |
+
+Output | Num | Student | College
+P.     | A   | B       | C
+```
+```out
+| Num | Student | College |
+| 1001 | Arman | Computer |
+| 1002 | Nika | Computer |
+| 1006 | Laleh | Physics |
+(3 rows)
+```
+
+@en
+**QBE** means Query By Example. You fill in an empty table with examples of the answer. `P.` prints. A name without quotes is a variable, and text in quotes is a constant. Conditions in one row are joined with AND; separate rows mean OR. If two rows share a key variable, they describe the same record. To join tables, use the same variable. If the output columns come from several tables, make an output table.
+
+@terms
+QBE | پرس‌وجو با مثال | /ˌkjuː biː ˈiː/ | asking by filling in a table
+template | قالب | /ˈtempleɪt/ | an empty form to fill in
+constant | ثابت | /ˈkɒnstənt/ | a fixed value
+condition box | جدول شرط | /kənˈdɪʃn bɒks/ | a place for conditions
+output table | جدول خروجی | /ˈaʊtpʊt ˈteɪbl/ | a new table for the answer
+
+@quiz
+? در QBE، `'X'` با کوتیشن چیست؟
+- متغیر
+* ثابت
+- دستور
+! بدون کوتیشن متغیر است و با نقطه (`X.`) دستور.
+? دو سطر جدا بدون متغیر مشترک یعنی:
+- و
+* یا
+- پیوند
+! هر سطر یک مجموعه جواب می‌دهد و با هم جمع می‌شوند.
+? چه وقت به جدول خروجی نیاز داریم؟
+- وقتی شرط داریم
+* وقتی ستون‌های جواب از چند جدول می‌آیند
+- همیشه
+! اسم ستون‌هایش هم دلخواه است.
+? `P.` زیر اسم جدول یعنی:
+- چاپ اسم جدول
+* چاپ همه‌ی ستون‌ها
+- چاپ اولین ستون
+! معادل نوشتن `P.` زیر تک‌تک ستون‌ها.
+? QBE از نظر منطق به کدام نزدیک‌تر است؟
+- جبر رابطه‌ای
+* حساب دامنه‌ای
+- پایتون
+! متغیرها جای خانه‌ها هستند و پیوند با متغیر هم‌نام است.
+
+@db qbe c1 | درس‌های یک دانشکده
+شماره و نام درس‌های ۳ واحدی دانشکده‌ی شماره‌ی 4.
+--- start
+CRS | Cno | Cname | Unit | Clgno
+    |     |       |      |
+--- hint
+ثابت عددی کوتیشن نمی‌خواهد: زیر Unit بنویس 3.
+--- sol
+CRS | Cno | Cname | Unit | Clgno
+    | P.  | P.    | 3    | 4
+@db qbe c2 | بازه
+شماره‌ی دانشجو و نمره، برای نمره‌های دست‌کم ۱۵ و کمتر از ۱۸. (کلید `SEC` سه ستون دارد؛ جدول شرط ساده‌تر است.)
+--- start
+SEC | Secno | Cno | Sno | Term | Pname | Score
+    |       |     | P.  |      |       | P.
+
+CONDITIONS
+|
+--- hint
+زیر Score بنویس `P.G` و در جدول شرط `G >= 15 AND G < 18`.
+--- sol
+SEC | Secno | Cno | Sno | Term | Pname | Score
+    |       |     | P.  |      |       | P.G
+
+CONDITIONS
+| G >= 15 AND G < 18
+@db qbe c3 | سه جدول
+نام دانشجو و نام درس، برای نمره‌های بالای ۱۷.
+--- start
+STUD | Sno | Sname | City | Avg | Clgno
+     |     |       |      |     |
+
+SEC | Secno | Cno | Sno | Term | Pname | Score
+    |       |     |     |      |       |
+
+CRS | Cno | Cname | Unit | Clgno
+    |     |       |      |
+
+Output | Student | Course
+P.     |         |
+--- hint
+متغیر S برای Sno در دو جدول، متغیر C برای Cno در دو جدول، N و K برای نام‌ها.
+--- sol
+STUD | Sno | Sname | City | Avg | Clgno
+     | S   | N     |      |     |
+
+SEC | Secno | Cno | Sno | Term | Pname | Score
+    |       | C   | S   |      |       | > 17
+
+CRS | Cno | Cname | Unit | Clgno
+    | C   | K     |      |
+
+Output | Student | Course
+P.     | N       | K
+
+@@ db19 | db | QBE (۲): درج، حذف و به‌روزرسانی | QBE (2): insert, delete and update | 35
+📄 جزوه: صفحه‌های ۱۱۹ تا ۱۲۴
+
+# کجا بنویسم؟
+- `I.` و `D.` روی **کل سطر** کار می‌کنند، پس فقط **زیر اسم جدول** می‌آیند.
+- `U.` روی **یک ستون** کار می‌کند، پس **زیر همان ستون** می‌آید.
+
+# درج I.
+```qbe
+STUD | Sno  | Sname  | City   | Avg  | Clgno
+I.   | 1021 | 'Samin' | 'Qom' | 15.5 | 4
+```
+```out
+STUD: 1 inserted, 0 deleted, 0 updated
+[STUD]
+| Sno | Sname | City | Avg | Clgno |
+| 1001 | Arman | Tehran | 17.5 | 4 |
+| 1002 | Nika | Shiraz | 18.25 | 4 |
+| 1003 | Kian | Tabriz | 14 | 4 |
+| 1004 | Sahar | Isfahan | 16.4 | 1 |
+| 1005 | Omid | Tehran | 11.5 | 1 |
+| 1006 | Laleh | Shiraz | 17 | 2 |
+| 1007 | Bahar | Tehran | 15.75 | 5 |
+| 1008 | Pouya | Mashhad | 9.5 | 2 |
+| 1009 | Arman | Tabriz | 13.2 | 3 |
+| 1010 | Dina | Yazd | NULL | 4 |
+| 1021 | Samin | Qom | 15.5 | 4 |
+(11 rows)
+```
+
+# حذف D.
+«دانشجوهای با معدل زیر ۱۰ را حذف کن»:
+
+```qbe
+STUD | Sno | Sname | City | Avg  | Clgno
+D.   |     |       |      | < 10 |
+```
+```out
+STUD: 0 inserted, 1 deleted, 0 updated
+[STUD]
+| Sno | Sname | City | Avg | Clgno |
+| 1001 | Arman | Tehran | 17.5 | 4 |
+| 1002 | Nika | Shiraz | 18.25 | 4 |
+| 1003 | Kian | Tabriz | 14 | 4 |
+| 1004 | Sahar | Isfahan | 16.4 | 1 |
+| 1005 | Omid | Tehran | 11.5 | 1 |
+| 1006 | Laleh | Shiraz | 17 | 2 |
+| 1007 | Bahar | Tehran | 15.75 | 5 |
+| 1009 | Arman | Tabriz | 13.2 | 3 |
+| 1010 | Dina | Yazd | NULL | 4 |
+(9 rows)
+```
+
+زیر ستون بنویسی، خطاست:
+
+```qbe err
+STUD | Sno | Sname | City | Avg     | Clgno
+     |     |       |      | D. < 10 |
+```
+```out
+D. روی کل سطر کار می‌کند و باید زیر اسم جدول بیاید، نه زیر Avg.
+```
+
+# به‌روزرسانی U.
+«شهر دانشجوی 1003 را به Ardabil تغییر بده»: کلید سطر را مشخص می‌کند و `U.` مقدار تازه را می‌گوید.
+
+```qbe
+STUD | Sno  | Sname | City         | Avg | Clgno
+     | 1003 |       | U. 'Ardabil' |     |
+```
+```out
+STUD: 0 inserted, 0 deleted, 1 updated
+[STUD]
+| Sno | Sname | City | Avg | Clgno |
+| 1001 | Arman | Tehran | 17.5 | 4 |
+| 1002 | Nika | Shiraz | 18.25 | 4 |
+| 1003 | Kian | Ardabil | 14 | 4 |
+| 1004 | Sahar | Isfahan | 16.4 | 1 |
+| 1005 | Omid | Tehran | 11.5 | 1 |
+| 1006 | Laleh | Shiraz | 17 | 2 |
+| 1007 | Bahar | Tehran | 15.75 | 5 |
+| 1008 | Pouya | Mashhad | 9.5 | 2 |
+| 1009 | Arman | Tabriz | 13.2 | 3 |
+| 1010 | Dina | Yazd | NULL | 4 |
+(10 rows)
+```
+
+:::warn همیشه با کلید اصلی پیدا کن، نه با اسم
+اگر بنویسی `Sname = 'Arman'` و شهر را عوض کنی، **هر دو** Arman عوض می‌شوند. (جزوه در صفحه‌ی ۱۲۳ همین را هشدار می‌دهد.)
+:::
+
+# وقتی شرط و مقدار تازه در یک ستون‌اند
+«همه‌ی شهرهای Tehran را به Rey تغییر بده». در خانه‌ی City هم مقدار قدیم لازم است هم جدید. پس دو سطر با کلید مشترک:
+
+```qbe
+STUD | Sno | Sname | City     | Avg | Clgno
+     | X   |       | 'Tehran' |     |
+     | X   |       | U. 'Rey' |     |
+```
+```out
+STUD: 0 inserted, 0 deleted, 3 updated
+[STUD]
+| Sno | Sname | City | Avg | Clgno |
+| 1001 | Arman | Rey | 17.5 | 4 |
+| 1002 | Nika | Shiraz | 18.25 | 4 |
+| 1003 | Kian | Tabriz | 14 | 4 |
+| 1004 | Sahar | Isfahan | 16.4 | 1 |
+| 1005 | Omid | Rey | 11.5 | 1 |
+| 1006 | Laleh | Shiraz | 17 | 2 |
+| 1007 | Bahar | Rey | 15.75 | 5 |
+| 1008 | Pouya | Mashhad | 9.5 | 2 |
+| 1009 | Arman | Tabriz | 13.2 | 3 |
+| 1010 | Dina | Yazd | NULL | 4 |
+(10 rows)
+```
+
+سطر اول: «دانشجوی X که شهرش Tehran است.» سطر دوم: «شهر **همان** X را Rey کن.»
+
+# حساب با مقدار قبلی
+«به همه‌ی نمره‌ها یکی اضافه کن، ولی بیشتر از ۲۰ نشود.» کلید `SEC` سه‌ستونی است، پس سه متغیر:
+
+```qbe
+SEC | Secno | Cno | Sno | Term | Pname | Score
+    |       | X   | Y   | Z    |       | >= 19
+    |       | X   | Y   | Z    |       | U. 20
+    |       | A   | B   | C    |       | S < 19
+    |       | A   | B   | C    |       | U. S + 1
+```
+```out
+SEC: 0 inserted, 0 deleted, 17 updated
+[SEC]
+| Secno | Cno | Sno | Term | Pname | Score |
+| 11 | 401 | 1001 | 4041 | Azad | 19 |
+| 11 | 401 | 1002 | 4041 | Azad | 20 |
+| 11 | 401 | 1003 | 4041 | Azad | 14 |
+| 12 | 402 | 1001 | 4041 | Navid | 18 |
+| 12 | 402 | 1003 | 4041 | Navid | 13.5 |
+| 13 | 403 | 1001 | 4042 | Azad | 17 |
+| 13 | 403 | 1002 | 4042 | Azad | 20 |
+| 14 | 101 | 1004 | 4041 | Rahimi | 16 |
+| 14 | 101 | 1005 | 4041 | Rahimi | 10 |
+| 14 | 101 | 1002 | 4041 | Rahimi | 18.5 |
+| 15 | 101 | 1005 | 4042 | Rahimi | 12 |
+| 16 | 102 | 1004 | 4042 | Rahimi | 19 |
+| 17 | 201 | 1006 | 4041 | Karami | 17.5 |
+| 17 | 201 | 1008 | 4041 | Karami | 9 |
+| 18 | 301 | 1009 | 4042 | Moradi | 15 |
+| 18 | 301 | 1001 | 4042 | Moradi | 20 |
+| 19 | 501 | 1007 | 4041 | Sohrabi | 16.5 |
+| 20 | 402 | 1010 | 4042 | Bahar | NULL |
+(18 rows)
+```
+
+`S < 19` دو کار می‌کند: مقدار قبلی را در متغیر S می‌گذارد و شرط هم هست. برای گروه دوم متغیرهای تازه (A, B, C) گذاشتیم تا دو گروه با هم قاطی نشوند. (جزوه همان X, Y, Z را در دو کادر جدا نوشته؛ منظور همان دو گروه جداست.)
+
+:::tip فرق با جبر رابطه‌ای
+اینجا همه‌ی سطرها از روی **داده‌ی اول** حساب می‌شوند، پس نگرانی ترتیب که در فصل ۳ داشتیم نیست.
+:::
+
+# هیچ: ¬ زیر اسم جدول
+در جزوه نیست، ولی QBE استاندارد دارد. «دانشکده‌هایی که هیچ درسی ندارند»:
+
+```qbe
+CLG | Clgno | Clgname | City | Pname
+    | X     | P.      |      |
+
+CRS | Cno | Cname | Unit | Clgno
+¬   |     |       |      | X
+```
+```out
+| Clgname |
+| Music |
+(1 row)
+```
+
+@en
+In QBE, `I.` inserts and `D.` deletes whole rows, so they go under the table name. `U.` updates one column, so it goes under that column. Use the primary key to choose the row; a name may match several rows. If the old and the new value are in the same column, write two rows with the same key variable: the first has the condition, the second has `U.` and the new value.
+
+@terms
+insert command (I.) | دستور درج | /ɪnˈsɜːt/ | adds a row
+delete command (D.) | دستور حذف | /dɪˈliːt/ | removes rows
+update command (U.) | دستور به‌روزرسانی | /ˈʌpdeɪt/ | changes one column
+
+@quiz
+? `U.` کجا نوشته می‌شود؟
+- زیر اسم جدول
+* زیر ستونی که عوض می‌شود
+- در جدول خروجی
+! روی یک ستون کار می‌کند.
+? کدام دو دستور روی کل سطر کار می‌کنند؟
+* `I.` و `D.`
+- `P.` و `U.`
+- `U.` و `D.`
+! پس فقط زیر اسم جدول می‌آیند.
+? چرا برای تغییر نام یک دانشجو از `Sno` استفاده می‌کنیم؟
+- چون عدد کوتاه‌تر است
+* چون ممکن است چند نفر هم‌نام باشند
+- چون QBE متن قبول نمی‌کند
+! کلید فقط یک سطر را مشخص می‌کند.
+? چرا «Tehran → Rey» دو سطر می‌خواهد؟
+* چون شرط و مقدار تازه هر دو در ستون City‌اند
+- چون دو دانشجو تهرانی‌اند
+- چون U. همیشه دو سطر می‌خواهد
+! با کلید مشترک به هم وصل می‌شوند.
+? در داده‌ی ما «Arman» را با اسم پیدا کنی و شهرش را عوض کنی، چند سطر عوض می‌شود؟
+= 2
+! دو دانشجو به این نام داریم.
+~ ask("select count(*) from STUD where Sname='Arman'")
+
+@db qbe c1 | درس تازه
+درس 404 به نام `Networks`، ۳ واحدی، دانشکده‌ی 4 را به `CRS` اضافه کن.
+--- start
+CRS | Cno | Cname | Unit | Clgno
+    |     |       |      |
+--- test
+? CRS
+--- hint
+`I.` در خانه‌ی اول سطر.
+--- sol
+CRS | Cno | Cname      | Unit | Clgno
+I.  | 404 | 'Networks' | 3    | 4
+@db qbe c2 | حذف ثبت‌نام‌ها
+همه‌ی ثبت‌نام‌های استاد Karami با نمره‌ی زیر ۱۰ را حذف کن.
+--- start
+SEC | Secno | Cno | Sno | Term | Pname | Score
+    |       |     |     |      |       |
+--- test
+? SEC
+--- hint
+`D.` زیر اسم جدول، `'Karami'` زیر Pname و `< 10` زیر Score.
+--- sol
+SEC | Secno | Cno | Sno | Term | Pname    | Score
+D.  |       |     |     |      | 'Karami' | < 10
+@db qbe c3 | مدرک تازه
+مدرک همه‌ی استادهای MSc را به `Master` تغییر بده.
+--- start
+PROF | Pname | Office | Esp | Degree | Clgno
+     | X     |        |     |        |
+     | X     |        |     |        |
+--- test
+? PROF
+--- hint
+زیر Degree: سطر اول `'MSc'`، سطر دوم `U. 'Master'`.
+--- sol
+PROF | Pname | Office | Esp | Degree      | Clgno
+     | X     |        |     | 'MSc'       |
+     | X     |        |     | U. 'Master' |
+
+@@ dbt4 | test | آزمون فصل ۴ | Chapter 4 test | 45
+@quiz
+? کدام زبان رویه‌ای است؟
+* جبر رابطه‌ای
+- حساب دامنه‌ای
+- QBE
+! قدم‌ها را می‌گویی.
+? متغیری که در خروجی نیست باید با ... معرفی شود.
+- ∈ یا ∧
+* ∃ یا ∀
+- P. یا I.
+! قانون ۵.
+? `{<x> | x ≠ 5}` چه مشکلی دارد؟
+* خروجی بی‌نهایت دارد
+- خروجی خالی است
+- مشکلی ندارد
+! x به جدولی وصل نیست.
+? «هر مشتری که خرید داشته، از شعبه‌ی ۱ هم خرید کرده» به کدام شکل نزدیک‌تر است؟
+- ∃ … ∧
+* ∀ … →
+- ¬∀
+! اگر خرید داشته، آنگاه…
+? در QBE شرط‌های یک سطر چطور ترکیب می‌شوند؟
+* و
+- یا
+- نه
+! و سطرهای جدا «یا».
+? در QBE، X بدون کوتیشن و نقطه:
+- ثابت
+* متغیر
+- دستور
+! نمونه‌ی مقدار.
+? کدام درست نوشته شده؟
+- `I.` زیر ستون Sno
+- `U.` زیر اسم جدول
+* `D.` زیر اسم جدول
+! I. و D. زیر اسم جدول، U. زیر ستون.
+@db drc c1 | هم‌دانشکده‌ای با رئیس
+نام استادهایی که در همان دانشکده‌ای کار می‌کنند که Azad رئیس آن است، همراه مدرکشان.
+--- start
+{<p, d> |  }
+--- hint
+`<p, o, e, d, cl> ∈ PROF` و `<cl, cn, ci, 'Azad'> ∈ CLG`.
+--- sol
+{<p, d> | ∃ o, e, cl, cn, ci (<p, o, e, d, cl> ∈ PROF ∧ <cl, cn, ci, 'Azad'> ∈ CLG)}
+@db drc c2 | بدون نمره‌ی بالا
+نام درس‌هایی که **هیچ** نمره‌ی بالای ۱۸ ندارند.
+--- start
+{<cn> | ∃ c, u, cl (<c, cn, u, cl> ∈ CRS)}
+--- hint
+¬∃ روی SEC با همان c.
+--- sol
+{<cn> | ∃ c, u, cl (<c, cn, u, cl> ∈ CRS ∧ ¬ ∃ x, s, t, p, g (<x, c, s, t, p, g> ∈ SEC ∧ g > 18))}
+@db qbe c3 | استادها و شهر
+نام استاد و **شهر** دانشکده‌اش، برای استادهای PhD.
+--- start
+PROF | Pname | Office | Esp | Degree | Clgno
+     |       |        |     |        |
+
+CLG | Clgno | Clgname | City | Pname
+    |       |         |      |
+
+Output | Professor | City
+P.     |           |
+--- hint
+متغیر مشترک برای Clgno؛ Pname دو جدول را هم‌نام نکن.
+--- sol
+PROF | Pname | Office | Esp | Degree | Clgno
+     | A     |        |     | 'PhD'  | X
+
+CLG | Clgno | Clgname | City | Pname
+    | X     |         | B    |
+
+Output | Professor | City
+P.     | A         | B
+@db qbe c4 | اصلاح واحد
+تعداد واحد همه‌ی درس‌های ۲ واحدی را ۳ کن.
+--- start
+CRS | Cno | Cname | Unit | Clgno
+    |     |       |      |
+--- test
+? CRS
+--- hint
+دو سطر با Cno مشترک.
+--- sol
+CRS | Cno | Cname | Unit | Clgno
+    | X   |       | 2    |
+    | X   |       | U. 3 |
