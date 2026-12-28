@@ -229,8 +229,8 @@ nav.tabs button.on{background:var(--ac);color:var(--on)}
 @media (prefers-reduced-motion:no-preference){.apps button,nav.tabs button{transition:background .15s}}
 /* ---- Computer section ---- */
 body[data-app=k]{--ac:#3f51b5;--acs:#e8eaf8;--ac:light-dark(#3949ab,#9fb0ff);--acs:light-dark(#e8eaf8,#1f2747)}
-.apps button[data-v=k]{grid-column:1/-1;flex-direction:row;justify-content:center;gap:8px;font-weight:bold;background:linear-gradient(90deg,light-dark(#e3f2fd,#10283c),light-dark(#e8eaf8,#1f2747));color:light-dark(#1a237e,#c9d3ff)}
-.apps button[data-v=k].on{background:var(--ac);color:var(--on)}
+.apps button[data-v=k],.apps button[data-v=db]{grid-column:1/-1;flex-direction:row;justify-content:center;gap:8px;font-weight:bold;background:linear-gradient(90deg,light-dark(#e3f2fd,#10283c),light-dark(#e8eaf8,#1f2747));color:light-dark(#1a237e,#c9d3ff)}
+.apps button[data-v=k].on,.apps button[data-v=db].on{background:var(--ac);color:var(--on)}
 #k-main h2{font-size:20px;margin:6px 0;line-height:1.5}#k-main h4{font-size:17px;margin:20px 0 6px;color:var(--ac)}#k-main .hint{margin:4px 0}
 .klesson{line-height:1.95}.klesson ul,.kc ul{padding-inline-start:20px;margin:8px 0}.klesson li{margin:4px 0}
 #k-main code{font:14px/1.5 ui-monospace,Menlo,Consolas,"Roboto Mono",monospace;background:var(--acs);border-radius:5px;padding:1px 5px;unicode-bidi:isolate;overflow-wrap:anywhere}
@@ -259,6 +259,8 @@ body[data-app=k]{--ac:#3f51b5;--acs:#e8eaf8;--ac:light-dark(#3949ab,#9fb0ff);--a
 .ktl{display:flex;gap:8px;align-items:baseline}.ktl b{white-space:nowrap;max-width:55%;overflow:hidden;text-overflow:ellipsis}.ktl .ktin{flex:1;min-width:0;width:auto;margin:0;padding:4px 0;border:0;border-radius:0;background:transparent;color:#fff;font-size:16px;outline:0;box-shadow:none;text-align:left}.kscr:focus-within{outline:2px solid var(--ac)}.ksh b{font-weight:600}
 #k-main .crumb span{background:var(--card);color:var(--tx);border-radius:10px;padding:6px 12px}
 .kon{border-top:4px solid var(--ac)}
+.kdt{overflow-x:auto;margin:6px 0;direction:ltr}.kdt table{border-collapse:collapse;font:14px/1.5 ui-monospace,Menlo,Consolas,"Roboto Mono",monospace}.kdt caption{text-align:left;font-weight:bold;color:var(--ac);padding-bottom:2px}.kdt th,.kdt td{border:1px solid var(--bd);padding:4px 9px;text-align:left;white-space:nowrap}.kdt th{background:var(--acs)}.kdt td.nul{color:var(--mu);font-style:italic}
+.kdg svg{max-width:560px}#k-main .kdg text{font-size:13px;fill:var(--tx)}#k-main .kdg text.lb{font-size:12px;fill:var(--ac);font-weight:bold}.kdg .sh{fill:var(--card);stroke:var(--ac);stroke-width:1.5}.kdg .fl{fill:var(--acs)}.kdg .ed{stroke:var(--mu);stroke-width:1.4;fill:none}.kdg .da{stroke-dasharray:4 3}
 </style>
 </head>
 <body data-app="t">
@@ -280,6 +282,7 @@ body[data-app=k]{--ac:#3f51b5;--acs:#e8eaf8;--ac:light-dark(#3949ab,#9fb0ff);--a
 <button data-a="app" data-v="vf"><i aria-hidden="true">📙</i>Vocabulary for IELTS</button>
 <button data-a="app" data-v="b"><i aria-hidden="true">🗒️</i>دفتر خالی</button>
 <button data-a="app" data-v="k"><i aria-hidden="true">💻</i>کامپیوتر: هوش مصنوعی و کلاد</button>
+<button data-a="app" data-v="db"><i aria-hidden="true">🗄️</i>پایگاه داده</button>
 </nav>
 
 <!-- ============ CAMBRIDGE ============ -->
@@ -1021,11 +1024,11 @@ function setTab(a,t){
 }
 let app="t";
 const HASH={t:"today",v:"vocab",p:"packs",g:"grammar",x:"practice",e:"errors",s:"study",o:"settings",c:"cambridge",m:"mindset",b:"notebook",k:"computer"};
-let SC="";const SCH={gf:"grammar-for-ielts",vf:"vocabulary-for-ielts"};
+let SC="";const SCH={gf:"grammar-for-ielts",vf:"vocabulary-for-ielts",db:"database"};
 function setApp(a){
   if(a==="s")a="t";
   const sc=a==="gf"?"gfi":a==="vf"?"vfi":"";if(sc!==SC){SC=sc;if(a==="gf"){tabs.g="rd";grOpen.clear()}if(a==="vf"||(a==="p"&&!sc))pkNav={p:null,u:null};$("gr-q").value="";$("p-q").value=""}
-  if(a==="gf")a="g";if(a==="vf")a="p";document.body.dataset.sc=SC;
+  const course=a==="db"?"db":a==="k"?"p":"";if(a==="gf")a="g";if(a==="vf")a="p";if(a==="db")a="k";if(course&&window.ENB_COMP)ENB_COMP.open(course);document.body.dataset.sc=SC;
   $("g-sc").classList.toggle("hide",SC!=="gfi");$("p-sc").classList.toggle("hide",SC!=="vfi");
   $("g-sc").innerHTML='<b dir="ltr">Grammar for IELTS</b><p class="hint" style="margin:4px 0 0">بخش جدای کتاب Grammar for IELTS (۲۵ یونیت)، با خلاصه‌ی انگلیسی و فارسی، مثال و تمرین. کارت‌هایی که به مرور اضافه می‌کنی در «گرامر ← مرور» می‌آیند.</p>';
   $("p-sc").innerHTML='<b dir="ltr">Vocabulary for IELTS</b><p class="hint" style="margin:4px 0 0">بخش جدای دو کتاب Vocabulary for IELTS (پایه و Advanced)، یونیت به یونیت. پیشرفت و یادداشت‌هایت همان قبلی است.</p>';
@@ -1035,7 +1038,7 @@ function setApp(a){
   if(app==="k"&&a!=="k"&&window.ENB_COMP)ENB_COMP.leave();
   app=a;document.body.dataset.app=a;
   for(const k in HASH)$("app-"+k).classList.toggle("hide",k!==a);
-  const on=SC==="gfi"?"gf":SC==="vfi"?"vf":a;
+  const on=SC==="gfi"?"gf":SC==="vfi"?"vf":course==="db"?"db":a;
   document.querySelectorAll("#apps button").forEach(b=>b.classList.toggle("on",b.dataset.v===on));
   const hh=SCH[on]||HASH[a];if(location.hash!=="#"+hh)history.replaceState(null,"","#"+hh);
   if(a==="t"){tRender();sRender()}else if(a==="c"||a==="m"){camNav=NAVS[a];camRender()}else if(a==="b")nbRender();else if(a==="k"){if(window.ENB_COMP)ENB_COMP.render()}else if(a==="x")xTab(xtab);else if(a==="s")sRender();else if(a==="o"){setUI();growAll()}else setTab(a,tabs[a]);

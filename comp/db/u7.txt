@@ -1,0 +1,1138 @@
+# فصل ۷ | وابستگی تابعی و نرمال‌سازی | Chapter 7: Normalization
+
+@@ db32 | db | وابستگی تابعی چیست؟ | Functional dependency | 45
+📄 جزوه: صفحه‌های ۱۹۳ تا ۲۰۱
+
+# مسئله: جدول بد
+فرض کن همه‌چیز را در **یک** جدول ریخته‌ایم:
+
+```sql
+CREATE TABLE FLAT AS
+SELECT STUD.Sno, Sname, SEC.Cno, Cname, Unit, Score
+FROM STUD, SEC, CRS
+WHERE STUD.Sno = SEC.Sno AND SEC.Cno = CRS.Cno AND Term = 4041 AND STUD.Clgno = 4;
+SELECT * FROM FLAT;
+```
+```out
+CREATE: OK
+| Sno | Sname | Cno | Cname | Unit | Score |
+| 1001 | Arman | 401 | Databases | 3 | 18 |
+| 1002 | Nika | 401 | Databases | 3 | 19.5 |
+| 1003 | Kian | 401 | Databases | 3 | 13 |
+| 1001 | Arman | 402 | Programming | 4 | 17 |
+| 1003 | Kian | 402 | Programming | 4 | 12.5 |
+| 1002 | Nika | 101 | Calculus | 4 | 17.5 |
+(6 rows)
+```
+
+`Databases, 3` سه بار نوشته شده و `Arman` دو بار. این **افزونگی** سه دردسر می‌سازد:
+- **ناهنجاری به‌روزرسانی:** واحد درس عوض شود، باید چند سطر را عوض کنی. یکی جا بماند، داده با خودش نمی‌خواند.
+- **ناهنجاری درج:** درسی که هنوز دانشجو ندارد جایی برای ثبت ندارد.
+- **ناهنجاری حذف:** آخرین دانشجوی درس حذف شود، خود درس هم گم می‌شود.
+
+**نرمال‌سازی** یعنی شکستن جدول بد به جدول‌های خوب، با قاعده. ابزارش **وابستگی تابعی** است.
+
+# تعریف
+`B` به `A` **وابستگی تابعی** دارد و می‌نویسیم `A → B`، اگر به ازای **هر مقدار A فقط یک مقدار B** باشد. می‌خوانیم «A، B را تعیین می‌کند». `A` و `B` می‌توانند **مجموعه‌ای** از صفت‌ها باشند.
+
+مثل تابع در ریاضی است: `y = f(x)`؛ برای هر x یک y. ولی دو x مختلف می‌توانند یک y داشته باشند.
+
+- `Sno → Avg` ✓ هر دانشجو یک معدل دارد.
+- `Avg → Sno` ✗ چند نفر می‌توانند یک معدل داشته باشند.
+- `Sname, Avg → City` ✗ دو نفر هم‌نام و هم‌معدل ممکن است از دو شهر باشند.
+- `Sno, Sname → City, Avg` ✓ چون خود Sno کافی است.
+
+# از معنی می‌آید، نه از داده
+وابستگی باید از **معنای** صفت‌ها در دنیای واقعی بیاید. اگر امروز در جدول هیچ دو نفری هم‌نام نباشند، دلیل نمی‌شود `Sname → Sno`؛ فردا یکی می‌آید.
+
+داده فقط می‌تواند وابستگی را **رد** کند، نه ثابت. این پرسش مواردی را پیدا می‌کند که `Sname → City` را رد می‌کنند:
+
+```sql
+SELECT Sname, COUNT(DISTINCT City) AS cities
+FROM STUD
+GROUP BY Sname
+HAVING COUNT(DISTINCT City) > 1;
+```
+```out
+| Sname | cities |
+| Arman | 2 |
+(1 row)
+```
+
+# هر وابستگی یک محدودیت است
+- `Sno → Avg`: «هر دانشجو یک معدل دارد.» محدودیت معقول.
+- `Sname → Sno`: یعنی «دو دانشجوی هم‌نام مجاز نیست.» محدودیت بد!
+
+# وابستگی بدیهی
+اگر `B` **زیرمجموعه‌ی** `A` باشد، `A → B` همیشه درست است و **بدیهی** (trivial) نام دارد: `Sname, Avg → Avg`. اطلاعی به ما نمی‌دهد.
+
+# وابستگی تابعی کامل (FFD)
+`A → B` **کامل** است اگر با حذف **هر** صفت از `A` دیگر برقرار نباشد. یعنی سمت چپ چیز اضافه ندارد (شبیه کمینگی کلید).
+
+`Sno, Sname → City` کامل است؟ دو بررسی:
+- `Sname → City`؟ نه.
+- `Sno → City`؟ **بله**. پس Sname اضافه بود و وابستگی کامل **نیست**.
+
+`Sno, Cno, Term → Score` کامل است: هیچ‌کدام را نمی‌شود برداشت.
+
+# کلید با زبان وابستگی
+- **ابرکلید:** اگر `A → R` (همه‌ی صفت‌های جدول)، A ابرکلید است. `Sno → STUD` و `Sno, Sname → STUD` هر دو برقرارند.
+- **کلید کاندیدا:** اگر `A → R` **کامل** باشد (ابرکلید کمینه). فقط `Sno`.
+
+@en
+B is functionally dependent on A, written A → B, if each value of A has only one value of B. Dependencies come from the meaning of the attributes, not from today's data; data can only disprove them. A dependency is trivial when B is a part of A. It is full when no attribute can be removed from A. A superkey determines all attributes; a candidate key does so with nothing extra. We use dependencies to split bad tables into good ones.
+
+@terms
+functional dependency | وابستگی تابعی | /ˈfʌŋkʃənl dɪˈpendənsi/ | one value decides another (FD)
+determine | تعیین کردن | /dɪˈtɜːmɪn/ | to decide the value of
+full dependency | وابستگی کامل | /fʊl dɪˈpendənsi/ | nothing on the left can be removed
+trivial | بدیهی | /ˈtrɪviəl/ | always true, gives no information
+anomaly | ناهنجاری | /əˈnɒməli/ | a problem caused by bad design
+normalization | نرمال‌سازی | /ˌnɔːməlaɪˈzeɪʃn/ | splitting tables to remove redundancy
+
+@quiz
+? کدام وابستگی در دنیای واقعی درست است؟
+* `کد ملی → تاریخ تولد`
+- `تاریخ تولد → کد ملی`
+- `نام → کد ملی`
+! هر کد ملی یک تاریخ تولد دارد.
+? `A, B → A` چه نوعی است؟
+- کامل
+* بدیهی
+- نادرست
+! سمت راست زیرمجموعه‌ی سمت چپ است.
+? از کجا می‌فهمیم `X → Y` برقرار است؟
+- از نگاه کردن به چند سطر
+* از معنای صفت‌ها
+- از تعداد سطرها
+! داده فقط می‌تواند ردش کند.
+? `Cno, Cname → Unit` کامل است؟
+- بله
+* نه، چون `Cno → Unit`
+- فقط اگر Cname یکتا نباشد
+! Cname اضافه است.
+? اگر آخرین دانشجوی درسی حذف شود و مشخصات درس هم گم شود، اسمش:
+- ناهنجاری درج
+* ناهنجاری حذف
+- وابستگی بدیهی
+! چون دو موضوع در یک جدول بودند.
+? در این سطرها کدام رد می‌شود؟ (a1,b1)، (a2,b1)، (a1,b2)
+* `A → B`
+- `A, B → A`
+- هیچ‌کدام
+! برای a1 دو مقدار b1 و b2 داریم. (`B → A` هم رد می‌شود.)
+
+@db sql c1 | نقض وابستگی را پیدا کن
+آیا در `SEC` وابستگی `Cno → Pname` برقرار است؟ شماره‌ی درس‌هایی را نشان بده که **بیش از یک استاد** داشته‌اند.
+--- start
+SELECT Cno
+FROM SEC
+--- hint
+گروه روی Cno و شمردن استادهای متفاوت.
+--- sol
+SELECT Cno
+FROM SEC
+GROUP BY Cno
+HAVING COUNT(DISTINCT Pname) > 1;
+
+@@ db33 | db | قاعده‌ها، بستار و پیدا کردن کلید | Rules, closure and keys | 50
+📄 جزوه: صفحه‌های ۲۰۲ تا ۲۱۷
+
+# از چند وابستگی، وابستگی‌های تازه
+اگر F مجموعه‌ای از وابستگی‌ها باشد، همه‌ی وابستگی‌هایی که از F نتیجه می‌شوند **F⁺** (مجموعه‌ی پوششی یا **بستار** F) نام دارد.
+
+| قاعده | اگر | آنگاه |
+| بازتاب (Reflexivity) | B زیرمجموعه‌ی A | A → B |
+| افزایش (Augmentation) | A → B | AC → BC |
+| انتقال (Transitivity) | A → B و B → C | A → C |
+| اجتماع (Union) | A → B و A → C | A → BC |
+| تجزیه (Decomposition) | A → BC | A → B و A → C |
+| ترکیب (Composition) | A → B و C → D | AC → BD |
+
+سه تای اول **اصول آرمسترانگ**‌اند و بقیه از آن‌ها درمی‌آیند.
+
+:::warn دام‌ها
+- تجزیه فقط برای سمت **راست** است. از `AB → C` نمی‌شود `A → C` را نتیجه گرفت!
+- از `A → B` نمی‌شود `B → A` را نتیجه گرفت.
+:::
+
+مثال: از `Sno → Clgno` و `Clgno → Clgname` با **انتقال**: `Sno → Clgname`.
+
+# بستار صفت‌ها: Attr⁺
+F⁺ خیلی بزرگ است و کسی دستی نمی‌نویسدش. به‌جایش می‌پرسیم: «با داشتن این صفت‌ها به **چه صفت‌هایی** می‌رسم؟» این `X⁺` است.
+
+الگوریتم:
+- **شروع:** `X⁺ = X`
+- **گام ۱:** برای هر `x → y` در F، اگر **همه‌ی** x داخل `X⁺` است، y را اضافه کن.
+- **گام ۲:** اگر چیزی اضافه شد، گام ۱ را تکرار کن. اگر نه، تمام.
+
+`R(A,B,C,D,E)` با `F = {A → BC, C → DE}`. با A به کجا می‌رسیم؟
+
+```fd
+R(A,B,C,D,E)
+F: A -> BC, C -> DE
+closure A
+closure C
+```
+```out
+start: A
+use A -> BC  =>  ABC
+use C -> DE  =>  ABCDE
+A+ = ABCDE  (all of R: a superkey)
+start: C
+use C -> DE  =>  CDE
+C+ = CDE  (missing: AB)
+```
+
+در این تمرین‌ها ابزار `closure` گام‌ها را هم نشان می‌دهد. اول خودت روی کاغذ حساب کن، بعد با آن بررسی کن.
+
+# کاربرد ۱: آیا X → Y از F نتیجه می‌شود؟
+`X⁺` را حساب کن. اگر Y داخلش بود، بله.
+
+# کاربرد ۲: دو مجموعه معادل‌اند؟
+F1 و F2 **معادل**‌اند اگر `F1⁺ = F2⁺`؛ یعنی هر وابستگی F1 از F2 نتیجه شود و برعکس.
+
+```fd
+R(A,B,C,D,E)
+F: A -> BC, C -> DE
+equal: A -> BCDE, C -> D, C -> E
+equal: A -> BC, A -> DE
+```
+```out
+equivalent: yes
+equivalent: no
+```
+
+اولی معادل است: نوشته‌شان فرق دارد ولی یک چیز می‌گویند. دومی نه: از آن `C → D` درنمی‌آید.
+
+# کاربرد ۳: ابرکلید و کلید کاندیدا
+- **شرط ۱، کلید بودن:** `X⁺ = R`.
+- **شرط ۲، کمینه بودن:** هر صفت را که بردارم، بستار باقی‌مانده دیگر R **نباشد**.
+
+**مثال جزوه:** `R(A,B,C,D,E,F,H)` و `F = {D → CE, A → B, E → F, B → DC}`.
+- `A⁺ = {A,B,D,C,E,F}`: به H نرسیدیم، پس A کلید نیست.
+- H در هیچ سمت راستی نیست، پس **باید** در کلید باشد. امتحان `{A,H}`:
+
+```fd
+R(A,B,C,D,E,F,H)
+F: D -> CE, A -> B, E -> F, B -> DC
+closure A
+closure AH
+closure H
+keys
+```
+```out
+start: A
+use A -> B  =>  AB
+use B -> CD  =>  ABCD
+use D -> CE  =>  ABCDE
+use E -> F  =>  ABCDEF
+A+ = ABCDEF  (missing: H)
+start: AH
+use A -> B  =>  ABH
+use B -> CD  =>  ABCDH
+use D -> CE  =>  ABCDEH
+use E -> F  =>  ABCDEFH
+AH+ = ABCDEFH  (all of R: a superkey)
+start: H
+H+ = H  (missing: ABCDEF)
+candidate keys: AH
+```
+
+`AH⁺ = R` ولی نه A تنها می‌رسد و نه H تنها. پس `AH` کلید کاندیداست.
+
+:::tip میان‌بر امتحانی
+- صفتی که **هیچ‌وقت سمت راست نیست** حتماً در **همه‌ی** کلیدهاست.
+- صفتی که **فقط سمت راست** است در **هیچ** کلیدی نیست.
+- از این‌ها شروع کن و اگر بستارشان کامل نشد، بقیه را یکی‌یکی اضافه کن.
+:::
+
+# بیش از یک کلید
+```fd
+R(A,B,C,D)
+F: A -> B, B -> C, C -> A
+keys
+```
+```out
+candidate keys: AD, BD, CD
+```
+
+A، B و C همدیگر را تعیین می‌کنند. D هیچ‌جا نیست، پس در هر سه کلید هست.
+
+@en
+From a set F we can derive more dependencies with rules such as reflexivity, augmentation and transitivity. The closure X⁺ is the set of attributes we can reach from X. If X⁺ contains every attribute, X is a superkey; if no attribute can be removed, it is a candidate key. An attribute that never appears on a right side must be in every key. Two sets are equivalent if each one can be derived from the other.
+
+@terms
+closure | بستار | /ˈkləʊʒə/ | everything you can reach
+derive | نتیجه گرفتن | /dɪˈraɪv/ | to get one fact from others
+transitivity | انتقال، تعدی | /ˌtrænzəˈtɪvəti/ | A → B and B → C give A → C
+augmentation | افزایش | /ˌɔːɡmenˈteɪʃn/ | adding the same thing to both sides
+candidate key | کلید کاندیدا | /ˈkændɪdət kiː/ | a minimal superkey
+
+@quiz
+? از `A → B` و `B → C` می‌رسیم به `A → C`. نام قاعده؟
+- افزایش
+* انتقال
+- تجزیه
+! زنجیره.
+? از `AB → C` می‌شود نتیجه گرفت:
+- `A → C`
+- `B → C`
+* `ABD → C`
+! اضافه کردن به سمت چپ مجاز است، کم کردن نه.
+? `F = {A → B, B → CD, D → E}`. بستار `B` را بی‌فاصله و به ترتیب الفبا بنویس:
+= BCDE
+! B، بعد CD، بعد E.
+~ "".join(sorted(db.closure("B","A->B,B->CD,D->E")))
+? `R(A,B,C,D)`، `F = {A → B, C → D}`. کلید کاندیدا؟
+= AC
+! A و C هیچ‌وقت سمت راست نیستند.
+~ "".join(sorted(db.keys("ABCD","A->B,C->D")[0]))
+? `R(A,B,C,D)`، `F = {AB → C, C → D, D → A}`. چند کلید کاندیدا دارد؟
+= 3
+! AB، BC و BD. حرف B در هر سه هست.
+~ len(db.keys("ABCD","AB->C,C->D,D->A"))
+? آیا `{A → B, B → C}` و `{A → BC, B → C}` معادل‌اند؟
+* بله
+- نه
+- به داده بستگی دارد
+! `A → C` از انتقال درمی‌آید.
+? اگر `X⁺ = R` ولی با حذف یک صفت هم هنوز R شود، X:
+- کلید کاندیداست
+* فقط ابرکلید است
+- هیچ‌کدام
+! کمینه نیست.
+? ترکیب از `A → B` و `C → D` چه می‌دهد؟
+* `AC → BD`
+- `A → D`
+- `AB → CD`
+! سمت‌های چپ با هم، راست‌ها با هم.
+
+@db fd c1 | از داستان به وابستگی
+کتابخانه: `R(Card, Name, Book, Title, Date)`.
+- هر شماره‌ی کارت مال یک نام است.
+- هر شماره‌ی کتاب یک عنوان دارد.
+- هر کارت هر کتاب را فقط یک بار امانت می‌گیرد، در یک تاریخ.
+
+وابستگی‌ها را در `F` بنویس و کلید را با `keys` نشان بده. (چند صفت سمت چپ را با **فاصله** جدا کن: `Card Book -> Date`.)
+--- start
+R(Card, Name, Book, Title, Date)
+F: Card -> Name
+keys
+--- hint
+سه وابستگی لازم است.
+--- sol
+R(Card, Name, Book, Title, Date)
+F: Card -> Name, Book -> Title, Card Book -> Date
+keys
+@db fd c2 | معادل بساز
+مجموعه‌ای بنویس که با `F` معادل باشد ولی در هر وابستگی **سمت راست فقط یک صفت** باشد. آن را جلوی `equal:` بنویس؛ باید `equivalent: yes` شود.
+--- start
+R(A,B,C,D,E)
+F: A -> BCD, CD -> E
+equal: A -> B
+--- test
+single 4
+--- hint
+تجزیه: `A → BCD` می‌شود سه وابستگی.
+--- sol
+R(A,B,C,D,E)
+F: A -> BCD, CD -> E
+equal: A -> B, A -> C, A -> D, CD -> E
+
+@@ db34 | db | مجموعه‌ی بهینه و نمودار وابستگی | Minimal cover and the FD diagram | 35
+📄 جزوه: صفحه‌های ۲۱۸ و ۲۱۹
+
+# چرا بهینه؟
+هر وابستگی محدودیتی است که DBMS باید بررسی کند. کمتر و کوتاه‌تر، سریع‌تر. **مجموعه‌ی وابستگی بهینه** (minimal cover) مجموعه‌ای است معادل با F که چیز اضافه ندارد.
+
+سه شرط:
+- **۱)** سمت راست هر وابستگی فقط **یک** صفت باشد.
+- **۲)** همه **کامل** (FFD) باشند: سمت چپ صفت اضافه نداشته باشد.
+- **۳)** هیچ وابستگی‌ای از **بقیه** به دست نیاید.
+
+# گام به گام
+`F = {A → BC, B → C, AB → D, A → D}`
+
+**گام ۱، سمت راست‌ها را بشکن:** `A → B`، `A → C`، `B → C`، `AB → D`، `A → D`.
+
+**گام ۲، سمت چپ اضافه:** در `AB → D`، آیا B لازم است؟ `A⁺` بدون آن شامل D هست، پس B اضافه است و می‌شود `A → D`، که همین حالا هم داریم.
+
+**گام ۳، وابستگی اضافه:** هر کدام را موقتاً بردار و ببین از بقیه درمی‌آید یا نه.
+- `A → C`: از `A → B` و `B → C` درمی‌آید. **حذف.**
+- `A → B`: درنمی‌آید. بماند.
+- `B → C`: بماند. `A → D`: بماند.
+
+جواب: `{A → B, B → C, A → D}`.
+
+```fd
+R(A,B,C,D)
+F: A -> BC, B -> C, AB -> D, A -> D
+cover
+```
+```out
+minimal cover: A -> B, B -> C, A -> D
+```
+
+:::tip ممکن است بیش از یک جواب باشد
+با ترتیب‌های مختلف حذف، گاهی دو مجموعه‌ی بهینه‌ی مختلف می‌رسی. هر دو درست‌اند، چون معادل‌اند. ترتیب گام‌ها را ولی رعایت کن: اول سمت چپ، بعد وابستگی اضافه.
+:::
+
+# نمودار وابستگی تابعی
+صفت‌ها را کنار هم می‌نویسیم و برای هر وابستگی یک پیکان از سمت چپ به هر صفت سمت راست می‌کشیم. اگر سمت چپ چند صفت است، دورشان یک کادر می‌گذاریم.
+
+`F = {A → B, B → CD, CD → EF}`:
+
+```dia ۱: از A به B، ۲: از B به C و D، ۳: از کادر CD به E و F | 360 190
+n a rect 38 95 A
+n b rect 136 95 B
+n cd box 228 95 C,D
+n e rect 322 45 E
+n f rect 322 145 F
+e a b > 1
+e b cd > 2
+e cd e > 3
+e cd f > 3
+```
+
+روی نمودار دو چیز را راحت می‌بینی: صفتی که **هیچ پیکانی به آن نمی‌رسد** (A) در کلید است؛ و **زنجیره** (A به B به CD) یعنی وابستگی انتقالی، که در درس ۳۶ دردسر می‌سازد.
+
+(در شکل جزوه پیکان ۲ از C کشیده شده، ولی طبق خود F باید از B باشد.)
+
+@en
+A minimal cover is an equivalent set with nothing extra. First split the right sides so each has one attribute. Then remove extra attributes from the left sides. Finally remove any dependency that follows from the others. There may be more than one correct answer. In an FD diagram we draw an arrow from the left side to each attribute on the right.
+
+@terms
+minimal cover | مجموعه‌ی بهینه | /ˈmɪnɪml ˈkʌvə/ | the smallest equivalent set of FDs
+redundant | زائد | /rɪˈdʌndənt/ | extra, not needed
+extraneous attribute | صفت اضافه | /ɪkˈstreɪniəs/ | an attribute you can remove
+chain | زنجیره | /tʃeɪn/ | A → B → C
+
+@quiz
+? کدام شرط مجموعه‌ی بهینه **نیست**؟
+- سمت راست تک‌صفتی
+- سمت چپ بدون صفت اضافه
+* سمت چپ تک‌صفتی
+! سمت چپ می‌تواند چند صفت **لازم** داشته باشد.
+? در `{A → B, B → C, A → C}` کدام زائد است؟
+- `A → B`
+- `B → C`
+* `A → C`
+! از انتقال درمی‌آید.
+? مجموعه‌ی بهینه‌ی `{A → BC, C → B}` چند وابستگی دارد؟
+= 2
+! `A → C` و `C → B`.
+~ len(db.cover("A->BC,C->B"))
+? در `{AB → C, A → B}` کدام صفت سمت چپ اضافه است؟
+= B
+! با A به B می‌رسیم، پس `A → C` کافی است.
+~ "".join(set("AB")-set(db.cover("AB->C,A->B")[0][0]))
+? در نمودار، صفتی که هیچ پیکانی به آن وارد نمی‌شود:
+* حتماً در کلید است
+- هیچ‌وقت در کلید نیست
+- زائد است
+! از هیچ جا به دست نمی‌آید.
+
+@db fd c1 | بهینه کن
+روی کاغذ مجموعه‌ی بهینه‌ی `F` را پیدا کن و جلوی `equal:` بنویس. باید **سه** وابستگی تک‌صفتی باشد و `equivalent: yes` شود.
+--- start
+R(A,B,C,D)
+F: A -> BD, AB -> C, B -> C, C -> C
+equal: A -> B
+--- test
+single 3
+--- hint
+`AB → C` زائد است چون `B → C`. `C → C` بدیهی است.
+--- sol
+R(A,B,C,D)
+F: A -> BD, AB -> C, B -> C, C -> C
+equal: A -> B, A -> D, B -> C
+
+@@ db35 | db | فرم‌های نرمال: 1NF و 2NF | 1NF and 2NF | 50
+📄 جزوه: صفحه‌های ۲۲۰ تا ۲۲۶
+
+# نردبان
+```dia هر پله، همه‌ی پله‌های پایین‌تر را هم دارد | 360 330
+n a rect 180 25 5NF
+n b rect 180 81 4NF
+n c rect 180 137 BCNF
+n d rect 180 193 3NF
+n e rect 180 249 2NF
+n f rect 180 305 1NF
+e f e >
+e e d >
+e d c >
+e c b >
+e b a >
+```
+
+- تا **3NF** در عمل اجباری است.
+- **BCNF** نسخه‌ی سخت‌گیرتر 3NF است و بین 3NF و 4NF می‌نشیند (در فهرست جزوه آخر آمده).
+- **4NF** و **5NF** با احتیاط، چون شکستن زیاد یعنی پیوندهای زیاد و پرسش‌های کندتر.
+
+# فرم اول: 1NF
+طبق جزوه، جدولی 1NF است که:
+- **۱)** صفت‌هایش از **دامنه‌ی ساده** باشند: هر خانه یک مقدار.
+- **۲)** کلیدهای اصلی و فرعی‌اش معلوم باشد.
+- **۳)** وابستگی‌های تابعی‌اش معلوم باشد.
+
+**غیر 1NF:**
+
+| Sno | Sname | Phones |
+| 1 | Arman | 0912…, 021… |
+| 2 | Nika | 0935… |
+
+خانه‌ی `Phones` چند مقدار دارد. درستش: جدول جدا `PHONE(Sno, Phone)`، هر تلفن یک سطر. (در منابع دیگر معمولاً فقط شرط ۱ را تعریف 1NF می‌دانند؛ ۲ و ۳ پیش‌نیاز کار بعدی‌اند.)
+
+# مشکل 1NF: وابستگی جزئی
+**وابستگی جزئی:** صفتی غیرکلیدی به **بخشی** از کلید وابسته باشد. فقط وقتی پیش می‌آید که کلید **چندصفتی** باشد.
+
+`ENROLL(Sno, Cno, Sname, Cname, Unit, Score)` با کلید `Sno, Cno`:
+- `Sno, Cno → Score` کامل ✓
+- `Sno → Sname` **جزئی** ✗ نام دانشجو به ازای هر درس تکرار می‌شود.
+- `Cno → Cname, Unit` **جزئی** ✗
+
+```fd
+R(Sno, Cno, Sname, Cname, Unit, Score)
+F: Sno Cno -> Score, Sno -> Sname, Cno -> Cname Unit
+keys
+nf
+```
+```out
+candidate keys: Cno,Sno
+highest normal form: 1NF   problem: Cno -> Cname, Cno -> Unit, Sno -> Sname
+```
+
+# فرم دوم: 2NF
+جدولی 2NF است که **1NF باشد** و **وابستگی جزئی نداشته باشد**.
+
+# تبدیل 1NF به 2NF
+جدول را به دو جدول بشکن:
+- **جدول اول:** بخشی از کلید که دردسر ساخته، با **همه‌ی وابسته‌هایش** (مستقیم و غیرمستقیم).
+- **جدول دوم:** همان بخش کلید، با **باقی** صفت‌ها.
+
+اگر هنوز جزئی مانده، تکرار کن. ستون مشترک (بخش کلید) در هر دو می‌ماند تا بشود دوباره پیوند زد.
+
+ENROLL سه جدول می‌شود:
+
+```fd
+R(Sno, Cno, Sname, Cname, Unit, Score)
+F: Sno Cno -> Score, Sno -> Sname, Cno -> Cname Unit
+split R1(Sno, Sname) R2(Cno, Cname, Unit) R3(Sno, Cno, Score)
+```
+```out
+R1(Sno, Sname)  key: Sno  BCNF
+R2(Cno, Cname, Unit)  key: Cno  BCNF
+R3(Sno, Cno, Score)  key: Cno,Sno  BCNF
+lossless join: yes
+dependencies kept: yes
+```
+
+همان STUD و CRS و SEC خودمان! پس جدول‌هایی که از اول با ER ساختیم خودبه‌خود نرمال بودند.
+
+# مثال حرفی (از جزوه)
+`R(A,B,C,D,E,F)` و `F = {AB → C, B → DE, E → F}`. کلید: `AB`.
+- `B → DE` جزئی است؛ و از `E → F`، F هم غیرمستقیم به B وابسته است.
+- جدول اول، B با همه‌ی وابسته‌هایش: `R1(B, D, E, F)`.
+- جدول دوم، B با بقیه: `R2(A, B, C)`.
+
+```fd
+R(A,B,C,D,E,F)
+F: AB -> C, B -> DE, E -> F
+split R1(B,D,E,F) R2(A,B,C)
+```
+```out
+R1(B, D, E, F)  key: B  2NF
+R2(A, B, C)  key: AB  BCNF
+lossless join: yes
+dependencies kept: yes
+```
+
+R1 فقط 2NF است. کارش در درس بعد تمام می‌شود.
+
+:::tip شکستن خوب دو شرط دارد
+- **بی‌اتلاف (lossless join):** با پیوند دوباره، دقیقاً جدول اول برگردد، نه سطر کم و نه سطر **اضافه**. شرطش: ستون مشترک در یکی از دو جدول **کلید** باشد.
+- **حفظ وابستگی:** هر وابستگی را بشود در یک جدول بررسی کرد.
+
+ابزار `split` هر دو را می‌گوید.
+:::
+
+شکستن بد را ببین:
+
+```fd
+R(A,B,C)
+F: A -> B, C -> B
+split R1(A,B) R2(B,C)
+```
+```out
+R1(A, B)  key: A  BCNF
+R2(B, C)  key: C  BCNF
+lossless join: NO
+dependencies kept: yes
+```
+
+@en
+In 1NF every cell has one simple value, and the keys and dependencies are known. A partial dependency means that a non-key attribute depends on only a part of the key; it causes redundancy. A table is in 2NF if it is in 1NF and has no partial dependency. To convert, move the part of the key and everything that depends on it to a new table, and keep that part in the old table too. A good split is lossless and keeps the dependencies.
+
+@terms
+normal form | فرم نرمال | /ˈnɔːml fɔːm/ | a level of good table design
+atomic value | مقدار ساده | /əˈtɒmɪk ˈvæljuː/ | one value, not a list
+partial dependency | وابستگی جزئی | /ˈpɑːʃl dɪˈpendənsi/ | depending on part of the key
+lossless join | پیوند بی‌اتلاف | /ˈlɒsləs dʒɔɪn/ | joining gives exactly the old table
+dependency preserving | حفظ وابستگی | /prɪˈzɜːvɪŋ/ | every FD can still be checked in one table
+split | شکستن | /splɪt/ | to divide into parts
+
+@quiz
+? خانه‌ای با مقدار `'ریاضی، فیزیک'` (دو درس) کدام را نقض می‌کند؟
+* 1NF
+- 2NF
+- 3NF
+! دامنه‌ی ساده نیست.
+? جدولی 1NF که کلیدش **تک‌صفتی** است، حتماً:
+* 2NF است
+- 3NF است
+- BCNF است
+! بخشی از یک صفت وجود ندارد، پس وابستگی جزئی نمی‌شود داشت.
+? `R(A,B,C,D)`، `F = {AB → C, A → D}`. کدام جزئی است؟
+- `AB → C`
+* `A → D`
+- هیچ‌کدام
+! کلید AB است و D به نصفش وابسته است.
+? بهترین شکستن همان جدول برای 2NF:
+- `(A,B)` و `(C,D)`
+* `(A,D)` و `(A,B,C)`
+- `(A,D)` و `(B,C)`
+! بخش کلید با وابسته‌اش، و همان بخش با بقیه.
+? چرا نرمال‌سازی بی‌نهایت خوب نیست؟
+- چون داده کم می‌شود
+* چون پیوندها زیاد و پرسش‌ها کندتر می‌شوند
+- چون کلیدها حذف می‌شوند
+! برای همین 4NF و 5NF با احتیاط.
+? بالاترین فرم `R(A,B,C)` با `F = {AB → C, B → C}`؟
+- 2NF
+* 1NF
+- BCNF
+! `B → C` جزئی است (کلید AB).
+~ db.nf("ABC","AB->C,B->C")[0]
+
+@db fd c1 | هتل
+`BOOKING(Guest, Room, GuestName, Floor, Beds, Nights)` با کلید `Guest, Room`. به جدول‌های **2NF** بشکن.
+--- start
+R(Guest, Room, GuestName, Floor, Beds, Nights)
+F: Guest Room -> Nights, Guest -> GuestName, Room -> Floor Beds
+split R1(Guest, GuestName) R2(Guest, Room, Floor, Beds, Nights)
+--- test
+level 2NF
+--- hint
+Room هم یک وابستگی جزئی دارد.
+--- sol
+R(Guest, Room, GuestName, Floor, Beds, Nights)
+F: Guest Room -> Nights, Guest -> GuestName, Room -> Floor Beds
+split R1(Guest, GuestName) R2(Room, Floor, Beds) R3(Guest, Room, Nights)
+@db fd c2 | حرفی
+این جدول را به 2NF بشکن. اول کلید را پیدا کن.
+--- start
+R(A,B,C,D,E)
+F: A -> B, B -> C, AD -> E
+keys
+split R1(A,B)
+--- test
+level 2NF
+--- hint
+کلید AD است. A با **همه‌ی** وابسته‌هایش (C هم غیرمستقیم) در یک جدول.
+--- sol
+R(A,B,C,D,E)
+F: A -> B, B -> C, AD -> E
+keys
+split R1(A,B,C) R2(A,D,E)
+
+@@ db36 | db | 3NF، BCNF و نگاهی به 4NF و 5NF | 3NF, BCNF and beyond | 50
+📄 جزوه: صفحه‌های ۲۲۷ تا ۲۳۳
+
+# مشکل 2NF: وابستگی انتقالی
+**وابستگی انتقالی:** صفتی **غیرکلیدی** به صفت **غیرکلیدی** دیگری وابسته باشد.
+
+`STUDENT(Sno, Sname, Clgno, Clgname, ClgCity)` با کلید `Sno`:
+- `Sno → Sname, Clgno` ✓
+- `Clgno → Clgname, ClgCity` ✗ انتقالی: Sno به Clgno به Clgname.
+
+نام و شهر دانشکده برای هر دانشجو تکرار می‌شود. کلید تک‌صفتی است پس 2NF هست، ولی خوب نیست:
+
+```fd
+R(Sno, Sname, Clgno, Clgname, ClgCity)
+F: Sno -> Sname Clgno, Clgno -> Clgname ClgCity
+nf
+```
+```out
+highest normal form: 2NF   problem: Clgno -> ClgCity, Clgno -> Clgname
+```
+
+# فرم سوم: 3NF
+جدولی 3NF است که **2NF باشد** و **وابستگی انتقالی نداشته باشد**.
+
+جمله‌ی معروف برای یادسپاری: هر صفت غیرکلیدی باید «به **کلید**، به **تمام کلید**، و به **هیچ چیز جز کلید**» وابسته باشد.
+- «تمام کلید» = 2NF
+- «هیچ چیز جز کلید» = 3NF
+
+:::tip تعریف دقیق
+برای هر `X → a` غیربدیهی: یا X **ابرکلید** باشد، یا a **عضو یک کلید کاندیدا** باشد. «غیرکلیدی» یعنی در **هیچ** کلید کاندیدایی نباشد، نه فقط در کلید اصلی.
+:::
+
+# تبدیل 2NF به 3NF
+- **جدول اول:** صفتی که انتقال را ساخته (واسطه)، با **همه‌ی وابسته‌هایش**.
+- **جدول دوم:** همان واسطه، با **بقیه**.
+- اگر هنوز 3NF نیست، تکرار.
+
+```fd
+R(Sno, Sname, Clgno, Clgname, ClgCity)
+F: Sno -> Sname Clgno, Clgno -> Clgname ClgCity
+split R1(Clgno, Clgname, ClgCity) R2(Sno, Sname, Clgno)
+```
+```out
+R1(Clgno, Clgname, ClgCity)  key: Clgno  BCNF
+R2(Sno, Sname, Clgno)  key: Sno  BCNF
+lossless join: yes
+dependencies kept: yes
+```
+
+`Clgno` در R2 کلید خارجی به R1 است. واسطه همیشه همین نقش را پیدا می‌کند.
+
+ادامه‌ی مثال درس قبل: `R1(B,D,E,F)` با `B → DE, E → F`. واسطه E است: `R3(E,F)` و `R4(B,D,E)`. پس همراه `R2(A,B,C)`:
+
+```fd
+R(A,B,C,D,E,F)
+F: AB -> C, B -> DE, E -> F
+split R2(A,B,C) R3(E,F) R4(B,D,E)
+```
+```out
+R2(A, B, C)  key: AB  BCNF
+R3(E, F)  key: E  BCNF
+R4(B, D, E)  key: B  BCNF
+lossless join: yes
+dependencies kept: yes
+```
+
+# مثال کامل دوم جزوه
+`R(A,B,C,D,E,F)` و `F = {A → C, C → F, F → DE}`.
+
+**کلید:** A و B هیچ‌وقت سمت راست نیستند. `AB⁺ = R`. کلید AB.
+
+**1NF ← 2NF:** `A → C` جزئی است. A با همه‌ی وابسته‌ها: `R1(A,C,F,D,E)`. A با بقیه: `R2(A,B)`.
+
+**2NF ← 3NF:** در R1 (کلید A) زنجیره‌ی A به C به F به DE داریم.
+- واسطه‌ی F: `(F,D,E)` و باقی `(A,C,F)`.
+- واسطه‌ی C: `(C,F)` و باقی `(A,C)`.
+
+```fd
+R(A,B,C,D,E,F)
+F: A -> C, C -> F, F -> DE
+keys
+split R2(A,B) R3(A,C) R4(F,D,E) R5(C,F)
+```
+```out
+candidate keys: AB
+R2(A, B)  key: AB  BCNF
+R3(A, C)  key: A  BCNF
+R4(F, D, E)  key: F  BCNF
+R5(C, F)  key: C  BCNF
+lossless join: yes
+dependencies kept: yes
+```
+
+:::warn ترتیب مهم است
+از **ته زنجیره** شروع کن (F، بعد C). اگر اول واسطه‌ی C را با «همه‌ی وابسته‌هایش» جدا کنی، `(C,F,D,E)` می‌شود و باید آن را هم بشکنی. آخرش همان می‌رسد، فقط یک گام بیشتر.
+:::
+
+# BCNF
+جزوه: «تمام وابستگی‌ها به کلید باشد.» دقیق‌تر: در **هر** وابستگی غیربدیهی `X → Y`، سمت چپ X **ابرکلید** باشد. دیگر استثنای 3NF را ندارد.
+
+فرقشان وقتی پیدا می‌شود که چند کلید کاندیدای **هم‌پوشان** داریم. مثال: هر استاد فقط **یک درس** می‌دهد، و هر دانشجو در هر درس یک استاد دارد. `R(Student, Course, Teacher)`:
+
+```fd
+R(Student, Course, Teacher)
+F: Student Course -> Teacher, Teacher -> Course
+keys
+nf
+split R1(Teacher, Course) R2(Student, Teacher)
+```
+```out
+candidate keys: Course,Student, Student,Teacher
+highest normal form: 3NF   problem: Teacher -> Course
+R1(Teacher, Course)  key: Teacher  BCNF
+R2(Student, Teacher)  key: Student,Teacher  BCNF
+lossless join: yes
+dependencies kept: NO
+```
+
+- `Teacher → Course`: Teacher ابرکلید نیست پس BCNF **نیست**؛ ولی Course عضو کلید است پس 3NF **هست**.
+- شکستن آن را BCNF می‌کند ولی `Student Course → Teacher` گم می‌شود (`dependencies kept: NO`).
+
+قاعده: **3NF را همیشه می‌شود بدون اتلاف و با حفظ وابستگی ساخت؛ BCNF را بدون اتلاف همیشه، ولی با حفظ وابستگی نه همیشه.** اینجا معمولاً به 3NF راضی می‌شویم.
+
+# 4NF و 5NF، کوتاه
+جزوه فقط نامشان را برده.
+- **4NF:** دو چیز **مستقل** چندمقداری در یک جدول نباشند. `(Prof, Hobby, Language)`: استادی با ۳ سرگرمی و ۲ زبان باید ۶ سطر داشته باشد! درست: `(Prof, Hobby)` و `(Prof, Language)`.
+- **5NF:** جدول را نشود بی‌اتلاف به جدول‌های کوچک‌تر (سه یا بیشتر) شکست، مگر با خود کلیدها. در عمل خیلی کم پیش می‌آید.
+
+@en
+A transitive dependency is a non-key attribute that depends on another non-key attribute. A table is in 3NF if it is in 2NF and has no transitive dependency: every non-key attribute depends on the key, the whole key and nothing but the key. In BCNF the left side of every dependency is a superkey. We can always reach 3NF without losing data or dependencies, but BCNF may lose a dependency. 4NF separates two independent lists.
+
+@terms
+transitive dependency | وابستگی انتقالی | /ˈtrænzətɪv dɪˈpendənsi/ | non-key depends on non-key
+non-key attribute | صفت غیرکلیدی | /ˌnɒn ˈkiː/ | an attribute in no candidate key
+determinant | تعیین‌کننده (سمت چپ) | /dɪˈtɜːmɪnənt/ | the left side of an FD
+overlapping | هم‌پوشان | /ˌəʊvəˈlæpɪŋ/ | sharing a part
+multivalued | چندمقداری | /ˌmʌltiˈvæljuːd/ | having many values
+
+@quiz
+? `EMP(Id, Name, DeptId, DeptName)`: کدام وابستگی انتقالی را می‌سازد؟
+- `Id → Name`
+* `DeptId → DeptName`
+- `Id → DeptId`
+! غیرکلیدی به غیرکلیدی.
+? در شکستن آن، کدام ستون در **هر دو** جدول می‌ماند؟
+= DeptId
+! واسطه؛ در یکی کلید اصلی و در دیگری کلید خارجی.
+? بالاترین فرم `R(A,B,C)` با `F = {A → B, B → C}`؟
+= 2NF
+! کلید A تک‌صفتی است ولی B → C انتقالی است.
+~ db.nf("ABC","A->B,B->C")[0]
+? بالاترین فرم `R(A,B,C)` با `F = {AB → C, C → B}`؟
+= 3NF
+! C ابرکلید نیست ولی B عضو کلید است.
+~ db.nf("ABC","AB->C,C->B")[0]
+? در BCNF سمت چپ هر وابستگی غیربدیهی باید:
+- تک‌صفتی باشد
+* ابرکلید باشد
+- کلید خارجی باشد
+! تعریف BCNF.
+? «به تمام کلید» کدام فرم را یادآوری می‌کند؟
+- 1NF
+* 2NF
+- 3NF
+! وابستگی جزئی نداشته باشد.
+? کدام همیشه ممکن است؟
+* رسیدن به 3NF بی‌اتلاف و با حفظ وابستگی‌ها
+- رسیدن به BCNF با حفظ همه‌ی وابستگی‌ها
+- رسیدن به 5NF بدون پیوند
+! برای BCNF گاهی یک وابستگی گم می‌شود.
+
+@db fd c1 | کارمند و بخش
+به جدول‌های **3NF** بشکن.
+--- start
+R(Emp, Name, Dept, DeptName, Manager)
+F: Emp -> Name Dept, Dept -> DeptName Manager
+split R1(Emp, Name, Dept, DeptName, Manager)
+--- test
+level 3NF
+--- hint
+واسطه Dept است.
+--- sol
+R(Emp, Name, Dept, DeptName, Manager)
+F: Emp -> Name Dept, Dept -> DeptName Manager
+split R1(Dept, DeptName, Manager) R2(Emp, Name, Dept)
+@db fd c2 | زنجیره‌ی بلند
+به 3NF بشکن. اول کلید را پیدا کن.
+--- start
+R(A,B,C,D,E)
+F: A -> B, B -> C, C -> DE
+keys
+split R1(A,B) R2(B,C,D,E)
+--- test
+level 3NF
+--- hint
+R2 هنوز `C → DE` را دارد که انتقالی است.
+--- sol
+R(A,B,C,D,E)
+F: A -> B, B -> C, C -> DE
+keys
+split R1(A,B) R2(B,C) R3(C,D,E)
+@db fd c3 | تا BCNF
+این بار BCNF لازم است. (اینجا وابستگی هم گم نمی‌شود.)
+--- start
+R(A,B,C,D,E)
+F: A -> BC, C -> D, D -> E
+split R1(A,B,C)
+--- test
+level BCNF
+--- hint
+برای هر وابستگی یک جدول.
+--- sol
+R(A,B,C,D,E)
+F: A -> BC, C -> D, D -> E
+split R1(A,B,C) R2(C,D) R3(D,E)
+
+@@ db37 | db | نرمال‌سازی از اول تا آخر | A full worked example | 45
+📄 جزوه: مرور صفحه‌های ۱۹۳ تا ۲۳۳
+
+# نقشه‌ی راه هر سؤال نرمال‌سازی
+- **۱)** وابستگی‌ها را از داستان بنویس.
+- **۲)** مجموعه را بهینه کن.
+- **۳)** کلید کاندیدا را با بستار پیدا کن.
+- **۴)** خانه‌ی چندمقداری؟ درست کن: 1NF.
+- **۵)** وابستگی به بخشی از کلید؟ جدا کن: 2NF.
+- **۶)** غیرکلیدی به غیرکلیدی؟ جدا کن: 3NF.
+- **۷)** سمت چپی هست که ابرکلید نباشد؟ BCNF را بررسی کن.
+- **۸)** جدول‌ها را با کلید اصلی و خارجی بنویس.
+
+# داستان: فاکتور فروشگاه
+هر **فاکتور** شماره، تاریخ و یک مشتری دارد. هر **مشتری** کد، نام و شهر دارد. هر **کالا** کد، نام و قیمت دارد. در هر فاکتور چند کالا با **تعداد** هست.
+
+همه در یک جدول: `INVOICE(Inv, Date, Cust, CName, City, Item, IName, Price, Qty)`
+
+**گام ۱، وابستگی‌ها:**
+- `Inv → Date, Cust`
+- `Cust → CName, City`
+- `Item → IName, Price`
+- `Inv, Item → Qty`
+
+**گام ۲ و ۳:** چیز زائدی نیست. `Inv` و `Item` هیچ‌وقت سمت راست نیستند:
+
+```fd
+R(Inv, Date, Cust, CName, City, Item, IName, Price, Qty)
+F: Inv -> Date Cust, Cust -> CName City, Item -> IName Price, Inv Item -> Qty
+closure Inv Item
+keys
+nf
+```
+```out
+start: Inv,Item
+use Inv -> Cust,Date  =>  Cust,Date,Inv,Item
+use Cust -> CName,City  =>  CName,City,Cust,Date,Inv,Item
+use Item -> IName,Price  =>  CName,City,Cust,Date,IName,Inv,Item,Price
+use Inv,Item -> Qty  =>  CName,City,Cust,Date,IName,Inv,Item,Price,Qty
+Inv,Item+ = CName,City,Cust,Date,IName,Inv,Item,Price,Qty  (all of R: a superkey)
+candidate keys: Inv,Item
+highest normal form: 1NF   problem: Inv -> CName, Inv -> City, Inv -> Cust, Inv -> Date
+```
+
+**گام ۵، 2NF:** دو وابستگی جزئی. `Inv` با همه‌ی وابسته‌ها `(Inv, Date, Cust, CName, City)`، `Item` با وابسته‌ها `(Item, IName, Price)`، و باقی `(Inv, Item, Qty)`:
+
+```fd
+R(Inv, Date, Cust, CName, City, Item, IName, Price, Qty)
+F: Inv -> Date Cust, Cust -> CName City, Item -> IName Price, Inv Item -> Qty
+split R1(Inv, Date, Cust, CName, City) R2(Item, IName, Price) R3(Inv, Item, Qty)
+```
+```out
+R1(Inv, Date, Cust, CName, City)  key: Inv  2NF
+R2(Item, IName, Price)  key: Item  BCNF
+R3(Inv, Item, Qty)  key: Inv,Item  BCNF
+lossless join: yes
+dependencies kept: yes
+```
+
+**گام ۶، 3NF:** R1 واسطه‌ی `Cust` دارد:
+
+```fd
+R(Inv, Date, Cust, CName, City, Item, IName, Price, Qty)
+F: Inv -> Date Cust, Cust -> CName City, Item -> IName Price, Inv Item -> Qty
+split CUSTOMER(Cust, CName, City) INVOICE(Inv, Date, Cust) ITEM(Item, IName, Price) LINE(Inv, Item, Qty)
+```
+```out
+CUSTOMER(Cust, CName, City)  key: Cust  BCNF
+INVOICE(Inv, Date, Cust)  key: Inv  BCNF
+ITEM(Item, IName, Price)  key: Item  BCNF
+LINE(Inv, Item, Qty)  key: Inv,Item  BCNF
+lossless join: yes
+dependencies kept: yes
+```
+
+همه BCNF، بی‌اتلاف و با حفظ وابستگی.
+
+# گام ۸: جدول‌های واقعی
+```sql blank
+CREATE TABLE CUSTOMER (Cust INTEGER PRIMARY KEY, CName TEXT NOT NULL, City TEXT);
+CREATE TABLE ITEM (Item INTEGER PRIMARY KEY, IName TEXT NOT NULL, Price DECIMAL(8,2) CHECK (Price > 0));
+CREATE TABLE INVOICE (Inv INTEGER PRIMARY KEY, Date DATE NOT NULL,
+  Cust INTEGER NOT NULL REFERENCES CUSTOMER(Cust));
+CREATE TABLE LINE (
+  Inv INTEGER REFERENCES INVOICE(Inv) ON DELETE CASCADE,
+  Item INTEGER REFERENCES ITEM(Item),
+  Qty INTEGER NOT NULL CHECK (Qty > 0),
+  PRIMARY KEY (Inv, Item));
+INSERT INTO CUSTOMER VALUES (1, 'Mina', 'Rasht');
+INSERT INTO ITEM VALUES (7, 'Pen', 2), (8, 'Notebook', 5);
+INSERT INTO INVOICE VALUES (100, '2026-05-01', 1);
+INSERT INTO LINE VALUES (100, 7, 10), (100, 8, 3);
+SELECT INVOICE.Inv, CName, SUM(Qty * Price) AS Total
+FROM INVOICE, CUSTOMER, LINE, ITEM
+WHERE INVOICE.Cust = CUSTOMER.Cust AND LINE.Inv = INVOICE.Inv AND LINE.Item = ITEM.Item
+GROUP BY INVOICE.Inv, CName;
+```
+```out
+CREATE: OK
+CREATE: OK
+CREATE: OK
+CREATE: OK
+INSERT: 1 row
+INSERT: 2 rows
+INSERT: 1 row
+INSERT: 2 rows
+| Inv | CName | Total |
+| 100 | Mina | 35 |
+(1 row)
+```
+
+:::tip قیمت روز فاکتور
+در فروشگاه واقعی قیمت کالا عوض می‌شود. پس قیمتِ **زمان فروش** را هم در LINE نگه می‌داریم: `Inv, Item → SoldPrice`. این افزونگی نیست، چون معنایش با «قیمت امروز» فرق دارد. وابستگی از **معنی** می‌آید!
+:::
+
+@en
+To normalize a table: write the dependencies, simplify them, find the candidate keys, remove lists (1NF), remove partial dependencies (2NF), remove transitive dependencies (3NF), check BCNF, and then create the tables with primary and foreign keys. The invoice table becomes four tables: CUSTOMER, ITEM, INVOICE and LINE.
+
+@terms
+invoice | فاکتور | /ˈɪnvɔɪs/ | a list of things sold and their prices
+quantity | تعداد، مقدار | /ˈkwɒntəti/ | how many
+worked example | مثال حل‌شده | /ˌwɜːkt ɪɡˈzɑːmpl/ | an example solved step by step
+line item | قلم فاکتور | /ˈlaɪn aɪtəm/ | one product on an invoice
+
+@quiz
+? اولین کار در سؤال نرمال‌سازی؟
+- شکستن جدول
+* نوشتن وابستگی‌ها
+- ساختن جدول با SQL
+! بدون آن‌ها کلید هم معلوم نیست.
+? در جدول `LINE(Inv, Item, Qty)` کلید اصلی:
+- Inv
+- Item
+* Inv و Item با هم
+! هر کالا در هر فاکتور یک سطر.
+? اگر `Cust` را در `INVOICE` نگذاری:
+* نمی‌فهمی فاکتور مال کیست
+- 1NF خراب می‌شود
+- هیچ اتفاقی نمی‌افتد
+! واسطه باید در هر دو جدول بماند.
+? جدول تخت فاکتور با ۱۰۰ قلم در یک فاکتور، نام مشتری را چند بار می‌نوشت؟
+= 100
+! در طراحی نرمال فقط یک بار.
+~ 100
+
+@db fd c1 | کلینیک
+`VISIT(Visit, Date, Patient, PName, Doctor, DName, Field)`:
+- هر ویزیت یک تاریخ، یک بیمار و یک پزشک دارد.
+- هر بیمار یک نام دارد.
+- هر پزشک یک نام و یک تخصص دارد.
+
+به 3NF بشکن.
+--- start
+R(Visit, Date, Patient, PName, Doctor, DName, Field)
+F: Visit -> Date Patient Doctor, Patient -> PName, Doctor -> DName Field
+split R1(Visit, Date, Patient, PName, Doctor, DName, Field)
+--- test
+level 3NF
+--- hint
+دو واسطه: Patient و Doctor.
+--- sol
+R(Visit, Date, Patient, PName, Doctor, DName, Field)
+F: Visit -> Date Patient Doctor, Patient -> PName, Doctor -> DName Field
+split R1(Visit, Date, Patient, Doctor) R2(Patient, PName) R3(Doctor, DName, Field)
+@db sql c2 | جدول‌های کلینیک
+سه جدول `PATIENT(Patient, PName)`، `DOCTOR(Doctor, DName, Field)` و `VISIT(Visit, Date, Patient, Doctor)` را با کلید اصلی و خارجی بساز. نام‌ها و بیمار و پزشکِ ویزیت غیرتهی باشند.
+--- start blank
+CREATE TABLE PATIENT (
+--- test
+ok INSERT INTO PATIENT VALUES (1, 'Ali')
+ok INSERT INTO DOCTOR VALUES (5, 'Sara', 'Heart')
+ok INSERT INTO VISIT VALUES (100, '2026-01-01', 1, 5)
+no INSERT INTO VISIT VALUES (100, '2026-01-02', 1, 5)
+no INSERT INTO VISIT VALUES (101, '2026-01-02', 9, 5)
+no INSERT INTO VISIT VALUES (102, '2026-01-02', 1, 9)
+no INSERT INTO VISIT VALUES (103, '2026-01-02', NULL, 5)
+no INSERT INTO PATIENT VALUES (2, NULL)
+no INSERT INTO DOCTOR VALUES (6, NULL, 'Eye')
+--- hint
+`Patient INTEGER NOT NULL REFERENCES PATIENT(Patient)`.
+--- sol
+CREATE TABLE PATIENT (Patient INTEGER PRIMARY KEY, PName TEXT NOT NULL);
+CREATE TABLE DOCTOR (Doctor INTEGER PRIMARY KEY, DName TEXT NOT NULL, Field TEXT);
+CREATE TABLE VISIT (
+  Visit INTEGER PRIMARY KEY,
+  Date DATE,
+  Patient INTEGER NOT NULL REFERENCES PATIENT(Patient),
+  Doctor INTEGER NOT NULL REFERENCES DOCTOR(Doctor)
+);
+
+@@ dbt7 | test | آزمون فصل ۷ | Chapter 7 test | 60
+@quiz
+? `A → B` یعنی:
+- هر B یک A دارد
+* هر A یک B دارد
+- A و B برابرند
+! مثل تابع.
+? کدام بدیهی است؟
+* `AB → B`
+- `B → AB`
+- `A → B`
+! راست زیرمجموعه‌ی چپ.
+? `F = {A → B, C → D, BD → E}`. بستار `AC`؟ (به ترتیب الفبا)
+= ABCDE
+! اول B و D، بعد BD به E.
+~ "".join(sorted(db.closure("AC","A->B,C->D,BD->E")))
+? `R(A,B,C,D,E)` با همان F. کلید کاندیدا؟
+= AC
+! A و C سمت راست نیستند و بستارشان R است.
+~ "".join(sorted(db.keys("ABCDE","A->B,C->D,BD->E")[0]))
+? همان جدول در بالاترین فرم؟
+= 1NF
+! `A → B` و `C → D` جزئی‌اند.
+~ db.nf("ABCDE","A->B,C->D,BD->E")[0]
+? مجموعه‌ی بهینه‌ی `{A → B, AB → C, B → C}` چند وابستگی دارد؟
+= 2
+! `A → B` و `B → C`.
+~ len(db.cover("A->B,AB->C,B->C"))
+? وابستگی انتقالی را کدام فرم حذف می‌کند؟
+- 1NF
+- 2NF
+* 3NF
+! غیرکلیدی به غیرکلیدی.
+? جدولی با همه‌ی صفت‌ها عضو کلید (all-key) و بدون وابستگی غیربدیهی:
+- فقط 1NF
+- فقط 2NF
+* BCNF است
+! هیچ وابستگی مزاحمی ندارد.
+? کدام قاعده غلط است؟
+- `A → BC` پس `A → B`
+* `AB → C` پس `A → C`
+- `A → B` پس `AC → BC`
+! سمت چپ را نمی‌شود شکست.
+? شرط بی‌اتلاف بودن شکستن به دو جدول:
+* ستون مشترک در یکی از دو جدول کلید باشد
+- دو جدول هیچ ستون مشترکی نداشته باشند
+- تعداد ستون‌ها برابر باشد
+! وگرنه پیوند سطر اضافه می‌سازد.
+@db fd c1 | سؤال امتحانی
+به **3NF** بشکن.
+--- start
+R(A,B,C,D,E,G)
+F: AB -> C, A -> D, D -> E, B -> G
+keys
+split R1(A,B,C)
+--- test
+level 3NF
+--- hint
+دو وابستگی جزئی (A و B) و یک انتقالی (D).
+--- sol
+R(A,B,C,D,E,G)
+F: AB -> C, A -> D, D -> E, B -> G
+keys
+split R1(A,B,C) R2(A,D) R3(D,E) R4(B,G)
+@db fd c2 | باشگاه
+`R(Member, MName, Class, CTitle, Coach, Phone, Start)`:
+- هر عضو یک نام دارد.
+- هر کلاس یک عنوان و یک مربی دارد.
+- هر مربی یک تلفن دارد.
+- هر عضو در هر کلاس یک تاریخ شروع دارد.
+
+خودت F را **دقیقاً با همین وابستگی‌ها** کامل کن و به 3NF بشکن.
+--- start
+R(Member, MName, Class, CTitle, Coach, Phone, Start)
+F: Member -> MName
+split R1(Member, MName)
+--- test
+level 3NF
+--- hint
+`Class -> CTitle Coach`، `Coach -> Phone`، `Member Class -> Start`.
+--- sol
+R(Member, MName, Class, CTitle, Coach, Phone, Start)
+F: Member -> MName, Class -> CTitle Coach, Coach -> Phone, Member Class -> Start
+split R1(Member, MName) R2(Class, CTitle, Coach) R3(Coach, Phone) R4(Member, Class, Start)

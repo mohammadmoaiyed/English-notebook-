@@ -1,0 +1,733 @@
+# فصل ۲ | مدل رابطه‌ای | Chapter 2: The relational model
+
+@@ db6 | db | رابطه، دامنه، شِما و جدول | Relations, domains, schemas and tables | 35
+📄 جزوه: صفحه‌های ۲۶ تا ۲۸ و ۳۶ تا ۴۰
+
+# از ER به جدول
+در مدل رابطه‌ای همه‌چیز جدول است. ترجمه‌ی کلمه‌ها:
+
+| مفهوم پایه | در مدل رابطه‌ای | در نمایش |
+| Entity موجودیت | Relation رابطه | Table جدول |
+| Entity Instance نمونه | Tuple تاپل | Row سطر |
+| Attribute صفت | Attribute صفت | Column ستون |
+| Relationship ارتباط | ساختار جدا ندارد | کلید اصلی و کلید خارجی |
+
+سطر آخر مهم است: مدل رابطه‌ای برای ارتباط **علامت خاصی ندارد**. ارتباط با گذاشتن کلید یک جدول در جدول دیگر ساخته می‌شود.
+
+# چهار تعریف
+- **دامنه** (domain): مجموعه‌ی مقدارهای مجاز یک صفت. دامنه‌ی «نمره» عددهای ۰ تا ۲۰ است.
+- **رابطه** (relation): زیرمجموعه‌ای از **ضرب دکارتی** دامنه‌ها. (پایین‌تر با مثال.)
+- **شِما** (schema): اسم جدول و مجموعه‌ی صفت‌هایش: `STUD(Sno, Sname, City, Avg, Clgno)`.
+- **جدول** (table): نمایشی که شِما و رابطه را با هم نشان می‌دهد: سرستون‌ها شِما هستند و سطرها رابطه.
+
+:::warn دقت کن
+جزوه در صفحه‌ی ۲۸ جلوی «رابطه» نوشته Relationship. درستش **Relation** است: رابطه یعنی خود جدول. Relationship یعنی ارتباط بین موجودیت‌ها.
+:::
+
+# زیرمجموعه‌ی ضرب دکارتی یعنی چه؟
+دو دامنه‌ی خیلی کوچک داریم:
+
+```txt
+Name  = {Ali, Mina}
+Grade = {A, B}
+
+Name × Grade = {(Ali,A), (Ali,B), (Mina,A), (Mina,B)}     همه‌ی ترکیب‌های ممکن: 2 × 2 = 4
+
+R = {(Ali,B), (Mina,A)}                                   واقعیت: فقط این دو درست‌اند
+```
+
+ضرب دکارتی همه‌ی حالت‌های **ممکن** است و رابطه آن‌هایی که **واقعاً درست‌اند**. پس رابطه همیشه زیرمجموعه‌ای از ضرب دکارتی است.
+
+# رابطه مجموعه است
+از همین تعریف سه نتیجه می‌گیریم:
+- **سطر تکراری ندارد**، چون مجموعه عضو تکراری ندارد.
+- **ترتیب سطرها مهم نیست.**
+- هر خانه **یک مقدار ساده** دارد.
+
+(جدول‌های واقعی SQL کمی آزادترند و می‌توانند سطر تکراری بدهند. در فصل ۵ می‌بینی.)
+
+# دانشگاه ما
+پنج جدول داریم که در همه‌ی فصل‌ها با آن‌ها کار می‌کنی. داده‌ها ساختگی‌اند و زیر هر تمرین هم دکمه‌ی «جدول‌های نمونه» هست.
+
+```sql
+SELECT * FROM CLG;
+SELECT * FROM STUD;
+```
+```out
+| Clgno | Clgname | City | Pname |
+| 1 | Math | Tehran | Rahimi |
+| 2 | Physics | Shiraz | Karami |
+| 3 | Languages | Tabriz | Moradi |
+| 4 | Computer | Tehran | Azad |
+| 5 | Chemistry | Isfahan | Sohrabi |
+| 6 | Music | Shiraz | NULL |
+(6 rows)
+| Sno | Sname | City | Avg | Clgno |
+| 1001 | Arman | Tehran | 17.5 | 4 |
+| 1002 | Nika | Shiraz | 18.25 | 4 |
+| 1003 | Kian | Tabriz | 14 | 4 |
+| 1004 | Sahar | Isfahan | 16.4 | 1 |
+| 1005 | Omid | Tehran | 11.5 | 1 |
+| 1006 | Laleh | Shiraz | 17 | 2 |
+| 1007 | Bahar | Tehran | 15.75 | 5 |
+| 1008 | Pouya | Mashhad | 9.5 | 2 |
+| 1009 | Arman | Tabriz | 13.2 | 3 |
+| 1010 | Dina | Yazd | NULL | 4 |
+(10 rows)
+```
+
+- `CLG`: دانشکده‌ها؛ شماره، نام، شهر و نام رئیس (`Pname`).
+- `STUD`: دانشجوها؛ شماره، نام، شهر تولد، معدل و شماره‌ی دانشکده.
+
+```sql
+SELECT * FROM PROF;
+SELECT * FROM CRS;
+```
+```out
+| Pname | Office | Esp | Degree | Clgno |
+| Rahimi | 101 | Algebra | PhD | 1 |
+| Karami | 204 | Optics | PhD | 2 |
+| Nouri | 204 | Mechanics | MSc | 2 |
+| Moradi | 110 | Linguistics | MSc | 3 |
+| Azad | 301 | Databases | PhD | 4 |
+| Navid | 301 | Networks | MSc | 4 |
+| Bahar | 305 | AI | PhD | 4 |
+| Sohrabi | 105 | Organic | PhD | 5 |
+(8 rows)
+| Cno | Cname | Unit | Clgno |
+| 101 | Calculus | 4 | 1 |
+| 102 | Linear Algebra | 3 | 1 |
+| 201 | Mechanics | 4 | 2 |
+| 301 | Academic Writing | 2 | 3 |
+| 401 | Databases | 3 | 4 |
+| 402 | Programming | 4 | 4 |
+| 403 | Logic Circuits | 3 | 4 |
+| 501 | Organic Chemistry | 3 | 5 |
+(8 rows)
+```
+
+- `PROF`: استادها؛ نام، شماره‌ی اتاق، تخصص، مدرک و دانشکده.
+- `CRS`: درس‌ها؛ شماره، نام، تعداد واحد و دانشکده‌ی ارائه‌دهنده.
+
+```sql
+SELECT * FROM SEC;
+```
+```out
+| Secno | Cno | Sno | Term | Pname | Score |
+| 11 | 401 | 1001 | 4041 | Azad | 18 |
+| 11 | 401 | 1002 | 4041 | Azad | 19.5 |
+| 11 | 401 | 1003 | 4041 | Azad | 13 |
+| 12 | 402 | 1001 | 4041 | Navid | 17 |
+| 12 | 402 | 1003 | 4041 | Navid | 12.5 |
+| 13 | 403 | 1001 | 4042 | Azad | 16 |
+| 13 | 403 | 1002 | 4042 | Azad | 20 |
+| 14 | 101 | 1004 | 4041 | Rahimi | 15 |
+| 14 | 101 | 1005 | 4041 | Rahimi | 9 |
+| 14 | 101 | 1002 | 4041 | Rahimi | 17.5 |
+| 15 | 101 | 1005 | 4042 | Rahimi | 11 |
+| 16 | 102 | 1004 | 4042 | Rahimi | 18 |
+| 17 | 201 | 1006 | 4041 | Karami | 16.5 |
+| 17 | 201 | 1008 | 4041 | Karami | 8 |
+| 18 | 301 | 1009 | 4042 | Moradi | 14 |
+| 18 | 301 | 1001 | 4042 | Moradi | 19 |
+| 19 | 501 | 1007 | 4041 | Sohrabi | 15.5 |
+| 20 | 402 | 1010 | 4042 | Bahar | NULL |
+(18 rows)
+```
+
+- `SEC`: ثبت‌نام‌ها؛ شماره‌ی گروه، درس، دانشجو، ترم، استاد و نمره. هر سطر یعنی «این دانشجو این درس را در این ترم با این استاد گرفت و این نمره را آورد». ترم `4041` یعنی نیم‌سال اول ۱۴۰۴.
+
+`NULL` یعنی «مقدار نداریم»: Dina تازه وارد شده و معدل ندارد.
+
+@en
+In the relational model an entity becomes a **relation**, shown as a table. A **tuple** is a row and an **attribute** is a column. The **domain** of an attribute is the set of allowed values. A relation is a subset of the Cartesian product of its domains, so it is a set: it has no duplicate rows and the order of rows does not matter. The **schema** is the name of the table and its attributes.
+
+@terms
+relation | رابطه (جدول) | /rɪˈleɪʃn/ | a set of tuples, shown as a table
+tuple | تاپل، سطر | /ˈtjuːpl/ | one row of a relation
+domain | دامنه | /dəˈmeɪn/ | the set of allowed values
+Cartesian product | ضرب دکارتی | /kɑːˌtiːziən ˈprɒdʌkt/ | all possible combinations
+subset | زیرمجموعه | /ˈsʌbset/ | a set inside another set
+null | تهی، بی‌مقدار | /nʌl/ | no value
+
+@quiz
+? معادل Row در مدل رابطه‌ای:
+- Relation
+* Tuple
+- Domain
+- Attribute
+! سطر = تاپل = نمونه‌ی موجودیت.
+? دامنه‌ی A سه مقدار و دامنه‌ی B چهار مقدار دارد. ضرب دکارتی چند عضو دارد؟
+= 12
+! ۳ × ۴.
+~ 3*4
+? چرا رابطه سطر تکراری ندارد؟
+- چون DBMS جا کم دارد
+* چون رابطه یک مجموعه است
+- چون کلید خارجی دارد
+! مجموعه عضو تکراری ندارد.
+? `CRS(Cno, Cname, Unit, Clgno)` چیست؟
+- رابطه
+* شِما
+- دامنه
+! اسم جدول و صفت‌ها، بدون داده.
+? در مدل رابطه‌ای، ارتباط بین دو جدول با چه ساخته می‌شود؟
+- با لوزی
+- با یک خط
+* با کلید اصلی و خارجی
+! کلید یک جدول در جدول دیگر می‌آید.
+? مقدار `NULL` یعنی:
+- عدد صفر
+- متن خالی
+* مقداری نداریم یا نمی‌دانیم
+! صفر و متن خالی خودشان مقدارند.
+? در جدول `SEC` یک سطر چه چیزی را نشان می‌دهد؟
+- یک درس
+- یک استاد
+* ثبت‌نام یک دانشجو در یک درس در یک ترم
+! پس یک دانشجو چند سطر دارد.
+
+@@ db7 | db | کلیدها | Keys | 45
+📄 جزوه: صفحه‌های ۲۹ تا ۴۶
+
+# خاصیت کلیدی
+**کلید** صفت یا مجموعه‌ای از صفت‌هاست که در آن **تکرار ممکن نیست**. برای تشخیص یک سؤال بپرس:
+
+آیا در این پایگاه داده **ممکن است** دو سطر پیدا شود که مقدار این صفت‌ها در آن‌ها یکسان باشد؟
+
+اگر جواب «بله» است، کلید نیست. اگر «نه، هیچ‌وقت»، کلید است.
+
+:::warn به داده‌ی امروز نگاه نکن، به معنی نگاه کن
+شاید امروز همه‌ی اسم‌ها متفاوت باشند، ولی فردا ممکن است دو نفر هم‌نام ثبت‌نام کنند. پس اسم کلید نیست، حتی اگر الان تکراری نباشد.
+:::
+
+در جدول ما همین الان دو Arman داریم:
+
+```sql
+SELECT Sno, Sname, City FROM STUD WHERE Sname = 'Arman';
+```
+```out
+| Sno | Sname | City |
+| 1001 | Arman | Tehran |
+| 1009 | Arman | Tabriz |
+(2 rows)
+```
+
+# پنج نوع کلید
+**۱) ابرکلید** (super key): هر مجموعه‌ای که خاصیت کلیدی دارد. لازم نیست کوچک باشد. در `STUD`:
+- `{Sno}` ابرکلید است.
+- `{Sno, Sname}` هم ابرکلید است؛ وقتی `Sno` تکراری نیست، جفتش هم تکراری نیست.
+- `{Sname, City}` نیست.
+
+**۲) کلید کاندیدا** (candidate key): ابرکلیدی که **کمینه** است. **کمینه** (minimal) یعنی اگر هر کدام از صفت‌هایش را برداری، دیگر کلید نباشد.
+- `{Sno}` کاندیداست.
+- `{Sno, Sname}` نیست، چون `Sname` را می‌شود برداشت و باز کلید می‌ماند.
+
+**۳) کلید اصلی** (primary key): یکی از کلیدهای کاندیدا که طراح انتخاب می‌کند. هر جدول **دقیقاً یک** کلید اصلی دارد. زیرش خط می‌کشیم.
+
+**۴) کلید فرعی** (alternate / secondary key): بقیه‌ی کلیدهای کاندیدا. اگر «کد ملی» هم داشتیم و `Sno` را اصلی انتخاب می‌کردیم، کد ملی کلید فرعی بود.
+
+**۵) کلید خارجی** (foreign key): صفتی در یک جدول که در جدول **دیگر** کلید اصلی است. `Clgno` در `STUD` کلید خارجی است، چون در `CLG` کلید اصلی است.
+
+:::tip کلید خارجی لازم نیست در جدول خودش یکتا باشد
+در `STUD` چهار دانشجو `Clgno = 4` دارند و مشکلی نیست. اسم «کلید» به خاطر جدول مرجع است.
+:::
+
+```dia از بین ابرکلیدها، کمینه‌ها کاندیدا هستند و یکی از آن‌ها اصلی می‌شود | 360 170
+n s box 180 25 ابرکلیدها
+n b box 180 82 کلیدهای_کاندیدا
+n c rect 90 142 کلید_اصلی_(یکی)
+n d rect 270 142 کلیدهای_فرعی
+e s b > کمینه
+e b c >
+e b d >
+```
+
+# کلید مرکب
+گاهی یک صفت کافی نیست. در `SEC`:
+- `Sno` تنها کلید نیست؛ یک دانشجو چند درس دارد.
+- `{Sno, Cno}` هم نیست؛ دانشجو ممکن است درس را بیفتد و **ترم بعد** دوباره بگیرد.
+- `{Cno, Sno, Term}` کلید است.
+
+در داده‌ی ما دقیقاً همین اتفاق افتاده:
+
+```sql
+SELECT * FROM SEC WHERE Sno = 1005 AND Cno = 101;
+```
+```out
+| Secno | Cno | Sno | Term | Pname | Score |
+| 14 | 101 | 1005 | 4041 | Rahimi | 9 |
+| 15 | 101 | 1005 | 4042 | Rahimi | 11 |
+(2 rows)
+```
+
+# همه‌ی کلیدهای دانشگاه ما
+| جدول | کلید اصلی | کلید خارجی |
+| CLG | Clgno | Pname (رئیس، به PROF) |
+| STUD | Sno | Clgno |
+| PROF | Pname | Clgno |
+| CRS | Cno | Clgno |
+| SEC | Cno, Sno, Term | Cno ،Sno ،Pname |
+
+در `SEC`، `Cno` هم **بخشی از کلید اصلی** است و هم **کلید خارجی**. این کاملاً عادی است.
+
+(جزوه `Pname` را کلید `PROF` گرفته، یعنی فرض کرده دو استاد هم‌نام نداریم. در یک سیستم واقعی کد استاد می‌گذارند.)
+
+# کدام کاندیدا را اصلی کنم؟
+- **عدد** باشد بهتر از متن است؛ مقایسه‌اش سریع‌تر است.
+- **طولش کمتر** باشد.
+- **صفت‌های کمتری** داشته باشد.
+- **از تغییرهای بیرونی در امان** باشد. شماره موبایل یا ایمیل عوض می‌شوند، پس بد هستند. کد ملی را هم اداره‌ی دیگری کنترل می‌کند.
+
+برای همین معمولاً یک شماره‌ی ساخته‌ی خودمان (مثل `Sno`) انتخاب می‌شود.
+
+# امتحان با SQL
+پایگاه داده اجازه‌ی تکرار کلید اصلی را نمی‌دهد:
+
+```sql err
+INSERT INTO STUD VALUES (1001, 'Tara', 'Rasht', 15, 1);
+```
+```out
+UNIQUE constraint failed: STUD.Sno
+```
+
+@en
+A **key** is a set of attributes that can never repeat. A **super key** is any set with this property. A **candidate key** is a minimal super key: if you remove any attribute, it stops being a key. The designer chooses one candidate key as the **primary key**; the others are **alternate keys**. A **foreign key** is an attribute that is the primary key of another table. Decide by meaning, not by today's data.
+
+@terms
+super key | ابرکلید | /ˈsuːpə kiː/ | any unique set of attributes
+candidate key | کلید کاندیدا | /ˈkændɪdət kiː/ | a minimal super key
+primary key | کلید اصلی | /ˈpraɪməri kiː/ | the chosen candidate key
+alternate key | کلید فرعی | /ɔːlˈtɜːnət kiː/ | a candidate key that was not chosen
+foreign key | کلید خارجی | /ˈfɒrən kiː/ | a reference to the key of another table
+composite key | کلید مرکب | /ˈkɒmpəzɪt kiː/ | a key with several attributes
+minimal | کمینه | /ˈmɪnɪml/ | nothing can be removed
+unique | یکتا | /juˈniːk/ | never repeated
+
+@quiz
+? در `CRS`، `{Cno, Cname}` چیست؟
+* ابرکلید ولی نه کاندیدا
+- کلید کاندیدا
+- نه ابرکلید نه کاندیدا
+! `Cno` تنها کافی است، پس کمینه نیست.
+? هر جدول چند کلید اصلی دارد؟
+= 1
+! دقیقاً یکی؛ ولی همان یکی ممکن است از چند صفت ساخته شده باشد.
+? جدول `Person(NationalId, PassportNo, Name)` که هر دو شماره یکتا هستند و `NationalId` اصلی است. `PassportNo` چیست؟
+- کلید خارجی
+* کلید فرعی
+- صفت معمولی
+! کاندیدایی که انتخاب نشده.
+? کدام برای کلید اصلی بهتر است؟
+- آدرس ایمیل
+- نام و نام خانوادگی
+* یک شماره‌ی داخلی
+- شماره موبایل
+! عدد، کوتاه، و بی‌نیاز به تغییر.
+? در `STUD` چند سطر `Clgno = 4` دارند؟
+= 4
+! و این غلط نیست، چون کلید خارجی لازم نیست در جدول خودش یکتا باشد.
+~ q("select count(*) from STUD where Clgno=4")
+? جدول `Reservation(RoomNo, Date, GuestId, Price)`: هر اتاق در هر روز فقط یک رزرو دارد و یک مهمان ممکن است همان روز چند اتاق بگیرد. کلید کاندیدا؟
+- `{RoomNo}`
+* `{RoomNo, Date}`
+- `{GuestId, Date}`
+- `{RoomNo, Date, GuestId}`
+! اتاق و تاریخ با هم یکتا هستند و هیچ‌کدام را نمی‌شود برداشت.
+? امروز همه‌ی دانشجوها شهرهای متفاوت دارند. آیا `City` کلید است؟
+- بله، چون تکراری نیست
+* نه، چون فردا ممکن است تکرار شود
+- فقط اگر متن باشد
+! کلید بودن به معنی صفت مربوط است، نه داده‌ی فعلی.
+? در `SEC`، `Sno` چه نقشی دارد؟
+- فقط کلید خارجی
+- فقط بخشی از کلید اصلی
+* هر دو
+! بخشی از کلید مرکب است و به `STUD` هم اشاره می‌کند.
+? اگر `{A, B}` کلید کاندیدا باشد، `{A, B, C}` حتماً:
+- کلید کاندیداست
+* ابرکلید است
+- کلید نیست
+! اضافه کردن صفت، یکتایی را خراب نمی‌کند ولی کمینگی را چرا.
+
+@@ db8 | db | جامعیت | Integrity | 35
+📄 جزوه: صفحه‌های ۴۷ تا ۵۰
+
+**جامعیت** (integrity) یعنی داده همیشه از قانون‌ها پیروی کند. سه نوع داریم.
+
+# ۱) جامعیت دامنه‌ای (Domain Integrity)
+مقدار هر صفت باید:
+- از **نوع** خودش باشد (معدل عدد است، نه متن)،
+- در **بازه‌ی مجاز** باشد (بین ۰ و ۲۰).
+
+```sql err
+INSERT INTO STUD VALUES (1050, 'Tara', 'Rasht', 21, 1);
+```
+```out
+CHECK constraint failed: Avg BETWEEN 0 AND 20
+```
+
+# ۲) جامعیت درون‌رابطه‌ای (Intra-relation Integrity)
+هر جدول باید **به‌تنهایی** درست باشد: کلیدهای اصلی و فرعی نباید **تکراری** یا **تهی** باشند. اگر کلید اصلی `NULL` باشد، با چه آن سطر را پیدا کنیم؟
+
+```sql err
+INSERT INTO SEC VALUES (21, 401, NULL, 4042, 'Azad', 15);
+```
+```out
+NOT NULL constraint failed: SEC.Sno
+```
+
+:::warn غلط تایپی جزوه
+جزوه نوشته Interrelation Integrity. *inter* یعنی «بینِ» و *intra* یعنی «درونِ». برای «درون‌رابطه‌ای»، **Intra-relation** درست است. در کتاب‌های مرجع به بخش کلید اصلی آن **Entity Integrity** می‌گویند.
+:::
+
+درباره‌ی کلید **فرعی**: طبق جزوه نباید تهی باشد. در SQL واقعی، ستون `UNIQUE` می‌تواند `NULL` بگیرد مگر `NOT NULL` هم بنویسی. پس برای اجرای قانون جزوه، هر دو را بنویس.
+
+# ۳) جامعیت ارجاعی (Referential Integrity)
+کلید خارجی نمی‌تواند به چیزی اشاره کند که **در جدول مرجع نیست**. دانشکده‌ی ۹۹ نداریم:
+
+```sql err
+INSERT INTO STUD VALUES (1050, 'Tara', 'Rasht', 15, 99);
+```
+```out
+FOREIGN KEY constraint failed
+```
+
+ولی کلید خارجی **می‌تواند تهی باشد**: دانشجویی که هنوز دانشکده‌اش مشخص نیست.
+
+```sql
+INSERT INTO STUD VALUES (1050, 'Tara', 'Rasht', 15, NULL);
+SELECT * FROM STUD WHERE Sno = 1050;
+```
+```out
+INSERT: 1 row
+| Sno | Sname | City | Avg | Clgno |
+| 1050 | Tara | Rasht | 15 | NULL |
+(1 row)
+```
+
+حذف هم می‌تواند ارجاع را بشکند. اگر دانشکده‌ی ۴ پاک شود، دانشجوهایش به کجا اشاره کنند؟
+
+```sql err
+DELETE FROM CLG WHERE Clgno = 4;
+```
+```out
+FOREIGN KEY constraint failed
+```
+
+:::tip DBMS قابل تنظیم است
+می‌شود به DBMS گفت این نوع جامعیت را چک بکند یا نکند، و اگر سطر مرجع حذف شد چه کند: رد کند (RESTRICT)، سطرهای وابسته را هم حذف کند (CASCADE)، یا کلید خارجی را تهی کند (SET NULL). فصل ۵ را ببین. SQLite به‌طور پیش‌فرض چک **نمی‌کند** و باید روشنش کنی؛ در این دفتر روشن است.
+:::
+
+# تمرین چشمی: خطاها را پیدا کن
+این داده‌ها از یک شرکت پخش می‌آیند. `ItemId` کلید اصلی `ITEM` است و در `SALE` کلید خارجی.
+
+| ITEM.ItemId | Name | Price |
+| 1 | Pen | 5 |
+| 2 | Bag | -40 |
+| 2 | Cup | 12 |
+
+| SALE.SaleId | ItemId | Qty |
+| 10 | 1 | 3 |
+| 11 | 7 | 1 |
+
+- قیمت `-40`: جامعیت **دامنه‌ای**.
+- `ItemId = 2` دو بار: **درون‌رابطه‌ای**.
+- فروش ۱۱ به کالای ۷ که وجود ندارد: **ارجاعی**.
+
+حالا جدول‌های خود جزوه (صفحه‌ی ۴۱ تا ۴۵) را با همین چشم نگاه کن. چند مورد عمدی یا سهوی دارد: یک شماره‌ی دانشجویی دو بار آمده، دو دانشجو به دانشکده‌ی ۵ اشاره می‌کنند که در `CLG` نیست، و درس `10175` در `SEC` هست ولی در `CRS` نیست. جواب کامل در فصل ۸.
+
+@en
+**Integrity** means that the data always follows the rules. **Domain integrity**: each value has the right type and is in the allowed range. **Intra-relation (entity) integrity**: keys are never repeated and never null. **Referential integrity**: a foreign key must point to a row that exists, or be null. The DBMS checks these rules every time the data changes.
+
+@terms
+constraint | محدودیت، قید | /kənˈstreɪnt/ | a rule that the data must follow
+domain integrity | جامعیت دامنه‌ای | /dəˈmeɪn ɪnˈteɡrəti/ | values are of the right type and range
+entity integrity | جامعیت موجودیت | /ˈentəti ɪnˈteɡrəti/ | the primary key is unique and not null
+referential integrity | جامعیت ارجاعی | /ˌrefəˈrenʃl ɪnˈteɡrəti/ | foreign keys point to existing rows
+violate | نقض کردن | /ˈvaɪəleɪt/ | to break a rule
+reference | ارجاع | /ˈrefrəns/ | a pointer to another row
+
+@quiz
+? تعداد واحد یک درس `-2` ثبت شده. کدام جامعیت نقض شده؟
+* دامنه‌ای
+- درون‌رابطه‌ای
+- ارجاعی
+! مقدار خارج از بازه‌ی مجاز است.
+? نمره‌ای برای دانشجویی ثبت شده که در `STUD` نیست.
+- دامنه‌ای
+- درون‌رابطه‌ای
+* ارجاعی
+! کلید خارجی به سطری اشاره می‌کند که وجود ندارد.
+? دو استاد با یک کد ثبت شده‌اند و کد، کلید اصلی است.
+- دامنه‌ای
+* درون‌رابطه‌ای
+- ارجاعی
+! کلید تکراری است.
+? کدام می‌تواند `NULL` باشد؟
+- کلید اصلی
+* کلید خارجی (اگر بخشی از کلید اصلی نباشد)
+- هیچ‌کدام
+! تهی یعنی هنوز ارتباطی ندارد.
+? رئیس دانشکده‌ی Music در جدول ما `NULL` است. آیا جامعیت نقض شده؟
+- بله، ارجاعی
+- بله، دامنه‌ای
+* نه
+! `Pname` در `CLG` کلید خارجی است و می‌تواند تهی باشد.
+? چرا `Sno` در `SEC` نمی‌تواند تهی باشد، با اینکه کلید خارجی است؟
+* چون بخشی از کلید اصلی SEC هم هست
+- چون عدد است
+- چون در STUD هم هست
+! کلید اصلی نباید تهی باشد.
+? پیشوند *intra* یعنی:
+- بینِ
+* درونِ
+- بیرونِ
+! intranet یعنی شبکه‌ی درونی.
+
+@@ db9 | db | تبدیل نمودار ER به جدول | From an ER diagram to tables | 40
+📄 جزوه این قدم را جدا توضیح نداده، ولی بدون آن فصل ۱ به فصل ۲ وصل نمی‌شود.
+
+# هفت قاعده
+**۱) موجودیت معمولی** ← یک جدول. صفت کلید می‌شود کلید اصلی.
+
+**۲) صفت محاسباتی** ← ذخیره نمی‌شود.
+
+**۳) صفت چندمقداری** ← یک **جدول جدا**، با کلید موجودیت و خود مقدار.
+
+```txt
+STUDENT(Sno, Name)                 تلفن‌ها چند تا هستند، پس جدا:
+PHONE(Sno, Number)                 کلید اصلی: {Sno, Number}   Sno کلید خارجی
+```
+
+**۴) ارتباط 1-M** ← کلید طرف **یک** می‌رود داخل جدول طرف **چند** (به‌عنوان کلید خارجی). دانشکده و دانشجو: `Clgno` داخل `STUD`.
+
+:::tip چرا نه برعکس؟
+اگر `Sno` را داخل `CLG` بگذاری، دانشکده‌ای با ۵۰۰ دانشجو به ۵۰۰ مقدار در یک خانه نیاز دارد. در طرف «چند»، هر سطر فقط **یک** دانشکده لازم دارد.
+:::
+
+**۵) ارتباط M-N** ← یک **جدول تازه**. کلیدش، کلید هر دو طرف با هم است، و صفت‌های ارتباط هم آنجا می‌آیند. دانشجو و درس ← `SEC` با نمره.
+
+**۶) ارتباط 1-1** ← کلید یکی را در دیگری بگذار و آن را `UNIQUE` کن. بهتر است در طرفی باشد که شرکتش **اجباری** است تا `NULL` نداشته باشیم.
+
+**۷) موجودیت ضعیف** ← جدولی که کلیدش **کلید مالک + شماره‌ی خودش** است. با `ON DELETE CASCADE` با مالک حذف می‌شود.
+
+```txt
+BOOK(Isbn, Title, Year)
+COPY(Isbn, CopyNo, Shelf)          کلید اصلی: {Isbn, CopyNo}
+```
+
+ارتباط **یگانه** هم مثل بقیه است: کارمند و رئیس (1-M) می‌شود ستون `BossId` در خود `EMPLOYEE` که به `EMPLOYEE` اشاره می‌کند. درس و پیش‌نیاز (M-N) می‌شود `PREREQ(Cno, PreCno)`. ارتباط **سه‌گانه** هم یک جدول با سه کلید خارجی است.
+
+# مثال کامل: باشگاه ورزشی
+نمودار باشگاه از درس قبل را یادت هست؟
+
+| نمودار | جدول |
+| سالن | HALL(HallId, Name) |
+| مربی | COACH(CoachId, Name) |
+| کلاس، در یک سالن و با یک مربی (دو تا 1-M) | CLASS(ClassId, Title, HallId, CoachId) |
+| عضو | MEMBER(MemberId, Name) |
+| ثبت‌نام با تاریخ (M-N) | JOINING(ClassId, MemberId, Date) |
+
+چهار موجودیت و سه ارتباط شد **پنج** جدول: فقط M-N جدول تازه خواست.
+
+# همین طرح در SQL
+گزینه‌ی `blank` یعنی از پایگاه داده‌ی خالی شروع می‌کنیم:
+
+```sql blank
+CREATE TABLE BOOK (Isbn TEXT PRIMARY KEY, Title TEXT NOT NULL);
+CREATE TABLE COPY (
+  Isbn   TEXT NOT NULL REFERENCES BOOK(Isbn) ON DELETE CASCADE,
+  CopyNo INTEGER NOT NULL,
+  PRIMARY KEY (Isbn, CopyNo)
+);
+INSERT INTO BOOK VALUES ('111', 'Dune'), ('222', 'Emma');
+INSERT INTO COPY VALUES ('111', 1), ('111', 2), ('222', 1);
+DELETE FROM BOOK WHERE Isbn = '111';
+SELECT * FROM COPY;
+```
+```out
+CREATE: OK
+CREATE: OK
+INSERT: 2 rows
+INSERT: 3 rows
+DELETE: 1 row
+| Isbn | CopyNo |
+| 222 | 1 |
+(1 row)
+```
+
+کتاب که حذف شد، نسخه‌هایش هم رفتند: موجودیت ضعیف.
+
+@en
+To turn an ER diagram into tables: each entity becomes a table. A derived attribute is not stored. A multivalued attribute gets its own table. For a one-to-many relationship, put the key of the "one" side into the table of the "many" side. For a many-to-many relationship, create a new table whose key contains both keys. The key of a weak entity contains the key of its owner.
+
+@terms
+mapping | نگاشت، تبدیل | /ˈmæpɪŋ/ | turning one form into another
+junction table | جدول واسط | /ˈdʒʌŋkʃn ˈteɪbl/ | the table for a many-to-many relationship
+owner | مالک | /ˈəʊnə/ | the entity that a weak entity needs
+cascade | آبشاری | /kæˈskeɪd/ | passing a change on to dependent rows
+
+@quiz
+? نویسنده و کتاب M-N هستند. چند جدول لازم است؟
+- ۱
+- ۲
+* ۳
+! دو موجودیت و یک جدول واسط.
+? یک نویسنده چند شعر دارد و هر شعر یک نویسنده. کلید خارجی کجا می‌رود؟
+- در جدول نویسنده
+* در جدول شعر
+- در جدول سوم
+! کلید طرف «یک» داخل طرف «چند».
+? صفت چندمقداری «مهارت‌ها»ی کارمند چه می‌شود؟
+- یک ستون با ویرگول بین مقدارها
+* یک جدول جدا
+- ذخیره نمی‌شود
+! هر خانه فقط یک مقدار ساده می‌گیرد.
+? سه موجودیت داریم، با دو ارتباط 1-M و یک ارتباط M-N، بدون صفت چندمقداری. چند جدول؟
+= 4
+! سه موجودیت + یک جدول برای M-N.
+~ 3+1
+? کلید اصلی جدول `PREREQ(Cno, PreCno)` که هر درس چند پیش‌نیاز و هر درس پیش‌نیاز چند درس است؟
+- `Cno`
+- `PreCno`
+* `{Cno, PreCno}`
+! M-N است، پس هر دو با هم.
+? «سن» از تاریخ تولد:
+- یک ستون
+- یک جدول
+* ذخیره نمی‌شود
+! محاسباتی است.
+
+@db sql c1 | جدول‌های مدرسه‌ی موسیقی
+از پایگاه خالی شروع کن. «هر مربی چند شاگرد دارد و هر شاگرد یک مربی.»
+- `TEACHER(TeacherId, Name)` با کلید اصلی `TeacherId`
+- `PUPIL(PupilId, Name, TeacherId)` با کلید اصلی `PupilId` و کلید خارجی به `TEACHER`
+--- start blank
+CREATE TABLE TEACHER (
+  TeacherId INTEGER PRIMARY KEY,
+  Name TEXT
+);
+--- test
+ok INSERT INTO TEACHER VALUES (1, 'Mina')
+ok INSERT INTO PUPIL VALUES (10, 'Ali', 1)
+ok INSERT INTO PUPIL VALUES (11, 'Sam', NULL)
+no INSERT INTO PUPIL VALUES (12, 'Joe', 9)
+no INSERT INTO PUPIL VALUES (10, 'Eva', 1)
+--- hint
+در `PUPIL` بنویس: `TeacherId INTEGER REFERENCES TEACHER(TeacherId)`.
+--- sol
+CREATE TABLE TEACHER (
+  TeacherId INTEGER PRIMARY KEY,
+  Name TEXT
+);
+CREATE TABLE PUPIL (
+  PupilId INTEGER PRIMARY KEY,
+  Name TEXT,
+  TeacherId INTEGER REFERENCES TEACHER(TeacherId)
+);
+
+@db sql c2 | جدول واسط
+`PUPIL(PupilId)` و `SONG(SongId)` ساخته شده‌اند. هر شاگرد چند آهنگ تمرین می‌کند و هر آهنگ را چند شاگرد. جدول `PRACTICE(PupilId, SongId, Hours)` را با کلید مرکب و دو کلید خارجی بساز.
+--- start blank
+CREATE TABLE PUPIL (PupilId INTEGER PRIMARY KEY);
+CREATE TABLE SONG (SongId INTEGER PRIMARY KEY);
+INSERT INTO PUPIL VALUES (1), (2);
+INSERT INTO SONG VALUES (7), (8);
+-- your table here
+--- test
+ok INSERT INTO PRACTICE VALUES (1, 7, 3)
+ok INSERT INTO PRACTICE VALUES (1, 8, 2)
+ok INSERT INTO PRACTICE VALUES (2, 7, 5)
+no INSERT INTO PRACTICE VALUES (1, 7, 9)
+no INSERT INTO PRACTICE VALUES (1, 99, 1)
+no INSERT INTO PRACTICE VALUES (99, 7, 1)
+--- hint
+آخر جدول، `PRIMARY KEY (PupilId, SongId)` را جدا بنویس.
+--- sol
+CREATE TABLE PUPIL (PupilId INTEGER PRIMARY KEY);
+CREATE TABLE SONG (SongId INTEGER PRIMARY KEY);
+INSERT INTO PUPIL VALUES (1), (2);
+INSERT INTO SONG VALUES (7), (8);
+CREATE TABLE PRACTICE (
+  PupilId INTEGER NOT NULL REFERENCES PUPIL(PupilId),
+  SongId INTEGER NOT NULL REFERENCES SONG(SongId),
+  Hours INTEGER,
+  PRIMARY KEY (PupilId, SongId)
+);
+
+@@ dbt2 | test | آزمون فصل ۲ | Chapter 2 test | 30
+@quiz
+? «ستون» در مدل رابطه‌ای چه نامی دارد؟
+- Tuple
+* Attribute
+- Relation
+! صفت.
+? دامنه‌ها ۵ و ۶ مقدار دارند. یک رابطه روی آن‌ها **حداکثر** چند سطر دارد؟
+= 30
+! زیرمجموعه‌ی ضرب دکارتی است، پس حداکثر ۵ × ۶.
+~ 5*6
+? کدام همیشه درست است؟
+- هر ابرکلید، کاندیداست
+* هر کاندیدا، ابرکلید است
+- هر کلید خارجی، کاندیداست
+! کاندیدا = ابرکلید کمینه.
+? جدول `FLIGHT(FlightNo, Date, PlaneId, Pilot)`: هر شماره‌ی پرواز روزی یک بار. یک هواپیما روزی چند پرواز دارد. کلید کاندیدا؟
+- `{FlightNo}`
+- `{Date, PlaneId}`
+* `{FlightNo, Date}`
+! همان شماره هر روز تکرار می‌شود، پس تاریخ هم لازم است.
+? در `PROF` کدام کلید خارجی است؟
+- `Pname`
+- `Office`
+* `Clgno`
+! در `CLG` کلید اصلی است.
+? یک جدول ۳ کلید کاندیدا دارد. چند کلید فرعی دارد؟
+= 2
+! یکی اصلی می‌شود و بقیه فرعی.
+~ 3-1
+? معدل دانشجویی `'good'` ثبت شده. کدام جامعیت؟
+* دامنه‌ای
+- ارجاعی
+- درون‌رابطه‌ای
+! نوع مقدار غلط است.
+? دانشکده‌ای حذف شده ولی دانشجوهایش هنوز به آن اشاره می‌کنند.
+- دامنه‌ای
+* ارجاعی
+- درون‌رابطه‌ای
+! کلید خارجی بی‌مرجع.
+? در ارتباط 1-M مشتری و سفارش، کدام ستون لازم است؟
+- `OrderId` در CUSTOMER
+* `CustomerId` در ORDERS
+- جدول سوم
+! کلید طرف یک در طرف چند.
+? کدام معیار انتخاب کلید اصلی **نیست**؟
+- عدد بودن
+- طول کمتر
+* داشتن معنی زیبا
+- محفوظ بودن از تغییر بیرونی
+! بقیه معیارهای جزوه‌اند.
+@db sql c1 | سالن سینما
+از پایگاه خالی: `HALL(HallNo, Seats)` و `SEAT(HallNo, SeatNo)`. صندلی موجودیت **ضعیف** است: شماره‌اش فقط داخل سالن یکتاست و با حذف سالن حذف می‌شود.
+--- start blank
+CREATE TABLE HALL (HallNo INTEGER PRIMARY KEY, Seats INTEGER);
+--- test
+ok INSERT INTO HALL VALUES (1, 2)
+ok INSERT INTO HALL VALUES (2, 1)
+ok INSERT INTO SEAT VALUES (1, 1)
+ok INSERT INTO SEAT VALUES (1, 2)
+ok INSERT INTO SEAT VALUES (2, 1)
+no INSERT INTO SEAT VALUES (1, 1)
+no INSERT INTO SEAT VALUES (5, 1)
+ok DELETE FROM HALL WHERE HallNo = 1
+ok INSERT INTO HALL VALUES (1, 2)
+ok INSERT INTO SEAT VALUES (1, 1)
+--- hint
+`REFERENCES HALL(HallNo) ON DELETE CASCADE` و کلید مرکب `(HallNo, SeatNo)`.
+--- sol
+CREATE TABLE HALL (HallNo INTEGER PRIMARY KEY, Seats INTEGER);
+CREATE TABLE SEAT (
+  HallNo INTEGER NOT NULL REFERENCES HALL(HallNo) ON DELETE CASCADE,
+  SeatNo INTEGER NOT NULL,
+  PRIMARY KEY (HallNo, SeatNo)
+);

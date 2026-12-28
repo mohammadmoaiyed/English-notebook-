@@ -156,6 +156,10 @@ def check(code, test, inputs=()):
 
 def job(payload):
     p = json.loads(payload)
+    if "db" in p:
+        import db
+        out, err, res = db.check(p["db"], p["code"], p) if p.get("sol") else (*db.run(p["db"], p["code"], p.get("opts", "")), None)
+        return json.dumps({"db": p["db"], "out": out, "err": {"msg": err} if err else None, "check": res}, ensure_ascii=False)
     if "term" in p:
         from shell import session
         return json.dumps(session(p["setup"], p["term"], p["test"]), ensure_ascii=False)

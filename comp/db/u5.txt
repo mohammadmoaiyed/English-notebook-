@@ -1,0 +1,1087 @@
+# فصل ۵ | SQL: ساختن، تغییر دادن، پرسیدن | Chapter 5: SQL basics
+
+@@ db20 | db | ساختن جدول با CREATE TABLE | Creating tables | 50
+📄 جزوه: صفحه‌های ۱۲۵ تا ۱۳۴
+
+# SQL و دو بخشش
+**SQL** (Structured Query Language) زبان استاندارد پایگاه‌های رابطه‌ای است.
+- **DDL** (Data Definition Language)، زبان **تعریف** داده: ساختن و تغییر **ساختار**. `CREATE`، `ALTER`، `DROP`.
+- **DML** (Data Manipulation Language)، زبان **کار کردن** با داده: سطرها. `INSERT`، `DELETE`، `UPDATE`، `SELECT`.
+
+دو نکته‌ی نوشتن:
+- SQL به بزرگ و کوچکی حروف **دستورها** حساس نیست: `select` = `SELECT`. رسم است دستورها را بزرگ بنویسند.
+- هر دستور با `;` تمام می‌شود.
+- متن بین کوتیشن **تکی** است: `'Tehran'`. (جزوه کوتیشن جفت گذاشته؛ در SQL استاندارد `"…"` یعنی **اسم** ستون یا جدول، و بیشتر پایگاه‌ها خطا می‌دهند.)
+
+# نوع داده‌ها (دامنه)
+| نوع | یعنی | مثال |
+| INTEGER, SMALLINT | عدد صحیح | 4 |
+| DECIMAL(p,q) یا NUMERIC(p,q) | عدد دقیق با p رقم، q تای آن اعشار | DECIMAL(4,2) ← 18.25 |
+| REAL | عدد اعشاری تقریبی | 3.14 |
+| CHAR(n) | متن با طول **ثابت** n | کد دو حرفی کشور |
+| VARCHAR(n) | متن تا حداکثر n | نام |
+| BOOLEAN (در جزوه Logical) | درست یا نادرست | TRUE |
+| DATE , TIME | تاریخ، ساعت | '2026-03-21' |
+
+`DECIMAL(4,2)` از 99.99- تا 99.99 جا دارد. برای **پول** همیشه DECIMAL بگذار نه REAL، چون REAL تقریبی است.
+
+# ساختن و حذف پایگاه داده
+```code
+CREATE DATABASE University AUTHORIZATION Sahar;
+DROP DATABASE University;
+```
+
+`AUTHORIZATION` می‌گوید صاحبش (DBA) کیست. این شکل به DBMS بستگی دارد: در PostgreSQL می‌نویسی `CREATE DATABASE university OWNER sahar;` و در SQLite اصلاً دستور ندارد، چون هر پایگاه یک **فایل** است. پس این دو را اینجا اجرا نمی‌کنیم.
+
+# شکل CREATE TABLE
+```code
+CREATE TABLE table_name (
+  column1  type  [NOT NULL],
+  column2  type  [NOT NULL],
+  ...
+  [PRIMARY KEY (columns)],
+  [UNIQUE (columns)],
+  [FOREIGN KEY (column) REFERENCES other_table (column)
+      [ON UPDATE CASCADE]
+      [ON DELETE CASCADE]],
+  [CHECK (condition)]
+);
+```
+
+کروشه یعنی «اختیاری»؛ خودش نوشته نمی‌شود. هر خط یک قانون جامعیت است:
+
+| بخش | کدام جامعیت؟ | یعنی |
+| type , CHECK | دامنه‌ای | نوع و بازه‌ی مجاز |
+| NOT NULL | دامنه‌ای | خالی نباشد |
+| PRIMARY KEY | درون‌رابطه‌ای | یکتا و غیرتهی |
+| UNIQUE | درون‌رابطه‌ای | کلید فرعی، یکتا |
+| FOREIGN KEY | ارجاعی | در جدول مرجع باشد |
+
+# مثال کامل
+یک کتابفروشی. **اول جدول مرجع**، بعد جدولی که به آن اشاره می‌کند:
+
+```sql blank
+CREATE TABLE PUBLISHER (
+  PubId INTEGER PRIMARY KEY,
+  Name  VARCHAR(30) NOT NULL
+);
+CREATE TABLE BOOK (
+  BookId INTEGER NOT NULL,
+  Title  VARCHAR(60) NOT NULL,
+  Isbn   CHAR(13) NOT NULL,
+  Price  DECIMAL(6,2),
+  PubId  INTEGER,
+  PRIMARY KEY (BookId),
+  UNIQUE (Isbn),
+  FOREIGN KEY (PubId) REFERENCES PUBLISHER (PubId)
+    ON DELETE CASCADE
+    ON UPDATE CASCADE,
+  CHECK (Price > 0 AND Price < 1000)
+);
+INSERT INTO PUBLISHER VALUES (1, 'Blue Door'), (2, 'North');
+INSERT INTO BOOK VALUES (10, 'Rivers', '9780000000001', 12.5, 1), (11, 'Stars', '9780000000002', 30, 2);
+SELECT * FROM BOOK;
+```
+```out
+CREATE: OK
+CREATE: OK
+INSERT: 2 rows
+INSERT: 2 rows
+| BookId | Title | Isbn | Price | PubId |
+| 10 | Rivers | 9780000000001 | 12.5 | 1 |
+| 11 | Stars | 9780000000002 | 30 | 2 |
+(2 rows)
+```
+
+# CASCADE در عمل
+- `ON UPDATE CASCADE`: شماره‌ی ناشر عوض شود، در `BOOK` هم خودکار عوض می‌شود.
+- `ON DELETE CASCADE`: ناشر حذف شود، کتاب‌هایش هم حذف می‌شوند.
+
+```sql blank
+CREATE TABLE PUBLISHER (PubId INTEGER PRIMARY KEY, Name TEXT);
+CREATE TABLE BOOK (BookId INTEGER PRIMARY KEY, Title TEXT,
+  PubId INTEGER REFERENCES PUBLISHER(PubId) ON DELETE CASCADE ON UPDATE CASCADE);
+INSERT INTO PUBLISHER VALUES (1, 'Blue Door'), (2, 'North');
+INSERT INTO BOOK VALUES (10, 'Rivers', 1), (11, 'Stars', 2), (12, 'Wind', 2);
+UPDATE PUBLISHER SET PubId = 77 WHERE PubId = 1;
+DELETE FROM PUBLISHER WHERE PubId = 2;
+SELECT * FROM BOOK;
+```
+```out
+CREATE: OK
+CREATE: OK
+INSERT: 2 rows
+INSERT: 3 rows
+UPDATE: 1 row
+DELETE: 1 row
+| BookId | Title | PubId |
+| 10 | Rivers | 77 |
+(1 row)
+```
+
+:::warn CASCADE خطرناک هم هست
+یک `DELETE` کوچک می‌تواند هزاران سطر را در جدول‌های دیگر ببرد. گزینه‌های دیگر: `RESTRICT` (اجازه نده، پیش‌فرض) و `SET NULL` (کلید خارجی را خالی کن). برای «نسخه‌ی کتاب» CASCADE خوب است و برای «فاکتورهای مشتری» نه.
+:::
+
+# حذف جدول
+`DROP TABLE` هم داده و هم خود ساختار را پاک می‌کند. (`DELETE FROM` فقط سطرها را پاک می‌کند و جدول خالی می‌ماند.)
+
+```sql err
+DROP TABLE SEC;
+SELECT * FROM SEC;
+```
+```out
+DROP: OK
+no such table: SEC
+```
+
+@en
+SQL has two parts. **DDL** defines the structure: CREATE, ALTER, DROP. **DML** works with the rows: INSERT, DELETE, UPDATE, SELECT. In CREATE TABLE we give the columns, their types and the constraints: PRIMARY KEY, UNIQUE, FOREIGN KEY, NOT NULL and CHECK. ON DELETE CASCADE also deletes the dependent rows. DROP TABLE removes the data and the structure.
+
+@terms
+DDL | زبان تعریف داده | /ˌdiː diː ˈel/ | creates and changes the structure
+DML | زبان کار با داده | /ˌdiː em ˈel/ | works with the rows
+data type | نوع داده | /ˈdeɪtə taɪp/ | the kind of value in a column
+decimal | عدد اعشاری دقیق | /ˈdesɪml/ | an exact number with a point
+drop | حذف کامل ساختار | /drɒp/ | to remove a table completely
+default | پیش‌فرض | /dɪˈfɔːlt/ | the value used if you give none
+
+@quiz
+? کدام دستور DDL است؟
+- INSERT
+- SELECT
+* ALTER
+- UPDATE
+! ساختار را عوض می‌کند.
+? `DECIMAL(5,2)` بزرگ‌ترین عددش؟
+= 999.99
+! پنج رقم که دو تایش اعشار است.
+? برای «کد ملی، وقتی کلید اصلی شماره‌ی کارمندی است» چه می‌نویسی؟
+- FOREIGN KEY
+* UNIQUE و NOT NULL
+- CHECK
+! کلید فرعی: یکتا و غیرتهی.
+? کدام جدول باید اول ساخته شود؟ `ORDERS` به `CUSTOMER` اشاره می‌کند.
+- ORDERS
+* CUSTOMER
+- فرقی ندارد
+! جدول مرجع اول، چون REFERENCES به آن نیاز دارد.
+? فرق `DROP TABLE T` و `DELETE FROM T`:
+- فرقی ندارند
+* اولی ساختار را هم حذف می‌کند، دومی فقط سطرها را
+- دومی ساختار را هم حذف می‌کند
+! بعد از DELETE جدول خالی هنوز هست.
+? `select`، `SELECT` و `Select`:
+- فقط بزرگ درست است
+* هر سه یکی‌اند
+- فقط کوچک درست است
+! دستورها به بزرگی حروف حساس نیستند.
+
+@db sql c1 | جدول درس
+جدول `COURSE` را بساز:
+- `Code` عدد، کلید اصلی
+- `Title` متن تا ۳۰ حرف، غیرتهی و **یکتا**
+- `Unit` عدد، غیرتهی، فقط ۱ تا ۴
+--- start blank
+CREATE TABLE COURSE (
+  Code INTEGER
+);
+--- test
+ok INSERT INTO COURSE VALUES (1, 'Biology', 3)
+no INSERT INTO COURSE VALUES (1, 'Art', 2)
+no INSERT INTO COURSE VALUES (2, 'Biology', 2)
+no INSERT INTO COURSE VALUES (3, NULL, 2)
+no INSERT INTO COURSE VALUES (4, 'Law', 5)
+no INSERT INTO COURSE VALUES (5, 'Music', 0)
+no INSERT INTO COURSE VALUES (6, 'Drama', NULL)
+ok INSERT INTO COURSE VALUES (7, 'Dance', 4)
+--- hint
+`CHECK (Unit > 0 AND Unit < 5)` یا `CHECK (Unit BETWEEN 1 AND 4)`.
+--- sol
+CREATE TABLE COURSE (
+  Code INTEGER PRIMARY KEY,
+  Title VARCHAR(30) NOT NULL UNIQUE,
+  Unit INTEGER NOT NULL,
+  CHECK (Unit BETWEEN 1 AND 4)
+);
+@db sql c2 | کلید خارجی با آبشار
+`OWNER` ساخته شده. جدول `PET(PetId, Name, OwnerId)` را بساز که اگر صاحب حذف شد حیوانش هم حذف شود، و اگر شماره‌ی صاحب عوض شد آن هم عوض شود.
+--- start blank
+CREATE TABLE OWNER (OwnerId INTEGER PRIMARY KEY, Name TEXT);
+INSERT INTO OWNER VALUES (1, 'Mina'), (2, 'Joe');
+--- test
+ok INSERT INTO PET VALUES (10, 'Kitty', 1)
+ok INSERT INTO PET VALUES (11, 'Rex', 2)
+no INSERT INTO PET VALUES (12, 'Max', 8)
+ok UPDATE OWNER SET OwnerId = 5 WHERE OwnerId = 1
+no INSERT INTO PET VALUES (10, 'Leo', 5)
+ok DELETE FROM OWNER WHERE OwnerId = 2
+ok INSERT INTO PET VALUES (11, 'New', 5)
+--- hint
+هر دو: `ON DELETE CASCADE ON UPDATE CASCADE`.
+--- sol
+CREATE TABLE OWNER (OwnerId INTEGER PRIMARY KEY, Name TEXT);
+INSERT INTO OWNER VALUES (1, 'Mina'), (2, 'Joe');
+CREATE TABLE PET (
+  PetId INTEGER PRIMARY KEY,
+  Name TEXT,
+  OwnerId INTEGER REFERENCES OWNER(OwnerId) ON DELETE CASCADE ON UPDATE CASCADE
+);
+
+@@ db21 | db | تغییر شکل جدول با ALTER TABLE | Changing a table | 25
+📄 جزوه: صفحه‌های ۱۳۵ تا ۱۳۸
+
+# سه تغییر
+**۱) اضافه کردن ستون.** سطرهای قبلی در ستون تازه `NULL` می‌گیرند:
+
+```sql
+ALTER TABLE CRS ADD COLUMN Classday VARCHAR(10);
+SELECT Cno, Cname, Classday FROM CRS WHERE Clgno = 4;
+```
+```out
+ALTER: OK
+| Cno | Cname | Classday |
+| 401 | Databases | NULL |
+| 402 | Programming | NULL |
+| 403 | Logic Circuits | NULL |
+(3 rows)
+```
+
+با `DEFAULT` می‌شود مقدار اولیه داد:
+
+```sql
+ALTER TABLE CRS ADD COLUMN Capacity INTEGER DEFAULT 30;
+SELECT Cno, Cname, Capacity FROM CRS WHERE Clgno = 4;
+```
+```out
+ALTER: OK
+| Cno | Cname | Capacity |
+| 401 | Databases | 30 |
+| 402 | Programming | 30 |
+| 403 | Logic Circuits | 30 |
+(3 rows)
+```
+
+:::tip چرا نمی‌شود ستون تازه را NOT NULL تنها گذاشت؟
+سطرهای قدیمی در آن ستون چیزی ندارند و همان لحظه قانون نقض می‌شود. باید `DEFAULT` هم بدهی.
+:::
+
+**۲) تغییر نوع ستون.** جزوه:
+
+```code
+ALTER TABLE SEC MODIFY (Pname CHAR(50));
+```
+
+- این شکل مال Oracle است. MySQL: `MODIFY Pname VARCHAR(50)`. PostgreSQL: `ALTER COLUMN Pname TYPE VARCHAR(50)`. SQL Server: `ALTER COLUMN Pname VARCHAR(50)`.
+- SQLite این دستور را ندارد، پس اینجا اجرا نمی‌شود.
+- **زیاد کردن** طول تقریباً همه‌جا مجاز است. **کم کردن** در بعضی، و اگر داده جا نشود خطا می‌دهد. **عوض کردن کامل نوع** (متن به عدد) فقط وقتی همه‌ی داده‌ها قابل تبدیل باشند.
+
+**۳) حذف ستون.** جزوه می‌گوید **غیرمجاز** است. در استاندارد امروز و همه‌ی DBMSهای معروف `DROP COLUMN` **هست**:
+
+```sql
+ALTER TABLE PROF DROP COLUMN Esp;
+SELECT * FROM PROF WHERE Clgno = 4;
+```
+```out
+ALTER: OK
+| Pname | Office | Degree | Clgno |
+| Azad | 301 | PhD | 4 |
+| Navid | 301 | MSc | 4 |
+| Bahar | 305 | PhD | 4 |
+(3 rows)
+```
+
+ولی ستونی که کلید است یا جای دیگری به آن اشاره شده، حذف نمی‌شود:
+
+```sql err
+ALTER TABLE STUD DROP COLUMN Sno;
+```
+```out
+cannot drop PRIMARY KEY column: "Sno"
+```
+
+:::warn در امتحان و در کار
+اگر سؤال از جزوه است: «حذف ستون غیرمجاز است». در کار واقعی: مجاز است ولی خطرناک؛ داده برنمی‌گردد و برنامه‌هایی که آن ستون را می‌خوانند خراب می‌شوند.
+:::
+
+@en
+ALTER TABLE changes the structure of a table that already exists. ADD COLUMN adds a column; old rows get NULL or the DEFAULT value. The command for changing a type is different in each DBMS. The handout says that a column cannot be dropped, but modern systems have DROP COLUMN. A key column cannot be dropped.
+
+@terms
+alter | تغییر دادن ساختار | /ˈɔːltə/ | to change the structure
+modify | اصلاح کردن | /ˈmɒdɪfaɪ/ | to change something a little
+capacity | ظرفیت | /kəˈpæsəti/ | how many fit
+
+@quiz
+? بعد از `ADD COLUMN Email TEXT`، سطرهای قدیمی در این ستون چه دارند؟
+- متن خالی
+* NULL
+- صفر
+! مقداری برایشان نداریم.
+? کدام تغییر نوع کم‌خطرتر است؟
+* `VARCHAR(20)` به `VARCHAR(50)`
+- `VARCHAR(50)` به `VARCHAR(20)`
+- `VARCHAR(20)` به `INTEGER`
+! زیاد کردن طول هیچ داده‌ای را از بین نمی‌برد.
+? طبق **جزوه**، حذف ستون:
+- با DELETE COLUMN
+* غیرمجاز است
+- با MODIFY
+! ولی در DBMSهای امروزی `DROP COLUMN` هست.
+? `ALTER` جزو کدام است؟
+* DDL
+- DML
+- هیچ‌کدام
+! ساختار را عوض می‌کند.
+
+@db sql c1 | ستون ایمیل
+به `STUD` ستون `Email` از نوع متن اضافه کن، و به `CRS` ستون `Level` عددی با پیش‌فرض ۱.
+--- start
+ALTER TABLE STUD
+--- test
+? SELECT Sno, Email FROM STUD ORDER BY Sno
+? SELECT Cno, Level FROM CRS ORDER BY Cno
+--- hint
+دو دستور جدا، هر کدام با `;`. دومی `DEFAULT 1` دارد.
+--- sol
+ALTER TABLE STUD ADD COLUMN Email TEXT;
+ALTER TABLE CRS ADD COLUMN Level INTEGER DEFAULT 1;
+
+@@ db22 | db | INSERT، DELETE، UPDATE و تراکنش | Insert, delete, update and transactions | 45
+📄 جزوه: صفحه‌های ۱۳۹ تا ۱۴۶
+
+# درج یک سطر
+```sql
+INSERT INTO STUD VALUES (1021, 'Samin', 'Qom', 15.5, 4);
+SELECT * FROM STUD WHERE Sno = 1021;
+```
+```out
+INSERT: 1 row
+| Sno | Sname | City | Avg | Clgno |
+| 1021 | Samin | Qom | 15.5 | 4 |
+(1 row)
+```
+
+مقدارها به **ترتیب ستون‌های جدول** می‌آیند. راه امن‌تر این است که اسم ستون‌ها را هم بنویسی؛ آن‌وقت ستون‌های ننوشته `NULL` (یا پیش‌فرض) می‌گیرند:
+
+```sql
+INSERT INTO STUD (Sno, Sname, Clgno) VALUES (1021, 'Samin', 4);
+SELECT * FROM STUD WHERE Sno = 1021;
+```
+```out
+INSERT: 1 row
+| Sno | Sname | City | Avg | Clgno |
+| 1021 | Samin | NULL | NULL | 4 |
+(1 row)
+```
+
+:::warn مقدار نامعلوم
+جزوه می‌گوید جایش را خالی بگذار و یک ویرگول بزن (`'Samin', , 15`). در SQL استاندارد این خطاست. بنویس `NULL`: `VALUES (1021, 'Samin', NULL, 15, 4)`. و یادت باشد **کلید اصلی نمی‌تواند NULL باشد**.
+:::
+
+# یادآوری NULL و کلیدها
+- کلید اصلی: `NULL` **نمی‌شود**.
+- کلید خارجی: `NULL` **می‌شود**.
+- کلید کاندیدا (اصلی یا فرعی): نه تکراری، نه `NULL`. (برای فرعی در SQL: `UNIQUE NOT NULL`.)
+
+# درج چند سطر از جدول دیگر
+```sql
+CREATE TABLE GOODSTUD (Sno INTEGER, Sname TEXT, City TEXT, Avg REAL, Clgno INTEGER);
+INSERT INTO GOODSTUD
+SELECT * FROM STUD WHERE Avg >= 17;
+SELECT * FROM GOODSTUD;
+```
+```out
+CREATE: OK
+INSERT: 3 rows
+| Sno | Sname | City | Avg | Clgno |
+| 1001 | Arman | Tehran | 17.5 | 4 |
+| 1002 | Nika | Shiraz | 18.25 | 4 |
+| 1006 | Laleh | Shiraz | 17 | 2 |
+(3 rows)
+```
+
+# حذف
+```sql
+DELETE FROM SEC WHERE Score < 10;
+SELECT COUNT(*) FROM SEC;
+```
+```out
+DELETE: 2 rows
+| COUNT(*) |
+| 16 |
+(1 row)
+```
+
+ممکن است صفر، یک یا چند سطر حذف شود.
+
+:::warn DELETE بدون WHERE
+`DELETE FROM STUD;` **همه** را پاک می‌کند. عادت خوب: اول همان شرط را با `SELECT` امتحان کن، ببین درست است، بعد `SELECT *` را به `DELETE` تبدیل کن.
+:::
+
+# به‌روزرسانی
+```sql
+UPDATE STUD
+SET City = 'Rey', Avg = 16
+WHERE Sno = 1005;
+SELECT * FROM STUD WHERE Sno = 1005;
+```
+```out
+UPDATE: 1 row
+| Sno | Sname | City | Avg | Clgno |
+| 1005 | Omid | Rey | 16 | 1 |
+(1 row)
+```
+
+- چند ستون با ویرگول.
+- سمت راست می‌تواند از مقدار قبلی استفاده کند: `SET Score = Score + 1`.
+- بدون `WHERE` همه‌ی سطرها عوض می‌شوند.
+
+# دو به‌روزرسانی، یک تراکنش
+«به همه یک نمره اضافه کن، سقف ۲۰.» همان مسئله‌ی فصل ۳: **اول بالایی‌ها**.
+
+```sql
+BEGIN TRANSACTION;
+UPDATE SEC SET Score = 20 WHERE Score >= 19;
+UPDATE SEC SET Score = Score + 1 WHERE Score < 19;
+COMMIT;
+SELECT Sno, Cno, Score FROM SEC WHERE Score > 17;
+```
+```out
+BEGIN: OK
+UPDATE: 3 rows
+UPDATE: 14 rows
+COMMIT: OK
+| Sno | Cno | Score |
+| 1001 | 401 | 19 |
+| 1002 | 401 | 20 |
+| 1001 | 402 | 18 |
+| 1002 | 403 | 20 |
+| 1002 | 101 | 18.5 |
+| 1004 | 102 | 19 |
+| 1006 | 201 | 17.5 |
+| 1001 | 301 | 20 |
+(8 rows)
+```
+
+جزوه آخرش می‌نویسد `End transaction`؛ در SQL واقعی `COMMIT` است.
+
+اگر ترتیب را برعکس کنی، نمره‌ی `18` می‌شود `19` و بعد همان می‌شود `20`: دو نمره گرفته!
+
+@en
+INSERT adds rows. It is safer to name the columns. If a value is unknown, write NULL; the primary key can never be NULL. INSERT … SELECT copies rows from another table. DELETE removes the rows that match WHERE; without WHERE it removes everything. UPDATE … SET changes values. When two updates belong together, put them between BEGIN and COMMIT.
+
+@terms
+values | مقدارها | /ˈvæljuːz/ | the data for a new row
+clause | بخشی از دستور | /klɔːz/ | a part of an SQL statement
+affected rows | سطرهای اثرپذیر | /əˈfektɪd rəʊz/ | the rows a command changed
+statement | دستور | /ˈsteɪtmənt/ | one complete SQL command
+
+@quiz
+? `UPDATE STUD SET Clgno = 1;` چند سطر را در داده‌ی ما عوض می‌کند؟
+= 10
+! WHERE ندارد، پس همه.
+~ ask("select count(*) from STUD")
+? `DELETE FROM CRS WHERE Unit = 9;`
+- خطا می‌دهد
+* صفر سطر حذف می‌کند
+- همه را حذف می‌کند
+! شرط برای هیچ سطری درست نیست و این خطا نیست.
+? برای شهر نامعلوم چه می‌نویسی؟
+- `''`
+* `NULL`
+- `'NULL'`
+! `'NULL'` یک متن چهارحرفی است!
+? کدام می‌تواند NULL باشد؟
+* کلید خارجی
+- کلید اصلی
+- بخشی از کلید اصلی
+! اگر خودش بخشی از کلید اصلی نباشد.
+? نمره‌ی ۱۸٫۲ با ترتیب **غلط** (اول `<19` را +۱ کن، بعد `>=19` را ۲۰ کن) چند می‌شود؟
+= 20
+! ۱۸٫۲ ← ۱۹٫۲ ← ۲۰. جواب درست ۱۹٫۲ بود.
+~ 20 if 18.2+1>=19 else 19.2
+
+@db sql c1 | یک استاد تازه
+استاد `Parsa`، اتاق 302، تخصص `Security`، مدرک `PhD`، دانشکده‌ی 4 را اضافه کن.
+--- start
+INSERT INTO PROF
+--- test
+? SELECT * FROM PROF ORDER BY Pname
+--- hint
+ترتیب ستون‌ها: Pname, Office, Esp, Degree, Clgno.
+--- sol
+INSERT INTO PROF VALUES ('Parsa', 302, 'Security', 'PhD', 4);
+@db sql c2 | کپی چند سطر
+جدول `TEHRANI(Sno, Sname)` را بساز و شماره و نام همه‌ی دانشجوهای متولد Tehran را در آن بریز.
+--- start
+CREATE TABLE TEHRANI (Sno INTEGER, Sname TEXT);
+--- test
+? SELECT Sno, Sname FROM TEHRANI ORDER BY Sno
+--- hint
+`INSERT INTO TEHRANI SELECT Sno, Sname FROM …`
+--- sol
+CREATE TABLE TEHRANI (Sno INTEGER, Sname TEXT);
+INSERT INTO TEHRANI
+SELECT Sno, Sname FROM STUD WHERE City = 'Tehran';
+@db sql c3 | معدل‌ها
+در یک تراکنش: معدل‌های ۱۹ و بالاتر ۲۰ شوند، و معدل‌های کمتر از ۱۹ یک نمره زیاد شوند.
+--- start
+UPDATE STUD SET Avg = Avg + 1;
+--- test
+uses COMMIT
+? SELECT Sno, Avg FROM STUD ORDER BY Sno
+--- hint
+BEGIN؛ اول بالایی‌ها؛ بعد پایینی‌ها؛ COMMIT.
+--- sol
+BEGIN;
+UPDATE STUD SET Avg = 20 WHERE Avg >= 19;
+UPDATE STUD SET Avg = Avg + 1 WHERE Avg < 19;
+COMMIT;
+@db sql c4 | حذف
+دانشجوهایی را که معدلشان زیر ۱۲ است حذف کن. (ثبت‌نام‌هایشان خودبه‌خود با CASCADE می‌روند.)
+--- start
+SELECT * FROM STUD WHERE Avg < 12;
+--- test
+? SELECT Sno FROM STUD ORDER BY Sno
+? SELECT COUNT(*) FROM SEC
+--- hint
+`SELECT *` را با `DELETE` عوض کن.
+--- sol
+DELETE FROM STUD WHERE Avg < 12;
+
+@@ db23 | db | SELECT: قلب SQL | SELECT: the heart of SQL | 45
+📄 جزوه: صفحه‌های ۱۴۷ تا ۱۵۳
+
+# شکل پایه
+```code
+SELECT  columns        -- معادل π
+FROM    tables         -- معادل ×
+WHERE   condition      -- معادل σ (اختیاری)
+```
+
+یک دستور `SELECT` کار همه‌ی عملگرهای جبر رابطه‌ای را می‌کند. ترتیب **فکر کردن** با ترتیب نوشتن فرق دارد:
+- **۱)** `FROM`: از کدام جدول؟
+- **۲)** `WHERE`: کدام سطرها؟
+- **۳)** `SELECT`: کدام ستون‌ها؟
+
+جزوه هم همین را توصیه می‌کند: خط `SELECT` را **آخر** پر کن. و هر بخش را در یک خط بنویس تا خوانا باشد، هرچند SQL به آن حساس نیست.
+
+```sql
+SELECT Sno, Sname
+FROM STUD
+WHERE Avg >= 17
+  AND City = 'Tehran';
+```
+```out
+| Sno | Sname |
+| 1001 | Arman |
+(1 row)
+```
+
+# همه‌ی ستون‌ها: *
+```sql
+SELECT *
+FROM STUD
+WHERE Clgno = 1 OR Clgno = 2;
+```
+```out
+| Sno | Sname | City | Avg | Clgno |
+| 1004 | Sahar | Isfahan | 16.4 | 1 |
+| 1005 | Omid | Tehran | 11.5 | 1 |
+| 1006 | Laleh | Shiraz | 17 | 2 |
+| 1008 | Pouya | Mashhad | 9.5 | 2 |
+(4 rows)
+```
+
+:::warn «یا» در فارسی و OR
+درست: `Clgno = 1 OR Clgno = 2`. غلط: `Clgno = 1 OR 2`. دومی در SQLite و MySQL خطا نمی‌دهد ولی معنی‌اش «Clgno = 1 یا (2 درست است)» است و همه را می‌آورد! (PostgreSQL خطای نوع می‌دهد.)
+:::
+
+# AND و OR با هم: پرانتز
+`AND` قبل از `OR` حساب می‌شود. «متولد Tehran یا Shiraz، و معدل ≥ ۱۷»:
+
+```sql
+SELECT Sname, City, Avg
+FROM STUD
+WHERE Avg >= 17
+  AND (City = 'Tehran' OR City = 'Shiraz');
+```
+```out
+| Sname | City | Avg |
+| Arman | Tehran | 17.5 |
+| Nika | Shiraz | 18.25 |
+| Laleh | Shiraz | 17 |
+(3 rows)
+```
+
+بدون پرانتز می‌شود: «(معدل ≥ ۱۷ و تهرانی) یا هر شیرازی».
+
+# مقایسه‌ها
+`=` ، `<>` (نابرابر؛ خیلی جاها `!=` هم هست)، `<` ، `>` ، `<=` ، `>=`. دو میان‌بر:
+
+```sql
+SELECT Sname, Avg FROM STUD WHERE Avg BETWEEN 14 AND 17;
+SELECT Sname, City FROM STUD WHERE NOT City = 'Tehran';
+```
+```out
+| Sname | Avg |
+| Kian | 14 |
+| Sahar | 16.4 |
+| Laleh | 17 |
+| Bahar | 15.75 |
+(4 rows)
+| Sname | City |
+| Nika | Shiraz |
+| Kian | Tabriz |
+| Sahar | Isfahan |
+| Laleh | Shiraz |
+| Pouya | Mashhad |
+| Arman | Tabriz |
+| Dina | Yazd |
+(7 rows)
+```
+
+`BETWEEN` هر دو سر را **هم شامل می‌شود**: 14 و 17 داخل‌اند.
+
+# سطر تکراری: فرق SQL با جبر
+```sql
+SELECT City FROM STUD;
+```
+```out
+| City |
+| Tehran |
+| Shiraz |
+| Tabriz |
+| Isfahan |
+| Tehran |
+| Shiraz |
+| Tehran |
+| Mashhad |
+| Tabriz |
+| Yazd |
+(10 rows)
+```
+
+`Tehran` سه بار آمد! خروجی SELECT **مجموعه نیست**. پس `SELECT City FROM STUD` با `π[City](STUD)` برابر نیست. با `DISTINCT` تکراری‌ها حذف می‌شوند:
+
+```sql
+SELECT DISTINCT City FROM STUD;
+```
+```out
+| City |
+| Tehran |
+| Shiraz |
+| Tabriz |
+| Isfahan |
+| Mashhad |
+| Yazd |
+(6 rows)
+```
+
+`DISTINCT` **هزینه** دارد (باید همه با هم مقایسه شوند)، پس فقط وقتی لازم است بنویسش. و روی **کل سطر** کار می‌کند نه یک ستون: `SELECT DISTINCT City, Clgno` جفت‌های یکتا می‌دهد.
+
+# حساب و اسم تازه
+```sql
+SELECT Sname, Avg * 5 AS Percent
+FROM STUD
+WHERE Clgno = 4;
+```
+```out
+| Sname | Percent |
+| Arman | 87.5 |
+| Nika | 91.25 |
+| Kian | 70 |
+| Dina | NULL |
+(4 rows)
+```
+
+`AS` به ستون خروجی اسم می‌دهد. معدل Dina تهی است، پس حاصل حساب هم تهی شد.
+
+@en
+SELECT chooses columns, FROM names the tables and WHERE filters the rows. Think in the order FROM, WHERE, SELECT. AND is evaluated before OR, so use brackets. Unlike a relation, the result of SELECT can have duplicate rows; DISTINCT removes them, but it costs time. AS gives a new name to an output column.
+
+@terms
+select list | فهرست ستون‌ها | /sɪˈlekt lɪst/ | the columns in the result
+filter | صافی، صاف کردن | /ˈfɪltə/ | to keep only some rows
+distinct | متمایز، بدون تکرار | /dɪˈstɪŋkt/ | with no duplicates
+alias | اسم مستعار | /ˈeɪliəs/ | another name (AS)
+precedence | اولویت عملگرها | /ˈpresɪdəns/ | which operator goes first
+
+@quiz
+? معادل `WHERE` در جبر رابطه‌ای:
+- π
+* σ
+- ×
+! شرط روی سطر.
+? `SELECT Clgno FROM STUD` چند سطر می‌دهد؟
+= 10
+! بدون DISTINCT، یک سطر برای هر دانشجو.
+~ len(ask("select Clgno from STUD"))
+? و `SELECT DISTINCT Clgno FROM STUD`؟
+= 5
+! پنج دانشکده‌ی متفاوت.
+~ len(ask("select distinct Clgno from STUD"))
+? `WHERE a OR b AND c` چطور خوانده می‌شود؟
+- `(a OR b) AND c`
+* `a OR (b AND c)`
+- خطاست
+! AND اولویت دارد.
+? `Avg BETWEEN 14 AND 17` برابر است با:
+- `Avg > 14 AND Avg < 17`
+* `Avg >= 14 AND Avg <= 17`
+- `Avg >= 14 AND Avg < 17`
+! هر دو سر شامل‌اند.
+? کدام «دانشجوهای غیر از دانشکده‌ی 4» است؟
+- `WHERE Clgno NOT 4`
+* `WHERE Clgno <> 4`
+- `WHERE Clgno = NOT 4`
+! `<>` یعنی نابرابر.
+
+@db sql c1 | استادهای دکتری کامپیوتر
+نام و اتاق استادهای PhD دانشکده‌ی شماره‌ی 4.
+--- start
+SELECT
+FROM PROF
+--- hint
+دو شرط با AND؛ `Degree = 'PhD'`.
+--- sol
+SELECT Pname, Office
+FROM PROF
+WHERE Degree = 'PhD' AND Clgno = 4;
+@db sql c2 | پرانتز
+همه‌ی مشخصات درس‌هایی که دانشکده‌شان 1 یا 4 است و ۳ واحدی‌اند.
+--- start
+SELECT *
+FROM CRS
+WHERE Clgno = 1 OR Clgno = 4 AND Unit = 3;
+--- hint
+OR را داخل پرانتز بگذار.
+--- sol
+SELECT *
+FROM CRS
+WHERE (Clgno = 1 OR Clgno = 4) AND Unit = 3;
+@db sql c3 | استادهای ترم
+نام استادهایی که در ترم 4041 درس داشته‌اند، بدون تکرار.
+--- start
+SELECT Pname
+FROM SEC
+--- hint
+`SELECT DISTINCT`.
+--- sol
+SELECT DISTINCT Pname
+FROM SEC
+WHERE Term = 4041;
+
+@@ db24 | db | مرتب‌سازی و پیوند چند جدول | Sorting and joining tables | 45
+📄 جزوه: صفحه‌های ۱۵۴ تا ۱۵۶ (و پیوندهای صفحه‌ی ۱۶۲، ۱۷۳ و ۱۷۵)
+
+# ORDER BY
+خروجی را مرتب می‌کند و **آخرین** بخش SELECT است.
+- `ASC`: صعودی (پیش‌فرض، لازم نیست بنویسی).
+- `DESC`: نزولی.
+
+```sql
+SELECT Sname, Avg
+FROM STUD
+WHERE Clgno = 4
+ORDER BY Avg DESC;
+```
+```out
+| Sname | Avg |
+| Nika | 18.25 |
+| Arman | 17.5 |
+| Kian | 14 |
+| Dina | NULL |
+(4 rows)
+```
+
+(NULL در SQLite کوچک‌ترین حساب می‌شود؛ در PostgreSQL و Oracle بزرگ‌ترین.)
+
+# چند کلید مرتب‌سازی
+اول بر اساس اولی، و **در تساوی** بر اساس دومی. فقط **یک** ORDER BY می‌نویسیم:
+
+```sql
+SELECT Clgno, Sname, Avg
+FROM STUD
+ORDER BY Clgno ASC, Avg DESC;
+```
+```out
+| Clgno | Sname | Avg |
+| 1 | Sahar | 16.4 |
+| 1 | Omid | 11.5 |
+| 2 | Laleh | 17 |
+| 2 | Pouya | 9.5 |
+| 3 | Arman | 13.2 |
+| 4 | Nika | 18.25 |
+| 4 | Arman | 17.5 |
+| 4 | Kian | 14 |
+| 4 | Dina | NULL |
+| 5 | Bahar | 15.75 |
+(10 rows)
+```
+
+:::tip بدون ORDER BY هیچ ترتیبی تضمین نیست
+حتی اگر امروز مرتب به نظر برسد. رابطه مجموعه است و ترتیب ندارد.
+:::
+
+# پیوند: جدول‌ها در FROM، شرط join در WHERE
+«نام دانشجوها با نام دانشکده‌شان». `FROM STUD, CLG` ضرب دکارتی است (۶۰ سطر) و `WHERE` سطرهای درست را نگه می‌دارد:
+
+```sql
+SELECT Sname, Clgname
+FROM STUD, CLG
+WHERE STUD.Clgno = CLG.Clgno
+ORDER BY Clgname, Sname;
+```
+```out
+| Sname | Clgname |
+| Bahar | Chemistry |
+| Arman | Computer |
+| Dina | Computer |
+| Kian | Computer |
+| Nika | Computer |
+| Arman | Languages |
+| Omid | Math |
+| Sahar | Math |
+| Laleh | Physics |
+| Pouya | Physics |
+(10 rows)
+```
+
+ستونی که در هر دو جدول هست باید با اسم جدول بیاید، وگرنه مبهم است:
+
+```sql err
+SELECT Sname, City
+FROM STUD, CLG
+WHERE STUD.Clgno = CLG.Clgno;
+```
+```out
+ambiguous column name: City
+```
+
+# سه جدول، دو شرط
+«شماره، نام، درس و ترم؛ ترم نزولی و شماره‌ی دانشجویی صعودی» فقط برای دانشکده‌ی 4:
+
+```sql
+SELECT STUD.Sno, Sname, Cname, Term
+FROM STUD, SEC, CRS
+WHERE STUD.Sno = SEC.Sno
+  AND SEC.Cno = CRS.Cno
+  AND STUD.Clgno = 4
+ORDER BY Term DESC, STUD.Sno ASC;
+```
+```out
+| Sno | Sname | Cname | Term |
+| 1001 | Arman | Academic Writing | 4042 |
+| 1001 | Arman | Logic Circuits | 4042 |
+| 1002 | Nika | Logic Circuits | 4042 |
+| 1010 | Dina | Programming | 4042 |
+| 1001 | Arman | Databases | 4041 |
+| 1001 | Arman | Programming | 4041 |
+| 1002 | Nika | Calculus | 4041 |
+| 1002 | Nika | Databases | 4041 |
+| 1003 | Kian | Databases | 4041 |
+| 1003 | Kian | Programming | 4041 |
+(10 rows)
+```
+
+:::warn اگر شرط join را فراموش کنی
+خطا نمی‌گیری؛ فقط جواب پر از سطر غلط می‌شود. اگر تعداد سطرها عجیب زیاد بود، اول شرط‌های join را بشمار: تعداد جدول‌ها منهای یک.
+:::
+
+# اسم کوتاه برای جدول (alias)
+معادل ρ در جبر. هم کوتاه‌تر است هم برای استفاده‌ی **دوباره** از یک جدول لازم است. «جفت استادهای هم‌اتاق»:
+
+```sql
+SELECT a.Pname, b.Pname AS Roommate, a.Office
+FROM PROF a, PROF b
+WHERE a.Office = b.Office
+  AND a.Pname < b.Pname;
+```
+```out
+| Pname | Roommate | Office |
+| Karami | Nouri | 204 |
+| Azad | Navid | 301 |
+(2 rows)
+```
+
+به‌جای `<>` از `<` استفاده کردیم تا هر جفت فقط **یک بار** بیاید.
+
+شکل امروزی‌تر پیوند (`JOIN … ON`) در فصل ۹ است. منطقش دقیقاً همین است.
+
+@en
+ORDER BY sorts the result and comes last. ASC is the default; DESC reverses the order. With several columns, the second one is used only when the first values are equal. To join tables, list them in FROM and write the join conditions in WHERE. For n tables we usually need n − 1 join conditions. Use an alias to shorten a table name or to use the same table twice.
+
+@terms
+ascending | صعودی | /əˈsendɪŋ/ | from small to large
+descending | نزولی | /dɪˈsendɪŋ/ | from large to small
+join | پیوند | /dʒɔɪn/ | to combine rows of two tables
+self-join | پیوند جدول با خودش | /ˌself ˈdʒɔɪn/ | joining a table with itself
+
+@quiz
+? ORDER BY کجای SELECT می‌آید؟
+- بعد از FROM
+* آخر
+- قبل از WHERE
+! آخرین بخش است.
+? `ORDER BY City, Avg DESC` یعنی:
+- هر دو نزولی
+* City صعودی، در شهرهای یکسان Avg نزولی
+- فقط Avg مهم است
+! DESC فقط به ستون قبل از خودش می‌چسبد.
+? `SELECT * FROM STUD, CLG` چند سطر دارد؟
+= 60
+! ۱۰ × ۶، چون شرط join ندارد.
+~ len(ask("select * from STUD, CLG"))
+? در پیوند چهار جدول چند شرط join لازم است؟
+= 3
+! تعداد جدول‌ها منهای یک.
+~ 4-1
+? در پیوند جدول با خودش، چه چیزی حتماً لازم است؟
+- DISTINCT
+* اسم مستعار
+- ORDER BY
+! وگرنه معلوم نیست هر ستون مال کدام نسخه است.
+? `a.Pname < b.Pname` به‌جای `<>` چه فایده‌ای دارد؟
+* هر جفت فقط یک بار می‌آید
+- سریع‌تر تایپ می‌شود
+- هم‌اتاق‌ها را پیدا می‌کند
+! (Azad, Navid) می‌آید ولی (Navid, Azad) نه.
+
+@db sql c1 | رتبه‌بندی
+نام و معدل دانشجوهایی که معدل دارند (`Avg >= 0`)، از بالاترین معدل به پایین؛ در معدل برابر، به ترتیب الفبای نام.
+--- start
+SELECT Sname, Avg
+FROM STUD
+--- hint
+`ORDER BY Avg DESC, Sname`.
+--- sol
+SELECT Sname, Avg
+FROM STUD
+WHERE Avg >= 0
+ORDER BY Avg DESC, Sname;
+@db sql c2 | استاد و شهر
+نام هر استاد و **شهر** دانشکده‌ای که در آن کار می‌کند.
+--- start
+SELECT PROF.Pname, City
+FROM PROF, CLG
+--- hint
+شرط join را اضافه کن. روی `Pname` شرط نگذار؛ آن رئیس را نشان می‌دهد.
+--- sol
+SELECT PROF.Pname, City
+FROM PROF, CLG
+WHERE PROF.Clgno = CLG.Clgno;
+@db sql c3 | کارنامه
+نام درس، تعداد واحد و نمره‌ی دانشجوی 1001، مرتب بر اساس نمره از زیاد به کم.
+--- start
+SELECT Cname, Unit, Score
+FROM CRS, SEC
+--- hint
+شرط join روی Cno، شرط `Sno = 1001`، بعد ORDER BY.
+--- sol
+SELECT Cname, Unit, Score
+FROM CRS, SEC
+WHERE CRS.Cno = SEC.Cno
+  AND Sno = 1001
+ORDER BY Score DESC;
+@db sql c4 | هم‌شهری‌ها
+جفت‌های دانشجوهای هم‌شهری: نام اولی، نام دومی، شهر. هر جفت یک بار، و اولی شماره‌ی کوچک‌تر داشته باشد.
+--- start
+SELECT a.Sname, b.Sname, a.City
+FROM STUD a, STUD b
+--- hint
+`a.City = b.City AND a.Sno < b.Sno`.
+--- sol
+SELECT a.Sname, b.Sname, a.City
+FROM STUD a, STUD b
+WHERE a.City = b.City
+  AND a.Sno < b.Sno;
+
+@@ dbt5 | test | آزمون فصل ۵ | Chapter 5 test | 50
+@quiz
+? `UPDATE` جزو کدام بخش SQL است؟
+- DDL
+* DML
+- DCL
+! با سطرها کار می‌کند.
+? برای قیمت با دو رقم اعشار کدام بهتر است؟
+- REAL
+* DECIMAL(8,2)
+- CHAR(8)
+! عدد دقیق.
+? `ON DELETE SET NULL` یعنی وقتی سطر مرجع حذف شد:
+- سطر وابسته هم حذف شود
+* کلید خارجی سطر وابسته خالی شود
+- حذف رد شود
+! CASCADE اولی است و RESTRICT سومی.
+? کدام ترتیب درست است؟
+- SELECT, WHERE, FROM, ORDER BY
+* SELECT, FROM, WHERE, ORDER BY
+- FROM, SELECT, ORDER BY, WHERE
+! ترتیب نوشتن در SQL ثابت است.
+? متن در SQL استاندارد با چه می‌آید؟
+* کوتیشن تکی
+- کوتیشن جفت
+- پرانتز
+! کوتیشن جفت برای اسم‌هاست.
+? در داده‌ی ما `SELECT DISTINCT Unit FROM CRS` چند سطر دارد؟
+= 3
+! واحدهای ۲، ۳ و ۴.
+~ len(ask("select distinct Unit from CRS"))
+? `SELECT * FROM CRS, SEC` بدون شرط چند سطر دارد؟ (۸ درس و ۱۸ ثبت‌نام)
+= 144
+! ۸ × ۱۸.
+~ len(ask("select * from CRS, SEC"))
+? کدام دستور جدول را با ساختارش پاک می‌کند؟
+- DELETE
+* DROP
+- ALTER
+! DELETE فقط سطرها را.
+@db sql c1 | جدول با قانون
+جدول `LOAN(LoanId, Sno, Days)`: `LoanId` کلید اصلی، `Sno` کلید خارجی غیرتهی به `STUD` با حذف آبشاری، `Days` بین ۱ تا ۳۰.
+--- start
+CREATE TABLE LOAN (
+  LoanId INTEGER PRIMARY KEY
+);
+--- test
+ok INSERT INTO LOAN VALUES (1, 1001, 14)
+no INSERT INTO LOAN VALUES (2, 1001, 31)
+no INSERT INTO LOAN VALUES (3, 1001, 0)
+no INSERT INTO LOAN VALUES (4, 5555, 10)
+no INSERT INTO LOAN VALUES (5, NULL, 10)
+ok DELETE FROM STUD WHERE Sno = 1001
+ok INSERT INTO LOAN VALUES (1, 1002, 30)
+--- hint
+`Sno INTEGER NOT NULL REFERENCES STUD(Sno) ON DELETE CASCADE`.
+--- sol
+CREATE TABLE LOAN (
+  LoanId INTEGER PRIMARY KEY,
+  Sno INTEGER NOT NULL REFERENCES STUD(Sno) ON DELETE CASCADE,
+  Days INTEGER CHECK (Days BETWEEN 1 AND 30)
+);
+@db sql c2 | انتقال
+همه‌ی دانشجوهای متولد Mashhad یا Yazd به دانشکده‌ی 3 منتقل شوند.
+--- start
+UPDATE STUD
+--- test
+? SELECT Sno, Clgno FROM STUD ORDER BY Sno
+--- hint
+`SET Clgno = 3 WHERE … OR …`
+--- sol
+UPDATE STUD
+SET Clgno = 3
+WHERE City = 'Mashhad' OR City = 'Yazd';
+@db sql c3 | نمره‌های یک استاد
+نام دانشجو، نام درس و نمره برای کلاس‌های استاد Azad، مرتب بر اساس نام درس و بعد نمره‌ی نزولی.
+--- start
+SELECT Sname, Cname, Score
+--- hint
+سه جدول و دو شرط join، به‌علاوه‌ی `SEC.Pname = 'Azad'`.
+--- sol
+SELECT Sname, Cname, Score
+FROM STUD, SEC, CRS
+WHERE STUD.Sno = SEC.Sno
+  AND SEC.Cno = CRS.Cno
+  AND SEC.Pname = 'Azad'
+ORDER BY Cname, Score DESC;
