@@ -1,18 +1,18 @@
 /* Computer section: roadmap, lessons, quizzes, coding exercises, review, tests and a Python playground. See comp/README.md. */
 (()=>{
 const {$,esc,toast,D,LK,write,removeItem,speak,isOpen,getSet,saveSet,today,saveFile}=window.ENB;
-/* two courses share this section: p = step 1 of the path (button "computer"), db = databases (button "database") */
+/* C is the open page: "h" = the 8 steps, or a course: p = step 1, db = databases (in step 3, link #database) */
 const COURSES={
   p:{t:"گام ۱: برنامه‌نویسی + آمار",end:"گام ۱",files:["s1/u1","s1/u2","s1/u3","s1/u4","s1/u5","s1/u6","s1/u7","s1/u8","s1/u9","s1/u10","s1/u11"]},
-  db:{t:"پایگاه داده",end:"پایگاه داده",files:["db/u1","db/u2","db/u3","db/u4","db/u5","db/u6","db/u7","db/u8","db/u9"]}};
-let C="p",TABLES="";
-const TABS=[["l","درس‌ها","📖"],["r","مرور","🔁"],["t","آزمون","🧪"],["p","کارگاه","💻"],["g","واژه‌ها","🔤"],["m","مسیر","🗺️"]];
+  db:{t:"گام ۳: پایگاه داده",end:"پایگاه داده",files:["db/u1","db/u2","db/u3","db/u4","db/u5","db/u6","db/u7","db/u8","db/u9"]}};
+let C="h",TABLES="";
+const TABS=[["l","درس‌ها","📖"],["r","مرور","🔁"],["t","آزمون","🧪"],["p","کارگاه","💻"],["g","واژه‌ها","🔤"]];
 const KIND={py:["پایتون","🐍"],st:["آمار","📊"],alg:["الگوریتم","🧩"],tool:["ابزار","🧰"],proj:["پروژه","🛠️"],test:["آزمون واحد","🧪"],exam:["آزمون جامع","🏁"],db:["پایگاه داده","🗄️"],ref:["راهنما","🧭"]};
 const LAB={sql:"SQL",ra:"جبر رابطه‌ای",drc:"حساب دامنه‌ای",qbe:"QBE",fd:"نرمال‌سازی"};
 const ROAD=[
 ["گام ۱: برنامه‌نویسی + آمار (باهم)",["پایتون از صفر: متغیر، شرط، حلقه، تابع، لیست، تاپل، ست، دیکشنری، فایل، مدیریت خطا، شیءگرایی، ماژول و محیط مجازی","دیباگ و تست‌نویسی","ساختمان داده، الگوریتم و Big O","Git، GitHub، لینوکس و خط فرمان","آمار و احتمال: میانگین، واریانس، انحراف معیار، توزیع‌ها، بیز","پروژه: برنامه‌ی مدیریت و تحلیل اطلاعات"]],
 ["گام ۲: ریاضی + مبانی کامپیوتر (باهم)",["جبر خطی: بردار، ماتریس، مقدار ویژه و بردار ویژه","مشتق، مشتق جزئی، Gradient Descent و بهینه‌سازی","سیستم‌عامل، شبکه، TCP/IP و HTTP"]],
-["گام ۳: کار با داده",["SQL و طراحی دیتابیس (آماده است: بخش «پایگاه داده»)","NumPy، Pandas، Matplotlib، Seaborn","تمیز کردن داده، EDA، ساخت ویژگی","ETL، Data Pipeline و آشنایی با Data Warehouse","پروژه: تحلیل یک داده‌ی واقعی"]],
+["گام ۳: کار با داده",["@db پایگاه داده: SQL و طراحی دیتابیس","NumPy، Pandas، Matplotlib، Seaborn","تمیز کردن داده، EDA، ساخت ویژگی","ETL، Data Pipeline و آشنایی با Data Warehouse","پروژه: تحلیل یک داده‌ی واقعی"]],
 ["گام ۴: ماشین لرنینگ",["رگرسیون خطی و لجستیک، درخت تصمیم، Random Forest، XGBoost","KNN، Naive Bayes، SVM، K-Means، DBSCAN، PCA","سنجش مدل، Overfitting، Cross-validation، انتخاب ویژگی، تنظیم پارامتر","Data Leakage، داده‌ی نامتوازن، توضیح‌پذیری مدل","پروژه: سیستم پیش‌بینی با مقایسه‌ی چند مدل"]],
 ["گام ۵: دیپ لرنینگ",["شبکه‌ی عصبی، توابع فعال‌سازی، Loss، Backpropagation، بهینه‌سازها","PyTorch، CNN، آشنایی با RNN و LSTM","Attention و Transformer","پروژه: ساخت و آموزش یک مدل با PyTorch"]],
 ["گام ۶: مدل‌های زبانی + Backend (باهم)",["Tokenization، Embedding، پرامپت‌نویسی، LLM API","دیتابیس برداری، RAG، Agent و Tool Calling، ارزیابی","آشنایی با Fine-tuning و Quantization","FastAPI، REST، احراز هویت، اتصال به دیتابیس، معماری و کد تمیز، لاگ","امنیت برنامه‌های هوش مصنوعی","پروژه: دستیار هوشمند روی اسناد با RAG"]],
@@ -304,15 +304,24 @@ const pPlay=()=>C==="db"?pLab():'<div class="box"><h3 style="margin-top:0">مح�
 const termHTML=([w,f,ipa,d])=>'<div class="kterm"><div dir="ltr"><b>'+esc(w)+'</b> <small>'+esc(ipa||"")+'</small> <button class="spk" data-ka="say" data-v="'+esc(w.replace(/\(.*?\)|\/.*/g,""))+'" aria-label="تلفظ">🔊</button></div><div>'+esc(f)+'</div><div class="hint" dir="ltr" style="text-align:left">'+esc(d||"")+'</div></div>';
 function glist(){const q=GQ.trim().toLowerCase(),T=[];all().forEach(l=>l.terms.forEach(t=>{if(!q||t.join(" ").toLowerCase().includes(q))T.push(t)}));T.sort((a,b)=>a[0].toLowerCase()<b[0].toLowerCase()?-1:1);return '<p class="hint">'+fa(T.length)+' واژه</p>'+T.map(termHTML).join("")}
 const pGloss=()=>'<div class="box"><h3 style="margin-top:0">واژه‌نامه‌ی تخصصی</h3><p class="hint">واژه‌های انگلیسی همه‌ی درس‌های این بخش. در دانشگاه و محل کار همین‌ها را می‌شنوی.</p><input id="k-gq" placeholder="جست‌وجو (فارسی یا انگلیسی)" value="'+esc(GQ)+'" autocomplete="off"><div id="k-gl">'+glist()+'</div></div>';
-const roadText=()=>"مسیر من: مهندسی هوش مصنوعی + کلاد\n\n"+ROAD.map(([t,x])=>t+"\n"+x.map(y=>"- "+y).join("\n")).join("\n\n");
-const pMap=()=>'<div class="box"><h3 style="margin-top:0">مسیر من: مهندسی هوش مصنوعی + کلاد</h3><button class="btn alt" style="margin-top:0" data-ka="road">کپی کل مسیر</button></div>'+ROAD.map(([t,x],i)=>'<div class="box'+(i?'':' kon')+'"><h3 style="margin-top:0">'+esc(t)+(i?'':' <span class="cnt">الان اینجایی</span>')+'</h3><ul style="margin:0">'+x.map(y=>'<li>'+esc(y)+'</li>').join("")+'</ul>'+(i?'':'<button class="btn" data-ka="tab" data-v="l">رفتن به درس‌ها ‹</button>')+'</div>').join("");
+const roadText=()=>"مسیر من: مهندسی هوش مصنوعی + کلاد\n\n"+ROAD.map(([t,x])=>t+"\n"+x.map(y=>"- "+y.replace(/^@\w+ /,"")).join("\n")).join("\n\n");
+function courseRow(c,name,icon){
+  const A=[...LES.values()].filter(l=>l.c===c&&l.k!=="exam"),d=A.filter(l=>done(l.id)).length;
+  return '<div class="mskill" role="button" tabindex="0" data-ka="course" data-v="'+c+'"><i>'+icon+'</i><b>'+esc(name)+'<br><small class="hint">'+fa(d)+' از '+fa(A.length)+' درس و پروژه و آزمون</small></b><span class="fa">'+fa(Math.round(d/A.length*100))+'٪ ›</span></div>'}
+const emptyRow=x=>'<div class="mskill kempty"><i>'+(x.startsWith("پروژه")?'🛠️':'📁')+'</i><b>'+esc(x)+'</b><span class="hint">خالی</span></div>';
+/* the 8 steps in order: built parts open, the others are only titles for now */
+const pHome=()=>'<div class="box"><h3 style="margin:0">مسیر من: مهندسی هوش مصنوعی + کلاد</h3></div>'+ROAD.map(([t,x],i)=>'<div class="box ku"><h3 style="margin-top:0">'+esc(t)+'</h3>'+
+  (i===0?courseRow("p","درس‌های گام ۱","🐍"):"")+
+  (i===0||i>7?'<ul style="margin:8px 0 0">'+x.map(y=>'<li>'+esc(y)+'</li>').join("")+'</ul>':x.map(y=>y[0]==="@"?courseRow(y.slice(1).split(" ")[0],y.replace(/^@\w+ /,""),"🗄️"):emptyRow(y)).join(""))+'</div>').join("")+'<button class="btn alt" style="width:100%" data-ka="road">کپی کل مسیر</button>';
 
 function render(){
   const m=el();if(!m||!isOpen())return;
   if(!UNITS){m.innerHTML='<div class="box empty">'+(loadErr?esc(loadErr)+'<br><button class="btn" data-ka="retry">دوباره</button>':'در حال باز کردن درس‌ها…')+'</div>';if(!loadErr)load().then(render,render);return}
   if(PY.job)pyStop();
+  const hh=C==="db"?"#database":"#computer";if(location.hash!==hh)history.replaceState(null,"",hh);
+  if(C==="h"){m.innerHTML=pHome();return}
   const L=NAV.l&&LES.get(NAV.l);
-  m.innerHTML='<nav class="tabs camtabs" style="grid-template-columns:repeat('+(C==="p"?6:5)+',minmax(0,1fr))">'+TABS.filter(t=>C==="p"||t[0]!=="m").map(([k,n,i])=>'<button class="'+(NAV.t===k?'on':'')+'" data-ka="tab" data-v="'+k+'"><i>'+i+'</i>'+n+'</button>').join("")+'</nav>'+(L?pLesson(L):({l:pLessons,r:pReview,t:pTests,p:pPlay,g:pGloss,m:pMap})[NAV.t]());
+  m.innerHTML=(L?'':'<div class="crumb"><button data-ka="course" data-v="h">→ همه‌ی گام‌ها</button></div>')+'<nav class="tabs camtabs" style="grid-template-columns:repeat(5,minmax(0,1fr))">'+TABS.map(([k,n,i])=>'<button class="'+(NAV.t===k?'on':'')+'" data-ka="tab" data-v="'+k+'"><i>'+i+'</i>'+n+'</button>').join("")+'</nav>'+(L?pLesson(L):({l:pLessons,r:pReview,t:pTests,p:pPlay,g:pGloss})[NAV.t]());
   size();
 }
 function answer(qel,a){
@@ -331,6 +340,7 @@ function saveSrc(e,v){
 const T={};const later=(k,f)=>{clearTimeout(T[k]&&T[k].t);T[k]={f,t:setTimeout(()=>{delete T[k];f()},700)}};
 const flushAll=()=>{for(const k in T){clearTimeout(T[k].t);T[k].f();delete T[k]}};
 const ACT={
+  course(c){flushAll();window.ENB_COMP.open(c);render();window.scrollTo(0,el().getBoundingClientRect().top+scrollY-8)},
   retry(){loadErr="";render()},tab(v){if(v==="r"&&RV&&!RV.list[RV.i])RV=null;go(v)},open(v){go(NAV.t,v)},back(){go(NAV.t)},
   async xrun(v,b){const x=EX[+v],box=b.closest(".kx").querySelector(".kres");const o=b.closest(".kx").querySelector(":scope>.kout");const r=await pyRun(x.db?{db:x.db,opts:x.opts,code:x.code}:{code:x.code,inputs:x.in},m=>busy(box,m));if(r){if(o&&!r.fail)o.remove();showRes(box,r)}},
   xedit(v,b){const x=EX[+v];b.closest(".kx").innerHTML=editor("ex",x.code,x.in,'<button class="main" data-ka="run">▶ اجرا</button><button data-ka="xback" data-v="'+v+'">↺ کد اصلی</button>',x.db,x.opts);size()},
