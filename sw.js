@@ -1,5 +1,5 @@
 // Offline support: keeps the app's own files so it opens without internet.
-const CACHE="english-notebook-v61";
+const CACHE="english-notebook-v62";
 const FILES=["./","./index.html","./manifest.webmanifest","./icon.svg","./icon-192.png","./icon-512.png","./bg.jpg","./packs.js","./packs-fa.js","./practice-more.js","./grammar.js","./grammar-book.js","./grammar-more.js","./grammar-deep.js","./grammar-fa.js","./cambridge.js","./cam/11.js","./cam/12.js","./cam/15.js","./cam/18.js","./cam/16.js","./cam/13.js","./cam/14.js","./cam/17.js","./cam/19.js","./cam/20.js","./cam/21.js","./cam-more.js","./mind/100.js","./mind/101.js","./mind/102.js","./mind/103.js","./comp/ui.js","./comp/py-worker.js","./comp/runner.py","./comp/shell.py","./comp/s1/u1.txt","./comp/s1/u2.txt","./comp/s1/u3.txt","./comp/s1/u4.txt","./comp/s1/u5.txt","./comp/s1/u6.txt","./comp/s1/u7.txt","./comp/s1/u8.txt","./comp/s1/u9.txt","./comp/s1/u10.txt","./comp/s1/u11.txt","./comp/db.py","./comp/db/tables.txt","./comp/db/u1.txt","./comp/db/u2.txt","./comp/db/u3.txt","./comp/db/u4.txt","./comp/db/u5.txt","./comp/db/u6.txt","./comp/db/u7.txt","./comp/db/u8.txt","./comp/db/u9.txt","./lib/pdfjs/pdf.min.mjs","./lib/pdfjs/pdf.worker.min.mjs"];
 // Python for the computer section is big (12 MB) and never changes, so it is kept apart, once, from its first use.
 const PYC="english-notebook-pyodide-0.29.5";
