@@ -1,7 +1,7 @@
 /* Computer section: roadmap, lessons, quizzes, coding exercises, review, tests and a Python playground. See comp/README.md. */
 (()=>{
 const {$,esc,toast,D,LK,write,removeItem,speak,isOpen,getSet,saveSet,today,saveFile}=window.ENB;
-/* C is the open page: "h" = the 8 steps, or a course: p = step 1, db = databases (in step 3, link #database) */
+/* C is the open page: "h" = the 8 steps, "e" = mistakes of all courses, or a course: p = step 1, db = databases (in step 3, link #database) */
 const COURSES={
   p:{t:"گام ۱: برنامه‌نویسی + آمار",end:"گام ۱",files:["s1/u1","s1/u2","s1/u3","s1/u4","s1/u5","s1/u6","s1/u7","s1/u8","s1/u9","s1/u10","s1/u11"]},
   db:{t:"گام ۳: پایگاه داده",end:"پایگاه داده",files:["db/u1","db/u2","db/u3","db/u4","db/u5","db/u6","db/u7","db/u8","db/u9"]}};
@@ -59,6 +59,10 @@ const done=id=>!!(rec(id)||{}).done;
 const passed=(id,c)=>!!(((rec(id)||{}).ok||{})[c]);
 const GAPS=[1,2,5,12,30,90],dayKey=n=>{const d=new Date(Date.now()+n*DAY),p=x=>String(x).padStart(2,"0");return d.getFullYear()+"-"+p(d.getMonth()+1)+"-"+p(d.getDate())};
 function mark(id,i,ok){upd(id,r=>{r.qz=r.qz||{};const o=r.qz[i],b=ok?(o?Math.min(o.b+1,GAPS.length-1):1):0;r.qz[i]={b,d:dayKey(GAPS[b]),ok:ok?1:0}})}
+/* mistakes: questions whose last answer was wrong and exercises whose last check failed; they leave the list once solved */
+function wrongList(){const out=[];LES.forEach(L=>{const r=rec(L.id);if(!r)return;const q=L.q.map((x,i)=>i).filter(i=>{const z=(r.qz||{})[i];return z&&!z.ok}),c=L.code.filter(x=>(r.bad||{})[x.id]);if(q.length||c.length)out.push({L,q,c})});return out}
+const wrongN=()=>wrongList().reduce((s,x)=>s+x.q.length+x.c.length,0);
+function setBad(L,cid,on){if(L.k==="test"||L.k==="exam"||!!(((rec(L.id)||{}).bad||{})[cid])===on)return;upd(L.id,r=>{r.bad=r.bad||{};if(on)r.bad[cid]=today();else delete r.bad[cid]})}
 function dueList(){const out=[],t=today();D.c.forEach(r=>{if(!String(r.id).startsWith("ck-")||!r.qz)return;const L=LES.get(r.id.slice(3));if(!L||L.c!==C)return;for(const i in r.qz)if(L.q[i]&&r.qz[i].d<=t)out.push({id:L.id,i:+i,d:r.qz[i].d,b:r.qz[i].b})});return out.sort((a,b)=>a.d<b.d?-1:a.d>b.d?1:a.b-b.b)}
 function autoDone(L){const r=rec(L.id)||{};if(r.done||L.k==="test"||L.k==="exam")return;if(L.q.every((q,i)=>(r.qz||{})[i])&&L.code.every(c=>(r.ok||{})[c.id])){upd(L.id,x=>x.done=today());toast("آفرین! این درس کامل شد ✓")}}
 
@@ -314,12 +318,25 @@ const pHome=()=>'<div class="box"><h3 style="margin:0">مسیر من: مهندس
   (i===0?courseRow("p","درس‌های گام ۱","🐍"):"")+
   (i===0||i>7?'<ul style="margin:8px 0 0">'+x.map(y=>'<li>'+esc(y)+'</li>').join("")+'</ul>':x.map(y=>y[0]==="@"?courseRow(y.slice(1).split(" ")[0],y.replace(/^@\w+ /,""),"🗄️"):emptyRow(y)).join(""))+'</div>').join("")+'<button class="btn alt" style="width:100%" data-ka="road">کپی کل مسیر</button>';
 
+/* the list is fixed when the page opens, so an answered question stays with its explanation until the page is opened again */
+let WL=null,WA={},WM=20;
+const topNav=()=>'<nav class="tabs"><button class="'+(C==="h"?'on':'')+'" data-ka="course" data-v="h">🗺️ درس‌ها</button><button class="'+(C==="e"?'on':'')+'" data-ka="course" data-v="e">⚠️ اشتباه‌ها ('+fa(wrongN())+')</button></nav>';
+function pWrong(){
+  if(!WL)WL=wrongList();let left=WM;const tot=WL.reduce((s,x)=>s+x.q.length+x.c.length,0);
+  if(!tot)return '<div class="box empty">فعلاً اشتباهی نداری. هر سؤال یا تمرینی که در بخش کامپیوتر غلط بزنی خودش اینجا می‌آید.</div>';
+  return '<div class="box"><p style="margin:0">این‌ها را آخرین بار غلط زدی. دوباره جواب بده؛ هر کدام درست شد از این فهرست بیرون می‌رود.</p></div>'+WL.map(({L,q,c})=>{
+    if(left<=0)return "";const Q=q.slice(0,left);left-=Q.length;const X=c.slice(0,Math.max(0,left));left-=X.length;
+    return '<div class="box"><div class="k" style="margin:0"><b>'+KIND[L.k][1]+' '+esc(L.t)+'</b><button class="linkb" data-ka="golesson" data-v="'+L.id+'">باز کردن درس</button></div>'+Q.map((i,n)=>qHTML("E/"+L.id+"/"+i,L.q[i],n+1,WA[L.id+"/"+i])).join("")+
+      X.map(x=>'<div class="mskill" role="button" tabindex="0" data-ka="golesson" data-v="'+L.id+'" data-c="'+x.id+'"><i>✏️</i><b>'+esc(cname(x)+': '+x.t)+'</b><span class="fa">حل دوباره ›</span></div>').join("")+'</div>'}).join("")+
+    (tot>WM?'<button class="btn alt" style="width:100%" data-ka="wmore">نمایش بیشتر</button>':'');
+}
 function render(){
   const m=el();if(!m||!isOpen())return;
   if(!UNITS){m.innerHTML='<div class="box empty">'+(loadErr?esc(loadErr)+'<br><button class="btn" data-ka="retry">دوباره</button>':'در حال باز کردن درس‌ها…')+'</div>';if(!loadErr)load().then(render,render);return}
   if(PY.job)pyStop();
-  const hh=C==="db"?"#database":"#computer";if(location.hash!==hh)history.replaceState(null,"",hh);
-  if(C==="h"){m.innerHTML=pHome();return}
+  const hh=C==="db"?"#database":C==="e"?"#computer-mistakes":"#computer";if(location.hash!==hh)history.replaceState(null,"",hh);
+  if(C==="h"){m.innerHTML=topNav()+pHome();return}
+  if(C==="e"){const w=pWrong();m.innerHTML=topNav()+w;return}
   const L=NAV.l&&LES.get(NAV.l);
   m.innerHTML=(L?'':'<div class="crumb"><button data-ka="course" data-v="h">→ همه‌ی گام‌ها</button></div>')+'<nav class="tabs camtabs" style="grid-template-columns:repeat(5,minmax(0,1fr))">'+TABS.map(([k,n,i])=>'<button class="'+(NAV.t===k?'on':'')+'" data-ka="tab" data-v="'+k+'"><i>'+i+'</i>'+n+'</button>').join("")+'</nav>'+(L?pLesson(L):({l:pLessons,r:pReview,t:pTests,p:pPlay,g:pGloss})[NAV.t]());
   size();
@@ -327,6 +344,7 @@ function render(){
 function answer(qel,a){
   const [id,i]=qel.dataset.q.split("/");
   if(id==="R"){if(RV.shown)return;const x=RV.list[RV.i];RV.a=a;RV.shown=1;const ok=right(LES.get(x.id).q[x.i],a);if(ok)RV.ok++;mark(x.id,x.i,ok);render();return}
+  if(id==="E"){const [,l,j]=qel.dataset.q.split("/"),k=l+"/"+j,q=LES.get(l).q[j];if(WA[k])return;WA[k]={a,shown:1};mark(l,+j,right(q,a));qel.outerHTML=qHTML("E/"+k,q,qel.querySelector("b").textContent.replace(/[^۰-۹]/g,"").replace(/[۰-۹]/g,d=>d.charCodeAt(0)-1776),WA[k]);el().querySelector("nav.tabs").outerHTML=topNav();return}
   const L=LES.get(id),q=L.q[i];
   if(L.k==="test"||L.k==="exam"){const s=ls(TK(id),null);if(!s||s.end)return;s.a[i]=a;lsSet(TK(id),s);if(q.o.length)qel.outerHTML=qHTML(id+"/"+i,q,+i+1,{a,exam:1},s.salt);return}
   const st=QS[id];if(st[i]&&st[i].shown)return;st[i]={a,shown:1};mark(id,+i,right(q,a));qel.outerHTML=qHTML(id+"/"+i,q,+i+1,st[i]);autoDone(L);
@@ -341,6 +359,8 @@ const T={};const later=(k,f)=>{clearTimeout(T[k]&&T[k].t);T[k]={f,t:setTimeout((
 const flushAll=()=>{for(const k in T){clearTimeout(T[k].t);T[k].f();delete T[k]}};
 const ACT={
   course(c){flushAll();window.ENB_COMP.open(c);render();window.scrollTo(0,el().getBoundingClientRect().top+scrollY-8)},
+  golesson(v,b){const L=LES.get(v),c=b.dataset.c;flushAll();window.ENB_COMP.open(L.c);NAV.t="l";NAV.l=v;render();const x=c&&$("kc-"+c);if(x)x.scrollIntoView({block:"start"});else top0()},
+  wmore(){WM+=20;render()},
   retry(){loadErr="";render()},tab(v){if(v==="r"&&RV&&!RV.list[RV.i])RV=null;go(v)},open(v){go(NAV.t,v)},back(){go(NAV.t)},
   async xrun(v,b){const x=EX[+v],box=b.closest(".kx").querySelector(".kres");const o=b.closest(".kx").querySelector(":scope>.kout");const r=await pyRun(x.db?{db:x.db,opts:x.opts,code:x.code}:{code:x.code,inputs:x.in},m=>busy(box,m));if(r){if(o&&!r.fail)o.remove();showRes(box,r)}},
   xedit(v,b){const x=EX[+v];b.closest(".kx").innerHTML=editor("ex",x.code,x.in,'<button class="main" data-ka="run">▶ اجرا</button><button data-ka="xback" data-v="'+v+'">↺ کد اصلی</button>',x.db,x.opts);size()},
@@ -348,7 +368,7 @@ const ACT={
   async run(v,b){const e=edOf(b),box=e.querySelector(".kres");const r=await pyRun(jobOf(e),m=>busy(box,m));if(r)showRes(box,r)},
   async check(v,b){const e=edOf(b),box=e.querySelector(".kres"),[id,cid]=e.dataset.ed.split("/"),L=LES.get(id),c=L.code.find(x=>x.id===cid),code=codeOf(e);flushAll();
     const r=await pyRun(jobOf(e,c),m=>busy(box,m));if(!r)return;showRes(box,r);
-    if(r.check===true)passCode(L,cid,code,e)},
+    if(r.check===true){setBad(L,cid,false);passCode(L,cid,code,e)}else if((typeof r.check==="string"||r.err)&&!passed(id,cid))setBad(L,cid,true)},
   reset(v,b){const e=edOf(b),[id,cid]=e.dataset.ed.split("/"),c=LES.get(id).code.find(x=>x.id===cid);if(!b.dataset.sure){b.dataset.sure=1;b.textContent="مطمئنی؟";setTimeout(()=>{delete b.dataset.sure;b.textContent="↺ از نو"},3000);return}e.querySelector(".kta").value=c.start;e.querySelector(".kins").value=c.in.join("\n");saveSrc(e,c.start);e.querySelector(".kres").innerHTML="";size()},
   stop(){pyStop()},
   shtry(v,b){const key="ex/"+v;delete TM[key];const x=b.closest(".kx");b.remove();x.insertAdjacentHTML("beforeend",terminal(key));x.querySelector(".ktin").focus()},
@@ -383,7 +403,7 @@ document.addEventListener("change",e=>{const t=e.target;
   if(t.id==="k-done")upd(t.dataset.l,r=>r.done=t.checked?today():"");
   if(t.id==="k-min"){getSet().kmin=Math.min(600,Math.max(10,+t.value||60));saveSet();render()}});
 document.addEventListener("visibilitychange",()=>{if(document.hidden)flushAll()});
-window.ENB_COMP={render,open(c){if(c===C)return;NAV[C]={t:NAV.t,l:NAV.l};NAV.t="l";NAV.l=null;C=c;Object.assign(NAV,NAV[c]||{});GQ="";RV=null},leave(){flushAll();if(PY.job)pyStop()}};
-if(location.hash==="#database")C="db";
+window.ENB_COMP={render,open(c){if(c==="e"){WL=null;WA={};WM=20}if(c===C)return;NAV[C]={t:NAV.t,l:NAV.l};NAV.t="l";NAV.l=null;C=c;Object.assign(NAV,NAV[c]||{});GQ="";RV=null},leave(){flushAll();if(PY.job)pyStop()}};
+if(location.hash==="#database")C="db";if(location.hash==="#computer-mistakes")C="e";
 if(isOpen())render();
 })();
