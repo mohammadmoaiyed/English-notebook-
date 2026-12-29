@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>دفتر زبان انگلیسی</title>
+<title>Moaiyed</title>
 <meta name="theme-color" content="#2b4bbd">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="دفتر زبان">
+<meta name="apple-mobile-web-app-title" content="Moaiyed">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon-192.png">
@@ -135,13 +135,6 @@ mark{background:color-mix(in srgb,var(--dn) 30%,transparent);color:inherit;borde
 
 /* ---- Cambridge section ---- */
 body[data-app=c]{--ac:#c2410c;--acs:#fdeee4;--ac:light-dark(#c2410c,#fb9a64);--acs:light-dark(#fdeee4,#3a2216)}
-.apps button[data-v=t]{grid-column:span 2}
-.apps button[data-v=c]{grid-column:1/-1;flex-direction:row;justify-content:center;gap:8px;font-weight:bold;background:linear-gradient(90deg,light-dark(#fdeee4,#3a2216),light-dark(#e7f6f3,#123430),light-dark(#efe8fd,#2a2245));color:light-dark(#7a2e0a,#fbd2b8)}
-.apps button[data-v=c].on{background:var(--ac);color:var(--on)}
-.apps button[data-v=m]{grid-column:1/-1;flex-direction:row;justify-content:center;gap:8px;font-weight:bold;background:linear-gradient(90deg,light-dark(#efe8fd,#2a2245),light-dark(#e0f2fe,#102a3a));color:light-dark(#4c1d95,#ddd6fe)}
-.apps button[data-v=m].on{background:var(--ac);color:var(--on)}
-.apps button[data-v=b]{grid-column:1/-1;flex-direction:row;justify-content:center;gap:8px}
-.apps button[data-v=gf],.apps button[data-v=vf]{flex-direction:row;justify-content:center;gap:6px;font-weight:bold}
 body[data-sc=gfi]{--ac:#c0367a;--acs:#fbe7f0;--ac:light-dark(#c0367a,#f59ac4);--acs:light-dark(#fbe7f0,#3a1b2b)}
 body[data-sc=vfi]{--ac:#0f6f8a;--acs:#dff1f6;--ac:light-dark(#0f6f8a,#72cbe3);--acs:light-dark(#dff1f6,#163440)}
 .schead{border-top:4px solid var(--ac);background:var(--acs);border-radius:12px;padding:10px 12px;margin:0 0 10px}
@@ -195,7 +188,7 @@ div.fb{display:block}
 /* ---- 2026-12 look: light, colourful, tidy ---- */
 body{background:linear-gradient(180deg,var(--acs) 0,var(--bg) 260px) no-repeat,var(--bg)}
 h1{font-size:22px;color:var(--ac);display:flex;align-items:center;gap:8px}
-.apps{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.apps{grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
 .apps button{display:flex;flex-direction:column;align-items:center;gap:2px;border:0;border-radius:16px;box-shadow:0 1px 3px rgba(20,33,61,.08);padding:8px 2px;font-size:12.5px;line-height:1.3}
 .apps button i{font-style:normal;font-size:20px;line-height:1}
 .apps button.on{color:var(--on)}
@@ -209,6 +202,7 @@ nav.tabs button.on{background:var(--ac);color:var(--on)}
 .it{border-top:1px solid color-mix(in srgb,var(--bd) 60%,transparent)}
 .cnt{font-weight:bold}
 /* tiles: packs, units */
+.lh{margin:16px 4px 8px}.lh:first-child{margin-top:2px}#l-main .tile{min-height:76px}#l-main small{font-size:13px}@media(max-width:619px){#l-main .tile:last-child:nth-child(odd){grid-column:1/-1}}#l-crumb span{background:var(--card);color:var(--tx);border-radius:12px;padding:6px 12px;font-weight:bold}
 .tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 @media(min-width:620px){.tiles{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .tile{background:var(--card);border:0;border-radius:16px;padding:12px;text-align:start;font:inherit;color:var(--tx);cursor:pointer;box-shadow:0 1px 3px rgba(20,33,61,.08);border-top:4px solid var(--tc,var(--ac));display:flex;flex-direction:column;gap:4px;min-height:96px}
@@ -229,8 +223,6 @@ nav.tabs button.on{background:var(--ac);color:var(--on)}
 @media (prefers-reduced-motion:no-preference){.apps button,nav.tabs button{transition:background .15s}}
 /* ---- Computer section ---- */
 body[data-app=k]{--ac:#3f51b5;--acs:#e8eaf8;--ac:light-dark(#3949ab,#9fb0ff);--acs:light-dark(#e8eaf8,#1f2747)}
-.apps button[data-v=k]{grid-column:1/-1;flex-direction:row;justify-content:center;gap:8px;font-weight:bold;background:linear-gradient(90deg,light-dark(#e3f2fd,#10283c),light-dark(#e8eaf8,#1f2747));color:light-dark(#1a237e,#c9d3ff)}
-.apps button[data-v=k].on{background:var(--ac);color:var(--on)}
 #k-main h2{font-size:20px;margin:6px 0;line-height:1.5}#k-main h4{font-size:17px;margin:20px 0 6px;color:var(--ac)}#k-main .hint{margin:4px 0}
 .klesson{line-height:1.95}.klesson ul,.kc ul{padding-inline-start:20px;margin:8px 0}.klesson li{margin:4px 0}
 #k-main code{font:14px/1.5 ui-monospace,Menlo,Consolas,"Roboto Mono",monospace;background:var(--acs);border-radius:5px;padding:1px 5px;unicode-bidi:isolate;overflow-wrap:anywhere}
@@ -265,24 +257,22 @@ body[data-app=k]{--ac:#3f51b5;--acs:#e8eaf8;--ac:light-dark(#3949ab,#9fb0ff);--a
 </head>
 <body data-app="t">
 <div class="wrap">
-<h1>دفتر زبان انگلیسی</h1>
+<h1>دفتر محمد مؤید</h1>
 <div id="sync" class="sync"></div>
 
 <nav class="apps" id="apps">
-<button data-a="app" data-v="t" class="on"><i aria-hidden="true">📅</i>برنامه و مطالعه</button>
-<button data-a="app" data-v="v"><i aria-hidden="true">✍️</i>لغت‌های من</button>
-<button data-a="app" data-v="p"><i aria-hidden="true">📦</i>بسته لغت</button>
-<button data-a="app" data-v="g"><i aria-hidden="true">📘</i>گرامر</button>
-<button data-a="app" data-v="x"><i aria-hidden="true">🎯</i>تمرین</button>
-<button data-a="app" data-v="e"><i aria-hidden="true">⚠️</i>اشتباه‌ها</button>
-<button data-a="app" data-v="o"><i aria-hidden="true">⚙️</i>تنظیمات</button>
-<button data-a="app" data-v="c"><i aria-hidden="true">🏆</i>Cambridge IELTS 11–21</button>
-<button data-a="app" data-v="m"><i aria-hidden="true">🧠</i>Mindset for IELTS</button>
-<button data-a="app" data-v="gf"><i aria-hidden="true">📗</i>Grammar for IELTS</button>
-<button data-a="app" data-v="vf"><i aria-hidden="true">📙</i>Vocabulary for IELTS</button>
+<button data-a="app" data-v="t" class="on"><i aria-hidden="true">📅</i>برنامه مطالعه</button>
+<button data-a="app" data-v="l"><i aria-hidden="true">🇬🇧</i>زبان انگلیسی</button>
+<button data-a="app" data-v="k"><i aria-hidden="true">💻</i>کامپیوتر</button>
 <button data-a="app" data-v="b"><i aria-hidden="true">🗒️</i>دفتر خالی</button>
-<button data-a="app" data-v="k"><i aria-hidden="true">💻</i>کامپیوتر: هوش مصنوعی و کلاد</button>
+<button data-a="app" data-v="o"><i aria-hidden="true">⚙️</i>تنظیمات</button>
 </nav>
+<div class="crumb hide" id="l-crumb"><button data-a="lhome">→ زبان انگلیسی</button><span id="l-name"></span></div>
+
+<!-- ============ ENGLISH: the list of its parts ============ -->
+<section id="app-l" class="hide">
+<div id="l-main"></div>
+</section>
 
 <!-- ============ CAMBRIDGE ============ -->
 <section id="app-c" class="hide">
@@ -1022,25 +1012,35 @@ function setTab(a,t){
   if(t==="pr")epRender();
 }
 let app="t";
-const HASH={t:"today",v:"vocab",p:"packs",g:"grammar",x:"practice",e:"errors",s:"study",o:"settings",c:"cambridge",m:"mindset",b:"notebook",k:"computer"};
-let SC="";const SCH={gf:"grammar-for-ielts",vf:"vocabulary-for-ielts",db:"database"};
+const HASH={t:"today",v:"vocab",p:"packs",g:"grammar",x:"practice",e:"errors",s:"study",o:"settings",c:"cambridge",m:"mindset",b:"notebook",k:"computer",l:"english"};
+/* parts of the English section, in the order they are shown; the top menu has only t, l, k, b, o */
+const ENP=[["لغت",[["v","✍️","لغت‌های من"],["p","📦","بسته لغت"],["vf","📙","Vocabulary for IELTS"]]],["گرامر",[["g","📘","گرامر"],["gf","📗","Grammar for IELTS"]]],["تمرین و کتاب‌ها",[["x","🎯","تمرین"],["c","🏆","Cambridge IELTS 11–21"],["m","🧠","Mindset for IELTS"]]],["اشتباه‌ها",[["e","⚠️","اشتباه‌های زبان"]]]];
+const ENN={};ENP.forEach(g=>g[1].forEach(x=>ENN[x[0]]=x));
+const ENC={v:"#2b4bbd",p:"#0f6f8a",vf:"#7a3fa0",g:"#1f7a5c",gf:"#15803d",x:"#9a3366",c:"#c2410c",m:"#7c3aed",e:"#b4501a"};
+function lRender(){
+  const n=k=>fan(dueN(k)+newN(k)),sub={v:()=>n("v")+" مرور امروز",p:()=>n("p")+" مرور امروز",g:()=>n("g")+" مرور امروز",e:()=>fan(D.e.filter(w=>!w.arch).length)+" اشتباه",vf:()=>"کتاب لغت، یونیت به یونیت",gf:()=>"۲۵ یونیت با تمرین",x:()=>"Writing، Speaking، Reading، Listening",c:()=>"درس، تمرین و آزمون",m:()=>"چهار کتاب، قدم به قدم"};
+  $("l-main").innerHTML=ENP.map(([t,a])=>'<h3 class="lh">'+t+'</h3><div class="tiles">'+a.map(([k,i,nm])=>'<button class="tile" style="--tc:'+ENC[k]+'" data-a="app" data-v="'+k+'"><b><span aria-hidden="true">'+i+'</span> <bdi>'+nm+'</bdi></b><small>'+esc(sub[k]())+'</small></button>').join("")+'</div>').join("");
+}
+let SC="";const SCH={gf:"grammar-for-ielts",vf:"vocabulary-for-ielts",db:"database",ke:"computer-mistakes"};
 function setApp(a){
   if(a==="s")a="t";
   const sc=a==="gf"?"gfi":a==="vf"?"vfi":"";if(sc!==SC){SC=sc;if(a==="gf"){tabs.g="rd";grOpen.clear()}if(a==="vf"||(a==="p"&&!sc))pkNav={p:null,u:null};$("gr-q").value="";$("p-q").value=""}
-  const course=a==="db"?"db":a==="k"&&app==="k"?"h":""; /* the button inside the section goes back to the steps */ if(a==="gf")a="g";if(a==="vf")a="p";if(a==="db")a="k";if(course&&window.ENB_COMP)ENB_COMP.open(course);document.body.dataset.sc=SC;
+  const course=a==="db"?"db":a==="ke"?"e":a==="k"&&app==="k"?"h":""; /* the button inside the section goes back to the steps */ if(a==="gf")a="g";if(a==="vf")a="p";if(a==="db"||a==="ke")a="k";if(course&&window.ENB_COMP)ENB_COMP.open(course);document.body.dataset.sc=SC;
   $("g-sc").classList.toggle("hide",SC!=="gfi");$("p-sc").classList.toggle("hide",SC!=="vfi");
   $("g-sc").innerHTML='<b dir="ltr">Grammar for IELTS</b><p class="hint" style="margin:4px 0 0">بخش جدای کتاب Grammar for IELTS (۲۵ یونیت)، با خلاصه‌ی انگلیسی و فارسی، مثال و تمرین. کارت‌هایی که به مرور اضافه می‌کنی در «گرامر ← مرور» می‌آیند.</p>';
   $("p-sc").innerHTML='<b dir="ltr">Vocabulary for IELTS</b><p class="hint" style="margin:4px 0 0">بخش جدای دو کتاب Vocabulary for IELTS (پایه و Advanced)، یونیت به یونیت. پیشرفت و یادداشت‌هایت همان قبلی است.</p>';
   const fsel=$("gr-f").closest(".row");if(fsel)fsel.querySelector("div").classList.toggle("hide",SC==="gfi");
   if(!SC&&a==="g"&&$("gr-f").value==="gfi")$("gr-f").value="";
   if(a!=="x"){try{ttsStop();lookClose()}catch(e){}}if(a!=="c"&&a!=="m"&&MK){clearInterval(MKT)}if(MK&&(a==="c"||a==="m")&&((CAMB.get(MK.b)||{}).series==="m"?"m":"c")!==a){clearInterval(MKT);MK=null}
-  if(app==="k"&&a!=="k"&&window.ENB_COMP)ENB_COMP.leave();
+  const from=app;if(app==="k"&&a!=="k"&&window.ENB_COMP)ENB_COMP.leave();
   app=a;document.body.dataset.app=a;
   for(const k in HASH)$("app-"+k).classList.toggle("hide",k!==a);
   const on=SC==="gfi"?"gf":SC==="vfi"?"vf":a;
-  document.querySelectorAll("#apps button").forEach(b=>b.classList.toggle("on",b.dataset.v===on));
-  const hh=SCH[course]||SCH[on]||HASH[a];if(location.hash!=="#"+hh)history.replaceState(null,"","#"+hh);
-  if(a==="t"){tRender();sRender()}else if(a==="c"||a==="m"){camNav=NAVS[a];camRender()}else if(a==="b")nbRender();else if(a==="k"){if(window.ENB_COMP)ENB_COMP.render()}else if(a==="x")xTab(xtab);else if(a==="s")sRender();else if(a==="o"){setUI();growAll()}else setTab(a,tabs[a]);
+  document.querySelectorAll("#apps button").forEach(b=>b.classList.toggle("on",b.dataset.v===(ENN[on]?"l":on)));
+  $("l-crumb").classList.toggle("hide",!ENN[on]);$("l-name").innerHTML=ENN[on]?'<bdi>'+ENN[on][2]+'</bdi>':"";
+  /* a part opened from the English page is one step deeper, so the phone's back button returns to that page */
+  const hh=SCH[course==="e"?"ke":course]||SCH[on]||HASH[a];if(location.hash!=="#"+hh){if(from==="l"&&ENN[on])history.pushState({en:1},"","#"+hh);else history.replaceState(null,"","#"+hh)}
+  if(a==="t"){tRender();sRender()}else if(a==="c"||a==="m"){camNav=NAVS[a];camRender()}else if(a==="b")nbRender();else if(a==="l")lRender();else if(a==="k"){if(window.ENB_COMP)ENB_COMP.render()}else if(a==="x")xTab(xtab);else if(a==="s")sRender();else if(a==="o"){setUI();growAll()}else setTab(a,tabs[a]);
   window.scrollTo(0,0);
 }
 function fromHash(){const h=location.hash.slice(1);for(const k in SCH)if(SCH[k]===h)return k;for(const k in HASH)if(HASH[k]===h)return k;return"t"}
@@ -1050,6 +1050,7 @@ function refresh(k){
   if(k==="p"){if(tabs.p==="pk")pkRender();if(tabs.p==="rev"&&(!SES.p||SES.p.cur==null))startSes("p");if(tabs.p==="st")stats("p")}
   if(k==="w"&&app==="x"){if(xtab==="h")xhRender();if(xtab==="r"&&!LOOK)xrRender()}
   if(app==="t")debounced("trender",tRender,60);
+  if(app==="l")debounced("lrender",lRender,60);
   if(k==="v"||k==="g"){if(tabs[k]==="list")LIST[k]();if(tabs[k]==="rev"&&(!SES[k]||SES[k].cur==null))startSes(k);if(tabs[k]==="st")stats(k)}
   if(k==="e"){if(tabs.e==="list")eList();if(tabs.e==="st")eStats()}
   if(k==="s"){sRender();tRender()}
@@ -1473,6 +1474,7 @@ document.addEventListener("click",e=>{
   const a=b.dataset.a,id=b.dataset.id,k=b.dataset.k;
   switch(a){
     case "app":setApp(b.dataset.v);break;
+    case "lhome":if(history.state&&history.state.en)history.back();else setApp("l");break;
     case "tab":setTab(k,b.dataset.v);break;
     case "save":saveF(k);break;
     case "clear":clearF(k);break;
@@ -2247,7 +2249,7 @@ function tRender(){
    '<div class="kp" style="margin-top:8px;grid-template-columns:repeat(3,minmax(0,1fr))"><div><b>'+hh(tm)+'</b><span>ساعت امروز</span></div><div><b>'+hh(wm)+'</b><span>این هفته'+(T?' از '+T:'')+'</span></div><div><b>'+dueAll()+'</b><span>مرور مانده</span></div></div>';
   if(TMR){h+='<div style="text-align:center;margin-top:12px"><div class="hint">در حال خواندن: <b>'+esc(TMR.topic||TMR.s)+'</b> · '+esc(TMR.s)+'</div><div class="big" id="t-tm" dir="ltr" style="font-size:34px">'+mmss((now-TMR.start)/1000)+'</div><button class="btn" data-a="tstop">⏹ پایان و ثبت</button><button class="btn red" data-a="tcancel">لغو</button></div>'}
   else h+='<div class="row21" style="margin-top:10px"><div><label for="t-top">موضوع (بنویس یا انتخاب کن)</label><input id="t-top" list="dl-tt" dir="auto" autocomplete="off" placeholder="مثلاً Present perfect"><datalist id="dl-tt">'+tTopics().map(x=>'<option value="'+esc(x)+'">').join("")+'</datalist></div><div><label for="t-sec">بخش</label><select id="t-sec">'+secs.map(x=>'<option>'+esc(x)+'</option>').join("")+'</select></div></div><button class="btn" style="width:100%" data-a="tstart">▶ شروع مطالعه</button>';
-  const R=[["v","لغت‌های من"],["p","بسته‌ها"],["g","گرامر"]].map(([k,n])=>{const c=dueN(k)+newN(k);return '<button class="btn alt sm" style="margin:8px 0 0 6px" data-a="tgo" data-v="rv'+k+'"'+(c?'':' disabled')+'>مرور '+n+' ('+c+')</button>'}).join("")+(D.e.some(x=>!x.arch)?'<button class="btn alt sm" style="margin:8px 0 0 6px" data-a="tgo" data-v="e">اشتباه‌ها ('+D.e.filter(x=>!x.arch).length+')</button>':'');
+  const R=[["v","لغت‌های من"],["p","بسته‌ها"],["g","گرامر"]].map(([k,n])=>{const c=dueN(k)+newN(k);return '<button class="btn alt sm" style="margin:8px 0 0 6px" data-a="tgo" data-v="rv'+k+'"'+(c?'':' disabled')+'>مرور '+n+' ('+c+')</button>'}).join("")+(D.e.some(x=>!x.arch)?'<button class="btn alt sm" style="margin:8px 0 0 6px" data-a="tgo" data-v="e">اشتباه‌های زبان ('+D.e.filter(x=>!x.arch).length+')</button>':'');
   h+='<div>'+R+'</div></div>';
   // monthly plan
   h+='<details class="box"'+(TED||wasOpen?' open':'')+' id="t-pl"><summary><b>برنامه‌ی '+esc(tMonName(TMON))+'</b>'+(TMON===cur?' <span class="cnt">این ماه</span>':'')+'</summary><div class="k"><span>ماه</span><select id="t-mon" style="width:auto">'+TMONS.map(m=>'<option value="'+m+'"'+(m===TMON?' selected':'')+'>'+esc(tMonName(m))+'</option>').join("")+'</select></div>';
@@ -2284,7 +2286,7 @@ function autoErr(o){const q=String(o.q||"").replace(/<[^>]+>/g," ").replace(/&#3
   if(ex){ex.rep=(ex.rep||0)+1;ex.arch=false;write("e",ex);return 1}
   const it={id:newId("e"),ak:key,wrong:q+(g?"  ← جواب من: "+g:""),right:String(o.right||"").trim(),type:o.type||"Exercise",skill:o.skill||"Exercise",why:String(o.why||"").replace(/\*\*|`/g,"").trim(),rep:0,rc:0,date:dkey(),auto:1};
   D.e.unshift(it);write("e",it);return 1}
-function autoErrDone(n){if(n){counts();toast(n+" اشتباه به «اشتباه‌ها» رفت تا مرورش کنی.")}}
+function autoErrDone(n){if(n){counts();toast(n+" اشتباه به «اشتباه‌های زبان» رفت تا مرورش کنی.")}}
 function tToggle(i,on){
   const b=TBL[i];if(!b)return;const today=dkey(),key=today+"|"+b.n;
   const ex=D.s.find(x=>x.pl===key);
@@ -2306,7 +2308,7 @@ function tStop(save){
   TMR=null;localStorage.removeItem(TM_K);tRender();sRender();
 }
 function remParts(){const t=($("t-rt").value||"18:00").split(":");const x=new Date();x.setDate(x.getDate()+1);x.setHours(+t[0]||18,+t[1]||0,0,0);const y=new Date(x.getTime()+30*MIN);const f=d=>d.getFullYear()+pad(d.getMonth()+1)+pad(d.getDate())+"T"+pad(d.getHours())+pad(d.getMinutes())+"00";SET.plan=SET.plan||{};if(SET.plan.rt!==$("t-rt").value){SET.plan.rt=$("t-rt").value;saveSet()}return{a:f(x),b:f(y)}}
-const REM_T="زمان زبان انگلیسی ✍️",REM_D=()=>"دفتر زبان: "+location.href.split("#")[0]+"#today";
+const REM_T="زمان زبان انگلیسی ✍️",REM_D=()=>"دفتر محمد مؤید: "+location.href.split("#")[0]+"#today";
 function remGoogle(){const p=remParts();let tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||""}catch(e){}
   const u="https://calendar.google.com/calendar/render?action=TEMPLATE&text="+encodeURIComponent(REM_T)+"&details="+encodeURIComponent(REM_D())+"&dates="+p.a+"/"+p.b+(tz?"&ctz="+encodeURIComponent(tz):"")+"&recur="+encodeURIComponent("RRULE:FREQ=DAILY");
   window.open(u,"_blank","noopener")}
