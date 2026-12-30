@@ -1,0 +1,183 @@
+# 8 | Can you…? What do you like doing? | توانستن و اجازه؛ علاقه‌ها
+## A | 8A Can I park here? | can / can't | 49
+aims: ask for permission (Can I…?) ; say what is possible or not ; say what you know how to do
+en: **can** is a very friendly verb: no -s, no *do*, no *to*.
+fa: **can** یک فعل مهربان است: نه s می‌گیرد، نه do می‌خواهد، نه to. سه کار می‌کند: **اجازه** (می‌شود اینجا پارک کنم؟)، **امکان** (می‌توانیم ساعت ده بیاییم) و **توانایی** (شنا بلدم).
+@ 1 | 49 | Reading: driving tests in different countries
+en: One word is missing in all the texts. Find it. **pass** ≠ **fail** a test. **driving licence**, **theory test**, **practical test**.
+fa: در همه‌ی متن‌ها یک کلمه‌ی یکسان جا افتاده. **take a test** امتحان دادن، **pass** قبول شدن، **fail** رد شدن، **theory** آیین‌نامه، **practical** عملی، **driving licence** گواهینامه.
+ans: **a** کلمه‌ی جاافتاده: **test**
+x: In Iran, you can get a driving licence when you are 18. = در ایران از ۱۸ سالگی می‌توانی گواهینامه بگیری.
+@ 2a–e | 49 | Reading and listening: Anna learns to drive
+en: Follow Anna's story: theory test → a bad lesson with Dad → a driving instructor → the test (script on page 90).
+fa: داستان آنا را دنبال کن: آیین‌نامه، درس فاجعه‌آمیز با پدر، مربی رانندگی و آخر امتحان (متن صفحه‌ی ۹۰). **I'm free on Monday** دوشنبه وقتم آزاد است. **a total disaster** یک فاجعه‌ی کامل. **nervous** مضطرب.
+ans: **a** 1 B · 2 C · 3 A
+**c** 1 help · 2 book · 3 start · 4 meet · 5 come · 6 come
+**d** نه، قبول نمی‌شود: چراغ قرمز را نمی‌بیند و جای ممنوع پارک می‌کند.
+**e** can't · Can · can · can't
+@ 2f | 49 | Grammar: can / can't
+gr: eg8a
+@ GB 8A | 108 | Grammar Bank 8A: the exercises (page 107)
+ans: **a** 1 Can we sit here? · 2 I can't drink this. · 3 James can help us tomorrow. · 4 Can you come to lunch on Sunday? · 5 You can finish work early today. · 6 We can't park here. · 7 Can we watch TV after dinner? · 8 He can't go to school today.
+**b** 1 can't drive · 2 Can … stay · 3 Can … swim · 4 can walk · 5 can … go · 6 can watch · 7 Can … come · 8 can't listen
+fa: در سؤال، can قبل از فاعل می‌آید و do لازم نیست: **Can we** sit here?
+@ 3 | 50 | Pronunciation: can or can't?
+en: In + sentences **can** is weak: /kən/ → *We c'n PARK here*. In short answers it is strong: *Yes, you **CAN*** /kæn/. **can't** is long and strong in British English: /kɑːnt/.
+fa: این فرق را حتماً یاد بگیر:
+- مثبت: can خیلی ضعیف: /kən/ «کِن»: You can **SIT** here.
+- جواب کوتاه: Yes, you **can** /kæn/.
+- منفی بریتانیایی: **can't** /kɑːnt/ «کانت»، کشیده و محکم. حرف t معمولاً شنیده نمی‌شود؛ پس به **کشش صدا** گوش کن، نه به t.
+x: We can park here. = می‌توانیم اینجا پارک کنیم.
+x: We can't park here. = نمی‌توانیم اینجا پارک کنیم.
+x: Can I sit here? – Yes, you can. = می‌شود اینجا بنشینم؟ – بله.
+ans: **e** (متن صفحه‌ی ۹۰) 1 on a train یا bus · 2 in a shop · 3 in a restaurant · 4 in the street
+@ 4 | 50 | Vocabulary: signs and more verb phrases
+en: **pay** (in) cash / by card, **use** the internet, **take** photos, **change** money.
+fa: معنی تابلوها را با can / can't بگو. **pay cash** نقد پرداخت کردن، **pay by card** با کارت، **take photos** عکس گرفتن، **change money** پول تبدیل کردن.
+ans: 2 can park · 3 can have · 4 can't pay · 5 can't use · 6 can use · 7 can't take · 8 can't play · 9 can change · 10 can't drive
+@ 5 | 81 | Speaking and writing: a tourist in your town (page 80)
+en: **You can…** also means *people in general*. Write four sentences for tourists in your city.
+fa: **You can…** یعنی «آدم می‌تواند / می‌شود». چهار جمله برای گردشگرهای شهر خودت بنویس.
+x: You can buy beautiful carpets in the old market. = در بازار قدیمی می‌شود فرش‌های قشنگ خرید.
+x: You can't park in the city centre. = در مرکز شهر نمی‌شود پارک کرد.
+@w 1 | 41 | Workbook: signs and requests
+fa: برای هر تابلو یک جمله با You can / can't. در b گفت‌وگوها را کامل کن.
+ans: **a** 2 You can't swim · 3 You can change · 4 You can drink · 5 You can eat · 6 You can't listen
+**b** 2 Can we swim · 3 Can we watch · 4 Can I sit · 5 Can you play · 6 Can I read
+@w 3–4 | 42 | Workbook: what you can do in different places
+fa: برای هر جا (مدرسه، ساحل، موزه، سوپرمارکت، کافه، باشگاه) یک جمله‌ی can و یک جمله‌ی can't بنویس؛ جواب آزاد است.
+ans: **3b** نمونه: You can't use your phone in class. · You can swim at the beach. · You can't take photos in some museums. · You can pay by card in a supermarket.
+**4** 2 I'm free · 3 Yes, of course · 4 learn to drive · 5 a theory test · 6 start the car
+@o Listening: in a library
+ctx: A new student asks a librarian some questions.
+l: Student: Excuse me. Can I use this computer? = ببخشید. می‌توانم از این کامپیوتر استفاده کنم؟
+l: Librarian: Yes, you can. You need your student card. = بله. کارت دانشجویی‌تان را لازم دارید.
+l: Student: OK. And can I drink my coffee here? = باشه. و می‌توانم قهوه‌ام را اینجا بخورم؟
+l: Librarian: No, sorry, you can't. You can have water, but not coffee. = نه، متأسفم. آب می‌توانید داشته باشید، ولی قهوه نه.
+l: Student: How many books can I take home? = چند کتاب می‌توانم خانه ببرم؟
+l: Librarian: Six books, for three weeks. = شش کتاب، برای سه هفته.
+l: Student: Great. Can I talk on my phone? = عالی. می‌توانم با گوشی‌ام حرف بزنم؟
+l: Librarian: You can't talk here, but you can use your phone in the café. = اینجا نه، ولی در کافه می‌توانید.
+q: Can the student use the computer? ;; *Yes, with a student card. / No. / Yes, for three weeks. ;; You need your student card.
+q: The student can't drink ___ in the library. ;; coffee ;; water, but not coffee.
+q: The student can take ___ books home. ;; six|6 ;; Six books, for three weeks.
+q: Where can the student talk on the phone? ;; *in the café / in the library / at home ;; you can use your phone in the café.
+@o New practice: can and can't
+qi: Write one or two words, or choose.
+q: ___ I pay by card? ;; Can ;; اجازه.
+q: She can ___ three languages. ;; *speak / speaks / to speak ;; بعد از can فعل ساده.
+q: He ___ swim. He never goes to the beach. ;; can't|cannot|can not ;; بلد نیست.
+q: Can they help us? – Yes, they ___. ;; can ;; جواب کوتاه.
+q: Choose the correct question. ;; *Can you drive? / Do you can drive? / Can you to drive? ;; بدون do و to.
+q: This sign says NO PHOTOS. You ___ take photos here. ;; can't|cannot|can not ;; ممنوع.
+q: I ___ my driving test! I'm so happy! ;; *pass / fail ;; قبول شدن.
+q: ___ money at a bank or an exchange office ;; change ;; تبدیل پول.
+q: ___ a photo ;; take ;; take a photo.
+q: British 'can't' has the same sound as… ;; *car / cat / cake ;; /kɑːnt/.
+q: I have no money. ___ you help me? ;; Can ;; درخواست.
+q: You can ___ the internet in this café. It's free. ;; use ;; استفاده کردن.
+## B | 8B Do you like camping? | like / love / hate + -ing | 51
+aims: talk about activities ; use like, love, hate + -ing ; say who you agree with
+en: After *like, love, hate* we use the **-ing** form: *I love cook**ing**.*
+fa: بعد از like، love و hate فعل **ing** می‌گیرد؛ مثل «آشپزی کردن را دوست دارم»: I love cook**ing**.
+@ 1 | 51 | Vocabulary: activities (page 128)
+en: Activities with **-ing** are like nouns: ***Cooking** is fun.*
+fa: فعل با ing اسم می‌شود: **swimming** شنا، **cooking** آشپزی، **camping** چادر زدن، **going for a walk** پیاده‌روی، **flying** پرواز.
+say: buying clothes, camping, cooking, cycling, flying, going for a walk, going to the cinema, painting, reading, running, shopping, singing, sleeping, swimming, travelling, watching TV series
+ans: **a** 2 watching TV · 3 travelling
+@ 2 | 51 | Reading and grammar: a dating website
+en: Read six profiles and make three couples. Give a reason: *Because she likes… and he likes…*
+fa: شش پروفایل را بخوان و سه زوج بساز؛ دلیلش را هم بگو: Because she likes… and he likes…
+ans: **a** 1 Isabella and Ryan (موسیقی و ورزش؛ هر دو سفر / پرواز دوست ندارند) · 2 Angie and Luke (خرید و سینما) · 3 Adriana and Daniel (طبیعت و غذا)
+**b** 1 love · 2 like · 3 don't like · 4 hate
+@ 2c | 51 | Grammar: like, love, hate + verb + -ing
+gr: eg8b
+@ GB 8B | 108 | Grammar Bank 8B: the exercises (page 107)
+fa: املا: رایت → writ**ing** (e می‌افتد)، swim → swi**mm**ing (دو برابر)، cry → cry**ing** (y می‌ماند).
+ans: **a** 1 meeting · 2 stopping · 3 buying · 4 going · 5 crying · 6 writing · 7 running · 8 cycling · 9 getting · 10 drinking · 11 sitting · 12 using · 13 putting · 14 hearing · 15 finishing
+**b** 1 She likes cooking. · 2 Do you like travelling? · 3 I love shopping for presents. · 4 They don't like watching TV. · 5 Does your father like playing chess? · 6 George doesn't like doing exercise. · 7 My mother loves reading detective novels. · 8 We don't like flying.
+@ 3 | 52 | Pronunciation: /ʊ/, /uː/, /ŋ/
+en: **/ʊ/** short: *book, look, good, cook*. **/uː/** long: *food, school, too, soon*. **/ŋ/**: *singing, doing* – one sound, no hard /g/ at the end.
+fa: **/ʊ/** کوتاه: book، good، cook. **/uː/** کشیده: food، school. هر دو با oo نوشته می‌شوند، پس باید حفظ کنی.
+**/ŋ/** در آخر **ing**: صدای «ن» از ته گلو؛ «گ» آخر را نگو: singing = «سینگین» نه «سینگینگ».
+say: book, cook, look, good, food, school, soon, too, singing, swimming, going, thing
+x: I love cooking. What about you? – Me too! = من عاشق آشپزی‌ام. تو چی؟ – من هم!
+@ 4 | 52 | Reading and writing: alone or with friends?
+en: Eight people answer two questions. Tick two people you agree with, then write your own post (3–4 sentences).
+fa: هشت نفر به دو سؤال جواب داده‌اند: چه کاری را **alone** (تنها) و چه کاری را **with friends** دوست داری؟ بعد پست خودت را بنویس. **frightened** ترسیده، **peaceful** آرام، **loudly** با صدای بلند، **horrible** افتضاح.
+x: I like studying alone, but I like watching football with friends. = درس خواندن را تنها دوست دارم، ولی فوتبال دیدن را با دوستان.
+ans: کلمه‌های جاافتاده: eating out · travelling · shopping · dancing · watching · reading · going · driving · listening · singing (هر کدام را با حرف اولش در متن پیدا کن)
+@ 5 | 52 | Listening: a university choir (video)
+en: The course video is about people who sing together. **choir** = a group of singers.
+fa: ویدیوی کتاب درباره‌ی یک گروه کُر دانشگاهی است. **choir** را «کوایِر» می‌خوانیم. اگر ویدیو را نداری، شنیداری تازه‌ی پایین را بزن.
+@w 1 | 43 | Workbook: eighteen activities
+fa: هجده فعالیت را با ing بنویس و برای هر کدام بگو: I love / like / don't like / hate…
+ans: 2 buying · 3 cooking · 4 going · 5 painting · 6 cycling · 7 watching · 8 flying · 9 camping · 10 doing yoga · 11 eating out · 12 going · 13 running · 14 shopping · 15 singing · 16 sleeping · 17 swimming · 18 travelling
+@w 2–4 | 44 | Workbook: spelling, sentences, phrases
+fa: جدول املا را کامل کن؛ سه ستون: فقط ing، حذف e، حرف دو برابر.
+ans: **2a** + ing: playing, relaxing, studying · e: living, making, writing · دو برابر: getting, sitting, stopping
+**2b** 2 living · 3 taking · 4 driving · 5 studying · 6 listening · 7 paying · 8 walking · 9 relaxing · 10 getting
+**2c** 2 My brother likes playing tennis. · 3 Lisa hates living in the city. · 4 I love making dinner for my family. · 5 My dad likes listening to classical music. · 6 My children don't like getting up early at the weekend.
+**3a** /ʊ/ book, good, look · /uː/ food, school, soon, too
+**4** 2 horrible · 3 alone · 4 at parties · 5 very loudly · 6 frightened
+@o Listening: a perfect holiday?
+ctx: Rana and Tom plan a holiday together.
+l: Tom: Let's go camping in Scotland! I love sleeping in a tent. = بیا برویم اسکاتلند چادر بزنیم! من عاشق خوابیدن در چادرم.
+l: Rana: Camping? No, thank you. I hate camping. I like sleeping in a bed! = چادر؟ نه ممنون. من از چادر زدن متنفرم. خوابیدن روی تخت را دوست دارم!
+l: Tom: OK, what do you like doing on holiday? = باشه، در تعطیلات چه کاری دوست داری؟
+l: Rana: I love swimming and I like trying new food. = عاشق شنا هستم و امتحان کردن غذای تازه را دوست دارم.
+l: Tom: I like swimming too, but I don't like flying. = من هم شنا دوست دارم، ولی پرواز دوست ندارم.
+l: Rana: Do you like travelling by train? = سفر با قطار را دوست داری؟
+l: Tom: Yes, I love it! = بله، عاشقشم!
+l: Rana: Then let's go to France by train. We can stay in a hotel near the beach. = پس بیا با قطار برویم فرانسه. می‌توانیم در هتلی نزدیک ساحل بمانیم.
+l: Tom: Perfect! = عالی!
+q: Rana hates… ;; *camping / swimming / flying ;; I hate camping.
+q: They both like ___. ;; swimming ;; I like swimming too.
+q: Tom doesn't like… ;; *flying / swimming / trains ;; I don't like flying.
+q: They want to go to France by ___. ;; train ;; by train.
+@o New practice: -ing forms and activities
+qi: Write the -ing form or choose.
+q: write → ___ ;; writing ;; e می‌افتد.
+q: swim → ___ ;; swimming ;; m دو برابر.
+q: study → ___ ;; studying ;; y می‌ماند.
+q: get → ___ ;; getting ;; t دو برابر.
+q: I love ___ to jazz. (listen) ;; listening ;; love + ing.
+q: He hates ___ early. (get up) ;; getting up ;; hate + ing.
+q: Do you like ___? (cook) ;; cooking ;; like + ing.
+q: She ___ like flying. ;; doesn't|does not ;; منفی سوم‌شخص؛ ing روی فعل دوم است.
+q: Very negative = I ___ it. ;; hate ;; متنفر بودن.
+q: I like working ___. I don't like having people with me. ;; alone ;; تنها.
+q: I like dancing. – Me ___! ;; too ;; من هم.
+q: Which word has /ʊ/? ;; *good / food / soon ;; کوتاه.
+## C | Revise and Check 7 & 8 | مرور فایل ۷ و ۸ | 53
+aims: check questions, imperatives, pronouns, can, and -ing ; read about Belfast
+en: Pages 52 and 53. After this you are more than half-way through the book. Well done!
+fa: صفحه‌ی ۵۲ و ۵۳. بعد از این، بیشتر از نصف کتاب را خوانده‌ای. آفرین!
+@ Grammar | 53 | Grammar: choose a or b
+fa: شماره‌های ۱ تا ۴: درس 7A. ۵ تا ۸: درس 7B. ۹ تا ۱۲: درس 8A. ۱۳ تا ۱۵: درس 8B.
+ans: 1 a · 2 b · 3 a · 4 b · 5 a · 6 a · 7 b · 8 b · 9 a · 10 b · 11 a · 12 a · 13 b · 14 b · 15 a
+@ Vocabulary | 53 | Vocabulary: verbs, next word, activities
+fa: آخر کار فهرست فایل ۷ و ۸ صفحه‌ی ۱۳۲ را بلند بخوان.
+ans: **a** 1 play · 2 pay · 3 walk / ski · 4 meet / go · 5 go / swim · 6 do / play
+**b** 1 seventh · 2 twelfth · 3 twentieth · 4 thirty-first · 5 March · 6 May · 7 July · 8 November
+**c** 1 cooking · 2 camping · 3 travelling · 4 flying · 5 painting · 6 running · 7 swimming
+@ Reading | 54 | Pronunciation and the text: Belfast
+en: Read the website and choose the headings first. For question b, look for the information; don't guess.
+fa: اول عنوان هر پاراگراف را پیدا کن، بعد جزئیات. در b اگر در متن نیست، تیک نزن (مثل Not Given در آیلتس).
+ans: **Pronunciation a** 1 owl · 2 thumb · 3 boot · 4 singer · 5 bull
+**c** 1 **thir**tieth · 2 **Jan**uary · 3 Ju**ly** · 4 seven**teenth** · 5 **sin**gle
+**متن a** 1 St George's Market · 2 The Titanic museum · 3 World-class golf
+**b** اطلاعاتش در متن هست: 2, 3, 5, 7 · نیست: 1 (نگفته خیلی ارزان)، 4، 6 (نگفته آنجا درس می‌دهد)
+@o New practice: Files 7 and 8 together
+q: ___ does your class finish? – At 5.30. ;; What time|When ;; زمان.
+q: Where ___ the nearest bank? ;; is|'s ;; فعل اصلی نداریم: be.
+q: Please ___ shout! The baby's asleep. ;; don't|do not ;; امری منفی.
+q: My keys! Can you see ___? ;; them ;; جمع.
+q: ___ he play the guitar? – Yes, he can. ;; Can ;; جواب با can است.
+q: I like ___ photos of old houses. (take) ;; taking ;; like + ing.
+q: 12th = ___ ;; twelfth ;; دوازدهم.
+q: The meeting is ___ the third of July. ;; on ;; با تاریخ: on.
+q: What kind ___ films do you like? ;; of ;; kind of.
+q: Choose the correct sentence. ;; *She can sing very well. / She cans sing very well. / She can sings very well. ;; can بدون s و فعل ساده.
+q: Choose the correct sentence. ;; *Listen to me! / Listen me! / Listen to I! ;; listen to + مفعولی.
+q: She doesn't like ___ TV. (watch) ;; watching ;; like + ing.

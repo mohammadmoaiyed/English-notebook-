@@ -1,0 +1,431 @@
+## m1 | آزمون پیشرفت ۱ · Files 1 & 2
+--G 20
+@ Grammar
+[mc] Choose the correct answer.
+q: Hi! ___ Daniel. ;; *I'm / I / Am ;; فاعل + be: I'm.
+q: ___ in room 4? ;; *Am I / I am / Are I ;; سؤال: اول فعل، بعد فاعل.
+q: 'Are you from Brazil?' 'Yes, ___.' ;; *I am / I'm / you are ;; جواب کوتاه مثبت شکل کامل دارد.
+q: Kenji ___ from China. He's from Japan. ;; *isn't / aren't / not ;; he + isn't
+q: 'Where's Oslo?' '___ in Norway.' ;; *It's / Is / He's ;; برای شهر: It
+q: Emma and I ___ students. ;; *are / am / is ;; Emma and I = we
+q: ___ they Italian? ;; *Are / Is / Am ;; they → Are
+q: '___ is your teacher?' 'Mr Bell.' ;; *Who / What / How ;; شخص: Who
+q: '___ is the party?' 'On Saturday.' ;; *When / Where / What ;; زمان: When
+q: 'How old is your son?' 'He ___ eleven.' ;; *'s / has / – ;; سن با be
+@ Grammar: write one word
+[gap] Complete the sentences with ONE word. Short forms are one word.
+q: This is Maria. ___ is from Mexico. ;; She ;; زن: She
+q: We ___ on holiday. We're on business. ;; aren't ;; منفی جمع
+q: ___ your name Paul or Peter? ;; Is|'s ;; name مفرد: Is
+q: 'Are they married?' 'No, they ___.' ;; aren't ;; جواب کوتاه منفی
+q: ___ are you from? ;; Where ;; مکان: Where
+@ Vocabulary
+[gap] Write the words. Use letters, not numbers.
+q: The day after Wednesday is ___. ;; Thursday ;; پنجشنبه
+q: 7 + 8 = ___ ;; fifteen ;; ۱۵
+q: 100 − 60 = ___ ;; forty ;; دقت کن: forty بدون u
+q: Pierre is from Paris. He's ___. ;; French ;; France → French
+q: Berlin is in ___. ;; Germany ;; آلمان
+[match] Match the sentences (21–25) with the answers (A–F). There is one extra answer.
+opts: A = Nice to meet you too. ; B = It's 07700 900 128. ; C = Fine, thanks. And you? ; D = G-R-E-Y. ; E = No, I'm single. ; F = See you on Friday.
+q: How are you? ;; C ;; احوالپرسی
+q: How do you spell your surname? ;; D ;; هجی کردن
+q: What's your phone number? ;; B ;; شماره
+q: Are you married? ;; E ;; single = مجرد
+q: Nice to meet you. ;; A ;; too = هم
+--L 12
+@ Part 1 · A new student
+ctx: گفت‌وگوی پذیرش یک مدرسه‌ی زبان با یک زبان‌آموز تازه.
+l: Receptionist: Good morning. What's your first name, please? = صبح بخیر. اسم کوچکتان چیست؟
+l: Student: It's Marta. = مارتا.
+l: Receptionist: And what's your surname? = و نام خانوادگی؟
+l: Student: Nowak. = نواک.
+l: Receptionist: How do you spell it? = چطور نوشته می‌شود؟
+l: Student: N, O, W, A, K. = ان، اُ، دابلیو، اِی، کِی.
+l: Receptionist: Thank you. Where are you from, Marta? = ممنون. اهل کجایی مارتا؟
+l: Student: I'm from Poland. I'm from Gdansk. = اهل لهستانم. اهل گدانسک.
+l: Receptionist: And how old are you? = و چند سالت است؟
+l: Student: I'm nineteen. = نوزده سال.
+l: Receptionist: What's your phone number? = شماره تلفنت چند است؟
+l: Student: It's 07700 900 356. = ۰۷۷۰۰ ۹۰۰ ۳۵۶.
+l: Receptionist: Great. You're in class twelve. The teacher is David. = عالی. کلاس دوازده هستی. معلم دیوید است.
+l: Student: Class two? = کلاس دو؟
+l: Receptionist: No, class twelve. It's on Monday and Thursday. = نه، کلاس دوازده. دوشنبه و پنجشنبه است.
+[gap] Complete the form. Write ONE word for each gap.
+q: Surname: ___ ;; Nowak ;; هجی شد: N-O-W-A-K
+q: Country: ___ ;; Poland ;; I'm from Poland.
+q: Age (write the word): ___ ;; nineteen ;; nineteen = ۱۹
+q: Class number (write the word): ___ ;; twelve ;; نه two، بلکه twelve
+q: Days: Monday and ___ ;; Thursday ;; در آخرین جمله گفته شد.
+@ Part 2 · Two people at a hotel
+ctx: دو نفر در کافه‌ی یک هتل آشنا می‌شوند.
+l: Man: Excuse me. Is this chair free? = ببخشید. این صندلی خالی است؟
+l: Woman: Yes, it is. Please sit down. = بله. بفرمایید بنشینید.
+l: Man: Thanks. Are you here on holiday? = ممنون. برای تعطیلات اینجایید؟
+l: Woman: No, I'm not. I'm here on business. And you? = نه. برای کار آمده‌ام. شما چطور؟
+l: Man: I'm on holiday with my family. We're from Spain. = با خانواده‌ام در تعطیلاتم. ما اهل اسپانیا هستیم.
+l: Woman: Oh, are you from Madrid? = اِ، اهل مادریدید؟
+l: Man: No, we're from Valencia. Are you English? = نه، اهل والنسیا. شما انگلیسی هستید؟
+l: Woman: No, I'm American. I'm from Boston. = نه، آمریکایی‌ام. اهل بوستون.
+l: Man: I'm Diego. Nice to meet you. = من دیه‌گو هستم. از آشنایی‌تان خوشوقتم.
+l: Woman: Nice to meet you too. I'm Helen. = من هم همین‌طور. من هلن هستم.
+[mc] Choose the correct answer.
+q: The woman is at the hotel ___. ;; *on business / on holiday / with her family ;; I'm here on business.
+q: The man is from ___. ;; *Valencia / Madrid / Boston ;; we're from Valencia
+q: The man is ___. ;; *with his family / alone / with Helen ;; with my family
+q: The woman is ___. ;; *American / English / Spanish ;; I'm American.
+q: The woman's name is ___. ;; *Helen / Ellen / Marta ;; I'm Helen.
+--R 15
+@ Text 1 · Hello from my class
+p: Hi! My name's Yusuf and I'm from Türkiye. I'm twenty-two years old and I'm a student at a language school in Bristol, in England.
+p: My class is very international. Two students, Bianca and Rafael, are Brazilian. They're married. Li Na is from China. She's thirty and she's a doctor. Our teacher is Kate. She isn't English; she's from Scotland. Kate is very nice.
+p: Our classes are on Monday, Wednesday and Friday. We're in room 9. It's a small room, but it's OK. My best friend in the class is Rafael. We're very different: he's 45 and I'm 22!
+pfa: سلام! اسمم یوسف است و اهل ترکیه‌ام. بیست‌ودو ساله‌ام و در یک مدرسه‌ی زبان در بریستول انگلستان درس می‌خوانم.
+pfa: کلاس من خیلی بین‌المللی است. دو نفر، بیانکا و رافائل، برزیلی‌اند. زن و شوهرند. لی نا اهل چین است. سی ساله و پزشک است. معلم ما کیت است. انگلیسی نیست؛ اهل اسکاتلند است. کیت خیلی خوب است.
+pfa: کلاس‌ها دوشنبه، چهارشنبه و جمعه است. در اتاق ۹ هستیم. اتاق کوچکی است، ولی خوب است. بهترین دوستم در کلاس رافائل است. ما خیلی فرق داریم: او ۴۵ ساله است و من ۲۲ ساله!
+[tf] Write TRUE or FALSE.
+q: Yusuf is a teacher in Bristol. ;; FALSE ;; I'm a student.
+q: Bianca is married to Rafael. ;; TRUE ;; They're married.
+q: Li Na is thirteen. ;; FALSE ;; she's thirty
+q: Kate is from Scotland. ;; TRUE ;; در متن آمده.
+q: The class is on Tuesday. ;; FALSE ;; Monday, Wednesday and Friday
+[gap] Complete with ONE word from the text.
+q: Li Na's job: ___ ;; doctor ;; she's a doctor
+q: Yusuf's room at school is ___. (not big) ;; small ;; It's a small room.
+q: Yusuf's best friend is ___. ;; Rafael ;; My best friend in the class is Rafael.
+@ Text 2 · Messages
+p: **Tom → Anna:** Hi Anna! Where are you? Are you in class?
+p: **Anna → Tom:** Hi! No, I'm not. I'm in a café with my friend Sofia from Italy. Our class isn't today. It's on Thursday. And you? Are you at the hotel?
+p: **Tom → Anna:** Yes, I am. My room is great, but the hotel isn't in the centre. What's the name of the café?
+p: **Anna → Tom:** It's Café Blue. It's in Park Street, number 80. It's very nice!
+pfa: **تام به آنا:** سلام آنا! کجایی؟ سر کلاسی؟
+pfa: **آنا به تام:** سلام! نه. با دوستم سوفیا که ایتالیایی است در کافه‌ام. کلاسمان امروز نیست. پنجشنبه است. تو چی؟ در هتلی؟
+pfa: **تام به آنا:** بله. اتاقم عالی است، ولی هتل در مرکز شهر نیست. اسم کافه چیست؟
+pfa: **آنا به تام:** کافه بلو. در خیابان پارک، شماره‌ی ۸۰. خیلی خوب است!
+[mc] Choose the correct answer.
+q: Anna is ___. ;; *in a café / in class / at the hotel ;; I'm in a café.
+q: Sofia is ___. ;; *Italian / Spanish / English ;; from Italy
+q: The hotel ___ in the centre. ;; *isn't / is / aren't ;; the hotel isn't in the centre
+q: The café is at number ___. ;; *eighty / eighteen / eight ;; 80
+--W 20
+@ task
+prompt: **Complete a form about you.** Write: first name, surname, country, nationality, age, phone number (not your real one), email (not your real one), married or single.\n\nفرم مشخصات خودت را پر کن (شماره و ایمیل واقعی ننویس).
+model: First name: Sahar\n\nSurname: Rahimi\n\nCountry: Iran\n\nNationality: Iranian\n\nAge: twenty-seven\n\nPhone number: 07700 900 111\n\nEmail: sahar@example.com\n\nMarried or single: single
+note: اسم، کشور و ملیت با حرف بزرگ شروع می‌شوند. عدد سن را با حروف بنویس تا املای عددها را تمرین کنی.
+minw: 12
+mins: 7
+@ task
+prompt: **Write a message to a new class.** Say hello. Write your name, your age, your city and country, and two things about a friend (name, nationality, job or age).\n\nخودت و یک دوستت را در ۵ تا ۷ جمله معرفی کن.
+model: Hi everybody! My name's Sahar and I'm twenty-seven. I'm from Shiraz. It's in the south of Iran. My best friend is Paula. She isn't Iranian. She's Mexican and she's a teacher. She's very nice. See you on Monday!
+note: ببین: سن با be، ملیت با حرف بزرگ، و هر جمله یک فاعل دارد (It's in…). برای نوشته‌ی خودت همین سه نکته را چک کن.
+minw: 30
+mins: 13
+--S 10
+* p1 | Questions about you
+topic: Personal information
+ask: What's your name? How do you spell it?
+ask: Where are you from?
+ask: How old are you?
+ask: Are you married?
+ask: What's today? What's your favourite day?
+model: My name's Sahar. S-A-H-A-R. I'm from Shiraz, in Iran. I'm twenty-seven. No, I'm not. I'm single. Today is Tuesday, but my favourite day is Friday.
+note: با جمله‌ی کامل جواب بده و هجی اسمت را روان بگو.
+* p2 | One-minute talk
+topic: Two people I know
+card: Talk about two people.\n\n- their names\n- where they are from\n- how old they are\n- one more fact (job, married or single)
+model: This is my friend Paula. She's from Mexico and she's thirty. She's a teacher and she's married. And this is Omid. He's from Tabriz. He's twenty-five. He isn't married. He's a student. They're very nice.
+note: he، she و they را قاطی نکن؛ در فارسی همه «او» هستند.
+* p3 | At a hotel
+topic: Check in
+ask: Good evening. What's your surname, please?
+ask: How do you spell that?
+ask: Are you here on holiday or on business?
+ask: You're in room 317. Is that OK?
+model: Good evening. It's Rahimi. R-A-H-I-M-I. I'm here on holiday. Yes, room three one seven. That's fine, thank you.
+note: شماره‌ی اتاق را رقم به رقم بگو: three one seven.
+
+## m2 | آزمون پیشرفت ۲ · Files 3 & 4
+--G 20
+@ Grammar
+[mc] Choose the correct answer.
+q: It's ___ ID card. ;; *an / a / – ;; I با صدای صدادار شروع می‌شود.
+q: They're ___. ;; *watches / a watches / watchs ;; جمع بدون a و با -es
+q: ___ are my keys, here in my hand. ;; *These / This / Those ;; نزدیک و جمع
+q: What's ___ over there, near the door? ;; *that / this / those ;; دور و مفرد
+q: How much ___ those caps? ;; *are / is / – ;; caps جمع است
+q: We're from Peru. ___ surname is Quispe. ;; *Our / We / Their ;; we → our
+q: This is Leo and that's ___ sister. ;; *his / her / he ;; برادرِ او: مالک مرد است.
+q: It's ___ bag. ;; *my mother's / my mother / mother my ;; مالکیت: 's
+q: They're ___. ;; *very old cars / cars very old / very olds cars ;; صفت قبل از اسم و بدون s
+q: My brother's wife ___ a dentist. ;; *is / are / – ;; مفرد
+@ Grammar: write one word
+[gap] Complete the sentences with ONE word.
+q: Is it ___ umbrella or a coat? ;; an ;; صدای /ʌ/ صدادار است.
+q: ___ is my friend Joe. Joe, this is Ana. ;; This ;; معرفی: This is…
+q: She's Spanish. ___ name's Carmen. ;; Her ;; she → her
+q: The children are here, but ___ parents aren't. ;; their ;; they → their
+q: The red car isn't slow. It's very ___. ;; fast ;; مخالف slow
+@ Vocabulary
+[gap] Write the words.
+q: Two men and three ___ (woman) ;; women ;; جمع بی‌قاعده
+q: My father's mother is my ___. ;; grandmother ;; مادربزرگ
+q: I can't see! Where are my ___? (you wear them) ;; glasses ;; عینک
+q: black + white = ___ ;; grey|gray ;; خاکستری
+q: The opposite of 'long' is ___. ;; short ;; کوتاه
+[match] Match the sentences (21–25) with the answers (A–F). There is one extra answer.
+opts: A = It's £2.60. ; B = No, thanks. ; C = It's blue. ; D = Yes, she's lovely! ; E = Here you are. ; F = They're Nina's.
+q: Anything else? ;; B ;; در کافه
+q: How much is a tea? ;; A ;; قیمت
+q: What colour is it? ;; C ;; رنگ
+q: Whose bags are these? ;; F ;; مالکیت
+q: Can I have a mineral water, please? ;; E ;; موقع دادن
+--L 12
+@ Part 1 · In a café
+ctx: یک مشتری در کافه سفارش می‌دهد.
+l: Barista: Hello. Can I help you? = سلام. می‌توانم کمکتان کنم؟
+l: Customer: Yes. Can I have a chicken sandwich, please? = بله. یک ساندویچ مرغ لطفاً.
+l: Barista: Of course. Anything else? = البته. چیز دیگری؟
+l: Customer: How much is a green salad? = سالاد سبز چند است؟
+l: Barista: It's four pounds twenty. = چهار پوند و بیست پنس.
+l: Customer: OK, a green salad too. And an orange juice, please. = خوب، یک سالاد سبز هم. و یک آب پرتقال لطفاً.
+l: Barista: Ice and lemon? = با یخ و لیمو؟
+l: Customer: Ice, but no lemon, thanks. = یخ بله، لیمو نه، ممنون.
+l: Barista: That's thirteen pounds ninety, please. = می‌شود سیزده پوند و نود پنس.
+l: Customer: Sorry, how much? Thirty? = ببخشید، چقدر؟ سی؟
+l: Barista: No, thirteen ninety. = نه، سیزده و نود.
+l: Customer: Here you are. = بفرمایید.
+[gap] Complete the notes. Write ONE word for each gap.
+q: Sandwich: ___ ;; chicken ;; a chicken sandwich
+q: Salad: ___ ;; green ;; a green salad
+q: The salad is four pounds ___. (write the word) ;; twenty ;; four pounds twenty
+q: Orange juice with ___ ;; ice ;; Ice, but no lemon
+q: Total: ___ pounds ninety (write the word) ;; thirteen ;; thirteen نه thirty
+@ Part 2 · A family photo
+ctx: زنی عکس خانواده‌اش را به همکارش نشان می‌دهد.
+l: Colleague: Is this your family, Ruth? = این خانواده‌ی توست روت؟
+l: Ruth: Yes. This is my husband, Mark. = بله. این شوهرم مارک است.
+l: Colleague: He's very tall! And who's this boy? Is he your son? = خیلی قدبلند است! این پسر کیست؟ پسرت است؟
+l: Ruth: No, that's my brother's son, Harry. He's eight. = نه، او پسر برادرم هری است. هشت سالش است.
+l: Colleague: And the two girls? = و آن دو دختر؟
+l: Ruth: They're my daughters, Amy and Beth. = دخترهایم هستند، اِیمی و بِث.
+l: Colleague: They're lovely. Is this your car? The yellow one? = خیلی نازند. این ماشین شماست؟ همان زرده؟
+l: Ruth: No! That's my father's car. Our car is grey and very old. = نه! ماشین پدرم است. ماشین ما خاکستری و خیلی قدیمی است.
+l: Colleague: And is this your dog? = و این سگ شماست؟
+l: Ruth: Yes, his name's Biscuit. = بله، اسمش بیسکوییت است.
+[mc] Choose the correct answer.
+q: Mark is Ruth's ___. ;; *husband / brother / son ;; my husband, Mark
+q: Harry is Ruth's brother's ___. ;; *son / friend / dog ;; my brother's son
+q: Ruth's daughters are ___. ;; *Amy and Beth / Amy and Harry / Beth and Ruth ;; my daughters, Amy and Beth
+q: The yellow car is Ruth's ___ car. ;; *father's / husband's / brother's ;; my father's car
+q: Ruth's car is ___. ;; *old and grey / new and grey / old and yellow ;; Our car is grey and very old.
+--R 15
+@ Text 1 · What's in Laura's bag?
+p: Laura Mills is a taxi driver in Manchester. Her bag is big and it's very full! What's in it?
+p: 'My phone, of course. It isn't new and it's very slow, but it's OK. My house keys, but not my car keys: they're in the car. Two pens, because one is always broken! A photo of my children. My son's four and my daughter's six. An umbrella: it's Manchester! And a small red teddy.'
+p: 'A teddy? Is it your daughter's?' 'No, it isn't. It's a present from my husband. It's twenty years old. It's a bit ugly, but I love it. It's always in my bag.'
+pfa: لورا میلز در منچستر راننده تاکسی است. کیفش بزرگ و خیلی پر است! چه چیزهایی داخلش است؟
+pfa: «گوشی‌ام، البته. نو نیست و خیلی کند است، ولی خوب است. کلید خانه، ولی نه کلید ماشین: آن‌ها در ماشین‌اند. دو خودکار، چون یکی همیشه خراب است! عکس بچه‌هایم. پسرم چهار و دخترم شش ساله است. یک چتر: اینجا منچستر است! و یک خرس کوچک قرمز.»
+pfa: «خرس؟ مال دخترت است؟» «نه. هدیه‌ی شوهرم است. بیست سالش است. کمی زشت است، ولی دوستش دارم. همیشه در کیفم است.»
+[tf] Write TRUE or FALSE.
+q: Laura's phone is fast. ;; FALSE ;; very slow
+q: Her car keys are in her bag. ;; FALSE ;; they're in the car
+q: Her daughter is six. ;; TRUE ;; my daughter's six
+q: The teddy is her daughter's. ;; FALSE ;; No, it isn't.
+[gap] Complete with ONE word from the text.
+q: Laura is a taxi ___. ;; driver ;; taxi driver
+q: She has two ___ in her bag. ;; pens ;; Two pens
+q: The teddy is small and ___. (colour) ;; red ;; a small red teddy
+q: The teddy is a present from her ___. ;; husband ;; a present from my husband
+@ Text 2 · For sale
+p: **A · Italian bike.** Blue and white. Three years old. Small, perfect for a child. £45.
+p: **B · Football shirts.** Two red shirts, one black shirt. New. £12 for one shirt.
+p: **C · Family car.** German, silver. It's old and it isn't very fast, but it's clean and cheap. £900.
+p: **D · Sunglasses.** Black, for a man or a woman. New. £15.
+pfa: **الف · دوچرخه‌ی ایتالیایی.** آبی و سفید. سه ساله. کوچک، عالی برای بچه. ۴۵ پوند.
+pfa: **ب · پیراهن فوتبال.** دو قرمز و یک مشکی. نو. هر پیراهن ۱۲ پوند.
+pfa: **ج · ماشین خانوادگی.** آلمانی، نقره‌ای. قدیمی است و خیلی سریع نیست، ولی تمیز و ارزان است. ۹۰۰ پوند.
+pfa: **د · عینک آفتابی.** مشکی، مردانه یا زنانه. نو. ۱۵ پوند.
+[match] Match the people with the advertisements (A–D).
+opts: A = Italian bike ; B = Football shirts ; C = Family car ; D = Sunglasses
+q: 'It's a present for my wife. She's in Egypt and it's very sunny.' ;; D ;; آفتابی: عینک آفتابی
+q: 'We're a family of five and our car is very old and terrible.' ;; C ;; ماشین خانوادگی
+q: 'My daughter is seven and her birthday is on Sunday.' ;; A ;; perfect for a child
+q: 'My two brothers love sport.' ;; B ;; پیراهن فوتبال
+--W 20
+@ task
+prompt: **Write an advertisement.** You want to sell two of your things (for example a phone, a bike, a coat). Write the colour, the age, two adjectives and the price.\n\nیک آگهی فروش برای دو وسیله بنویس.
+model: Bike for sale. It's a black Japanese bike. It's two years old and it's very fast. It's clean too! £80.\n\nCoat for sale. It's a long blue coat. It's new and beautiful. It's perfect for the winter. £25.
+note: ترتیب صفت: long blue coat (اندازه، بعد رنگ). صفت همیشه قبل از اسم می‌آید.
+minw: 25
+mins: 8
+@ task
+prompt: **Write about a family photo.** Write about four people: who they are, their names and ages, and one adjective or job for every person.\n\nیک عکس خانوادگی را در ۶ تا ۸ جمله توضیح بده.
+model: This is a photo of my family. This is my mother. Her name's Mina and she's fifty-five. She's a teacher. This is my father, Hamid. He's very tall. That's my sister's husband. His name's Ali and he's a doctor. The little girl is their daughter, Tina. She's four and she's lovely.
+note: her را با زن، his را با مرد، their را با چند نفر بیاور. my sister's husband = شوهرِ خواهرم.
+minw: 40
+mins: 12
+--S 10
+* p1 | Questions about you
+topic: Your things and family
+ask: What's in your bag or in your pocket?
+ask: What colour is your phone?
+ask: Who's in your family?
+ask: What's your mother's name?
+ask: Is your home big or small?
+model: My phone, my keys and a pen. It's black and it isn't new. My parents, my brother and me. Her name's Mina. It's small, but it's very nice.
+note: برای چند چیز، قبل از آخری and بیاور.
+* p2 | One-minute talk
+topic: My favourite thing
+card: Talk about a thing you love.\n\n- what it is\n- what colour it is\n- how old it is, where it's from\n- why it's special
+model: This is my watch. It's silver and black. It's from Japan and it's about ten years old. It isn't expensive, but it's special for me. It's a present from my grandfather. I love it.
+note: برای یک چیز it و برای چند چیز they. هر جمله را با فاعل شروع کن.
+* p3 | In a café
+topic: Order food and drink
+ask: Hello. Can I help you?
+ask: Anything else?
+ask: Ice and lemon in your water?
+ask: That's eight pounds forty, please.
+model: Hello. Can I have a tuna sandwich, please? And a mineral water. Ice, please, but no lemon. Here you are. Thank you.
+note: Can I have …, please? را با لحن بالا و مؤدب بگو.
+
+## m3 | آزمون پیشرفت ۳ · Files 5 & 6
+--G 20
+@ Grammar
+[mc] Choose the correct answer.
+q: I ___ milk in my tea. ;; *don't have / not have / doesn't have ;; I + don't
+q: ___ in a flat? ;; *Do you live / Are you live / You live ;; سؤال حال ساده با do
+q: What ___ for lunch? ;; *do you have / you have / are you have ;; Wh + do + فاعل + فعل
+q: My brother ___ English and Arabic. ;; *speaks / speak / is speak ;; سوم شخص s
+q: Hana ___ in an office. ;; *doesn't work / don't work / doesn't works ;; بعد از doesn't شکل ساده
+q: ___ your mother drive? ;; *Does / Do / Is ;; سوم شخص
+q: 'Do your children like fish?' 'No, ___.' ;; *they don't / they doesn't / they aren't ;; they don't
+q: I ___ late for work. ;; *'m never / never am / don't never ;; قید بعد از be
+q: She ___ breakfast in bed. ;; *sometimes has / has sometimes / sometimes have ;; قید قبل از فعل اصلی
+q: Where ___ your husband work? ;; *does / do / is ;; سوم شخص
+@ Grammar: write one word
+[gap] Complete the sentences with ONE word.
+q: My sister ___ (teach) maths. ;; teaches ;; بعد از ch: -es
+q: He ___ (go) to bed at midnight. ;; goes ;; go → goes
+q: ___ they need a taxi? ;; Do ;; they → Do
+q: Paul doesn't ___ (like) his boss. ;; like ;; بعد از doesn't شکل ساده
+q: What ___ your parents do? – They're nurses. ;; do ;; parents جمع
+@ Vocabulary
+[gap] Write the words.
+q: It's 6.30. It's ___ past six. ;; half ;; نیم
+q: It's 9.50. It's ten ___ ten. ;; to ;; مانده به
+q: A ___ works in a restaurant and brings your food. ;; waiter|waitress ;; گارسون
+q: The meal in the evening is ___. ;; dinner ;; شام
+q: I'm ___. Can I have some water? ;; thirsty ;; تشنه
+[match] Match the verbs (21–25) with the words (A–F). There is one extra answer.
+opts: A = home ; B = a shower ; C = to the radio ; D = up ; E = your homework ; F = to bed late
+q: have ;; B ;; have a shower
+q: get ;; D ;; get up
+q: listen ;; C ;; listen to
+q: do ;; E ;; do your homework
+q: arrive ___ at six ;; A ;; arrive home بدون to
+--L 12
+@ Part 1 · Breakfast around the world
+ctx: یک خبرنگار از سه نفر درباره‌ی صبحانه می‌پرسد.
+l: Interviewer: Excuse me. What do you have for breakfast, Emi? = ببخشید. صبحانه چه می‌خوری اِمی؟
+l: Emi: I'm Japanese, so I have rice, fish and green tea. = ژاپنی‌ام، پس برنج، ماهی و چای سبز می‌خورم.
+l: Interviewer: Every day? = هر روز؟
+l: Emi: Yes, but on Sunday I have toast and coffee. = بله، ولی یکشنبه نان تست و قهوه می‌خورم.
+l: Interviewer: And you, Paolo? = و تو پائولو؟
+l: Paolo: I don't have a big breakfast. I have a cappuccino in a café near my office. = صبحانه‌ی مفصل نمی‌خورم. در کافه‌ای نزدیک دفترم یک کاپوچینو می‌خورم.
+l: Interviewer: What time? = چه ساعتی؟
+l: Paolo: At half past eight. = ساعت هشت و نیم.
+l: Interviewer: And Greta, what about you? = و گرتا، تو چطور؟
+l: Greta: We have bread, cheese and eggs. I love breakfast! We have it at quarter to seven, because my children go to school early. = نان، پنیر و تخم‌مرغ می‌خوریم. عاشق صبحانه‌ام! یک ربع به هفت می‌خوریم، چون بچه‌هایم زود به مدرسه می‌روند.
+[gap] Complete the notes. Write ONE word for each gap.
+q: Emi has rice, ___ and green tea. ;; fish ;; rice, fish and green tea
+q: On Sunday she has ___ and coffee. ;; toast ;; toast and coffee
+q: Paolo has breakfast in a ___. ;; café|cafe ;; in a café
+q: Paolo's breakfast is at ___ past eight. ;; half ;; half past eight
+q: Greta's family has bread, ___ and eggs. ;; cheese ;; bread, cheese and eggs
+@ Part 2 · An unusual job
+ctx: مصاحبه‌ی رادیویی با مردی که شغل خاصی دارد.
+l: Presenter: Today we have Sam in the studio. Sam, what do you do? = امروز سَم در استودیوست. سم، شغلت چیست؟
+l: Sam: I work in a zoo. I give food to the animals. = در باغ‌وحش کار می‌کنم. به حیوان‌ها غذا می‌دهم.
+l: Presenter: Wow! What time do you start? = وای! چه ساعتی شروع می‌کنی؟
+l: Sam: I start at six and I finish at two. = شش شروع می‌کنم و دو تمام می‌شود.
+l: Presenter: Do you work at the weekend? = آخر هفته هم کار می‌کنی؟
+l: Sam: Yes, I always work on Saturday, but I never work on Sunday. = بله، شنبه همیشه کار می‌کنم، ولی یکشنبه هیچ‌وقت.
+l: Presenter: Do you like your job? = شغلت را دوست داری؟
+l: Sam: I love it, but I don't like the snakes! = عاشقشم، ولی مارها را دوست ندارم!
+l: Presenter: And does your wife work in the zoo too? = همسرت هم در باغ‌وحش کار می‌کند؟
+l: Sam: No, she doesn't. She works in a bank. She says I smell of fish! = نه. در بانک کار می‌کند. می‌گوید بوی ماهی می‌دهم!
+[mc] Choose the correct answer.
+q: Sam works ___. ;; *in a zoo / in a bank / in a restaurant ;; I work in a zoo.
+q: He finishes work at ___. ;; *two / six / ten ;; I finish at two.
+q: He doesn't work on ___. ;; *Sunday / Saturday / Monday ;; I never work on Sunday.
+q: He doesn't like the ___. ;; *snakes / fish / food ;; I don't like the snakes
+q: His wife works ___. ;; *in a bank / in the zoo / on the radio ;; She works in a bank.
+--R 15
+@ Text 1 · A day with a night nurse
+p: Olivia Hart is a nurse in a big hospital in Leeds. She works at night, so her day is very different.
+p: She gets up at four in the afternoon and has 'breakfast': usually an omelette and a coffee. Then she goes to the gym or does the housework. Her son Jack comes home from school at half past four, and they have dinner together at seven.
+p: At quarter past eight Olivia goes to work by bus. She starts at nine and finishes at seven in the morning. 'I drink a lot of water at work and I never have coffee after midnight,' she says. She gets home at eight. She has a shower, says goodbye to Jack and goes to bed.
+p: Does she like her job? 'Yes, I do. The other nurses are fantastic. But I don't like the winter, because I never see the sun!'
+pfa: اولیویا هارت در یک بیمارستان بزرگ در لیدز پرستار است. شب‌ها کار می‌کند، پس روزش خیلی فرق دارد.
+pfa: ساعت چهار بعدازظهر بیدار می‌شود و «صبحانه» می‌خورد: معمولاً املت و قهوه. بعد باشگاه می‌رود یا کار خانه می‌کند. پسرش جک ساعت چهار و نیم از مدرسه می‌آید و ساعت هفت با هم شام می‌خورند.
+pfa: ساعت هشت و ربع با اتوبوس سر کار می‌رود. نه شروع می‌کند و هفت صبح تمام می‌شود. می‌گوید: «سر کار آب زیاد می‌خورم و بعد از نیمه‌شب هیچ‌وقت قهوه نمی‌خورم.» ساعت هشت به خانه می‌رسد. دوش می‌گیرد، با جک خداحافظی می‌کند و می‌خوابد.
+pfa: شغلش را دوست دارد؟ «بله. پرستارهای دیگر فوق‌العاده‌اند. ولی زمستان را دوست ندارم، چون هیچ‌وقت خورشید را نمی‌بینم!»
+[tf] Write TRUE or FALSE.
+q: Olivia gets up in the morning. ;; FALSE ;; at four in the afternoon
+q: She usually has an omelette after she gets up. ;; TRUE ;; usually an omelette and a coffee
+q: She has dinner with her son. ;; TRUE ;; they have dinner together
+q: She drives to work. ;; FALSE ;; by bus
+q: She has coffee at two in the morning. ;; FALSE ;; never have coffee after midnight
+[gap] Complete with ONE word from the text.
+q: Olivia starts work at ___. ;; nine ;; She starts at nine
+q: At work she drinks a lot of ___. ;; water ;; a lot of water
+q: She doesn't like the ___. ;; winter ;; I don't like the winter
+@ Text 2 · Who eats what?
+p: **Ivan** is a football player. He eats a lot: three eggs in the morning, pasta for lunch and meat or fish in the evening. He never drinks alcohol.
+p: **Mei** is a vegetarian. She doesn't eat meat or fish. She has a big salad for lunch every day and she loves cheese.
+p: **Carlos** is always in a hurry. He doesn't have breakfast. He has a sandwich at his desk at one o'clock and a pizza in the evening.
+pfa: **ایوان** فوتبالیست است. زیاد می‌خورد: صبح سه تخم‌مرغ، ناهار پاستا و عصر گوشت یا ماهی. هیچ‌وقت الکل نمی‌نوشد.
+pfa: **مِی** گیاه‌خوار است. گوشت و ماهی نمی‌خورد. هر روز ناهار یک سالاد بزرگ دارد و عاشق پنیر است.
+pfa: **کارلوس** همیشه عجله دارد. صبحانه نمی‌خورد. ساعت یک پشت میزش ساندویچ می‌خورد و شب پیتزا.
+[match] Who is it? Choose A, B or C.
+opts: A = Ivan ; B = Mei ; C = Carlos
+q: This person eats lunch at work. ;; C ;; at his desk
+q: This person has three eggs. ;; A ;; three eggs in the morning
+q: This person doesn't eat fish. ;; B ;; vegetarian
+q: This person doesn't eat in the morning. ;; C ;; doesn't have breakfast
+--W 20
+@ task
+prompt: **What do you eat and drink?** Write five sentences about your breakfast, lunch and dinner. Use *usually, sometimes* and *never*.\n\nپنج جمله درباره‌ی غذاهایت با قید تکرار بنویس.
+model: I usually have tea, bread and cheese for breakfast. I never have coffee in the morning. I have lunch at work at one o'clock. I sometimes have a sandwich, but I usually have rice and chicken. In the evening I have a salad with my family.
+note: قید قبل از فعل اصلی: I usually have. برای وعده‌ها have … for breakfast.
+minw: 30
+mins: 8
+@ task
+prompt: **A typical day of a person you know.** Write about their job and their day. Use *he* or *she* and at least six different verbs.\n\nروز معمولی یک نفر را با he یا she بنویس.
+model: My brother Omid is a taxi driver. He gets up at half past five and has a quick breakfast. He starts work at six. He drives a lot, but he likes his job because he meets interesting people. He has lunch at home at two. In the afternoon he sleeps for an hour. He never works in the evening. He goes to bed at eleven.
+note: همه‌ی فعل‌ها -s دارند: gets, has, starts, drives. آخر کار فقط برای همین یک نکته دوباره بخوان.
+minw: 45
+mins: 12
+--S 10
+* p1 | Questions about you
+topic: Your day
+ask: What time do you get up?
+ask: What do you usually have for breakfast?
+ask: How do you go to work or school?
+ask: Do you have lunch at home?
+ask: What do you do in the evening?
+model: I usually get up at seven. I have tea and bread and cheese. I go to work by bus. No, I don't. I have lunch at work. In the evening I watch TV or read.
+note: بعد از Do you…? جواب Yes, I do یا No, I don't و بعد یک جمله‌ی اضافه.
+* p2 | One-minute talk
+topic: A person with an interesting job
+card: Talk about a person's job.\n\n- who the person is\n- what he/she does and where\n- what time he/she starts and finishes\n- what he/she likes and doesn't like
+model: My aunt is a police officer. She works in Tehran. She starts at seven in the morning and finishes at three. She sometimes works at night. She likes her job because every day is different, but she doesn't like the paperwork.
+note: does not → doesn't را کوتاه بگو و بعدش s نگذار.
+* p3 | What time is it?
+topic: Say the time
+ask: It's 7.15. What time is it?
+ask: It's 10.45. What time is it?
+ask: It's 3.30. What time is it?
+ask: What time do you have dinner?
+model: It's quarter past seven. It's quarter to eleven. It's half past three. I usually have dinner at nine o'clock.
+note: ربع مانده را با ساعت بعدی می‌گویند: 10.45 = quarter to eleven.

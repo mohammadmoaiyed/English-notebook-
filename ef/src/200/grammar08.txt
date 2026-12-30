@@ -1,0 +1,66 @@
+## eg8a | File 8 | can / can't | 8A, Grammar Bank page 106
+en: Use **can** for **permission** (*Can I sit here?*), **possibility** (*We can meet at six*) and **ability** (*I can swim*).
+
+| + | − | ? | short answers |
+|---|---|---|---|
+| She **can** drive. | She **can't** drive. | **Can** she drive? | Yes, she can. / No, she can't. |
+
+The same for all persons: no -s, no *do*, no *to*.
+**You can / can't…** = people in general: *You can't smoke here.*
+fa: سه کاربرد: **اجازه** (می‌شود…؟)، **امکان** (می‌توانیم…) و **توانایی** (بلد بودن: شنا بلدم = I can swim).
+
+- برای همه‌ی فاعل‌ها یکسان: she can (نه cans)
+- منفی: **can't** (= cannot) · سؤال: **Can** you…? (نه Do you can)
+- بعد از can فعل ساده **بدون to**: I can **swim** (نه to swim)
+
+**You can't park here** یعنی «اینجا نمی‌شود پارک کرد»؛ you اینجا یعنی همه‌ی مردم.
+x: **Can I** use your phone? = می‌توانم از گوشی‌ات استفاده کنم؟
+x: My daughter **can speak** German. = دخترم آلمانی بلد است.
+x: We **can't come** on Monday. = دوشنبه نمی‌توانیم بیاییم.
+x: You **can't smoke** here. = اینجا نمی‌شود سیگار کشید.
+x: **Can he** cook? – No, he **can't**. = آشپزی بلد است؟ – نه.
+qi: Write one or two words, or choose.
+q: I ___ speak Chinese. It's very difficult! ;; can't|cannot|can not ;; بلد نیستم.
+q: ___ we have the menu, please? ;; Can ;; درخواست.
+q: He can ___ very fast. (run) ;; run ;; فعل ساده.
+q: Can she drive? – Yes, she ___. ;; can ;; جواب کوتاه.
+q: Make a question: You can help me. ;; Can you help me?|Can you help me ;; can اول.
+q: Make it negative: They can come. ;; They can't come.|They cannot come.|They can't come ;; can → can't.
+q: You ___ use your phone in an exam. ;; can't|cannot|can not ;; ممنوع.
+q: Choose the correct sentence. ;; *She can play the piano. / She can plays the piano. / She can to play the piano. ;; can + فعل ساده.
+q: Choose the correct question. ;; *Can they swim? / Do they can swim? / They can swim? ;; can قبل از فاعل.
+q: 'Can I sit here?' asks for… ;; *permission / ability ;; اجازه.
+## eg8b | File 8 | like / love / hate + verb + -ing | 8B, Grammar Bank page 106
+en: **love** > **like** > **don't like** > **hate** + verb + **-ing**
+
+*I love cooking. He doesn't like flying. Do you like reading?*
+
+| spelling | |
+|---|---|
+| most verbs | cook → cook**ing**, study → study**ing** |
+| -e | write → writ**ing** |
+| one vowel + one consonant | swim → swi**mm**ing, shop → sho**pp**ing |
+
+fa: بعد از love / like / hate فعل دوم **ing** می‌گیرد: I like **swimming** = شنا کردن را دوست دارم.
+
+- معمولی: cooking، studying
+- آخرش e: حذف e: make → **making**، drive → **driving**
+- یک صدادار + یک بی‌صدا: دو برابر: run → **running**، get → **getting**
+
+منفی و سؤال مثل همیشه با do / does است و ing سر جایش می‌ماند: She **doesn't** like **cooking**. **Does** he like **reading**?
+x: I **love reading** in bed. = عاشق کتاب خواندن در تختم.
+x: She **doesn't like driving** at night. = رانندگی در شب را دوست ندارد.
+x: **Do** you **like travelling**? = سفر کردن را دوست داری؟
+x: My father **hates shopping**. = پدرم از خرید متنفر است.
+x: We **like watching** old films. = فیلم‌های قدیمی دیدن را دوست داریم.
+qi: Write the correct form or choose.
+q: I like ___. (paint) ;; painting ;; + ing.
+q: They love ___. (dance) ;; dancing ;; e حذف می‌شود.
+q: He hates ___ in the rain. (run) ;; running ;; n دو برابر.
+q: Do you like ___ new people? (meet) ;; meeting ;; دو صدادار: دو برابر نمی‌شود.
+q: She ___ like getting up early. ;; doesn't|does not ;; منفی سوم‌شخص.
+q: ___ your brother like cooking? ;; Does ;; سؤال سوم‌شخص.
+q: I don't like ___ in this chair. (sit) ;; sitting ;; t دو برابر.
+q: have → ___ ;; having ;; e حذف می‌شود.
+q: Choose the correct sentence. ;; *I love going out. / I love go out. / I loving go out. ;; love + ing.
+q: 😍 = I ___ it. ;; *love / like / hate ;; خیلی مثبت.

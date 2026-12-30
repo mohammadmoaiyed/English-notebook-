@@ -1,0 +1,212 @@
+# 2 | We, you, they and personal information | ما، شما، آن‌ها؛ اطلاعات شخصی
+## A | 2A Are you on holiday? | ملیت‌ها و جمع | 13
+aims: say 16 nationalities ; use we're / you're / they're ; ask Are you on holiday?
+en: Now you talk about **more than one person**: we, you, they. The verb is always **are**.
+fa: حالا درباره‌ی **چند نفر** حرف می‌زنیم: **we** (ما)، **you** (شما)، **they** (آن‌ها). فعل هر سه **are** است.
+@ 1 | 13 | Vocabulary: nationalities
+en: Country → nationality. Learn them by their endings:
+- **-ish**: English, British, Spanish, Polish, Turkish
+- **-ese**: Chinese, Japanese (stress on **-ESE**)
+- **-an / -ian**: American, Mexican, German, Italian, Brazilian, Egyptian, Russian, Nigerian
+- **others**: French, Swiss
+fa: ملیت را از آخر کلمه یاد بگیر:
+- **-ish**: English، British، Spanish، Polish، Turkish
+- **-ese**: Chinese، Japanese (تکیه روی **-ESE**)
+- **-an / -ian**: American، Mexican، German، Italian، Brazilian، Egyptian، Russian، Nigerian
+- **بی‌قاعده**: French، Swiss
+ملیت هم مثل کشور با **حرف بزرگ** نوشته می‌شود و صفت است: She's **Spanish**. (نه She's a Spanish). ایرانی = **Iranian** /ɪˈreɪniən/.
+ans: **a** عکس‌ها: 1 Turkish · 2 American · 3 Chinese · 4 Swiss
+**b** 1 Türkiye · 2 the United States · 3 China · 4 Switzerland
+x: I'm Iranian. I'm from Tehran. = من ایرانی‌ام. اهل تهرانم.
+x: They're Japanese tourists. = آن‌ها گردشگر ژاپنی هستند.
+@ 2 | 13 | Pronunciation: /dʒ/, /tʃ/, /ʃ/; stress in nationalities
+en: **/dʒ/** jazz: *Japanese, German*. **/tʃ/** chess: *Chinese, French*. **/ʃ/** shower: *Spanish, Russian, Egyptian*.
+The stress can move: **CHI**na → chi**NESE**, ja**PAN** → japa**NESE**, **IT**aly → i**TAL**ian, **E**gypt → e**GYP**tian.
+fa: **/dʒ/** «ج»: Japanese، German. **/tʃ/** «چ»: Chinese، French. **/ʃ/** «ش»: Spanish، Russian، Egyptian.
+تکیه گاهی جابه‌جا می‌شود: CHIna اما chiNESE؛ jaPAN اما japaNESE؛ ITaly اما iTALian؛ Egypt اما eGYPtian.
+say: Brazilian, Chinese, Egyptian, English, French, German, Italian, Japanese, Mexican, Nigerian, Polish, Russian, Spanish, Swiss, Turkish, American, British
+@ 3 | 13 | Grammar: we, you, they
+gr: eg2a
+ans: **a** 1 are · 2 sit · 3 Thanks · 4 I'm · 5 American · 6 aren't · 7 English · 8 meet
+**b** you are = you**'re** · they are = they**'re** · you are not = you **aren't** · they are not = they **aren't**
+@ GB 2A | 96 | Grammar Bank 2A: the exercises (page 95)
+en: *Diana and I* = we. *You and Sara* = you. *Anna and Tom* = they.
+fa: ترفند: هر جا **and I** دیدی یعنی **we**؛ هر جا **You and…** دیدی یعنی **you**؛ دو اسم دیگر یعنی **they**.
+ans: **a** 1 We · 2 It · 3 they · 4 she · 5 They · 6 He · 7 You · 8 We · 9 They
+**b** 1 We aren't Mexican. 2 You're in class 4. 3 Are they English? 4 Are we in class 4? 5 You aren't in class 4. 6 We're on holiday.
+**c** 1 Are / aren't / 're · 2 Are / are / 're · 3 isn't / 's · 4 aren't · 5 Is / isn't / It's · 6 Are / are · 7 'm not · 8 aren't · 9 's / Is / is
+@ 4 | 14 | Reading and listening: at a pub table
+en: Read the conversation once for the story: four people, one table and some dogs. Then answer with **short answers**.
+**on holiday** = you don't work; **on business** = for work. **Have a nice day!** is a friendly goodbye.
+fa: یک بار برای فهمیدن داستان بخوان: چهار نفر، یک میز و چند سگ. بعد با **جواب کوتاه** جواب بده.
+**on holiday** در تعطیلات / سفر؛ **on business** برای کار. **a free day** روز آزاد. **Have a nice day!** روز خوبی داشته باشی. **over there** آنجا، آن طرف.
+ans: **a** A 2 · B 5 · C 3 · D 1 · E 4
+**b** 1 No, they aren't. (اهل آکسفوردند) · 2 Yes, they are. · 3 Yes, it is. · 4 No, she isn't.
+**c** 1 free · 2 holiday · 3 business · 4 that · 5 day · 6 too
+@ 5 | 14 | Speaking: true or false nationalities
+en: Ask and answer. If you don't know, say *I don't know* or *I think…*
+fa: از خودت بپرس و جواب بده. فاعل را نگاه کن: Chow Chow **dogs** جمع است، پس **Are they…?**
+ans: **a** 1 بله · 2 Chow Chow: نه، چینی‌اند (No, they aren't. They're Chinese.) · 3 Lufthansa: بله، آلمانی است · 4 Emma Stone: نه، آمریکایی است
+**b** (صفحه‌ی ۷۸ و ۸۲) sushi: Japanese · Coldplay: British · Victoria Beckham: British · the pyramids: Egyptian · Gisele Bündchen: Brazilian · Lada: Russian · Carlos Alcaraz: Spanish · Lindt, Milka: Swiss
+@w 1 | 11 | Workbook: nationalities
+fa: ملیت را از پرچم و کشور پیدا کن. املای کامل را بنویس، نه فقط حرف‌های جاافتاده.
+ans: 2 Japanese · 3 British · 4 Brazilian · 5 Polish · 6 Chinese · 7 German · 8 English · 9 Mexican · 10 Egyptian · 11 Turkish · 12 American · 13 Swiss · 14 Nigerian · 15 French
+@w 3, 4 | 12 | Workbook: we, you, they
+fa: از تمرین a تا d را بزن. در a برای هر شماره یک جمله‌ی مثبت و یک جمله‌ی منفی بساز.
+ans: **3a** 2 You're teachers. You aren't students. · 3 They're Chinese. They aren't Japanese. · 4 We're from Mexico. We aren't from Brazil. · 5 You're in class 3. You aren't in class 2. · 6 They're from Egypt. They aren't from Türkiye. · 7 She's in room 4. She isn't in room 5. · 8 I'm Polish. I'm not British.
+**3b** 2 They're in class 6. · 3 She's on holiday. · 4 He's from Brazil. · 5 We're here on business. · 6 It's in Canada.
+**3c** 2 Are they in class 1? · 3 Are they from Nigeria? · 4 Is Fernanda Italian? · 5 Is Zurich in Switzerland?
+**3d** a 4 · b 2 · c 1 · d 5 · e 3
+**4** 1 Are they free? · 2 Are you on holiday? · 3 Have a nice day! · 4 We're tourists.
+@o Listening: two couples at breakfast in a hotel
+ctx: Farid and Nasrin meet Paul and Kate in a hotel in Milan.
+l: Paul: Excuse me. Is this table free? = ببخشید. این میز خالی است؟
+l: Nasrin: Yes, it is. Please sit down. = بله. بفرمایید بنشینید.
+l: Paul: Thank you. I'm Paul, and this is Kate. = ممنون. من پاول هستم و این کیت است.
+l: Nasrin: Nice to meet you. We're Nasrin and Farid. = خوش‌وقتیم. ما نسرین و فرید هستیم.
+l: Kate: Are you Italian? = شما ایتالیایی هستید؟
+l: Farid: No, we aren't. We're Iranian. Are you American? = نه. ما ایرانی هستیم. شما آمریکایی هستید؟
+l: Kate: No, we're English. We're from York. Are you on holiday? = نه، انگلیسی هستیم. اهل یورکیم. در تعطیلاتید؟
+l: Farid: Yes, we are. And you? = بله. شما چطور؟
+l: Paul: No, we're here on business. But today's a free day. = نه، برای کار اینجاییم. ولی امروز روز آزاد ماست.
+l: Nasrin: Great! Have a nice day! = عالی! روز خوبی داشته باشید!
+q: Nasrin and Farid are… ;; *Iranian / Italian / English ;; We're Iranian.
+q: Paul and Kate are from… ;; *York / New York / Milan ;; We're from York.
+q: Paul and Kate are in Milan on… ;; business ;; We're here on business.
+q: Are Nasrin and Farid on holiday? ;; *Yes, they are. / No, they aren't. / Yes, we are. ;; درباره‌ی آن‌ها حرف می‌زنیم: they.
+@o New practice: we, you, they and nationalities
+qi: Write or choose the missing word.
+q: Ali and I are Iranian. ___ from Isfahan. ;; We're|We are ;; Ali and I = we.
+q: Yuki and Ken are from Tokyo. ___ Japanese. ;; They're|They are ;; دو نفر = they.
+q: You and Dan ___ in room 6, not in room 7. ;; are|'re ;; you جمع + are.
+q: Are they Polish? – No, they ___. ;; aren't|are not ;; جواب کوتاه منفی.
+q: ___ we late? – No, you aren't. ;; Are ;; سؤال با we.
+q: She's from Spain. She's ___. ;; Spanish ;; Spain → Spanish.
+q: He's from Türkiye. He's ___. ;; Turkish ;; Türkiye → Turkish.
+q: They're from China. They're ___. ;; Chinese ;; China → Chinese.
+q: Pizza is ___ ;; *Italian / Italy / from Italian ;; ملیت، صفت است.
+q: Where is the stress in Japanese? ;; *japaNESE / JApanese / jaPAnese ;; در -ese تکیه روی آخر است.
+q: 'Are you on holiday?' – 'No, I'm here ___ business.' ;; on ;; on business.
+q: Which is correct? ;; *Are Maria and Ana Brazilian? / Is Maria and Ana Brazilian? / Maria and Ana are Brazilian? ;; دو نفر → are، و فعل اول می‌آید.
+## B | 2B What number is the bus? | سؤال با Wh- و How؛ عددها | 15
+aims: ask What, Where, Who, When, How, How old ; say and understand numbers 11–100 ; give your phone number, address and email ; fill in a form
+en: With six question words you can ask almost everything about a new person.
+fa: با شش کلمه‌ی پرسشی می‌توانی تقریباً هر چیزی را درباره‌ی یک آدم تازه بپرسی.
+@ 1 | 15 | Reading and listening: at the bus stop
+en: Two friends talk about a new student. **Who's he?** asks for the person. **How old is he?** asks for the age. In English we say *He **is** 22*, never *He has 22 years*.
+fa: دو دوست درباره‌ی دانشجوی تازه حرف می‌زنند. **Who's he?** او کیست؟ **How old is he?** چند سالش است؟ سن در انگلیسی با **be** می‌آید: He**'s** 22 (نه He has 22).
+**This is Alex** وقتی کسی را معرفی می‌کنی. **How are you? – I'm fine, thanks. And you?** حالت چطوره؟
+x: This is my friend Mina. = این دوستم میناست.
+x: How are you? – I'm fine, thanks. And you? = چطوری؟ – خوبم، ممنون. تو چی؟
+x: How old is your brother? – He's nineteen. = برادرت چند سالش است؟ – نوزده.
+ans: **a** Name: Alex Martinez · Nationality: Mexican · Age: 22
+**b** 1 class · 2 What · 3 later · 4 Where · 5 این جای خالی فقط از فایل صوتی معلوم می‌شود (یک شهر یا کشور) · 6 phone
+@ 2 | 15 | Grammar: Wh- and How questions
+gr: eg2b
+ans: **b** 2 How · 3 Who · 4 What · 5 Where · 6 How · 7 What
+@ GB 2B | 96 | Grammar Bank 2B: the exercises (page 95)
+fa: اول جواب را بخوان و ببین درباره‌ی چیست: زمان؟ جا؟ آدم؟ سن؟ بعد کلمه‌ی پرسشی را انتخاب کن.
+ans: **a** 1 When / Where · 2 What · 3 Who / Where · 4 What · 5 Who / How old
+**b** 1 Who is she? · 2 What's your phone number? · 3 Where's room 4? · 4 Is Marta married? · 5 When's your English class? · 6 Is your phone number 4960362? · 7 What's his email? · 8 How old is Pedro?
+**c** 2 Where are you from? · 3 Where's Monterrey? · 4 What's your email? · 5 What's your phone number? · 6 How old are you?
+@ 3 | 16 | Vocabulary: phone numbers and 11–100
+en: Say phone numbers **digit by digit**, in small groups: 0 = *oh*, 44 = *double four*. Then learn 11–19 and 20, 30, 40… For 21–99 use a hyphen: **twenty-one**.
+Watch the spelling: four, four**teen**, but **forty**.
+fa: شماره‌ی تلفن را **رقم به رقم** و در دسته‌های کوچک بگو: 0 = **oh**، 44 = **double four**.
+از ۱۱ تا ۱۹ را حفظ کن؛ بعد ده‌تایی‌ها. عددهای ۲۱ تا ۹۹ خط تیره دارند: **twenty-one**.
+املا: four، fourteen، اما **forty** (بدون u)؛ five ولی **fifteen، fifty**.
+say: eleven, twelve, thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen, twenty, twenty-one, thirty, forty, fifty, sixty, seventy, eighty, ninety, a hundred
+x: My number's oh seven seven, double two, five eight one. = شماره‌ام ۰۷۷ ۲۲ ۵۸۱ است.
+@ 4 | 16 | Pronunciation and listening: 13 or 30?
+en: Listen for the stress: thir**TEEN** (end) but **THIR**ty (start). -teen is long, -ty is short.
+fa: فرق ۱۳ و ۳۰ در **تکیه** است: thir**TEEN** (آخرش محکم و کشیده) و **THIR**ty (اولش محکم). اگر مطمئن نبودی بپرس: Sorry? One three or three oh?
+say: thirteen, thirty, fourteen, forty, fifteen, fifty, sixteen, sixty, seventeen, seventy, eighteen, eighty, nineteen, ninety
+ans: **c** (از متن شنیداری صفحه‌ی ۸۸) What's your address? 2 · What's your email? 4 · How old are you? 3 · What's your phone number? 1
+**d** 1 6 0415 (شماره: 020 7946 0415) · 2 57 · 3 39 · 4 85
+@ 5 | 16 | Writing: a form; personal information
+en: Open page 86 (Writing Bank 1). In a form you don't write sentences, only the information. Use **capital letters** for names, streets and cities.
+**Mr** = a man, **Ms** = a woman, **Mrs** = a married woman. *@* = **at**, *.* = **dot**.
+fa: صفحه‌ی ۸۶ را باز کن (Writing Bank 1). در فرم جمله نمی‌نویسیم؛ فقط اطلاعات. اسم، خیابان و شهر با **حرف بزرگ**.
+**Mr** آقا، **Ms** خانم، **Mrs** خانم متأهل. در ایمیل @ را **at** و نقطه را **dot** می‌گوییم.
+**single** مجرد، **married** متأهل، **divorced** طلاق‌گرفته، **separated** جدا شده.
+x: My email's sara underline nine at mail dot com. = ایمیلم sara_9@mail.com است.
+x: What's your postcode? – It's YO10 5DD. = کد پستی‌ات چیست؟
+ans: سؤال‌های فرم: Address: What's your address? · Age: How old are you? · Email: What's your email? · Postcode: What's your postcode?
+**5b** سؤال‌های صفحه‌ی ۷۹ را با اطلاعات خودت جواب بده و بلند بگو.
+@ 6 | 16 | Listening: students in England (video)
+en: This part needs the course video. If you don't have it, read the sentences and learn the new words; then do the new listening below.
+fa: این قسمت ویدیوی کتاب را لازم دارد. اگر نداری، جمله‌ها را بخوان و لغت‌ها را یاد بگیر: **bedroom** اتاق خواب، **garden** باغچه/حیاط، **the south** جنوب، **canteen** غذاخوری مدرسه. بعد شنیداری تازه‌ی پایین را بزن.
+ans: **c** جواب‌هایی که از معنی معلوم است: 1 south · 2 big · 3 small · 4 computer room / canteen · 5 bedrooms / kitchen / garden
+@w 1 | 13 | Workbook: write the questions
+en: Excellent exercise: you see the answers and write the questions.
+fa: تمرین خیلی خوب: جواب را می‌بینی و باید سؤال را بنویسی. در c سؤال‌ها را درباره‌ی خودت جواب بده.
+ans: **a** 2 When's · 3 Where's · 4 What's · 5 Where are · 6 Where are · 7 How old is · 8 What's · 9 How are
+**b** 2 How do you spell your surname? · 3 Where are you from? · 4 What's your address? · 5 What's your phone number? · 6 What's your email? · 7 How old are you? · 8 Are you married?
+@w 2, 4 | 14 | Workbook: numbers, useful phrases
+fa: عددها را هم با رقم و هم با حروف بنویس. در تمرین ۴ عبارت‌های گفت‌وگو را کامل کن.
+ans: **2a** 2 fifteen · 3 ninety
+**2b** 2 19 · 3 38 · 4 59 · 5 72 · 6 14 · 7 91 · 8 16 · 9 23 · 10 18
+**4** How old is she? · What class is she in? · good-looking · How are you? · I'm fine · This is Kaya. · See you later. · It's in the south of England.
+@o Listening: a new gym card
+ctx: Amir is at a gym in London. The receptionist asks him some questions.
+l: Woman: Hello. What's your name, please? = سلام. اسمتان چیست؟
+l: Amir: Amir Sadeghi. = امیر صادقی.
+l: Woman: How do you spell your surname? = نام خانوادگی‌تان چطور هجی می‌شود؟
+l: Amir: S, A, D, E, G, H, I. = ص، ا، د، ق، ی
+l: Woman: Thank you. How old are you? = ممنون. چند سالتان است؟
+l: Amir: I'm thirty. = سی سال.
+l: Woman: Thirteen? = سیزده؟
+l: Amir: No! Thirty. Three, oh. = نه! سی. سه، صفر.
+l: Woman: Sorry! And what's your address? = ببخشید! و آدرستان؟
+l: Amir: Eighteen Green Street. = خیابان گرین، شماره‌ی هجده.
+l: Woman: What's your phone number? = شماره‌ی تلفنتان؟
+l: Amir: It's oh seven seven, double four, six nine two. = صفر هفت هفت، چهار چهار، شش نه دو.
+l: Woman: Great. Here's your card. See you later! = عالی. این هم کارتتان. می‌بینیمتان!
+q: How old is Amir? ;; *30 / 13 / 18 ;; Thirty. Three, oh.
+q: His address is ___ Green Street. (number) ;; 18|eighteen ;; Eighteen با تکیه‌ی آخر.
+q: His phone number is 077 ___ 692. ;; 44 ;; double four = 44.
+q: The woman says at the end: See you ___! ;; later ;; See you later.
+@o New practice: question words and numbers
+qi: Write the question word or the number, or choose.
+q: ___ is she? – She's my teacher. ;; Who ;; جواب، یک آدم است.
+q: ___ is the concert? – On Friday. ;; When ;; جواب، زمان است.
+q: ___ are you? – Fine, thanks. ;; How ;; احوال‌پرسی.
+q: ___ is he? – He's 25. ;; How old ;; سن.
+q: ___ is room 12? – Over there. ;; Where ;; جا.
+q: ___'s your email? – mina@mail.com. ;; What ;; چیز یا اطلاعات.
+q: 15 = ___ ;; fifteen ;; five → fifteen.
+q: 40 = ___ ;; forty ;; بدون u.
+q: ninety-nine + one = a ___ ;; hundred ;; ۱۰۰.
+q: Which is correct? ;; *I'm 20. / I have 20. / I'm 20 years. ;; I'm 20 یا I'm 20 years old.
+q: Which is correct? ;; *Where is she? / Where's she? / Where she is? ;; اگر he/she/it آخر سؤال باشد is را کوتاه نمی‌کنیم.
+q: She isn't married. She's ___. ;; single|divorced ;; مجرد = single.
+## C | Revise and Check 1 & 2 | مرور فایل ۱ و ۲ | 17
+aims: check the grammar and words of Files 1 and 2 ; find your weak points
+en: This is a check, not a lesson. Do pages 16 and 17 **without looking back**. Then check. For every wrong answer, go back to that lesson.
+fa: این قسمت درس تازه نیست؛ **مرور** است. صفحه‌ی ۱۶ و ۱۷ را بدون نگاه کردن به درس‌ها بزن، بعد جواب‌ها را ببین. هر چه غلط بود، به همان درس برگرد.
+@ Grammar | 17 | Grammar: choose a or b
+fa: ۱۵ سؤال. اگر بیشتر از سه غلط داشتی، گرامر be را در درس‌های 1A تا 2B دوباره بخوان.
+ans: 1 a · 2 b · 3 b · 4 a · 5 b · 6 a · 7 b · 8 a · 9 a · 10 b · 11 a · 12 b · 13 a · 14 b · 15 b
+@ Vocabulary | 17 | Vocabulary check
+fa: ملیت‌ها، عددها، روزها و عبارت‌های کلاس. آخر کار فهرست Words and phrases to learn صفحه‌ی ۱۳۱ (فایل ۱ و ۲) را بلند بخوان.
+ans: **a** 1 Turkish · 2 Switzerland · 3 American · 4 England · 5 Egypt · 6 Japanese
+**b** 1 two · 2 seven · 3 thirteen · 4 twenty-one · 5 Thursday · 6 Sunday
+**c** 1 Open · 2 Sorry / down · 3 know · 4 me / what's / repeat · 5 number / email
+**d** 1 the board · 2 the door · 3 a chair · 4 a pen
+@ Pronunciation | 18 | Pronunciation and the text
+fa: زیر بخشی که محکم گفته می‌شود خط بکش. بعد سه معرفی کوتاه را بخوان و جدول را کامل کن؛ آخر ستون خودت را پر کن.
+ans: **a** 1 tree · 2 phone · 3 fish · 4 shower · 5 house
+**c** 1 Chi**nese** · 2 **fif**ty · 3 fif**teen** · 4 to**mor**row · 5 **Ger**man
+**متن** Mark Davis, 28, American, single, teacher · Bianca Costa, 20, Brazilian, single, student · Jacek Gorski, 40, Polish, married, doctor
+@o New practice: Files 1 and 2 together
+qi: Ten mixed questions. No notes!
+q: ___ you from the United States? – Yes, we are. ;; Are ;; you + are.
+q: My parents are in Rome. ___ on holiday. ;; They're|They are ;; دو نفر = they.
+q: Is Warsaw in Poland? – Yes, ___ ;; *it is. / he is. / it's. ;; شهر = it.
+q: Laura ___ from Italy. She's Spanish. ;; isn't|is not|'s not ;; منفی.
+q: How do you ___ that? – C-H-A-I-R. ;; spell ;; هجی کردن.
+q: 12 = ___ ;; twelve ;; املا: twelve.
+q: He's from Egypt. He's ___. ;; Egyptian ;; ملیت.
+q: ___ old are they? ;; How ;; سن: How old.
+q: Friday, Saturday, ___ ;; Sunday ;; روز بعد.
+q: Which is correct? ;; *Is Tom in your class? / Tom is in your class? / Are Tom in your class? ;; Tom = he → Is.

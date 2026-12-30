@@ -1,0 +1,291 @@
+## m4 | آزمون پیشرفت ۴ · Files 7 & 8
+--G 20
+@ Grammar
+[mc] Choose the correct answer.
+q: Where ___ on holiday? ;; *do they go / they go / are they go ;; Wh + do + فاعل + فعل
+q: How often ___ the gym? ;; *does she go to / she goes to / does she goes to ;; بعد از does شکل ساده
+q: ___ your sister a student? ;; *Is / Does / Do ;; بعدش فعل نیست، صفت یا اسم است: be
+q: That's my boss. Do you know ___? ;; *her / she / hers ;; بعد از فعل: ضمیر مفعولی
+q: Sue and Ali are nice. I like ___. ;; *them / they / their ;; بعد از فعل: ضمیر مفعولی
+q: My birthday's ___ 9th October. ;; *on / in / at ;; تاریخ: on
+q: She can ___ three languages. ;; *speak / speaks / to speak ;; بعد از can شکل ساده
+q: ___ here? – Yes, it's free. ;; *Can I park / Do I can park / Can park I ;; can + فاعل + فعل
+q: They love ___ in the sea. ;; *swimming / swim / swims ;; love + -ing
+q: 'Can you play the guitar?' 'No, I ___.' ;; *can't / don't / am not ;; جواب با همان can
+@ Grammar: write one word
+[gap] Complete the sentences with ONE word.
+q: What ___ your brother do at weekends? ;; does ;; سوم شخص
+q: Tom and I are in the café. Come and have lunch with ___. ;; us ;; Tom and I → us
+q: I don't mind ___ (get) up early. ;; getting ;; mind + -ing؛ دوبل t
+q: You ___ use your phone here. It's a library. ;; can't|cannot ;; ممنوع
+q: ___ do you do in your free time? ;; What ;; چه کار
+@ Vocabulary
+[gap] Write the words.
+q: The month after January is ___. ;; February ;; املا: r بعد از b
+q: 12th = ___ ;; twelfth ;; twelve → twelfth
+q: The opposite of 'pass' an exam is ___. ;; fail ;; رد شدن
+q: Go to the ___ and swim in the sea. ;; beach ;; ساحل
+q: A funny film is a ___. ;; comedy ;; کمدی
+[match] Match the verbs (21–25) with the words (A–F). There is one extra answer.
+opts: A = a photo ; B = the piano ; C = camping ; D = with friends ; E = by card ; F = the radio
+q: go ;; C ;; go camping
+q: take ;; A ;; take a photo
+q: play ;; B ;; play the piano
+q: pay ;; E ;; pay by card
+q: go out ;; D ;; go out with friends
+--L 12
+@ Part 1 · A phone call
+ctx: آوا به باشگاه ورزشی زنگ می‌زند.
+l: Man: Good afternoon, Riverside Sports Centre. = بعدازظهر بخیر، مرکز ورزشی ریورساید.
+l: Ava: Hello. Can I speak to Karen Woods, please? = سلام. می‌توانم با کارِن وودز صحبت کنم؟
+l: Man: I'm sorry, she isn't here today. Can I help you? = متأسفم، امروز نیست. می‌توانم کمکتان کنم؟
+l: Ava: Yes. I'd like some information about swimming lessons for my son. = بله. اطلاعاتی درباره‌ی کلاس شنا برای پسرم می‌خواهم.
+l: Man: How old is he? = چند سالش است؟
+l: Ava: He's seven. = هفت سال.
+l: Man: OK. The lessons for children are on Tuesday and Friday, at four o'clock. = خوب. کلاس بچه‌ها سه‌شنبه و جمعه ساعت چهار است.
+l: Ava: Great. When does the next course start? = عالی. دوره‌ی بعد کی شروع می‌شود؟
+l: Man: On the third of March. = سوم مارس.
+l: Ava: And how much is it? = و چند است؟
+l: Man: It's sixty pounds for ten lessons. = شصت پوند برای ده جلسه.
+l: Ava: Can I pay online? = می‌توانم آنلاین پرداخت کنم؟
+l: Man: Yes, of course you can. = بله، البته.
+[gap] Complete the notes. Write ONE word for each gap.
+q: Lessons in: ___ ;; swimming ;; swimming lessons
+q: Son's age (write the word): ___ ;; seven ;; He's seven.
+q: Days: Tuesday and ___ ;; Friday ;; Tuesday and Friday
+q: The course starts on the third of ___. ;; March ;; third of March
+q: Price: ___ pounds (write the word) ;; sixty ;; sixty نه sixteen
+@ Part 2 · Free time
+ctx: دو همکار درباره‌ی آخر هفته حرف می‌زنند.
+l: Nick: What do you usually do at the weekend, Zara? = زارا، آخر هفته معمولاً چه می‌کنی؟
+l: Zara: On Saturday I clean the house. I hate it! But then I go out with my sister. = شنبه خانه را تمیز می‌کنم. متنفرم ازش! ولی بعدش با خواهرم بیرون می‌روم.
+l: Nick: Do you go to the cinema? = سینما می‌روید؟
+l: Zara: Not often. It's expensive. We like walking by the river. And you? = زیاد نه. گران است. ما پیاده‌روی کنار رودخانه را دوست داریم. تو چی؟
+l: Nick: I love cooking. Every Sunday I make a big lunch for my friends. = من عاشق آشپزی‌ام. هر یکشنبه برای دوستانم ناهار مفصل درست می‌کنم.
+l: Zara: Really? Can you make Indian food? = واقعاً؟ غذای هندی بلدی؟
+l: Nick: No, I can't, but I can make very good pasta. Do you want to come this Sunday? = نه، ولی پاستای خیلی خوبی درست می‌کنم. این یکشنبه می‌خواهی بیایی؟
+l: Zara: Yes, please! Can my sister come too? = بله، حتماً! خواهرم هم می‌تواند بیاید؟
+l: Nick: Of course she can! = البته که می‌تواند!
+[mc] Choose the correct answer.
+q: Zara doesn't like ___. ;; *cleaning / walking / cooking ;; I clean the house. I hate it!
+q: Zara doesn't often go to the cinema because ___. ;; *it's expensive / she works / she doesn't like films ;; It's expensive.
+q: On Sunday Nick usually ___. ;; *cooks for friends / goes for a walk / goes out for lunch ;; I make a big lunch for my friends
+q: Nick can make good ___. ;; *Italian food / Indian food / cakes ;; pasta = غذای ایتالیایی
+q: On Sunday Nick can see ___. ;; *Zara and her sister / only Zara / only her sister ;; Of course she can!
+--R 15
+@ Text 1 · The film club
+p: Every Thursday evening, forty people go to a small room above a bookshop in Norwich. They don't go there to buy books; they go to watch a film.
+p: Peter Lane started the club because he loves old films and hates big cinemas. 'People eat and use their phones there,' he says. 'Here you can't use your phone and you can't talk. But you can bring a cup of tea!'
+p: The films are different every week: a comedy, a western, sometimes a horror film in October. After the film people can stay and talk about it. 'I don't always like the film,' says Julia, a doctor, 'but I love talking to the other people. I come alone, but I never feel alone.'
+p: A ticket costs £3. The club doesn't open in August.
+pfa: هر پنجشنبه عصر چهل نفر به اتاق کوچکی بالای یک کتاب‌فروشی در نوریچ می‌روند. نه برای خرید کتاب، بلکه برای دیدن فیلم.
+pfa: پیتر لِین این کلوب را راه انداخت چون عاشق فیلم‌های قدیمی است و از سینماهای بزرگ متنفر. می‌گوید: «آنجا مردم غذا می‌خورند و با گوشی کار می‌کنند. اینجا نه می‌شود با گوشی کار کرد نه حرف زد. ولی می‌توانی یک فنجان چای بیاوری!»
+pfa: فیلم‌ها هر هفته فرق دارند: کمدی، وسترن، گاهی در اکتبر فیلم ترسناک. بعد از فیلم می‌شود ماند و درباره‌اش حرف زد. جولیا که پزشک است می‌گوید: «همیشه فیلم را دوست ندارم، ولی عاشق حرف زدن با بقیه‌ام. تنها می‌آیم، ولی هیچ‌وقت احساس تنهایی نمی‌کنم.»
+pfa: بلیت ۳ پوند است. کلوب در ماه اوت باز نیست.
+[tf] Write TRUE or FALSE.
+q: The film club is in a big cinema. ;; FALSE ;; a small room above a bookshop
+q: Peter likes old films. ;; TRUE ;; he loves old films
+q: You can drink tea at the club. ;; TRUE ;; you can bring a cup of tea
+q: Julia always likes the films. ;; FALSE ;; I don't always like the film
+q: You can go to the club in August. ;; FALSE ;; doesn't open in August
+[gap] Complete with ONE word from the text.
+q: The club is on ___ evenings. ;; Thursday ;; Every Thursday evening
+q: You can't use your ___ in the club. ;; phone ;; you can't use your phone
+q: Julia is a ___. ;; doctor ;; Julia, a doctor
+@ Text 2 · Signs
+p: **A** · No cash. Cards only.
+p: **B** · Quiet, please! Exam in room 4.
+p: **C** · Free wi-fi for our customers. Ask for the password.
+p: **D** · Beach open 8 a.m. – 7 p.m. No dogs in July and August.
+pfa: **الف** · پول نقد نه. فقط کارت.
+pfa: **ب** · لطفاً ساکت! در اتاق ۴ امتحان است.
+pfa: **ج** · وای‌فای رایگان برای مشتری‌ها. رمز را بپرسید.
+pfa: **د** · ساحل از ۸ صبح تا ۷ عصر باز است. در ژوئیه و اوت سگ ممنوع.
+[match] Match the meanings with the signs (A–D).
+opts: A = sign A ; B = sign B ; C = sign C ; D = sign D
+q: You can use the internet here. ;; C ;; wi-fi
+q: You can't talk loudly here. ;; B ;; Quiet
+q: You can't swim here at nine in the evening. ;; D ;; تا ۷ عصر باز است
+q: You can't pay with coins. ;; A ;; No cash
+--W 20
+@ task
+prompt: **Write a profile.** Write about your free time: what you love, like, don't like and hate doing, and one thing you can do well.\n\nدرباره‌ی وقت آزادت بنویس (love / like / hate + -ing و can).
+model: I'm Sahar. In my free time I love reading and listening to music. I like walking in the mountains, but I don't like running. I hate shopping for clothes! I can cook very well, but I can't sing. My favourite month is April because it isn't too hot.
+note: بعد از love، like و hate فعل -ing؛ بعد از can فعل ساده. این دو را قاطی نکن.
+minw: 35
+mins: 8
+@ task
+prompt: **Write an email to a new English friend.** Tell them about you and your town: what people can do there. Ask three questions (use *do, can, how often* or *who*).\n\nایمیلی به دوست انگلیسی تازه‌ات بنویس و سه سؤال بپرس.
+model: Hi Sophie,\n\nThanks for your email. I live in Isfahan. It's a beautiful city. You can see very old buildings here, and in the evening you can walk by the river. In spring a lot of tourists visit us.\n\nWhat do you do at the weekend? Can you cook? How often do you go to the cinema?\n\nWrite soon!\n\nSahar
+note: ایمیل دوستانه: Hi + اسم، پاراگراف کوتاه، سؤال‌ها، و پایان مثل Write soon! یا Best wishes.
+minw: 45
+mins: 12
+--S 10
+* p1 | Questions about you
+topic: Free time and dates
+ask: When's your birthday?
+ask: What do you like doing at the weekend?
+ask: How often do you watch films?
+ask: Who do you usually go out with?
+ask: Can you swim?
+model: It's on the fourteenth of May. I like going out with my friends. About twice a week. I usually go out with my cousin. Yes, I can, but not very well.
+note: تاریخ را با the … of … بخوان: the fourteenth of May.
+* p2 | One-minute talk
+topic: A film you like
+card: Talk about a film.\n\n- its name and what kind of film it is\n- who is in it\n- what it is about\n- why you like it
+model: I love the film 'Coco'. It's a comedy for children, but adults like it too. It's about a boy called Miguel. He loves playing the guitar, but his family hates music. I like it because the music is fantastic and the end makes me cry.
+note: ضمیرها را درست بیاور: it برای فیلم، he یا she برای شخصیت.
+* p3 | On the phone
+topic: A phone conversation
+ask: Hello? Who's that?
+ask: I'm sorry, Sam isn't here. Can I take a message?
+ask: What's your number?
+ask: OK. Bye!
+model: Hello. This is Sahar. Can I speak to Sam, please? Yes, please. Can he call me this evening? It's 07700 900 111. Thank you. Bye!
+note: پشت تلفن نگو I am Sahar؛ بگو This is Sahar.
+
+## m5 | آزمون پیشرفت ۵ · Files 9 & 10
+--G 20
+@ Grammar
+[mc] Choose the correct answer.
+q: Listen! Somebody ___. ;; *is singing / sings / singing ;; Listen! یعنی همین حالا
+q: ___ TV now? ;; *Are they watching / Do they watching / Are they watch ;; be + فاعل + -ing
+q: I usually ___ to work, but today I'm driving. ;; *walk / 'm walking / walking ;; usually: حال ساده
+q: What ___ at the moment? ;; *are you reading / do you read / you are reading ;; at the moment
+q: ___ a restaurant in the hotel? ;; *Is there / There is / Is it ;; سؤال there is
+q: There ___ four chairs and a table. ;; *are / is / have ;; اولین اسم جمع است
+q: There isn't ___ parking here. ;; *any / some / a ;; منفی: any
+q: We ___ at school yesterday. ;; *weren't / wasn't / aren't ;; we were
+q: Where ___ last night? ;; *were you / was you / you were ;; were + فاعل
+q: I was in Rome ___. ;; *a year ago / ago a year / before a year ;; ago آخر می‌آید
+@ Grammar: write one word
+[gap] Complete the sentences with ONE word.
+q: My parents ___ staying in a hotel this week. ;; are ;; جمع
+q: Look at Ben! He's ___ (run) for the bus. ;; running ;; دوبل n
+q: ___ there any glasses in the kitchen? ;; Are ;; جمع
+q: It ___ very hot yesterday. ;; was ;; it was
+q: Would you like ___ come with us? ;; to ;; would like + to
+@ Vocabulary
+[gap] Write the words.
+q: You wear ___ on your legs. They are blue and strong. ;; jeans ;; جین
+q: You put your head on a ___ in bed. ;; pillow ;; بالش
+q: Take an ___. It's raining. ;; umbrella ;; چتر
+q: A big bag for clothes when you travel is a ___. ;; suitcase ;; چمدان
+q: There's water all around an ___. ;; island ;; s خوانده نمی‌شود
+[match] Match the sentences (21–25) with the answers (A–F). There is one extra answer.
+opts: A = I'd love to. ; B = He's an engineer. ; C = He's making dinner. ; D = Yes, there is. ; E = At my sister's. ; F = No, they weren't.
+q: What does he do? ;; B ;; شغل
+q: What's he doing? ;; C ;; کار همین حالا
+q: Is there a lift? ;; D ;; جواب کوتاه
+q: Where were you on Friday? ;; E ;; مکان
+q: Would you like to go for a coffee? ;; A ;; قبول دعوت
+--L 12
+@ Part 1 · At the hotel desk
+ctx: مهمان تازه‌ای با پذیرش هتل حرف می‌زند.
+l: Receptionist: Here's your key. You're in room 214, on the second floor. = این کلید شماست. اتاق ۲۱۴، طبقه‌ی دوم.
+l: Guest: Thank you. Is there a lift? = ممنون. آسانسور هست؟
+l: Receptionist: Yes, it's over there, next to the gift shop. = بله، آنجاست، کنار فروشگاه هدیه.
+l: Guest: Is there a swimming pool? = استخر هست؟
+l: Receptionist: No, there isn't, I'm sorry. But there's a gym, and there's a beautiful garden. = نه، متأسفم. ولی باشگاه هست و یک باغ زیبا.
+l: Guest: OK. And what time is breakfast? = خوب. صبحانه چه ساعتی است؟
+l: Receptionist: From half past seven to ten o'clock. = از هفت و نیم تا ده.
+l: Guest: Great. Oh, are there any towels in the bathroom? = عالی. راستی در حمام حوله هست؟
+l: Receptionist: Yes, there are. And there's a lamp and a kettle in the room. = بله. و در اتاق آباژور و کتری هم هست.
+l: Guest: What's the wi-fi password, please? = رمز وای‌فای چیست؟
+l: Receptionist: It's 'window', W, I, N, D, O, W, and then nine nine. = window است، دبلیو، آی، اِن، دی، اُ، دبلیو، و بعد نه نه.
+[gap] Complete the notes. Write ONE word for each gap.
+q: The room is on the ___ floor. ;; second ;; on the second floor
+q: The lift is next to the gift ___. ;; shop ;; next to the gift shop
+q: The hotel has a gym and a ___. ;; garden ;; a beautiful garden
+q: Breakfast is from ___ past seven. ;; half ;; half past seven
+q: Wi-fi password: ___99 ;; window ;; هجی شد: W-I-N-D-O-W
+@ Part 2 · Where are you?
+ctx: پل به دوستش جس زنگ می‌زند.
+l: Paul: Hi, Jess! Where are you? What's that noise? = سلام جس! کجایی؟ این صدا چیست؟
+l: Jess: I'm at my brother's house. The children are playing the drums! = خانه‌ی برادرم هستم. بچه‌ها دارند طبل می‌زنند!
+l: Paul: Why are you there? = چرا آنجایی؟
+l: Jess: My brother and his wife are having dinner in a restaurant. It's their anniversary, so I'm looking after the kids. = برادرم و همسرش در رستوران شام می‌خورند. سالگرد ازدواجشان است، پس من مراقب بچه‌ها هستم.
+l: Paul: I phoned you last night, but there was no answer. Were you at work? = دیشب زنگ زدم، ولی جواب ندادی. سر کار بودی؟
+l: Jess: No, I wasn't. I was at the theatre with Mum. = نه. با مامان تئاتر بودم.
+l: Paul: Was it good? = خوب بود؟
+l: Jess: It was very long! Three hours. = خیلی طولانی بود! سه ساعت.
+l: Paul: Listen, would you like to go to a match on Sunday? = ببین، دوست داری یکشنبه به مسابقه برویم؟
+l: Jess: I'm sorry, I can't. I'm working on Sunday. = متأسفم، نمی‌توانم. یکشنبه کار می‌کنم.
+[mc] Choose the correct answer.
+q: Jess is ___. ;; *at her brother's house / in a restaurant / at the theatre ;; I'm at my brother's house.
+q: Her brother is ___ now. ;; *having dinner / playing the drums / working ;; are having dinner in a restaurant
+q: Last night Jess was with her ___. ;; *mother / brother / friend Paul ;; with Mum
+q: The play was ___. ;; *long / short / terrible ;; very long! Three hours.
+q: On Sunday Jess ___. ;; *is working / is going to a match / is free ;; I'm working on Sunday.
+--R 15
+@ Text 1 · A postcard from the lake
+p: Dear Grandma,
+p: I'm writing to you from a small café by a lake in the north of Italy. It's raining, so there aren't any people outside. Oliver is having his second cappuccino and he's reading the newspaper on his phone. I'm wearing two sweaters!
+p: Our hotel is an old castle. There are only twelve rooms. Ours is very big, with a view of the mountains, but there isn't a TV and the wi-fi is terrible. Oliver isn't happy, but I love it!
+p: Yesterday the weather was fantastic. In the morning we were on a boat, and in the afternoon we were on a tiny island with a beautiful garden. There were hundreds of flowers!
+p: We're coming home on Saturday. See you soon. Love, Megan
+pfa: مادربزرگ عزیزم،
+pfa: از کافه‌ی کوچکی کنار دریاچه‌ای در شمال ایتالیا برایت می‌نویسم. باران می‌آید، پس بیرون کسی نیست. الیور دارد کاپوچینوی دومش را می‌خورد و روی گوشی روزنامه می‌خواند. من دو تا پلیور پوشیده‌ام!
+pfa: هتلمان یک قلعه‌ی قدیمی است. فقط دوازده اتاق دارد. اتاق ما خیلی بزرگ است و منظره‌ی کوه دارد، ولی تلویزیون ندارد و وای‌فایش افتضاح است. الیور راضی نیست، ولی من عاشقشم!
+pfa: دیروز هوا فوق‌العاده بود. صبح در قایق بودیم و بعدازظهر در جزیره‌ی کوچکی با باغی زیبا. صدها گل آنجا بود!
+pfa: شنبه برمی‌گردیم. به‌زودی می‌بینمت. با عشق، مگان
+[tf] Write TRUE or FALSE.
+q: Megan is in a café now. ;; TRUE ;; I'm writing to you from a small café
+q: It's warm and sunny today. ;; FALSE ;; It's raining؛ دو پلیور
+q: There's a TV in their room. ;; FALSE ;; there isn't a TV
+q: Oliver loves the hotel. ;; FALSE ;; Oliver isn't happy
+q: They were on an island yesterday morning. ;; FALSE ;; بعدازظهر در جزیره بودند؛ صبح در قایق.
+[gap] Complete with ONE word from the text.
+q: The hotel is an old ___. ;; castle ;; an old castle
+q: There's a view of the ___ from their room. ;; mountains ;; a view of the mountains
+q: They're going home on ___. ;; Saturday ;; We're coming home on Saturday.
+@ Text 2 · Three hotels
+p: **A · Harbour Inn.** Ten simple rooms next to the sea. No restaurant, but there are three good cafés in the same street. Dogs welcome.
+p: **B · The Grand.** 150 rooms in the city centre. There's a spa, a gym and a big swimming pool. Two restaurants. There isn't any parking.
+p: **C · Hill Farm.** Six rooms on a real farm. There are horses and a big garden for children. Breakfast with our eggs! You need a car.
+pfa: **الف · هاربر این.** ده اتاق ساده کنار دریا. رستوران ندارد، ولی در همان خیابان سه کافه‌ی خوب هست. ورود سگ آزاد است.
+pfa: **ب · گرَند.** ۱۵۰ اتاق در مرکز شهر. اسپا، باشگاه و استخر بزرگ دارد. دو رستوران. پارکینگ ندارد.
+pfa: **ج · هیل فارم.** شش اتاق در یک مزرعه‌ی واقعی. اسب دارد و باغ بزرگی برای بچه‌ها. صبحانه با تخم‌مرغ خودمان! ماشین لازم است.
+[match] Which hotel is good for these people? Choose A, B or C.
+opts: A = Harbour Inn ; B = The Grand ; C = Hill Farm
+q: 'We have two small children and they love animals.' ;; C ;; horses, a big garden
+q: 'I love swimming, but I hate the sea.' ;; B ;; a big swimming pool
+q: 'I never go on holiday without my dog.' ;; A ;; Dogs welcome
+q: 'I'm on business and I'd like to have dinner in the hotel.' ;; B ;; Two restaurants
+--W 20
+@ task
+prompt: **Write a message.** You are in a café or a park now. Say where you are, what you are doing, what other people are doing and wearing, and invite a friend.\n\nپیامی از یک کافه یا پارک بنویس و دوستت را دعوت کن.
+model: Hi Neda! I'm sitting in a café near the park. I'm drinking tea and I'm watching the people. A man in a black suit is talking on his phone, and two girls are taking photos. It's a lovely day. Would you like to come? I'm here until six.
+note: برای «همین حالا»: am / is / are + -ing. دعوت: Would you like to come?
+minw: 35
+mins: 8
+@ task
+prompt: **Write about a room or a hotel, and last weekend.** Write what there is and isn't in the room, and where you were last Saturday and Sunday.\n\nیک اتاق را با there is / there are توضیح بده و بنویس آخر هفته‌ی گذشته کجا بودی.
+model: My bedroom is small, but it's nice. There's a bed, a desk and a lamp. There are a lot of books, but there isn't a TV. There are two pictures on the wall.\n\nLast Saturday I was at home because the weather was terrible. On Sunday I was at my grandparents' house. My cousins were there too. It was a lovely day.
+note: there is برای یک چیز، there are برای چند چیز، any در منفی و سؤال. was با I/he/she/it و were با بقیه.
+minw: 45
+mins: 12
+--S 10
+* p1 | Questions about you
+topic: Now, clothes and yesterday
+ask: What are you wearing today?
+ask: What are you doing at the moment?
+ask: What clothes do you usually wear to work or school?
+ask: Where were you yesterday evening?
+ask: Is there a park near your home?
+model: I'm wearing jeans and a white T-shirt. I'm practising my English. I usually wear black trousers and a shirt. I was at home with my family. Yes, there is. It's very big.
+note: today و at the moment با حال استمراری؛ usually با حال ساده.
+* p2 | One-minute talk
+topic: A hotel or a home I like
+card: Talk about a place.\n\n- where it is\n- what there is in it\n- what there isn't\n- when you were there
+model: I like a small hotel in Kashan. It's an old house in the city centre. There's a beautiful garden and there are only ten rooms. There isn't a swimming pool, but there's a very good restaurant. I was there with my sister two years ago. It was fantastic.
+note: ago بعد از مدت: two years ago.
+* p3 | An invitation
+topic: Invite and answer
+ask: Hi! Would you like to come to a concert on Friday?
+ask: Oh, what about Saturday?
+ask: Great! Where and what time?
+ask: See you there!
+model: I'm sorry, I can't. I'm working on Friday. Yes, I'd love to. Let's meet at the station at seven. OK, see you on Saturday!
+note: رد مؤدبانه: I'm sorry, I can't + دلیل. قبول: I'd love to.
+

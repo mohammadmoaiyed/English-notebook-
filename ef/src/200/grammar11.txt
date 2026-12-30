@@ -1,0 +1,71 @@
+## eg11a | File 11 | Past simple: regular verbs | 11A, Grammar Bank page 112
+en: Use the past simple for **finished actions**. It's the same for all persons.
+
+| + | − | ? | short answers |
+|---|---|---|---|
+| I / she / they work**ed** | I / she / they **didn't work** | **Did** you / she / they **work**? | Yes, I did. / No, I didn't. |
+
+| spelling | |
+|---|---|
+| most verbs | finish → finish**ed** |
+| -e | live → live**d** |
+| consonant + y | study → stud**ied** |
+| one vowel + one consonant | stop → sto**pped** |
+
+fa: برای کارهای تمام‌شده‌ی گذشته. همه‌ی فاعل‌ها یکسان: he **worked** (بدون s).
+
+- مثبت: فعل + **ed**
+- منفی: **didn't** + فعل **ساده**: I didn't **work** (نه didn't worked)
+- سؤال: **Did** + فاعل + فعل **ساده**: Did you **work**?
+
+پس نشانه‌ی گذشته فقط **یک بار** می‌آید: یا ed یا did.
+تلفظ: بعد از t و d «اید» /ɪd/ (wanted)؛ وگرنه فقط /t/ یا /d/ (worked, played).
+x: We **watched** a film last night. = دیشب فیلم دیدیم.
+x: He **didn't phone** me. = به من زنگ نزد.
+x: **Did** they **arrive** late? – Yes, they **did**. = دیر رسیدند؟ – بله.
+x: Where **did** you **park** the car? = ماشین را کجا پارک کردی؟
+x: She **studied** art in Shiraz. = در شیراز هنر خواند.
+qi: Write the past simple or choose.
+q: They ___ to music all evening. (listen) ;; listened ;; + ed.
+q: The baby ___ all night. (cry) ;; cried ;; y → ied.
+q: We ___ to Isfahan by train. (travel) ;; travelled|traveled ;; بریتانیایی دو l.
+q: She ___ the door. (close) ;; closed ;; + d.
+q: I ___ English at school. (not study) ;; didn't study|did not study ;; didn't + ساده.
+q: ___ he like the present? ;; Did ;; سؤال.
+q: Did she call you? – No, she ___. ;; didn't|did not ;; جواب کوتاه.
+q: What time did they ___? (arrive) ;; arrive ;; بعد از did فعل ساده.
+q: Choose the correct sentence. ;; *He didn't want it. / He didn't wanted it. / He not wanted it. ;; نشانه‌ی گذشته یک بار.
+q: Choose the correct question. ;; *Did you watch it? / Did you watched it? / Watched you it? ;; Did + فعل ساده.
+## eg11b | File 11 | Past simple irregular: got, went, had, did | 11B, Grammar Bank page 112
+en: | infinitive | past + | − and ? |
+|---|---|---|
+| get | **got** | didn't get / Did you get? |
+| go | **went** | didn't go / Did you go? |
+| have | **had** | didn't have / Did you have? |
+| do | **did** | didn't do / Did you do? |
+
+Question order: **QuASI** – *What time **did you get up**?*
+fa: فقط شکل **مثبت** بی‌قاعده است؛ در منفی و سؤال باز فعل ساده می‌آید: I **went** → I didn't **go** → Did you **go**?
+
+**did** دو نقش دارد:
+
+- فعل کمکی: **Did** you go? · I **didn't** go.
+- فعل اصلی (گذشته‌ی do): I **did** my homework.
+
+با هم: What **did** you **do**? چه کار کردی؟ · I **didn't do** the housework.
+x: I **got** home at ten. = ساعت ده رسیدم خانه.
+x: We **went** to the beach on Friday. = جمعه رفتیم ساحل.
+x: She **had** a shower. = دوش گرفت.
+x: They **didn't do** their homework. = تکلیفشان را انجام ندادند.
+x: What **did** you **have** for lunch? = ناهار چه خوردی؟
+qi: Write one or two words, or choose.
+q: He ___ to work by car yesterday. (go) ;; went ;; بی‌قاعده.
+q: I ___ a headache last night. (have) ;; had ;; بی‌قاعده.
+q: We ___ yoga this morning. (do) ;; did ;; بی‌قاعده.
+q: She ___ up at five. (get) ;; got ;; بی‌قاعده.
+q: I ___ to school today. (not go) ;; didn't go|did not go ;; didn't + go.
+q: What time did he ___ home? (get) ;; get ;; بعد از did ساده.
+q: ___ you do the housework? ;; Did ;; سؤال.
+q: What did you ___ for dinner? (have) ;; have ;; بعد از did ساده.
+q: Choose the correct sentence. ;; *I did my homework. / I maked my homework. / I made my homework. ;; do homework.
+q: Choose the correct question. ;; *Where did you go? / Where you went? / Where did you went? ;; QuASI.
