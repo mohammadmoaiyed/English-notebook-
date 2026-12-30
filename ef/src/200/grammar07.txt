@@ -1,0 +1,65 @@
+## eg7a | File 7 | Word order in questions: be and present simple | 7A, Grammar Bank page 104
+en: **1 Questions with be**: (question word) + **be** + subject
+
+*Are you tired? · Where is the bank? · How old are they?*
+**2 Questions with other verbs**: (question word) + **do/does** + subject + infinitive = **QuASI**
+
+*Do you go out? · Where do you go? · What music does she like?*
+Prepositions stay at the end: *Who do you live **with**? What do you listen **to**?*
+fa: اول بپرس: جمله **فعل اصلی** دارد؟
+
+- **ندارد** (صفت، اسم، جا): be را قبل از فاعل بگذار: **Is he** tired? Where **are they**?
+- **دارد** (go, like, work…): فرمول **QuASI**: کلمه‌ی پرسشی + **do / does** + فاعل + فعل ساده: Where **does he work**?
+
+دو اشتباه رایج: Where he works? (بدون does) و Where is he work? (قاطی کردن be و do). هر دو غلط‌اند.
+حرف اضافه آخر سؤال می‌ماند: «با کی زندگی می‌کنی؟» = Who do you live **with**?
+x: **Is** your mother at home? = مادرت خانه است؟
+x: What time **does** the bank **open**? = بانک کی باز می‌شود؟
+x: Who **do** you **play** tennis **with**? = با کی تنیس بازی می‌کنی؟
+x: Why **are** they late? = چرا دیر کرده‌اند؟
+x: How **does** he **go** to work? = چطور سر کار می‌رود؟
+qi: Write is, are, do or does, make a question, or choose.
+q: ___ you like cooking? ;; Do ;; like فعل است.
+q: ___ you good at cooking? ;; Are ;; good صفت است.
+q: What time ___ the train leave? ;; does ;; train = it.
+q: Where ___ my glasses? ;; are ;; فعل اصلی ندارد؛ جمع.
+q: How old ___ your son? ;; is|'s ;; سن با be.
+q: ___ your parents work? ;; Do ;; parents = they.
+q: Put in order: does / Nina / where / live / ? ;; Where does Nina live?|Where does Nina live ;; QuASI.
+q: Put in order: late / why / you / are / ? ;; Why are you late?|Why are you late ;; be قبل از فاعل.
+q: Choose the correct question. ;; *What does he do? / What he does? / What is he do? ;; does + فعل ساده.
+q: Choose the correct question. ;; *Who does she live with? / With who she lives? / Who she lives with? ;; with آخر جمله.
+## eg7b | File 7 | Imperatives; me, him, her… | 7B, Grammar Bank page 104
+en: **Imperatives** (orders, instructions): the infinitive, no subject. Negative: **Don't** + infinitive.
+
+*Open the door. · Don't worry. · Be quiet. · Don't be late.* Add **please** to be polite.
+
+| subject | I | you | he | she | it | we | they |
+|---|---|---|---|---|---|---|---|
+| object | **me** | **you** | **him** | **her** | **it** | **us** | **them** |
+
+Use the object form **after a verb or a preposition**: *I love **her**. Listen to **me**.*
+fa: **فعل امری**: فقط فعل ساده، بدون فاعل: **Sit** down. منفی: **Don't** sit here. برای be: **Be** quiet. **Don't be** late. برای ادب **please** اضافه کن.
+
+**ضمیر مفعولی** بعد از فعل یا حرف اضافه می‌آید (مرا، تو را، او را…):
+
+- I → **me** · you → **you** · he → **him** · she → **her** · it → **it** · we → **us** · they → **them**
+
+قبل از فعل: **He** loves… · بعد از فعل: …loves **him**.
+در فارسی مفعول را حذف می‌کنیم: «دوست دارم»؛ در انگلیسی نه: I like **it**.
+x: **Don't open** the window. It's cold. = پنجره را باز نکن. سرد است.
+x: **Be** careful! = مواظب باش!
+x: I don't know **him**. = او را نمی‌شناسم.
+x: Can you help **us**, please? = می‌شود کمکمان کنید؟
+x: This is a great song. I love **it**. = آهنگ محشری است. عاشقشم.
+qi: Write one word or choose.
+q: ___ to me! This is important. ;; Listen ;; امری.
+q: ___ worry. It's OK. ;; Don't|Do not ;; امری منفی.
+q: ___ quiet, please. This is a library. ;; Be ;; امرِ be.
+q: My brother is here. Can you see ___? ;; him ;; او را (مرد).
+q: Those are nice photos. Look at ___. ;; them ;; جمع.
+q: Kate's my friend. I like ___ a lot. ;; her ;; او را (زن).
+q: We're at the station. Please wait for ___. ;; us ;; ما.
+q: Choose the correct sentence. ;; *I like it. / I like. / I like he. ;; like مفعول می‌خواهد.
+q: Choose the correct sentence. ;; *They love her. / They love she. / Them love her. ;; فاعلی قبل، مفعولی بعد.
+q: Choose the correct sentence. ;; *Don't be late. / Don't late. / Not be late. ;; Don't be + صفت.

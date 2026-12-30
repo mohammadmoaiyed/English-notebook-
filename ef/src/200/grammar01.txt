@@ -1,0 +1,73 @@
+## eg1a | File 1 | be: I and you (+, −, ?) | 1A, Grammar Bank page 92
+en: **be** is the most important verb in English. With *I* it is **am**; with *you* it is **are**. When we speak, we use short forms (contractions).
+
+| | full form | short form |
+|---|---|---|
+| + | I am / You are | **I'm** / **You're** |
+| − | I am not / You are not | **I'm not** / **You aren't** |
+| ? | **Am I** …? / **Are you** …? | – |
+| short answer | Yes, I am. / Yes, you are. | No, I'm not. / No, you aren't. |
+
+**Question = verb first**: *You are Tom.* → ***Are you** Tom?*
+In a positive short answer, use the full form: *Yes, I am.* (not ~~Yes, I'm~~)
+fa: **be** (بودن) مهم‌ترین فعل انگلیسی است. با I می‌شود **am** و با you می‌شود **are**. در حرف زدن شکل کوتاه را می‌گوییم: **I'm**، **You're**.
+
+- مثبت: I'm Ali. You're late.
+- منفی: **not** اضافه کن: I'm **not** Ali. You **aren't** late.
+- سؤال: جای فعل و فاعل عوض می‌شود: **Are you** Ali?
+- جواب کوتاه: Yes, I am. / No, I'm not.
+
+سه نکته: ۱) I همیشه بزرگ نوشته می‌شود. ۲) فاعل را حذف نکن: نگو Am Ali؛ بگو **I'm** Ali. ۳) you هم «تو» است هم «شما»، و فعلش همیشه are است.
+x: **I'm** a student. = من دانشجو هستم.
+x: **You're** in my class. = تو در کلاس منی.
+x: **I'm not** from London. = من اهل لندن نیستم.
+x: **You aren't** late. = تو دیر نکرده‌ای.
+x: **Are you** OK? – Yes, I am. = خوبی؟ – بله.
+x: **Am I** in room six? – No, you aren't. = من در اتاق شش هستم؟ – نه، نیستید.
+qi: Write the correct form of be (short form if possible) or choose.
+q: Hi. I ___ Parisa. ;; 'm|am ;; I + am.
+q: You ___ my teacher. ;; 're|are ;; you + are.
+q: I ___ a doctor. I'm a nurse. ;; 'm not|am not ;; جمله‌ی دوم نشان می‌دهد جمله‌ی اول منفی است.
+q: ___ I in the right class? – Yes, you are. ;; Am ;; سؤال با I: Am I.
+q: ___ you tired? – No, I'm not. ;; Are ;; سؤال با you: Are you.
+q: Make a question: You're from Rome. ;; Are you from Rome?|Are you from Rome ;; فعل اول می‌آید.
+q: Make it negative: I'm in room 9. ;; I'm not in room 9.|I am not in room 9. ;; not بعد از am.
+q: Choose the correct sentence. ;; *I'm Neda. / Am Neda. / I Neda. ;; هم فاعل و هم فعل لازم است.
+q: Are you a student? – ___ ;; *Yes, I am. / Yes, I'm. / Yes, you are. ;; جواب کوتاه مثبت با شکل کامل.
+q: You ___ Mark. You're Mike! ;; aren't|are not|'re not ;; منفی you are.
+## eg1b | File 1 | be: he, she, it | 1B, Grammar Bank page 92
+en: With **he, she, it** the verb is **is**.
+
+| | he | she | it |
+|---|---|---|---|
+| + | He**'s** | She**'s** | It**'s** |
+| − | He **isn't** | She **isn't** | It **isn't** |
+| ? | **Is he** …? | **Is she** …? | **Is it** …? |
+
+**he** = a man, **she** = a woman, **it** = a thing, a city, a country, an animal, the weather.
+Questions with *where* and *what*: **Where's he from? What's your name?** The word *from* goes at the end.
+fa: با **he** (او، مرد)، **she** (او، زن) و **it** (آن، برای چیز، شهر، کشور) فعل **is** می‌آید و کوتاهش **'s** است.
+
+- مثبت: He's from Italy.
+- منفی: She **isn't** from Italy.
+- سؤال: **Is** it from China?
+- جواب کوتاه: Yes, he is. / No, he isn't.
+
+فارسی‌زبان‌ها زیاد he و she را جابه‌جا می‌گویند، چون ما فقط «او» داریم. هر بار اول ببین زن است یا مرد.
+در سؤال **from** آخر جمله می‌ماند: Where's she **from**?
+x: **He's** from Nigeria. = او (مرد) اهل نیجریه است.
+x: **She isn't** a singer. = او (زن) خواننده نیست.
+x: **It's** a nice city. = شهر قشنگی است.
+x: **Is she** from France? – Yes, **she is**. = او اهل فرانسه است؟ – بله.
+x: **Where's** your phone? – **It's** in my bag. = گوشی‌ات کجاست؟ – در کیفم است.
+qi: Write one or two words, or choose.
+q: Anna isn't here. ___ in Paris. ;; She's|She is ;; Anna = she.
+q: Where's Milan? – ___ in Italy. ;; It's|It is ;; شهر = it.
+q: My teacher is John. ___ from London. ;; He's|He is ;; John = he.
+q: ___ he your friend? – Yes, he is. ;; Is ;; سؤال با he.
+q: Is she Spanish? – No, she ___. ;; isn't|is not ;; جواب کوتاه منفی.
+q: It ___ from China. It's from Japan. ;; isn't|is not|'s not ;; جمله‌ی دوم جواب درست را می‌گوید.
+q: Make a question: She's from Egypt. ;; Is she from Egypt?|Is she from Egypt ;; is اول می‌آید.
+q: Choose the correct question. ;; *Where's he from? / Where he's from? / From where he is? ;; Where + is + he + from.
+q: My name ___ Sam and I ___ from Leeds. ;; *is, am / am, is / are, am ;; my name = it → is؛ I → am.
+q: Is Tokyo in Japan? – ___ ;; *Yes, it is. / Yes, it's. / Yes, he is. ;; شهر = it، شکل کامل.

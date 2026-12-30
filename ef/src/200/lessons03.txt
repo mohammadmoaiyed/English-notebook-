@@ -1,0 +1,223 @@
+# 3 | Things, souvenirs, prices | وسیله‌ها، سوغاتی، قیمت
+## A | 3A Where's my phone? | وسیله‌های کوچک؛ مفرد و جمع | 19
+aims: name the things in your bag ; use a / an ; make plurals (-s, -es, -ies) ; ask What is it? / What are they?
+en: Open your bag! Today you learn the names of the things in it. One thing needs **a** or **an**; two things need **-s**.
+fa: کیفت را باز کن! امروز اسم وسیله‌های داخلش را یاد می‌گیری. یک چیز **a** یا **an** می‌خواهد؛ چند چیز **-s**.
+@ 1 | 19 | Vocabulary: small things
+en: Page 119 has 17 small things. Notice: **ph** is /f/ (*phone, photo*). **Glasses** and **sunglasses** are always plural: *My glasses **are** here.*
+fa: در صفحه‌ی ۱۱۹، ۱۷ وسیله‌ی کوچک هست. دقت کن: **ph** صدای «ف» می‌دهد: phone، photo. **glasses** (عینک) همیشه جمع است: My glasses **are** here.
+**wallet** کیف پول (معمولاً مردانه)، **purse** کیف پول زنانه، **bag** کیف یا ساک.
+say: a mobile phone, a watch, a tablet, a bag, a wallet, a purse, a pencil, a notebook, glasses, a photo, an ID card, a passport, a camera, a bank card, a charger, a key, an umbrella
+@ 2 | 19 | Grammar: singular and plural, a / an
+gr: eg3a
+ans: **a–b** ترتیب درست (از ۱ تا ۸): keys · mobile phones · pens and pencils · glasses and sunglasses · phone chargers · bank cards · umbrellas · wallets and purses
+**c** What is it? It's **a** … / What are they? They're …**s**
+@ GB 3A | 98 | Grammar Bank 3A: the exercises (page 97)
+fa: مفرد را جمع و جمع را مفرد کن. حواست به watch (es) و dictionary / city (ies) باشد.
+ans: **a** 1 It's a phone. · 2 They're watches. · 3 It's an umbrella. · 4 They're dictionaries. · 5 They're keys. · 6 They're cities. · 7 It's an email. · 8 They're passports. · 9 It's a tablet.
+**b** 1 What are they? They're books. · 2 What is it? It's a bag. · 3 What are they? They're glasses. · 4 What is it? It's a charger. · 5 What is it? It's an ID card.
+@ 3 | 19 | Pronunciation: plural endings /z/, /s/, /ɪz/
+en: Three sounds for one letter:
+- **/s/** after p, t, k, f: *books, laptops, wallets*
+- **/z/** after all other sounds: *keys, bags, phones, pens*
+- **/ɪz/** (an extra syllable) after s, z, sh, ch, x: *watch-es, glass-es, purs-es*
+fa: یک حرف s ولی سه صدا:
+- **/s/** بعد از p، t، k، f: books، laptops، wallets
+- **/z/** بعد از بقیه‌ی صداها: keys، bags، phones
+- **/ɪz/** یک بخش اضافه، بعد از صداهای س، ز، ش، چ: watches، glasses، purses
+اگر /s/ و /z/ را اشتباه بگویی می‌فهمند؛ ولی بخش اضافه‌ی **/ɪz/** را حتماً بگو: watch-**iz**.
+say: books, coats, passports, tablets, bags, keys, pens, phones, watches, glasses, pieces, purses
+@ 4 | 20 | Listening and speaking: five situations
+en: First look at the photos and say where the people are (an airport, a hotel, a theatre…). Then listen or read page 88.
+fa: اول عکس‌ها را ببین و بگو کجا هستند (فرودگاه، هتل، تئاتر…). متن شنیداری در صفحه‌ی ۸۸ کتاب است.
+**In my bag, I have…** یعنی «در کیفم … دارم». **Here you are** وقتی چیزی را به کسی می‌دهی: «بفرمایید».
+x: What's in your bag? – I have my keys, a pen and an umbrella. = در کیفت چیست؟ – کلیدهایم، یک خودکار و یک چتر دارم.
+x: Can I see your ID card, please? – Here you are. = می‌شود کارت شناسایی‌تان را ببینم؟ – بفرمایید.
+ans: **a** A 2 · B 1 · C 4 · D 5 · E 3
+**b** 1 laptop · 2 passport · 3 bank card · 4 (mobile) phone · 5 key
+@w 1, 2 | 15 | Workbook: small things, a or an, plurals
+fa: ۱۶ وسیله و بعد a / an و جمع. برای an به **صدا** گوش کن، نه به حرف.
+ans: **1** 2 tablet · 3 photo · 4 phone · 5 passport · 6 umbrella · 7 bag · 8 wallet · 9 pencil · 10 bank card · 11 camera · 12 notebook · 13 glasses · 14 charger · 15 ID card · 16 key
+**2a** 3 a · 4 a · 5 an · 6 a · 7 a · 8 a · 9 an · 10 a · 11 a
+**2b** 2 umbrellas · 3 books · 4 watches · 5 emails · 6 countries · 7 cities · 8 keys · 9 addresses · 10 laptops · 11 bank cards
+@w 2c, 3, 4 | 16 | Workbook: questions and answers, /ɪz/, phrases
+fa: برای هر عکس هم سؤال بنویس هم جواب: یک چیز: What is it? چند چیز: What are they?
+ans: **2c** 2 What are they? They're keys. · 3 What is it? It's a photo. · 4 What are they? They're pens. · 5 What is it? It's an ID card. · 6 What is it? It's a door. · 7 What is it? It's a table. · 8 What are they? They're coats.
+**3b** pieces · classes · glasses
+**4** 2 Where are my glasses · 3 What's in your bag · 4 What are they
+@o Listening: lost at the airport
+ctx: A woman asks for help at the lost property desk.
+l: Woman: Excuse me. Is my bag here? It's a small bag. = ببخشید. کیف من اینجاست؟ یک کیف کوچک است.
+l: Man: OK. What's in your bag? = باشه. در کیفتان چیست؟
+l: Woman: I have a camera, two notebooks and my glasses. = یک دوربین، دو دفترچه و عینکم.
+l: Man: Is your passport in the bag? = پاسپورتتان در کیف است؟
+l: Woman: No, it isn't. My passport's here. = نه. پاسپورتم اینجاست.
+l: Man: And your phone? = و گوشی‌تان؟
+l: Woman: My phone's here, but the charger's in the bag. = گوشی‌ام اینجاست، ولی شارژرش در کیف است.
+l: Man: OK, just a minute. Is this your bag? = باشه، یک لحظه. این کیف شماست؟
+l: Woman: Yes, it is! Thank you very much! = بله! خیلی ممنون!
+q: How many notebooks are in the bag? ;; two|2 ;; two notebooks.
+q: What isn't in the bag? ;; *the passport / the camera / the charger ;; My passport's here.
+q: The bag is… ;; *small / big / new ;; a small bag.
+q: The phone ___ is in the bag. ;; charger ;; the charger's in the bag.
+@o New practice: a / an and plurals
+qi: Write or choose the correct word.
+q: It's ___ umbrella. ;; an ;; umbrella با صدای صدادار شروع می‌شود.
+q: It's ___ key. ;; a ;; key با /k/ شروع می‌شود.
+q: It's ___ ID card. ;; an ;; ID = آی‌دی، با صدای صدادار.
+q: one watch, three ___ ;; watches ;; بعد از ch: es.
+q: one city, two ___ ;; cities ;; بی‌صدا + y → ies.
+q: one day, seven ___ ;; days ;; صدادار + y → فقط s.
+q: one class, four ___ ;; classes ;; بعد از ss: es.
+q: What are they? – ___ pencils. ;; They're|They are ;; جمع = they.
+q: What ___ it? – It's a photo. ;; is|'s ;; What is it?
+q: Where ___ my glasses? ;; are ;; glasses جمع است.
+q: Which word has /ɪz/ at the end? ;; *purses / pens / tablets ;; purs-es.
+q: Which is correct? ;; *They're phones. / They're a phones. / It's phones. ;; با جمع a نمی‌آید.
+## B | 3B Souvenirs | این، آن، این‌ها، آن‌ها؛ خرید سوغاتی | 21
+aims: say souvenirs ; use this, that, these, those ; ask How much is it? / How much are they?
+en: You are at a souvenir stall. Point to things and ask the price.
+fa: جلوی یک دکه‌ی سوغاتی هستی. به چیزها اشاره کن و قیمت را بپرس.
+@ 1 | 21 | Vocabulary: souvenirs
+en: Eight typical souvenirs. *A football scarf* and *a football shirt* have the team's colours.
+fa: هشت سوغاتی معروف: **cap** کلاه نقاب‌دار، **scarf** شال‌گردن، **football shirt** پیراهن تیم، **key ring** جاکلیدی، **mug** لیوان دسته‌دار، **plate** بشقاب، **T-shirt** تی‌شرت، **teddy** خرس عروسکی.
+درباره‌ی سوغاتی شهر خودت هم فکر کن: *gaz from Isfahan, saffron from Mashhad*.
+say: a cap, a football scarf, a football shirt, a key ring, a mug, a plate, a T-shirt, a teddy
+@ 2 | 22 | Listening: at the souvenir stall
+en: Singular: **How much is** it / this mug? Plural: **How much are** they / these key rings? The answer: **It's £5. They're £5.**
+fa: مفرد: How much **is** this mug? جمع: How much **are** these key rings? جواب: **It's** five pounds. / **They're** five pounds.
+x: How much is this plate? – It's twelve pounds. = این بشقاب چند است؟ – دوازده پوند.
+x: How much are those caps? – They're eight pounds. = آن کلاه‌ها چندند؟ – هشت پوند.
+ans: **a** عددها فقط در فایل صوتی کتاب گفته می‌شود؛ با قیمت دلخواه خودت تمرین کن.
+**c** یک پیراهن آرسنال (football shirt) و یک T-shirt (متن در صفحه‌ی ۸۸)
+@ 3 | 22 | Grammar: this, that, these, those
+gr: eg3b
+ans: **a** here (نزدیک): this / these · there (دور): that / those
+@ GB 3B | 98 | Grammar Bank 3B: the exercises (page 97)
+fa: دو سؤال از خودت بپرس: **یکی است یا چندتا؟** و **نزدیک است یا دور؟**
+ans: **a** 1 those · 2 These · 3 that · 4 those · 5 that
+**b** 1 It's · 2 these · 3 They're · 4 those · 5 they are · 6 this · 7 's that · 8 It's
+@ 4 | 22 | Pronunciation: /ð/ and sentence rhythm
+en: **/ð/**: put your tongue between your teeth and use your voice: *this, that, these, those, the, they, mother*. It isn't /d/ or /z/.
+Rhythm: say the important words strongly: How **MUCH** is this **MUG**? It's **FIVE POUNDS**.
+fa: **/ð/** در فارسی نیست: نوک زبان را بین دندان‌ها بگذار و با صدا بگو: this، that. نه «دیس» و نه «زیس».
+فرق **this** /ðɪs/ (کوتاه) و **these** /ðiːz/ (کشیده) را بشنو.
+ریتم: کلمه‌های مهم محکم، بقیه سریع: How **MUCH** is this **MUG**?
+say: this, that, these, those, the, they, mother, brother
+x: How much are these scarves? = این شال‌گردن‌ها چندند؟
+@ 4d | 80 | Communication: How much are these watches? (page 79)
+en: Play both people. Near you: this / these. Not near you: that / those.
+fa: دو نقش را خودت بازی کن. چیزهایی که نزدیکِ توست this / these و دورترها that / those. نقش فروشنده صفحه‌ی ۸۳ است.
+x: How much are those glasses over there? – They're thirty pounds. = آن عینک آن طرف چند است؟ – سی پوند.
+@w 1, 2a | 17 | Workbook: souvenirs, word order
+fa: اسم سوغاتی‌ها را بنویس، بعد با کلمه‌های به‌هم‌ریخته جمله و سؤال بساز. در سؤال، فعل قبل از this / that می‌آید.
+ans: **1** 2 key ring · 3 plate · 4 teddy · 5 mug · 6 scarf · 7 T-shirt · 8 football shirt
+**2a** 2 What is that? · 3 This isn't your book. · 4 Those are my plates. · 5 Are those your keys? · 6 These aren't my photos. · 7 Is that your friend? · 8 Where is this from?
+**2b** 2 this / that (فروشنده لباس را در دست دارد: that از نگاه مشتری) · 3 Those
+@w 2b, 4 | 18 | Workbook: this or these, useful phrases
+fa: در c سوغاتی‌های کشور خودمان را بنویس و قیمت بگذار؛ مثلاً: They're plates from Isfahan. They're €20.
+ans: **2b** 4 these · 5 That's · 6 به عکس نگاه کن: یک چیز یا چند چیز، دور یا نزدیک · 7 this / that · 8 these / those (دور یا نزدیک بودن را از عکس ببین)
+**4** 2 Is this your phone? / You're welcome. · 3 over there / here · 4 How much is this (that) mug?
+@o Listening: souvenirs in Edinburgh
+ctx: Shirin buys souvenirs for her family. Listen for the prices.
+l: Shirin: Excuse me. How much are these mugs? = ببخشید. این لیوان‌ها چندند؟
+l: Man: They're nine pounds. = نه پوند.
+l: Shirin: And that scarf over there? = و آن شال‌گردن آن طرف؟
+l: Man: This green scarf? It's thirty pounds. = این شال سبز؟ سی پوند.
+l: Shirin: Oh! That's very expensive. And what are those? = اوه! خیلی گران است. و آن‌ها چه هستند؟
+l: Man: They're key rings. They're four pounds fifty. = جاکلیدی‌اند. چهار پوند و پنجاه پنی.
+l: Shirin: OK. Two key rings and one mug, please. = باشه. دو جاکلیدی و یک لیوان، لطفاً.
+l: Man: That's eighteen pounds. = می‌شود هجده پوند.
+l: Shirin: Here you are. = بفرمایید.
+l: Man: Thank you. Have a nice day! = ممنون. روز خوبی داشته باشید!
+q: How much is one mug? £… ;; 9|nine|£9 ;; They're nine pounds.
+q: The scarf is… ;; *£30 / £13 / £40 ;; thirty: تکیه‌ی اول.
+q: What does she buy? ;; *two key rings and a mug / two mugs and a key ring / a scarf and a mug ;; Two key rings and one mug.
+q: 9 + 4.50 + 4.50 = £… ;; 18|eighteen|£18 ;; That's eighteen pounds.
+@o New practice: this, that, these, those
+qi: Choose or write the correct word.
+q: (one thing, here) ___ is my key. ;; This ;; یکی و نزدیک.
+q: (two things, there) ___ are my glasses. ;; Those ;; جمع و دور.
+q: (three things, here) How much are ___ caps? ;; these ;; جمع و نزدیک.
+q: (one thing, there) What's ___? ;; that ;; یکی و دور.
+q: How much ___ this T-shirt? ;; is ;; مفرد.
+q: How much ___ those plates? ;; are ;; جمع.
+q: What are these? – ___ key rings. ;; They're|They are ;; جواب به these/those با they.
+q: What's that? – ___ a teddy. ;; It's|It is ;; جواب به this/that با it.
+q: Mum, ___ is my friend Dan. ;; *this / these / it ;; برای معرفی کردن: This is…
+q: Which sound is in 'this' and 'mother'? ;; */ð/ / /d/ / /z/ ;; زبان بین دندان‌ها.
+q: Thank you! – You're ___. ;; welcome ;; خواهش می‌کنم.
+## P | Practical English 2: buying lunch | قیمت‌ها و خرید ناهار | 23
+aims: say and understand prices in £, €, $ ; order food and a drink ; ask How much is it?
+en: Prices first, then lunch. After this lesson you can buy something in any café.
+fa: اول قیمت‌ها، بعد ناهار. بعد از این درس می‌توانی در هر کافه‌ای خرید کنی.
+@ 1 | 23 | Understanding prices
+en: £5.35 = *five pounds thirty-five*. €3.20 = *three euros twenty*. $0.25 = *twenty-five cents*. 60p = *sixty pence* or *sixty p*.
+Say the money word **in the middle**, and we don't say 'and'.
+fa: £5.35 را می‌گوییم **five pounds thirty-five**. اسم پول **وسط** می‌آید، نه آخر.
+- £ **pound(s)** و پول خردش **pence** یا **p**
+- € **euro(s)** و پول خردش **cent(s)**
+- $ **dollar(s)** و پول خردش **cent(s)**
+علامت را قبل از عدد می‌نویسیم ولی بعد از عدد می‌خوانیم: £10 = ten pounds.
+say: ten pounds, fifty pence, five pounds thirty-five, twelve euros ninety-nine, twenty-five cents, one dollar fifty
+ans: **b** 1 H · 2 D · 3 F · 4 C · 5 A · 6 G · 7 J · 8 I · 9 E · 10 B
+**e** 1 $6 · 2 £15 · 3 £8.49 · 4 £30.20
+@ 2 | 23 | Pronunciation: /ʊə/, /s/, /k/ and the letter c
+en: **c** before **e, i, y** = /s/: *cent, city, price, pence*. **c** before other letters = /k/: *coffee, card, camera, class*.
+fa: قانون خوب: **c** قبل از e، i، y صدای «س» می‌دهد: cent، city، price. قبل از بقیه‌ی حرف‌ها «ک»: coffee، card، class. در یک کلمه هر دو: **bicycle**.
+**euro** را «یورو» /ˈjʊərəʊ/ بخوان.
+say: cent, city, pence, price, coffee, camera, card, euro, Europe, tourist
+@ 3 | 23 | Buying lunch: the menu
+en: **Can I have** a …, please? is the best phrase for ordering. **Anything else?** = Do you want more things?
+fa: بهترین جمله برای سفارش: **Can I have** a …, please?
+- **Who's next?** نفر بعدی کیست؟
+- **Anything else?** چیز دیگری؟
+- **Ice and lemon?** یخ و لیمو؟
+- **Here you are.** بفرمایید (وقتی پول می‌دهی).
+- **Here's your change.** این هم بقیه‌ی پولتان.
+x: Can I have a chicken salad and a water, please? = یک سالاد مرغ و یک آب، لطفاً.
+x: Anything else? – No, thanks. How much is it? = چیز دیگری؟ – نه ممنون. چند می‌شود؟
+ans: **b** قیمت‌ها را از روی منوی صفحه بگو؛ مثلاً £4.15 = four pounds fifteen
+@ 3c–4 | 24 | Buying lunch: in a pub and a deli
+en: A **pub** in Britain has food and drinks; a **deli** in the USA sells sandwiches and salads. Learn the useful phrases by heart.
+fa: **pub** در بریتانیا هم غذا دارد هم نوشیدنی؛ **deli** در آمریکا ساندویچ و سالاد می‌فروشد. عبارت‌های Useful phrases را حفظ کن:
+**Wait for me** منتظرم بمان. **Sure!** حتماً! **Great idea.** فکر خوبی است. **Let's have lunch together.** بیا با هم ناهار بخوریم.
+ans: **d** 1 cheese · 2 Coke · 3 thanks · 4 are
+@w 1, 2 | 19 | Workbook: write the prices
+fa: قیمت‌ها را با حروف بنویس و بلند بخوان؛ اول عدد، بعد اسم پول، بعد عدد دوم.
+ans: **1a** 2 (از روی عکس) · 3 twenty · 4 fifty · 5 five · 6 ten
+**1b** 2 pounds · 3 dollars · 4 pence · 5 euros · 6 pounds
+**1c** 5 one dollar eighty-nine · 6 seven euros twenty-five · 7 four pounds seventy · 8 nineteen dollars eighty-five
+**2a** 2 coffee · 3 cent · **2c** /s/: city, nice, pence · /k/: class, close, picture
+@w 3, 4 | 20 | Workbook: two conversations at the counter
+en: Do exercise 3b: it's a real conversation from beginning to end. Then read it aloud twice.
+fa: تمرین 3b یک گفت‌وگوی واقعی از اول تا آخر است. کاملش کن و دو بار بلند بخوان.
+ans: **3b** 2 Yes, a mineral water. · 3 No, thanks. · 4 Here you are. · 5 Thanks. · 6 Can I have a burger and an orange juice, please? · 7 Anything else? · 8 How much is it? · 9 Here's your change.
+**4** 2 Here's your change · 3 Can I have · 4 How much is it · 5 Great idea · 6 Anything else
+@o Listening: lunch in a café
+ctx: Listen to a customer. Write what he buys and the price.
+l: Assistant: Hello. Who's next? = سلام. نفر بعد کیست؟
+l: Nima: Me! Can I have a tuna sandwich, please? = من! یک ساندویچ تن ماهی، لطفاً.
+l: Assistant: Sorry, no tuna today. Cheese or chicken? = ببخشید، امروز تن ماهی نداریم. پنیر یا مرغ؟
+l: Nima: Chicken, please. And an orange juice. = مرغ، لطفاً. و یک آب‌پرتقال.
+l: Assistant: Ice? = یخ؟
+l: Nima: Yes, please. = بله، لطفاً.
+l: Assistant: Anything else? = چیز دیگری؟
+l: Nima: No, thanks. How much is it? = نه، ممنون. چند می‌شود؟
+l: Assistant: Seven pounds forty. = هفت پوند و چهل پنی.
+l: Nima: Here you are. = بفرمایید.
+l: Assistant: Thank you. And here's your change. = ممنون. و این هم بقیه‌ی پولتان.
+q: Which sandwich does he have? ;; *chicken / tuna / cheese ;; No tuna today → Chicken, please.
+q: His drink is an orange ___. ;; juice ;; orange juice.
+q: How much is it? ;; *£7.40 / £7.14 / £11.40 ;; seven pounds forty.
+@o New practice: prices and ordering
+q: £6.20 = six ___ twenty ;; pounds ;; اسم پول وسط.
+q: 80p = eighty ___ ;; pence|p ;; پول خرد بریتانیا.
+q: €1 = one ___ ;; euro ;; مفرد، بدون s.
+q: $4.75 = ___ ;; *four dollars seventy-five / four seventy-five dollars / dollars four seventy-five ;; ترتیب: عدد، پول، عدد.
+q: ___ I have a coffee, please? ;; Can ;; درخواست مؤدبانه.
+q: Anything ___? – No, thanks. ;; else ;; چیز دیگر.
+q: You give the money. You say: ;; *Here you are. / You're welcome. / Who's next? ;; موقع دادن چیزی.
+q: How much ___ two teas? ;; are ;; جمع.
+q: In which word is c = /s/? ;; *price / coffee / card ;; c قبل از e.
+q: 'Let's have lunch!' – 'Great ___!' ;; idea ;; فکر عالی.

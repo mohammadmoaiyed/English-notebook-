@@ -1,0 +1,650 @@
+= File 1 · A
+hello|exclamation|سلام|Hello, I'm Sam. What's your name?|سلام، من سَم هستم. اسمت چیه؟|/həˈləʊ/|you say this when you meet somebody|وقتی کسی را می‌بینی می‌گویی|say hello; hello everybody|سلام کردن; سلام به همه|hi|goodbye
+hi|exclamation|سلام (خودمانی)|Hi, Nina! How are you?|سلام نینا! چطوری؟|/haɪ/|an informal word for hello|شکل خودمانی hello|say hi to your mum|به مامانت سلام برسان|hello|bye
+goodbye|exclamation|خداحافظ|Goodbye, and thank you for dinner.|خداحافظ، و ممنون بابت شام.|/ˌɡʊdˈbaɪ/|you say this when you leave|وقتی می‌روی می‌گویی|say goodbye; goodbye for now|خداحافظی کردن; فعلاً خداحافظ|bye|hello
+bye|exclamation|خداحافظ (خودمانی)|Bye! See you on Monday.|خداحافظ! دوشنبه می‌بینمت.|/baɪ/|an informal word for goodbye|شکل خودمانی goodbye|bye for now|فعلاً خداحافظ|goodbye|hi
+yes|exclamation|بله|Yes, I'm from Iran.|بله، من اهل ایرانم.|/jes/|you say this when something is true or you agree|وقتی چیزی درست است یا موافقی|say yes; yes, please|بله گفتن; بله لطفاً|yeah|no
+no|exclamation|نه، خیر|No, I'm not a teacher. I'm a student.|نه، معلم نیستم. دانشجوام.|/nəʊ/|you say this when something isn't true or you don't want it|وقتی چیزی درست نیست یا نمی‌خواهی|say no; no, thanks|نه گفتن; نه ممنون||yes
+OK|adjective|خوب، باشه|Are you OK? You look tired.|خوبی؟ خسته به نظر می‌آیی.|/ˌəʊˈkeɪ/|all right; fine|خوب؛ روبه‌راه|that's OK; feel OK|اشکالی ندارد; حال خوبی داشتن|all right; fine
+thanks|exclamation|مرسی، ممنون|Thanks for your help.|ممنون از کمکت.|/θæŋks/|an informal way to say thank you|راه خودمانی تشکر|thanks a lot; no, thanks|خیلی ممنون; نه ممنون|thank you
+sorry|adjective|متأسف؛ ببخشید|Sorry, I'm late.|ببخشید، دیر کردم.|/ˈsɒri/|you say this when you do something wrong or don't understand|وقتی اشتباهی کرده‌ای یا نفهمیده‌ای|I'm sorry; sorry I'm late|متأسفم; ببخشید دیر شد
+please|exclamation|لطفاً|A tea and a sandwich, please.|یک چای و یک ساندویچ، لطفاً.|/pliːz/|a polite word you use when you ask for something|کلمه‌ای مؤدبانه برای درخواست|yes, please; sit down, please|بله لطفاً; لطفاً بنشینید
+name|noun|اسم، نام|My name's Laura. L-A-U-R-A.|اسمم لورا است. ال-اِی-یو-آر-اِی.|/neɪm/|the word that people call you|کلمه‌ای که با آن صدایت می‌کنند|first name; What's your name?|اسم کوچک; اسمت چیست؟||||name (v)
+nice|adjective|خوب، دوست‌داشتنی، قشنگ|It's a nice day. Let's go out.|روز خوبی است. بیا برویم بیرون.|/naɪs/|good; that you like|خوب؛ چیزی که دوستش داری|a nice day; nice to meet you|یک روز خوب; از آشنایی‌ات خوشوقتم|lovely|awful
+tea|noun|چای|I drink tea without sugar.|چای را بدون شکر می‌خورم.|/tiː/|a hot drink made with leaves|نوشیدنی گرمی که با برگ درست می‌شود|a cup of tea; green tea|یک فنجان چای; چای سبز
+coffee|noun|قهوه|I have a coffee at eleven o'clock.|ساعت یازده قهوه می‌خورم.|/ˈkɒfi/|a brown drink that helps you wake up|نوشیدنی قهوه‌ای که خواب را می‌پراند|a cup of coffee; black coffee|یک فنجان قهوه; قهوه‌ی بدون شیر
+cappuccino|noun|کاپوچینو|A cappuccino and a cake, please.|یک کاپوچینو و یک کیک، لطفاً.|/ˌkæpəˈtʃiːnəʊ/|coffee with hot milk and foam|قهوه با شیر داغ و کف|a large cappuccino|کاپوچینوی بزرگ
+minute|noun|دقیقه|The café is five minutes from here.|کافه پنج دقیقه با اینجا فاصله دارد.|/ˈmɪnɪt/|60 seconds|شصت ثانیه|in ten minutes; wait a minute|تا ده دقیقه‌ی دیگر; یک دقیقه صبر کن
+zero|number|صفر|It's zero degrees today.|امروز دما صفر درجه است.|/ˈzɪərəʊ/|the number 0|عدد ۰|zero degrees|صفر درجه
+one|number|یک|I have one brother.|یک برادر دارم.|/wʌn/|the number 1|عدد ۱|one hour; page one|یک ساعت; صفحه‌ی یک
+two|number|دو|Two coffees, please.|دو تا قهوه، لطفاً.|/tuː/|the number 2|عدد ۲|two hours; two people|دو ساعت; دو نفر
+three|number|سه|We have three cats.|سه تا گربه داریم.|/θriː/|the number 3|عدد ۳|three hours; three people|سه ساعت; سه نفر
+four|number|چهار|My daughter is four.|دخترم چهار ساله است.|/fɔː/|the number 4|عدد ۴|four hours; four people|چهار ساعت; چهار نفر
+five|number|پنج|The shop closes at five.|مغازه ساعت پنج می‌بندد.|/faɪv/|the number 5|عدد ۵|five hours; five people|پنج ساعت; پنج نفر
+six|number|شش|I get up at six.|ساعت شش بیدار می‌شوم.|/sɪks/|the number 6|عدد ۶|six hours; six people|شش ساعت; شش نفر
+seven|number|هفت|There are seven days in a week.|هفته هفت روز دارد.|/ˈsevn/|the number 7|عدد ۷|seven hours; seven people|هفت ساعت; هفت نفر
+eight|number|هشت|Dinner is at eight.|شام ساعت هشت است.|/eɪt/|the number 8|عدد ۸|eight hours; eight people|هشت ساعت; هشت نفر
+nine|number|نه|I start work at nine.|ساعت نه کارم شروع می‌شود.|/naɪn/|the number 9|عدد ۹|nine hours; nine people|نه ساعت; نه نفر
+ten|number|ده|The ticket is ten pounds.|بلیت ده پوند است.|/ten/|the number 10|عدد ۱۰|ten hours; ten people|ده ساعت; ده نفر
+Monday|noun|دوشنبه|My English class is on Monday.|کلاس انگلیسی‌ام دوشنبه است.|/ˈmʌndeɪ/|the day after Sunday|روزِ بعد از یکشنبه|on Monday; Monday morning|روز دوشنبه; صبحِ دوشنبه|||Mondays
+Tuesday|noun|سه‌شنبه|The museum is closed on Tuesday.|موزه سه‌شنبه بسته است.|/ˈtjuːzdeɪ/|the day after Monday|روزِ بعد از دوشنبه|on Tuesday; Tuesday morning|روز سه‌شنبه; صبحِ سه‌شنبه|||Tuesdays
+Wednesday|noun|چهارشنبه|See you on Wednesday morning.|چهارشنبه صبح می‌بینمت.|/ˈwenzdeɪ/|the day after Tuesday|روزِ بعد از سه‌شنبه|on Wednesday; Wednesday morning|روز چهارشنبه; صبحِ چهارشنبه|||Wednesdays
+Thursday|noun|پنجشنبه|We go shopping on Thursday.|پنجشنبه خرید می‌رویم.|/ˈθɜːzdeɪ/|the day after Wednesday|روزِ بعد از چهارشنبه|on Thursday; Thursday morning|روز پنجشنبه; صبحِ پنجشنبه|||Thursdays
+Friday|noun|جمعه|In Iran, Friday is a holiday.|در ایران جمعه تعطیل است.|/ˈfraɪdeɪ/|the day after Thursday|روزِ بعد از پنجشنبه|on Friday; Friday morning|روز جمعه; صبحِ جمعه|||Fridays
+Saturday|noun|شنبه|I don't work on Saturday.|شنبه کار نمی‌کنم.|/ˈsætədeɪ/|the day after Friday|روزِ بعد از جمعه|on Saturday; Saturday morning|روز شنبه; صبحِ شنبه|||Saturdays
+Sunday|noun|یکشنبه|We have lunch with my parents on Sunday.|یکشنبه با پدر و مادرم ناهار می‌خوریم.|/ˈsʌndeɪ/|the day after Saturday|روزِ بعد از شنبه|on Sunday; Sunday morning|روز یکشنبه; صبحِ یکشنبه|||Sundays
+weekend|noun|آخر هفته|What do you do at the weekend?|آخر هفته چه کار می‌کنی؟|/ˌwiːkˈend/|Saturday and Sunday|شنبه و یکشنبه|at the weekend; have a good weekend|آخر هفته; آخر هفته‌ی خوبی داشته باشی
++ meet – met – met; today; tomorrow; day; week; see – saw – seen
+
+= File 1 · B
+country|noun|کشور|Which country are you from?|اهل کدام کشوری؟|/ˈkʌntri/|a place with its own government, for example Italy|جایی با دولت خودش، مثل ایتالیا|a big country; another country|کشوری بزرگ; کشوری دیگر|||countries
+Brazil|noun|برزیل|Rio is a city in Brazil.|ریو شهری در برزیل است.|/brəˈzɪl/|a country; its capital city is Brasília|یک کشور؛ پایتختش برازیلیا است|live in Brazil; I'm from Brazil|در برزیل زندگی کردن; اهل برزیل هستم||||Brazilian (adj)
+China|noun|چین|My phone is from China.|گوشی من ساخت چین است.|/ˈtʃaɪnə/|a country; its capital city is Beijing|یک کشور؛ پایتختش پکن است|live in China; I'm from China|در چین زندگی کردن; اهل چین هستم||||Chinese (adj)
+Egypt|noun|مصر|It's very hot in Egypt in summer.|مصر در تابستان خیلی گرم است.|/ˈiːdʒɪpt/|a country; its capital city is Cairo|یک کشور؛ پایتختش قاهره است|live in Egypt; I'm from Egypt|در مصر زندگی کردن; اهل مصر هستم||||Egyptian (adj)
+England|noun|انگلستان|Oxford is in England.|آکسفورد در انگلستان است.|/ˈɪŋɡlənd/|a country; its capital city is London|یک کشور؛ پایتختش لندن است|live in England; I'm from England|در انگلستان زندگی کردن; اهل انگلستان هستم||||English (adj)
+the UK|noun|بریتانیا (پادشاهی متحد)|Scotland is in the UK.|اسکاتلند در بریتانیا است.|/ðə ˌjuː ˈkeɪ/|England, Scotland, Wales and Northern Ireland together|انگلستان، اسکاتلند، ولز و ایرلند شمالی با هم|live in the UK; come to the UK|در بریتانیا زندگی کردن; به بریتانیا آمدن|the United Kingdom; Britain
+France|noun|فرانسه|We go to France every summer.|هر تابستان می‌رویم فرانسه.|/frɑːns/|a country; its capital city is Paris|یک کشور؛ پایتختش پاریس است|live in France; I'm from France|در فرانسه زندگی کردن; اهل فرانسه هستم||||French (adj)
+Germany|noun|آلمان|My brother studies in Germany.|برادرم در آلمان درس می‌خواند.|/ˈdʒɜːməni/|a country; its capital city is Berlin|یک کشور؛ پایتختش برلین است|live in Germany; I'm from Germany|در آلمان زندگی کردن; اهل آلمان هستم||||German (adj)
+Italy|noun|ایتالیا|Milan is in the north of Italy.|میلان در شمال ایتالیاست.|/ˈɪtəli/|a country; its capital city is Rome|یک کشور؛ پایتختش رم است|live in Italy; I'm from Italy|در ایتالیا زندگی کردن; اهل ایتالیا هستم||||Italian (adj)
+Japan|noun|ژاپن|Sushi is from Japan.|سوشی مال ژاپن است.|/dʒəˈpæn/|a country; its capital city is Tokyo|یک کشور؛ پایتختش توکیو است|live in Japan; I'm from Japan|در ژاپن زندگی کردن; اهل ژاپن هستم||||Japanese (adj)
+Mexico|noun|مکزیک|The beaches in Mexico are beautiful.|ساحل‌های مکزیک زیبا هستند.|/ˈmeksɪkəʊ/|a country; its capital city is Mexico City|یک کشور؛ پایتختش مکزیکوسیتی است|live in Mexico; I'm from Mexico|در مکزیک زندگی کردن; اهل مکزیک هستم||||Mexican (adj)
+Nigeria|noun|نیجریه|Lagos is a big city in Nigeria.|لاگوس شهر بزرگی در نیجریه است.|/naɪˈdʒɪəriə/|a country; its capital city is Abuja|یک کشور؛ پایتختش آبوجا است|live in Nigeria; I'm from Nigeria|در نیجریه زندگی کردن; اهل نیجریه هستم||||Nigerian (adj)
+Poland|noun|لهستان|It's cold in Poland in January.|لهستان در ژانویه سرد است.|/ˈpəʊlənd/|a country; its capital city is Warsaw|یک کشور؛ پایتختش ورشو است|live in Poland; I'm from Poland|در لهستان زندگی کردن; اهل لهستان هستم||||Polish (adj)
+Russia|noun|روسیه|Russia is a very big country.|روسیه کشور خیلی بزرگی است.|/ˈrʌʃə/|a country; its capital city is Moscow|یک کشور؛ پایتختش مسکو است|live in Russia; I'm from Russia|در روسیه زندگی کردن; اهل روسیه هستم||||Russian (adj)
+Spain|noun|اسپانیا|They live in the south of Spain.|آن‌ها در جنوب اسپانیا زندگی می‌کنند.|/speɪn/|a country; its capital city is Madrid|یک کشور؛ پایتختش مادرید است|live in Spain; I'm from Spain|در اسپانیا زندگی کردن; اهل اسپانیا هستم||||Spanish (adj)
+Switzerland|noun|سوئیس|There are high mountains in Switzerland.|در سوئیس کوه‌های بلندی هست.|/ˈswɪtsələnd/|a country; its capital city is Bern|یک کشور؛ پایتختش برن است|live in Switzerland; I'm from Switzerland|در سوئیس زندگی کردن; اهل سوئیس هستم||||Swiss (adj)
+Türkiye|noun|ترکیه|Istanbul is a big city in Türkiye.|استانبول شهر بزرگی در ترکیه است.|/ˈtɜːkijeɪ/|a country; its capital city is Ankara|یک کشور؛ پایتختش آنکارا است|live in Türkiye; I'm from Türkiye|در ترکیه زندگی کردن; اهل ترکیه هستم||||Turkish (adj)
+the United States|noun|ایالات متحده، آمریکا|Texas is in the United States.|تگزاس در ایالات متحده است.|/ðə juːˌnaɪtɪd ˈsteɪts/|a country; its capital city is Washington, D.C.|یک کشور؛ پایتختش واشنگتن است|live in the United States; I'm from the United States|در ایالات متحده زندگی کردن; اهل ایالات متحده هستم||||American (adj)
+music|noun|موسیقی|What kind of music do you like?|چه جور موسیقی‌ای دوست داری؟|/ˈmjuːzɪk/|sounds that people play or sing|صداهایی که می‌نوازند یا می‌خوانند|listen to music; pop music|موسیقی گوش دادن; موسیقی پاپ||||musician (n)
+world|noun|دنیا، جهان|People all over the world drink tea.|مردم سراسر دنیا چای می‌نوشند.|/wɜːld/|the earth and all its people|زمین و همه‌ی مردمش|in the world; around the world|در دنیا; دور دنیا
+from|preposition|از، اهلِ|Where are you from? – I'm from Shiraz.|اهل کجایی؟ – اهل شیرازم.|/frɒm/|used to say where somebody or something starts or was born|برای گفتن مبدأ یا زادگاه|be from Iran; from nine to five|اهل ایران بودن; از نه تا پنج||to
+where|adverb|کجا|Where's my bag?|کیفم کجاست؟|/weə/|in or to what place|در چه جایی یا به چه جایی|where are you from?; where is it?|اهل کجایی؟; کجاست؟
+wow|exclamation|وای! (تعجب خوشایند)|Wow! Your new car is fantastic!|وای! ماشین جدیدت محشر است!|/waʊ/|you say this when you are surprised and happy|وقتی با خوشحالی تعجب می‌کنی|wow, that's great|وای، چه عالی
++ city; know; think – thought – thought; very; good
+
+= File 1 · Practical English
+alphabet|noun|الفبا|There are 26 letters in the English alphabet.|الفبای انگلیسی ۲۶ حرف دارد.|/ˈælfəbet/|all the letters of a language in order|همه‌ی حروف یک زبان به ترتیب|the English alphabet; say the alphabet|الفبای انگلیسی; الفبا را گفتن
+classroom|noun|کلاس درس (اتاق)|Our classroom is on the second floor.|کلاس ما طبقه‌ی دوم است.|/ˈklɑːsruːm/|a room where you have lessons|اتاقی که در آن درس داری|a big classroom; in the classroom|کلاس بزرگ; در کلاس
+coat|noun|پالتو، مانتو، کت بلند|Put on your coat. It's cold.|پالتویت را بپوش. سرد است.|/kəʊt/|long warm clothes that you wear outside|لباس بلند و گرم برای بیرون|a winter coat; put on a coat|پالتوی زمستانی; پالتو پوشیدن
+door|noun|در|Please close the door.|لطفاً در را ببند.|/dɔː/|you open this to go into a room|برای رفتن به اتاق بازش می‌کنی|open the door; the front door|در را باز کردن; در اصلی
+window|noun|پنجره|There's a cat at the window.|یک گربه پشت پنجره است.|/ˈwɪndəʊ/|the glass part of a wall that you look through|قسمت شیشه‌ای دیوار که از آن بیرون را می‌بینی|open the window; look out of the window|پنجره را باز کردن; از پنجره بیرون را نگاه کردن
+board|noun|تخته (کلاس)|Look at the board, please.|لطفاً به تخته نگاه کنید.|/bɔːd/|the teacher writes on this|معلم روی آن می‌نویسد|on the board; write on the board|روی تخته; روی تخته نوشتن
+chair|noun|صندلی|There are four chairs in the kitchen.|چهار صندلی در آشپزخانه هست.|/tʃeə/|you sit on this|رویش می‌نشینی|sit on a chair; a comfortable chair|روی صندلی نشستن; صندلی راحت|seat
+table|noun|میز|Your keys are on the table.|کلیدهایت روی میز است.|/ˈteɪbl/|you eat or work at this|سرِ آن غذا می‌خوری یا کار می‌کنی|on the table; a table for two|روی میز; میز برای دو نفر
+dictionary|noun|فرهنگ لغت، دیکشنری|I have a dictionary on my phone.|در گوشی‌ام دیکشنری دارم.|/ˈdɪkʃənri/|a book or app with words and their meanings|کتاب یا برنامه‌ای با کلمه‌ها و معنی‌هایشان|use a dictionary; look in a dictionary|از دیکشنری استفاده کردن; در دیکشنری نگاه کردن|||dictionaries
+bag|noun|کیف، ساک|My laptop is in my bag.|لپ‌تاپم در کیفم است.|/bæɡ/|you carry things in this|چیزها را در آن می‌بری|a school bag; pack a bag|کیف مدرسه; ساک بستن
+piece of paper|phrase|تکه کاغذ|Write your name on a piece of paper.|اسمت را روی یک تکه کاغذ بنویس.|/ˌpiːs əv ˈpeɪpə/|one page of paper|یک برگه کاغذ|on a piece of paper|روی یک تکه کاغذ|||pieces of paper
+pen|noun|خودکار|Can I use your pen?|می‌توانم از خودکارت استفاده کنم؟|/pen/|you write with this|با آن می‌نویسی|a blue pen; write with a pen|خودکار آبی; با خودکار نوشتن
+look|verb|نگاه کردن|Look at this photo.|به این عکس نگاه کن.|/lʊk/|to use your eyes to see something|با چشم به چیزی توجه کردن|look at the board; look out!|به تخته نگاه کردن; مواظب باش!|||looked; looking|look (n)
+stand up|phrasal verb|بلند شدن، ایستادن|Stand up, please, and open your books.|لطفاً بلند شوید و کتاب‌هایتان را باز کنید.|/ˌstænd ˈʌp/|to get on your feet|روی پا ایستادن|stand up straight; stand up slowly|صاف ایستادن; آهسته بلند شدن||sit down|stood up
+sit down|phrasal verb|نشستن|Come in and sit down.|بیا تو و بنشین.|/ˌsɪt ˈdaʊn/|to move to a chair from your feet|از حالت ایستاده روی صندلی رفتن|please sit down; sit down on the sofa|لطفاً بنشین; روی مبل نشستن||stand up|sat down
+repeat|verb|تکرار کردن|Can you repeat that, please?|می‌شود دوباره بگویید؟|/rɪˈpiːt/|to say or do something again|دوباره گفتن یا انجام دادن|listen and repeat; repeat the question|گوش کن و تکرار کن; سؤال را تکرار کردن|||repeated
+excuse me|phrase|ببخشید (برای جلب توجه)|Excuse me, is this seat free?|ببخشید، این صندلی خالی است؟|/ɪkˈskjuːz mi/|you say this to a person you don't know when you want to ask something|وقتی می‌خواهی از غریبه‌ای چیزی بپرسی|excuse me, where's the bank?|ببخشید، بانک کجاست؟
+first name|noun|اسم کوچک|My first name is Ali and my surname is Karimi.|اسم کوچکم علی و نام خانوادگی‌ام کریمی است.|/ˈfɜːst neɪm/|the name your parents choose for you|اسمی که پدر و مادر انتخاب می‌کنند|write your first name|اسم کوچکت را بنویس||surname
+hotel|noun|هتل|Our hotel is near the beach.|هتل ما نزدیک ساحل است.|/həʊˈtel/|you pay to sleep here on holiday|در سفر پول می‌دهی و آنجا می‌خوابی|stay in a hotel; a five-star hotel|در هتل ماندن; هتل پنج‌ستاره
+good morning|phrase|صبح بخیر|Good morning. Can I help you?|صبح بخیر. می‌توانم کمکتان کنم؟|/ˌɡʊd ˈmɔːnɪŋ/|you say this before 12 o'clock|پیش از ظهر می‌گویی|say good morning|صبح بخیر گفتن
+good afternoon|phrase|بعدازظهر بخیر|Good afternoon, and welcome to London.|بعدازظهر بخیر، به لندن خوش آمدید.|/ˌɡʊd ˌɑːftəˈnuːn/|you say this from 12 to about 6 p.m.|از ظهر تا حدود شش عصر می‌گویی|good afternoon, everybody|بعدازظهر همگی بخیر
+good evening|phrase|عصر بخیر، شب بخیر (سلام)|Good evening. A table for two, please.|عصر بخیر. میز برای دو نفر، لطفاً.|/ˌɡʊd ˈiːvnɪŋ/|you say this when you arrive after about 6 p.m.|بعد از شش عصر موقع رسیدن می‌گویی|good evening, madam|عصر بخیر خانم||good night
+people|noun|مردم، آدم‌ها|The people here are very friendly.|مردم اینجا خیلی مهربان‌اند.|/ˈpiːpl/|more than one person|بیش از یک نفر|a lot of people; young people|آدم‌های زیاد; جوان‌ها
+restaurant|noun|رستوران|There's a good Persian restaurant in this street.|در این خیابان یک رستوران ایرانی خوب هست.|/ˈrestrɒnt/|you pay to eat a meal here|پول می‌دهی و آنجا غذا می‌خوری|go to a restaurant; an Italian restaurant|رستوران رفتن; رستوران ایتالیایی
+how|adverb|چطور، چگونه|How do you spell your name?|اسمت را چطور هجی می‌کنی؟|/haʊ/|in what way|به چه شکلی|how are you?; how old are you?|چطوری؟; چند سالت است؟
++ spell – spelt/spelled – spelt/spelled; laptop (computer); open; book; go; close; understand – understood – understood; late; reservation; surname; room; check in; journalist; artist
+
+= File 2 · A
+Brazilian|adjective|برزیلی|I love Brazilian music.|عاشق موسیقی برزیلی‌ام.|/brəˈzɪliən/|from Brazil|اهلِ برزیل|Brazilian coffee|قهوه‌ی برزیلی||||Brazil (n)
+Chinese|adjective|چینی|Let's have Chinese food tonight.|بیا امشب غذای چینی بخوریم.|/ˌtʃaɪˈniːz/|from China|اهلِ چین|a Chinese restaurant|رستوران چینی||||China (n)
+Egyptian|adjective|مصری|He's an Egyptian football player.|او فوتبالیست مصری است.|/iˈdʒɪpʃn/|from Egypt|اهلِ مصر|an Egyptian museum|موزه‌ی مصری||||Egypt (n)
+English|adjective|انگلیسی|My English teacher is from Leeds.|معلم انگلیسی من اهل لیدز است.|/ˈɪŋɡlɪʃ/|from England|اهلِ انگلستان|speak English|انگلیسی حرف زدن||||England (n)
+French|adjective|فرانسوی|This French cheese is very good.|این پنیر فرانسوی خیلی خوب است.|/frentʃ/|from France|اهلِ فرانسه|French bread|نان فرانسوی||||France (n)
+German|adjective|آلمانی|German trains are fast.|قطارهای آلمانی سریع‌اند.|/ˈdʒɜːmən/|from Germany|اهلِ آلمان|a German car|ماشین آلمانی||||Germany (n)
+Italian|adjective|ایتالیایی|Pasta is Italian food.|پاستا غذای ایتالیایی است.|/ɪˈtæliən/|from Italy|اهلِ ایتالیا|an Italian film|فیلم ایتالیایی||||Italy (n)
+Japanese|adjective|ژاپنی|Her husband is Japanese.|همسرش ژاپنی است.|/ˌdʒæpəˈniːz/|from Japan|اهلِ ژاپن|a Japanese car|ماشین ژاپنی||||Japan (n)
+Mexican|adjective|مکزیکی|Mexican food is very hot.|غذای مکزیکی خیلی تند است.|/ˈmeksɪkən/|from Mexico|اهلِ مکزیک|a Mexican restaurant|رستوران مکزیکی||||Mexico (n)
+Nigerian|adjective|نیجریه‌ای|My doctor is Nigerian.|پزشک من نیجریه‌ای است.|/naɪˈdʒɪəriən/|from Nigeria|اهلِ نیجریه|a Nigerian writer|نویسنده‌ی نیجریه‌ای||||Nigeria (n)
+Polish|adjective|لهستانی|Our neighbours are Polish.|همسایه‌های ما لهستانی‌اند.|/ˈpəʊlɪʃ/|from Poland|اهلِ لهستان|the Polish language|زبان لهستانی||||Poland (n)
+Russian|adjective|روسی|I can read Russian, but I can't speak it.|روسی می‌توانم بخوانم، ولی نمی‌توانم حرف بزنم.|/ˈrʌʃn/|from Russia|اهلِ روسیه|a Russian book|کتاب روسی||||Russia (n)
+Spanish|adjective|اسپانیایی|How do you say 'book' in Spanish?|«کتاب» به اسپانیایی چه می‌شود؟|/ˈspænɪʃ/|from Spain|اهلِ اسپانیا|a Spanish student|دانشجوی اسپانیایی||||Spain (n)
+Swiss|adjective|سوئیسی|This is a Swiss watch.|این یک ساعت سوئیسی است.|/swɪs/|from Switzerland|اهلِ سوئیس|Swiss chocolate|شکلات سوئیسی||||Switzerland (n)
+Turkish|adjective|ترک، ترکی|I watch Turkish TV series.|سریال ترکی می‌بینم.|/ˈtɜːkɪʃ/|from Türkiye|اهلِ ترکیه|Turkish coffee|قهوه‌ی ترک||||Türkiye (n)
+American|adjective|آمریکایی|She has an American passport.|او پاسپورت آمریکایی دارد.|/əˈmerɪkən/|from the United States|اهلِ ایالات متحده|an American actor|بازیگر آمریکایی||||the United States (n)
+British|adjective|بریتانیایی|She has a British accent.|او لهجه‌ی بریتانیایی دارد.|/ˈbrɪtɪʃ/|from the UK|اهل بریتانیا|a British accent; British food|لهجه‌ی بریتانیایی; غذای بریتانیایی
+holiday|noun|تعطیلات، سفر تفریحی|Our holiday starts on Friday.|تعطیلات ما از جمعه شروع می‌شود.|/ˈhɒlədeɪ/|time when you don't work or go to school|زمانی که کار یا مدرسه نداری|go on holiday; a summer holiday|به تعطیلات رفتن; تعطیلات تابستانی|vacation (US)
+on holiday|phrase|در تعطیلات، در سفر|I'm on holiday this week.|این هفته در تعطیلاتم.|/ɒn ˈhɒlədeɪ/|not working; travelling for fun|سر کار نبودن؛ در سفر تفریحی|be on holiday; go on holiday|در تعطیلات بودن; به تعطیلات رفتن||at work
+business|noun|کسب‌وکار، تجارت|She has a small business in Tabriz.|او در تبریز کسب‌وکار کوچکی دارد.|/ˈbɪznəs/|buying and selling things; a company|خرید و فروش؛ شرکت|a small business; a business meeting|کسب‌وکار کوچک; جلسه‌ی کاری|||businesses
+on business|phrase|برای کار (سفر کاری)|Are you here on holiday or on business?|برای تعطیلات اینجایی یا برای کار؟|/ɒn ˈbɪznəs/|for work, not for fun|برای کار، نه تفریح|travel on business; be away on business|سفر کاری رفتن; در سفر کاری بودن||on holiday
+free|adjective|آزاد؛ خالی؛ رایگان|Is this chair free?|این صندلی خالی است؟|/friː/|not busy; or: you don't pay|بی‌کار و خالی؛ یا بدون پول|free time; free wi-fi|وقت آزاد; وای‌فای رایگان||busy
+dog|noun|سگ|Our dog's name is Max.|اسم سگ ما مکس است.|/dɒɡ/|an animal that people have at home; it can run fast|حیوانی خانگی که تند می‌دود|walk the dog; a big dog|سگ را گرداندن; سگ بزرگ
+over there|phrase|آنجا، آن طرف|My car is over there, near the tree.|ماشینم آنجاست، نزدیک درخت.|/ˌəʊvə ˈðeə/|in that place, not here|در آن‌جا، نه اینجا|sit over there; it's over there|آنجا نشستن; آن طرف است||here
+have a nice day|phrase|روز خوبی داشته باشی|Here's your coffee. Have a nice day!|این هم قهوه‌تان. روز خوبی داشته باشید!|/ˌhæv ə naɪs ˈdeɪ/|a friendly way to say goodbye|راهی دوستانه برای خداحافظی|have a nice day at work|سر کار روز خوبی داشته باشی
++ nationality; language; tourist; beautiful
+
+= File 2 · B
+who|pronoun|چه کسی|Who's that man?|آن مرد کیست؟|/huː/|what person|چه شخصی|who is it?; who's he?|کیست؟; او کیست؟
+when|adverb|کِی، چه وقت|When's your birthday?|تولدت کی است؟|/wen/|at what time or on what day|در چه زمانی یا چه روزی|when is it?; when do you start?|کی است؟; کی شروع می‌کنی؟
+what|pronoun|چه، چی|What's your job?|شغلت چیست؟|/wɒt/|used to ask for information about something|برای پرسیدن اطلاعات درباره‌ی چیزی|what's this?; what time is it?|این چیست؟; ساعت چند است؟
+how old|phrase|چند ساله|How old is your brother?|برادرت چند سالش است؟|/ˌhaʊ ˈəʊld/|used to ask a person's age|برای پرسیدن سن|how old are you?|چند سالت است؟
+number|noun|عدد، شماره|What's your room number?|شماره‌ی اتاقت چند است؟|/ˈnʌmbə/|1, 2, 3 are examples of this|۱ و ۲ و ۳ نمونه‌ی آن‌اند|a phone number; number ten|شماره‌ی تلفن; شماره‌ی ده
+phone number|noun|شماره تلفن|What's your phone number?|شماره تلفنت چند است؟|/ˈfəʊn ˌnʌmbə/|the numbers you use to call somebody|عددهایی که با آن به کسی زنگ می‌زنی|my phone number; give me your phone number|شماره تلفن من; شماره‌ات را بده
+email|noun|ایمیل|I have ten new emails.|ده ایمیل تازه دارم.|/ˈiːmeɪl/|a message you send with a computer or phone|پیامی که با کامپیوتر یا گوشی می‌فرستی|send an email; an email address|ایمیل فرستادن; نشانی ایمیل||||email (v)
+married|adjective|متأهل|My sister is married and has two sons.|خواهرم متأهل است و دو پسر دارد.|/ˈmærid/|having a husband or wife|دارای همسر|get married; be married to|ازدواج کردن; همسرِ کسی بودن||single||marry (v)
+single|adjective|مجرد|Is he married or single?|متأهل است یا مجرد؟|/ˈsɪŋɡl/|not married|بدون همسر|a single man; a single person|مرد مجرد; آدم مجرد||married
+divorced|adjective|طلاق‌گرفته، جداشده|His parents are divorced.|پدر و مادرش از هم جدا شده‌اند.|/dɪˈvɔːst/|not married now, but married before|قبلاً متأهل، حالا نه|get divorced; be divorced|طلاق گرفتن; جداشده بودن||married
+good-looking|adjective|خوش‌قیافه|Her boyfriend is very good-looking.|دوست‌پسرش خیلی خوش‌قیافه است.|/ˌɡʊd ˈlʊkɪŋ/|with a nice face; attractive|با چهره‌ی زیبا|a good-looking man|مرد خوش‌قیافه|attractive|ugly
+class|noun|کلاس (درس یا گروه)|There are fifteen students in my class.|در کلاس من پانزده دانش‌آموز هستند.|/klɑːs/|a lesson, or a group of students|درس، یا گروهی از دانش‌آموزان|an English class; in class|کلاس انگلیسی; سر کلاس|||classes
+bus stop|noun|ایستگاه اتوبوس|The bus stop is opposite my house.|ایستگاه اتوبوس روبه‌روی خانه‌ام است.|/ˈbʌs stɒp/|you wait for the bus here|اینجا منتظر اتوبوس می‌مانی|at the bus stop; wait at the bus stop|در ایستگاه اتوبوس; در ایستگاه منتظر ماندن
+bike|noun|دوچرخه|I go to school by bike.|با دوچرخه به مدرسه می‌روم.|/baɪk/|it has two wheels and you ride it|دو چرخ دارد و سوارش می‌شوی|ride a bike; by bike|دوچرخه‌سواری کردن; با دوچرخه|bicycle
+eleven|number|یازده|There are eleven players in a football team.|تیم فوتبال یازده بازیکن دارد.|/ɪˈlevn/|the number 11|عدد ۱۱|eleven hours; eleven people|یازده ساعت; یازده نفر
+twelve|number|دوازده|There are twelve months in a year.|سال دوازده ماه دارد.|/twelv/|the number 12|عدد ۱۲|twelve hours; twelve people|دوازده ساعت; دوازده نفر
+thirteen|number|سیزده|My son is thirteen.|پسرم سیزده ساله است.|/ˌθɜːˈtiːn/|the number 13|عدد ۱۳|thirteen hours; thirteen people|سیزده ساعت; سیزده نفر
+fourteen|number|چهارده|Two weeks is fourteen days.|دو هفته چهارده روز است.|/ˌfɔːˈtiːn/|the number 14|عدد ۱۴|fourteen hours; fourteen people|چهارده ساعت; چهارده نفر
+fifteen|number|پانزده|The film starts in fifteen minutes.|فیلم تا پانزده دقیقه‌ی دیگر شروع می‌شود.|/ˌfɪfˈtiːn/|the number 15|عدد ۱۵|fifteen hours; fifteen people|پانزده ساعت; پانزده نفر
+sixteen|number|شانزده|My sister is sixteen.|خواهرم شانزده ساله است.|/ˌsɪksˈtiːn/|the number 16|عدد ۱۶|sixteen hours; sixteen people|شانزده ساعت; شانزده نفر
+seventeen|number|هفده|Our house is number seventeen.|پلاک خانه‌ی ما هفده است.|/ˌsevnˈtiːn/|the number 17|عدد ۱۷|seventeen hours; seventeen people|هفده ساعت; هفده نفر
+eighteen|number|هجده|You can drive when you're eighteen.|از هجده سالگی می‌توانی رانندگی کنی.|/ˌeɪˈtiːn/|the number 18|عدد ۱۸|eighteen hours; eighteen people|هجده ساعت; هجده نفر
+nineteen|number|نوزده|She's nineteen and she's at university.|نوزده ساله و دانشجوست.|/ˌnaɪnˈtiːn/|the number 19|عدد ۱۹|nineteen hours; nineteen people|نوزده ساعت; نوزده نفر
+twenty|number|بیست|There are twenty students here.|اینجا بیست دانش‌آموز هست.|/ˈtwenti/|the number 20|عدد ۲۰|twenty hours; twenty people|بیست ساعت; بیست نفر
+thirty|number|سی|June has thirty days.|ژوئن سی روز دارد.|/ˈθɜːti/|the number 30|عدد ۳۰|thirty hours; thirty people|سی ساعت; سی نفر
+forty|number|چهل|My mother is forty.|مادرم چهل ساله است.|/ˈfɔːti/|the number 40|عدد ۴۰|forty hours; forty people|چهل ساعت; چهل نفر
+fifty|number|پنجاه|It's fifty pounds.|پنجاه پوند است.|/ˈfɪfti/|the number 50|عدد ۵۰|fifty hours; fifty people|پنجاه ساعت; پنجاه نفر
+sixty|number|شصت|An hour is sixty minutes.|یک ساعت شصت دقیقه است.|/ˈsɪksti/|the number 60|عدد ۶۰|sixty hours; sixty people|شصت ساعت; شصت نفر
+seventy|number|هفتاد|My grandfather is seventy.|پدربزرگم هفتاد ساله است.|/ˈsevnti/|the number 70|عدد ۷۰|seventy hours; seventy people|هفتاد ساعت; هفتاد نفر
+eighty|number|هشتاد|The bus has eighty seats.|اتوبوس هشتاد صندلی دارد.|/ˈeɪti/|the number 80|عدد ۸۰|eighty hours; eighty people|هشتاد ساعت; هشتاد نفر
+ninety|number|نود|A football match is ninety minutes.|مسابقه‌ی فوتبال نود دقیقه است.|/ˈnaɪnti/|the number 90|عدد ۹۰|ninety hours; ninety people|نود ساعت; نود نفر
+hundred|number|صد|The hotel has a hundred rooms.|هتل صد اتاق دارد.|/ˈhʌndrəd/|the number 100|عدد ۱۰۰|a hundred years; two hundred|صد سال; دویست
+form|noun|فرم|Please complete this form.|لطفاً این فرم را پر کنید.|/fɔːm/|a page with questions and spaces for your answers|برگه‌ای با سؤال و جای خالی برای جواب|complete a form; an online form|فرم پر کردن; فرم آنلاین
+bedroom|noun|اتاق خواب|Our flat has two bedrooms.|آپارتمان ما دو خواب دارد.|/ˈbedruːm/|the room where you sleep|اتاقی که در آن می‌خوابی|a big bedroom; a two-bedroom flat|اتاق خواب بزرگ; آپارتمان دوخوابه
+garden|noun|باغچه، حیاط، باغ|The children are in the garden.|بچه‌ها در حیاط‌اند.|/ˈɡɑːdn/|the green place outside a house|فضای سبز بیرون خانه|in the garden; a hotel garden|در باغ; باغ هتل
+south|noun|جنوب|Shiraz is in the south of Iran.|شیراز در جنوب ایران است.|/saʊθ/|the bottom part of a map|پایین نقشه|in the south; south London|در جنوب; جنوب لندن||north
+see you later|phrase|بعداً می‌بینمت|Bye, Tom. See you later!|خداحافظ تام. بعداً می‌بینمت!|/ˌsiː ju ˈleɪtə/|goodbye; I'll see you again soon|خداحافظ؛ به‌زودی می‌بینمت|see you later this evening|امروز عصر می‌بینمت
++ address; age; fine; bus; friend; concert; street; postcode; student; teacher; school; kitchen; big; small
+
+= File 3 · A
+mobile phone|noun|تلفن همراه، موبایل|Your mobile phone is on the bed.|موبایلت روی تخت است.|/ˌməʊbaɪl ˈfəʊn/|a small phone that you carry with you|تلفن کوچکی که همراه می‌بری|use a mobile phone; a new mobile phone|از موبایل استفاده کردن; موبایل نو|mobile; cell phone (US)
+purse|noun|کیف پول زنانه|My purse is in my bag.|کیف پولم در کیفم است.|/pɜːs/|a small bag for money, usually for women|کیف کوچک پول، معمولاً زنانه|open your purse; a red purse|کیف پول را باز کردن; کیف پول قرمز|wallet
+pencil|noun|مداد|Write in pencil, please.|لطفاً با مداد بنویسید.|/ˈpensl/|you write or draw with this; you can clean it off the paper|با آن می‌نویسی یا نقاشی می‌کنی و پاک می‌شود|in pencil; a pencil case|با مداد; جامدادی
+notebook|noun|دفتر، دفترچه|I write new words in my notebook.|لغت‌های تازه را در دفترم می‌نویسم.|/ˈnəʊtbʊk/|a book with empty pages for writing|کتابی با صفحه‌های خالی برای نوشتن|write in a notebook; a vocabulary notebook|در دفتر نوشتن; دفتر لغت
+glasses|noun|عینک|I can't read without my glasses.|بدون عینک نمی‌توانم بخوانم.|/ˈɡlɑːsɪz/|you wear these to see well|برای بهتر دیدن به چشم می‌زنی|wear glasses; a pair of glasses|عینک زدن; یک عینک
+sunglasses|noun|عینک آفتابی|It's very sunny. Take your sunglasses.|خیلی آفتابی است. عینک آفتابی‌ات را بردار.|/ˈsʌnɡlɑːsɪz/|dark glasses for sunny days|عینک تیره برای روزهای آفتابی|wear sunglasses; new sunglasses|عینک آفتابی زدن; عینک آفتابی نو
+photo|noun|عکس|This is a photo of my family.|این عکس خانواده‌ام است.|/ˈfəʊtəʊ/|a picture you take with a camera or phone|تصویری که با دوربین یا گوشی می‌گیری|a family photo; look at a photo|عکس خانوادگی; به عکس نگاه کردن|photograph; picture
+ID card|noun|کارت شناسایی|Can I see your ID card, please?|می‌شود کارت شناسایی‌تان را ببینم؟|/ˌaɪ ˈdiː kɑːd/|a card with your name and photo that says who you are|کارتی با اسم و عکس که نشان می‌دهد کی هستی|show your ID card; a student ID card|کارت شناسایی نشان دادن; کارت دانشجویی
+passport|noun|گذرنامه، پاسپورت|You need a passport to go to Türkiye.|برای رفتن به ترکیه پاسپورت لازم داری.|/ˈpɑːspɔːt/|a small book you need to travel to another country|دفترچه‌ای که برای سفر خارجی لازم است|an Iranian passport; show your passport|پاسپورت ایرانی; پاسپورت نشان دادن
+camera|noun|دوربین|My phone has a very good camera.|گوشی‌ام دوربین خیلی خوبی دارد.|/ˈkæmrə/|you take photos with this|با آن عکس می‌گیری|a digital camera; a phone camera|دوربین دیجیتال; دوربین گوشی
+bank card|noun|کارت بانکی|I pay for everything with my bank card.|همه‌چیز را با کارت بانکی می‌خرم.|/ˈbæŋk kɑːd/|a plastic card that you use to pay|کارت پلاستیکی برای پرداخت|pay by bank card; lose your bank card|با کارت پرداخت کردن; کارت را گم کردن
+key|noun|کلید|Where are my car keys?|کلیدهای ماشینم کجاست؟|/kiː/|you open a door with this|با آن در را باز می‌کنی|a door key; car keys|کلید در; کلید ماشین
++ phone; watch; tablet; wallet; charger; umbrella
+
+= File 3 · B
+cap|noun|کلاه نقاب‌دار، کپ|He's wearing a baseball cap.|کلاه بیسبال سرش است.|/kæp/|a soft hat with a flat front|کلاه نرم با لبه‌ی جلو|a baseball cap; a blue cap|کلاه بیسبال; کلاه آبی
+scarf|noun|شال گردن، روسری|This scarf is from India.|این شال مال هند است.|/skɑːf/|you wear this round your neck or on your head|دور گردن یا روی سر می‌پوشی|a warm scarf; wear a scarf|شال گرم; شال انداختن|||scarves
+football|noun|فوتبال؛ توپ فوتبال|We play football on Fridays.|جمعه‌ها فوتبال بازی می‌کنیم.|/ˈfʊtbɔːl/|a game with two teams of eleven players; the ball for this game|بازی با دو تیم یازده‌نفره؛ توپ این بازی|play football; a football match|فوتبال بازی کردن; مسابقه‌ی فوتبال|soccer (US)
+shirt|noun|پیراهن|He wears a white shirt to work.|با پیراهن سفید سر کار می‌رود.|/ʃɜːt/|clothes for the top of your body, with buttons|لباس بالاتنه با دکمه|a white shirt; a football shirt|پیراهن سفید; پیراهن فوتبال
+key ring|noun|جاکلیدی|I have a small Eiffel Tower key ring.|یک جاکلیدی کوچک برج ایفل دارم.|/ˈkiː rɪŋ/|you put your keys on this|کلیدها را به آن وصل می‌کنی|a souvenir key ring|جاکلیدی سوغاتی|keyring
+mug|noun|ماگ، لیوان دسته‌دار|This is my favourite coffee mug.|این ماگ قهوه‌ی محبوب من است.|/mʌɡ/|a big cup for hot drinks|لیوان بزرگ برای نوشیدنی گرم|a coffee mug; a mug of tea|ماگ قهوه; یک ماگ چای|cup
+plate|noun|بشقاب|Put the salad on this plate.|سالاد را در این بشقاب بگذار.|/pleɪt/|you put food on this|غذا را روی آن می‌گذاری|a dinner plate; a clean plate|بشقاب شام; بشقاب تمیز
+T-shirt|noun|تی‌شرت|I want a black T-shirt.|یک تی‌شرت مشکی می‌خواهم.|/ˈtiː ʃɜːt/|a simple top with short sleeves|بالاپوش ساده‌ی آستین‌کوتاه|a cotton T-shirt; wear a T-shirt|تی‌شرت نخی; تی‌شرت پوشیدن
+teddy|noun|خرس عروسکی|My daughter sleeps with her teddy.|دخترم با خرسش می‌خوابد.|/ˈtedi/|a soft toy bear|خرس اسباب‌بازی نرم|a brown teddy|خرس عروسکی قهوه‌ای|teddy bear||teddies
+this|determiner|این (نزدیک، مفرد)|This is my seat.|این صندلی من است.|/ðɪs/|used for one thing near you|برای یک چیز نزدیک|this book; what's this?|این کتاب; این چیست؟||that|these
+that|determiner|آن (دور، مفرد)|What's that in your hand?|آن چیست در دستت؟|/ðæt/|used for one thing that isn't near you|برای یک چیز دور|that man; who's that?|آن مرد; آن کیست؟||this|those
+these|determiner|این‌ها (نزدیک، جمع)|These are my new shoes.|این‌ها کفش‌های نو من‌اند.|/ðiːz/|used for two or more things near you|برای چند چیز نزدیک|these days; these photos|این روزها; این عکس‌ها||those
+those|determiner|آن‌ها (دور، جمع)|Are those your children?|آن‌ها بچه‌های تو هستند؟|/ðəʊz/|used for two or more things that aren't near you|برای چند چیز دور|those people; those cars|آن آدم‌ها; آن ماشین‌ها||these
+welcome|exclamation|خوش آمدید|Welcome to our school!|به مدرسه‌ی ما خوش آمدید!|/ˈwelkəm/|you say this to a person who arrives|به کسی که تازه رسیده می‌گویی|welcome to London; you're welcome|به لندن خوش آمدید; خواهش می‌کنم
+pound|noun|پوند|The mug is seven pounds.|ماگ هفت پوند است.|/paʊnd/|the money of the UK (£)|واحد پول بریتانیا|ten pounds; a pound coin|ده پوند; سکه‌ی یک پوندی
++ souvenir; here; there; how much
+
+= File 3 · Practical English
+euro|noun|یورو|This T-shirt is twenty euros.|این تی‌شرت بیست یورو است.|/ˈjʊərəʊ/|the money of Germany, France, Spain, etc. (€)|واحد پول آلمان، فرانسه، اسپانیا و…|pay in euros; five euros|به یورو پرداخت کردن; پنج یورو
+dollar|noun|دلار|A coffee is four dollars in New York.|قهوه در نیویورک چهار دلار است.|/ˈdɒlə/|the money of the USA ($)|واحد پول آمریکا|a hundred dollars; US dollars|صد دلار; دلار آمریکا
+pence|noun|پنس|It's two pounds fifty pence.|دو پوند و پنجاه پنس است.|/pens/|small British money; 100 of these = one pound|پول خرد بریتانیا؛ صد تا = یک پوند|fifty pence|پنجاه پنس|p||penny (singular)
+cent|noun|سنت|It's ninety-nine cents.|نود و نه سنت است.|/sent/|small money; 100 of these = one euro or one dollar|پول خرد؛ صد تا = یک یورو یا دلار|fifty cents|پنجاه سنت
+sandwich|noun|ساندویچ|A cheese sandwich, please.|یک ساندویچ پنیر، لطفاً.|/ˈsænwɪtʃ/|bread with cheese, meat, etc. inside|نان با پنیر یا گوشت و… لای آن|a chicken sandwich; make a sandwich|ساندویچ مرغ; ساندویچ درست کردن|||sandwiches
+burger|noun|برگر، همبرگر|I'd like a burger and chips.|یک برگر و سیب‌زمینی می‌خواهم.|/ˈbɜːɡə/|round bread with hot meat inside|نان گرد با گوشت داغ لای آن|a cheeseburger; a veggie burger|چیزبرگر; برگر گیاهی|hamburger
+pie|noun|پای|My grandmother makes a great apple pie.|مادربزرگم پای سیب عالی درست می‌کند.|/paɪ/|fruit or meat in pastry|میوه یا گوشت داخل خمیر|an apple pie; a meat pie|پای سیب; پای گوشت
+chicken|noun|مرغ|We have chicken and rice on Fridays.|جمعه‌ها مرغ و برنج می‌خوریم.|/ˈtʃɪkɪn/|a bird that gives us eggs; its meat|پرنده‌ای که تخم می‌گذارد؛ گوشتش|chicken soup; roast chicken|سوپ مرغ; مرغ بریان
+salad|noun|سالاد|I'd like a green salad, please.|یک سالاد سبز می‌خواهم، لطفاً.|/ˈsæləd/|cold vegetables together|سبزیجات سرد با هم|a tuna salad; make a salad|سالاد تن; سالاد درست کردن
+mineral water|noun|آب معدنی|A bottle of mineral water, please.|یک بطری آب معدنی، لطفاً.|/ˈmɪnərəl ˌwɔːtə/|clean water in a bottle|آب تمیز داخل بطری|a glass of mineral water; still mineral water|یک لیوان آب معدنی; آب معدنی بدون گاز
+ice|noun|یخ|No ice in my juice, please.|در آبمیوه‌ام یخ نباشد، لطفاً.|/aɪs/|very cold hard water|آب خیلی سرد و سفت‌شده|with ice; ice cream|با یخ; بستنی
+lemon|noun|لیمو ترش|Tea with lemon, please.|چای با لیمو، لطفاً.|/ˈlemən/|a yellow fruit that isn't sweet|میوه‌ی زرد و ترش|lemon juice; ice and lemon|آب‌لیمو; یخ و لیمو
+next|adjective|بعدی|Who's next, please?|نفر بعد کیست؟|/nekst/|that comes after this one|آن که بعد از این می‌آید|next week; the next train|هفته‌ی بعد; قطار بعدی||last
+else|adverb|دیگر|Anything else? – No, thanks.|چیز دیگری؟ – نه ممنون.|/els/|more; other|بیشتر؛ دیگر|anything else?; somebody else|چیز دیگری؟; یک نفر دیگر
+train|noun|قطار|The train to York is late.|قطار یورک تأخیر دارد.|/treɪn/|it takes people from station to station|مسافران را از ایستگاهی به ایستگاه دیگر می‌برد|by train; get a train|با قطار; سوار قطار شدن
+steak|noun|استیک|He never eats steak.|او هیچ‌وقت استیک نمی‌خورد.|/steɪk/|a big flat piece of meat|تکه‌ی بزرگ و پهن گوشت|steak and chips; cook a steak|استیک و سیب‌زمینی; استیک پختن
+tuna|noun|تن ماهی|I have a tuna salad for lunch.|ناهار سالاد تن می‌خورم.|/ˈtjuːnə/|a big sea fish, often in a tin|ماهی بزرگ دریا، معمولاً در قوطی|a tuna sandwich; a tin of tuna|ساندویچ تن; قوطی تن
+pub|noun|پاب (میخانه‌ی بریتانیایی)|You can have lunch in a pub.|در پاب می‌توان ناهار خورد.|/pʌb/|a British place for drinks and food|جایی بریتانیایی برای نوشیدنی و غذا|go to the pub; a village pub|به پاب رفتن; پاب روستا
+idea|noun|فکر، ایده|A picnic? That's a good idea!|پیک‌نیک؟ فکر خوبی است!|/aɪˈdɪə/|something you think of|چیزی که به ذهنت می‌رسد|a good idea; have an idea|فکر خوب; ایده داشتن
++ price; menu; change; newspaper; ticket; lunch; together; wait
+
+= File 4 · A
+boy|noun|پسر (بچه یا جوان)|The boy in the photo is my son.|پسر توی عکس پسر من است.|/bɔɪ/|a male child|کودک مذکر|a little boy; a six-year-old boy|پسر کوچولو; پسر شش‌ساله||girl
+girl|noun|دختر (بچه یا جوان)|There are ten girls in the class.|ده دختر در کلاس هستند.|/ɡɜːl/|a female child|کودک مؤنث|a little girl; a girl in my class|دختر کوچولو; دختری در کلاسم||boy
+man|noun|مرد|That man is my English teacher.|آن مرد معلم انگلیسی من است.|/mæn/|a male adult|انسان بالغ مذکر|a tall man; an old man|مرد قدبلند; پیرمرد||woman|men
+woman|noun|زن|Who's the woman in the red coat?|زنی که پالتوی قرمز دارد کیست؟|/ˈwʊmən/|a female adult|انسان بالغ مؤنث|a young woman; an old woman|زن جوان; پیرزن||man|women /ˈwɪmɪn/
+person|noun|شخص، نفر|She's a very friendly person.|او آدم خیلی مهربانی است.|/ˈpɜːsn/|a man, woman or child|مرد، زن یا بچه|a nice person; one person|آدم خوب; یک نفر|||people
+husband|noun|شوهر|Her husband is a chef.|شوهرش آشپز است.|/ˈhʌzbənd/|the man that a person is married to|مردی که با کسی ازدواج کرده|my husband; her ex-husband|شوهرم; شوهر سابقش||wife
+wife|noun|همسر (زن)|My wife works in a bank.|همسرم در بانک کار می‌کند.|/waɪf/|the woman that a person is married to|زنی که با کسی ازدواج کرده|his wife; husband and wife|همسرش; زن و شوهر||husband|wives
+son|noun|پسر (فرزند)|Their son is at university.|پسرشان دانشجوست.|/sʌn/|your male child|فرزند پسر|a young son; my older son|پسر کوچک; پسر بزرگم||daughter
+daughter|noun|دختر (فرزند)|My daughter is three years old.|دخترم سه سالش است.|/ˈdɔːtə/|your female child|فرزند دختر|a teenage daughter; my youngest daughter|دختر نوجوان; کوچک‌ترین دخترم||son
+grandfather|noun|پدربزرگ|My grandfather tells good stories.|پدربزرگم قصه‌های خوبی می‌گوید.|/ˈɡrænfɑːðə/|the father of your mother or father|پدرِ مادر یا پدرت|visit my grandfather|سر زدن به پدربزرگم|grandpa|grandmother
+grandmother|noun|مادربزرگ|My grandmother lives with us.|مادربزرگم با ما زندگی می‌کند.|/ˈɡrænmʌðə/|the mother of your mother or father|مادرِ مادر یا پدرت|my grandmother's house|خانه‌ی مادربزرگم|grandma|grandfather
+boyfriend|noun|دوست‌پسر|Anna's boyfriend is Spanish.|دوست‌پسر آنا اسپانیایی است.|/ˈbɔɪfrend/|a man or boy somebody has a romantic relationship with|مرد یا پسری که با کسی رابطه‌ی عاطفی دارد|have a boyfriend; her new boyfriend|دوست‌پسر داشتن; دوست‌پسر تازه‌اش||girlfriend
+girlfriend|noun|دوست‌دختر|Is that your brother's girlfriend?|آن دوست‌دختر برادرت است؟|/ˈɡɜːlfrend/|a woman or girl somebody has a romantic relationship with|زن یا دختری که با کسی رابطه‌ی عاطفی دارد|have a girlfriend; his girlfriend|دوست‌دختر داشتن; دوست‌دخترش||boyfriend
+parents|noun|پدر و مادر، والدین|My parents live in Mashhad.|پدر و مادرم در مشهد زندگی می‌کنند.|/ˈpeərənts/|your mother and father|مادر و پدرت|live with your parents; my parents' house|با پدر و مادر زندگی کردن; خانه‌ی پدر و مادرم|||parent (singular)
+grandparents|noun|پدربزرگ و مادربزرگ|We visit our grandparents every week.|هر هفته به پدربزرگ و مادربزرگمان سر می‌زنیم.|/ˈɡrænpeərənts/|your grandmother and grandfather|مادربزرگ و پدربزرگت|visit your grandparents|سر زدن به پدربزرگ و مادربزرگ
+partner|noun|شریک زندگی؛ هم‌تمرینی|Practise the conversation with a partner.|گفت‌وگو را با یک هم‌تمرینی تمرین کن.|/ˈpɑːtnə/|your husband, wife, boyfriend or girlfriend; or a person you work with|همسر یا شریک عاطفی؛ یا کسی که با او کار می‌کنی|work with a partner; my partner and I|با هم‌تمرینی کار کردن; من و شریک زندگی‌ام
+babysitter|noun|پرستار بچه (چندساعته)|The babysitter comes at seven.|پرستار بچه ساعت هفت می‌آید.|/ˈbeɪbisɪtə/|a person who looks after children when the parents go out|کسی که وقتی والدین بیرون‌اند از بچه‌ها مراقبت می‌کند|find a babysitter; call the babysitter|پرستار بچه پیدا کردن; به پرستار زنگ زدن
+pizza|noun|پیتزا|This pizza is for four people.|این پیتزا برای چهار نفر است.|/ˈpiːtsə/|Italian food: flat round bread with cheese and tomato|غذای ایتالیایی: نان گرد با پنیر و گوجه|a cheese pizza; order a pizza|پیتزا پنیری; پیتزا سفارش دادن
+mum|noun|مامان|Mum, where's my T-shirt?|مامان، تی‌شرتم کجاست؟|/mʌm/|an informal word for mother|واژه‌ی خودمانی برای مادر|my mum; mum and dad|مامانم; مامان و بابا|mother; mom (US)|dad
+dad|noun|بابا|My dad is a good cook.|بابایم آشپز خوبی است.|/dæd/|an informal word for father|واژه‌ی خودمانی برای پدر|my dad's car; mum and dad|ماشین بابایم; مامان و بابا|father|mum
+card|noun|کارت|This birthday card is for Mum.|این کارت تولد برای مامان است.|/kɑːd/|a piece of thick paper with a picture and a message|تکه مقوایی با عکس و پیام|a birthday card; send a card|کارت تولد; کارت فرستادن
+lovely|adjective|دوست‌داشتنی، قشنگ|What a lovely baby!|چه بچه‌ی نازی!|/ˈlʌvli/|very nice|خیلی خوب و قشنگ|a lovely day; a lovely person|روزی دلپذیر; آدمی دوست‌داشتنی|nice; beautiful|horrible
+perhaps|adverb|شاید|Perhaps she's at work.|شاید سر کار است.|/pəˈhæps/|used when you are not sure|وقتی مطمئن نیستی|perhaps tomorrow; perhaps not|شاید فردا; شاید نه|maybe
+cat|noun|گربه|The cat is under the chair.|گربه زیر صندلی است.|/kæt/|a small animal that people have at home; it likes fish|حیوان کوچک خانگی که ماهی دوست دارد|a black cat; have a cat|گربه‌ی سیاه; گربه داشتن
+my|determiner|مالِ من، ـَم|My name's Reza.|اسمم رضا است.|/maɪ/|of me|متعلق به من|my family; my phone|خانواده‌ام; گوشی‌ام||||I; me; mine
+your|determiner|مالِ تو / شما|Is this your coat?|این پالتوی توست؟|/jɔː/|of you|متعلق به تو یا شما|your name; your books|اسمت; کتاب‌هایت||||you; yours
+his|determiner|مالِ او (مرد)|His wife's name is Sara.|اسم همسرش ساراست.|/hɪz/|of him (a man or boy)|متعلق به او (مذکر)|his car; his mother|ماشینش; مادرش||her||he; him
+her|determiner|مالِ او (زن)؛ او را|Her brother is my friend.|برادرش دوست من است.|/hɜː/|of a woman or girl; also: that woman or girl|متعلق به او (مؤنث)؛ یا «او را»|her job; I love her|شغلش; دوستش دارم||his||she; hers
+its|determiner|مالِ آن|The dog is eating its dinner.|سگ دارد شامش را می‌خورد.|/ɪts/|of a thing or an animal|متعلق به یک چیز یا حیوان|its name; its colour|اسمش; رنگش||||it
+our|determiner|مالِ ما|Our house is near the river.|خانه‌ی ما نزدیک رودخانه است.|/ˈaʊə/|of us|متعلق به ما|our children; our teacher|بچه‌هایمان; معلممان||||we; us; ours
+their|determiner|مالِ آن‌ها|Their flat is very small.|آپارتمانشان خیلی کوچک است.|/ðeə/|of them|متعلق به آن‌ها|their parents; their house|پدر و مادرشان; خانه‌شان||||they; them; theirs
++ child; mother; father; brother; sister; family; remember
+
+= File 4 · B
+colour|noun|رنگ|What colour is your car?|ماشینت چه رنگی است؟|/ˈkʌlə/|red, blue and green are examples of this|قرمز، آبی و سبز نمونه‌ی آن‌اند|my favourite colour; what colour is it?|رنگ محبوبم; چه رنگی است؟|color (US)
+black|adjective|سیاه، مشکی|I have a black cat.|یک گربه‌ی سیاه دارم.|/blæk/|the colour of the night|رنگِ شب|a black car; black shoes|ماشین سیاه; کفش سیاه||white
+blue|adjective|آبی|The sky is blue today.|امروز آسمان آبی است.|/bluː/|the colour of the sky|رنگِ آسمان|a blue car; dark blue|ماشین آبی; آبی تیره||
+brown|adjective|قهوه‌ای|She has brown eyes.|چشم‌هایش قهوه‌ای است.|/braʊn/|the colour of chocolate|رنگِ شکلات|a brown car; dark brown|ماشین قهوه‌ای; قهوه‌ای تیره||
+green|adjective|سبز|I like green apples.|سیب سبز دوست دارم.|/ɡriːn/|the colour of trees|رنگِ درخت‌ها|a green car; dark green|ماشین سبز; سبز تیره||
+grey|adjective|خاکستری، طوسی|My grandfather has grey hair.|پدربزرگم موی خاکستری دارد.|/ɡreɪ/|the colour of rain clouds|رنگِ ابرهای بارانی|a grey car; dark grey|ماشین خاکستری; خاکستری تیره||
+orange|adjective|نارنجی|Her new bag is orange.|کیف جدیدش نارنجی است.|/ˈɒrɪndʒ/|the colour of a carrot|رنگِ هویج|an orange car; dark orange|ماشین نارنجی; نارنجی تیره||
+pink|adjective|صورتی|These flowers are pink.|این گل‌ها صورتی‌اند.|/pɪŋk/|the colour of many roses|رنگِ خیلی از گل‌های رز|a pink car; dark pink|ماشین صورتی; صورتی تیره||
+red|adjective|قرمز|Stop! The light is red.|بایست! چراغ قرمز است.|/red/|the colour of a tomato|رنگِ گوجه‌فرنگی|a red car; dark red|ماشین قرمز; قرمز تیره||
+white|adjective|سفید|He's in a white shirt.|پیراهن سفید پوشیده.|/waɪt/|the colour of snow|رنگِ برف|a white car; white shoes|ماشین سفید; کفش سفید||black
+yellow|adjective|زرد|Taxis in New York are yellow.|تاکسی‌های نیویورک زردند.|/ˈjeləʊ/|the colour of a lemon|رنگِ لیمو|a yellow car; dark yellow|ماشین زرد; زرد تیره||
+fast|adjective|سریع|This is a very fast train.|این قطار خیلی سریع است.|/fɑːst/|that moves quickly|که تند حرکت می‌کند|a fast car; fast food|ماشین سریع; غذای فوری|quick|slow
+slow|adjective|کُند، آهسته|My computer is very slow today.|کامپیوترم امروز خیلی کند است.|/sləʊ/|not fast|سریع نبودن|a slow bus; slow music|اتوبوس کند; موسیقی آرام||fast||slowly (adv)
+ugly|adjective|زشت|That's an ugly building.|آن ساختمان زشت است.|/ˈʌɡli/|not nice to look at|ناخوشایند برای نگاه کردن|an ugly colour; an ugly picture|رنگ زشت; عکس زشت||beautiful
+long|adjective|دراز، بلند، طولانی|She has long hair.|موهای بلندی دارد.|/lɒŋ/|not short|کوتاه نبودن|long hair; a long day|موی بلند; روز طولانی||short
+short|adjective|کوتاه؛ قدکوتاه|February is a short month.|فوریه ماه کوتاهی است.|/ʃɔːt/|not long or not tall|بلند یا قدبلند نبودن|short hair; a short film|موی کوتاه; فیلم کوتاه||long; tall
+tall|adjective|قدبلند، بلند|My brother is very tall.|برادرم خیلی قدبلند است.|/tɔːl/|not short (for people and buildings)|بلند (برای آدم و ساختمان)|a tall man; a tall building|مرد قدبلند; ساختمان بلند||short
+clean|adjective|تمیز|The hotel room was clean.|اتاق هتل تمیز بود.|/kliːn/|not dirty|کثیف نبودن|clean water; clean clothes|آب تمیز; لباس تمیز||dirty||clean (v)
+dirty|adjective|کثیف|Your shoes are dirty!|کفش‌هایت کثیف است!|/ˈdɜːti/|not clean|تمیز نبودن|dirty hands; a dirty car|دست‌های کثیف; ماشین کثیف||clean
+great|adjective|عالی|It's a great film.|فیلم محشری است.|/ɡreɪt/|very good|خیلی خوب|a great idea; that's great|فکر عالی; عالیه|fantastic|terrible
+fantastic|adjective|فوق‌العاده|The food here is fantastic.|غذای اینجا فوق‌العاده است.|/fænˈtæstɪk/|extremely good|بی‌نهایت خوب|a fantastic day; look fantastic|روزی فوق‌العاده; معرکه به نظر رسیدن|great|awful
+awful|adjective|افتضاح، خیلی بد|The weather is awful today.|هوا امروز افتضاح است.|/ˈɔːfl/|very bad|خیلی بد|an awful day; taste awful|روزی افتضاح; مزه‌ی افتضاح داشتن|terrible|fantastic
+terrible|adjective|وحشتناک، خیلی بد|This coffee is terrible!|این قهوه افتضاح است!|/ˈterəbl/|very bad|خیلی بد|terrible weather; a terrible film|هوای خیلی بد; فیلم خیلی بد|awful|great||terribly (adv)
+sports car|noun|ماشین اسپرت|He has a red sports car.|یک ماشین اسپرت قرمز دارد.|/ˈspɔːts kɑː/|a small fast car|ماشین کوچک و سریع|drive a sports car|ماشین اسپرت راندن
+park|noun|پارک|We walk in the park every morning.|هر صبح در پارک پیاده‌روی می‌کنیم.|/pɑːk/|a green place in a city with trees|فضای سبز شهر با درخت|in the park; a big park|در پارک; پارک بزرگ||||park (v)
+perfect|adjective|کامل، بی‌نقص، عالی|Two o'clock is perfect for me.|ساعت دو برای من عالی است.|/ˈpɜːfɪkt/|as good as possible|در بهترین حالت ممکن|a perfect day; perfect for me|روزی بی‌نقص; عالی برای من
+love|verb|عاشق بودن، خیلی دوست داشتن|I love this song.|عاشق این آهنگم.|/lʌv/|to like somebody or something very much|کسی یا چیزی را خیلی دوست داشتن|love music; I love you|عاشق موسیقی بودن; دوستت دارم||hate|loved|love (n)
+museum|noun|موزه|The museum opens at ten.|موزه ساعت ده باز می‌شود.|/mjuˈziːəm/|a place where you can see old or interesting things|جایی برای دیدن چیزهای قدیمی یا جالب|visit a museum; an art museum|بازدید از موزه; موزه‌ی هنر
+motorbike|noun|موتورسیکلت|He goes to work by motorbike.|با موتور سر کار می‌رود.|/ˈməʊtəbaɪk/|like a bike but with an engine|مثل دوچرخه ولی با موتور|ride a motorbike; a fast motorbike|موتورسواری کردن; موتور سریع
+sir|noun|آقا (خطاب مؤدبانه)|Can I help you, sir?|می‌توانم کمکتان کنم، آقا؟|/sɜː/|a polite word for a man you don't know|خطاب مؤدبانه به مرد غریبه|good morning, sir|صبح بخیر آقا||madam
+madam|noun|خانم (خطاب مؤدبانه)|Your table is ready, madam.|میزتان آماده است، خانم.|/ˈmædəm/|a polite word for a woman you don't know|خطاب مؤدبانه به زن غریبه|good evening, madam|عصر بخیر خانم||sir
++ old; new; cheap; expensive; easy; difficult; bad; car; electric; eco-friendly; opinion; prefer; village; famous; money
+
+= File 5 · A
+fish|noun|ماهی|We eat fish on Fridays.|جمعه‌ها ماهی می‌خوریم.|/fɪʃ/|an animal that lives in water; you can eat it|حیوانی که در آب زندگی می‌کند و خوردنی است|fish and chips; fresh fish|ماهی و سیب‌زمینی; ماهی تازه|||fish
+meat|noun|گوشت|I don't eat meat.|گوشت نمی‌خورم.|/miːt/|food that comes from animals|غذایی که از حیوان‌ها می‌آید|red meat; cook meat|گوشت قرمز; گوشت پختن
+pasta|noun|پاستا، ماکارونی|We usually have pasta on Mondays.|دوشنبه‌ها معمولاً پاستا می‌خوریم.|/ˈpæstə/|Italian food like spaghetti|غذای ایتالیایی مثل اسپاگتی|a plate of pasta; cook pasta|یک بشقاب پاستا; پاستا پختن
+rice|noun|برنج|Iranian rice is fantastic.|برنج ایرانی محشر است.|/raɪs/|small white food that people in Asia often eat|دانه‌های سفیدی که در آسیا زیاد می‌خورند|chicken and rice; brown rice|مرغ و برنج; برنج قهوه‌ای
+egg|noun|تخم‌مرغ|I have two eggs for breakfast.|صبحانه دو تا تخم‌مرغ می‌خورم.|/eɡ/|a round white or brown food from a chicken|خوراکی گرد سفید یا قهوه‌ای از مرغ|boiled eggs; a fried egg|تخم‌مرغ آب‌پز; نیمرو
+yogurt|noun|ماست|I like yogurt with fruit.|ماست با میوه دوست دارم.|/ˈjɒɡət/|a thick white food made from milk|خوراکی سفید و غلیظ از شیر|natural yogurt; a fruit yogurt|ماست ساده; ماست میوه‌ای
+vegetable|noun|سبزی، سبزیجات|Eat your vegetables!|سبزیجاتت را بخور!|/ˈvedʒtəbl/|potatoes, carrots and onions are examples|سیب‌زمینی، هویج و پیاز نمونه‌اش هستند|fresh vegetables; vegetable soup|سبزیجات تازه; سوپ سبزیجات
+potato|noun|سیب‌زمینی|Potatoes are cheap here.|سیب‌زمینی اینجا ارزان است.|/pəˈteɪtəʊ/|a round brown vegetable from under the ground|سبزی گرد قهوه‌ای از زیر خاک|a baked potato; potato salad|سیب‌زمینی تنوری; سالاد سیب‌زمینی|||potatoes
+fruit|noun|میوه|What's your favourite fruit?|میوه‌ی محبوبت چیست؟|/fruːt/|apples and oranges are examples|سیب و پرتقال نمونه‌اش هستند|fresh fruit; a piece of fruit|میوه‌ی تازه; یک دانه میوه
+butter|noun|کره|Bread and butter, please.|نان و کره، لطفاً.|/ˈbʌtə/|yellow food made from milk that you put on bread|خوراکی زرد از شیر که روی نان می‌مالی|bread and butter; peanut butter|نان و کره; کره‌ی بادام‌زمینی
+cheese|noun|پنیر|I have bread and cheese for breakfast.|صبحانه نان و پنیر می‌خورم.|/tʃiːz/|white or yellow food made from milk|خوراکی سفید یا زرد از شیر|a cheese sandwich; a piece of cheese|ساندویچ پنیر; یک تکه پنیر
+sugar|noun|شکر|Do you want sugar in your tea?|در چایت شکر می‌خواهی؟|/ˈʃʊɡə/|a sweet white thing you put in tea or cakes|ماده‌ی سفید شیرین برای چای و کیک|milk and sugar; brown sugar|شیر و شکر; شکر قهوه‌ای
+chocolate|noun|شکلات|She has hot chocolate at night.|شب‌ها هات‌چاکلت می‌خورد.|/ˈtʃɒklət/|sweet brown food|خوراکی شیرین قهوه‌ای|hot chocolate; a box of chocolates|هات‌چاکلت; یک جعبه شکلات
+milk|noun|شیر|The milk is in the fridge.|شیر در یخچال است.|/mɪlk/|a white drink from cows|نوشیدنی سفید از گاو|a glass of milk; coffee with milk|یک لیوان شیر; قهوه با شیر
+juice|noun|آبمیوه|This juice is very sweet.|این آبمیوه خیلی شیرین است.|/dʒuːs/|a drink made from fruit|نوشیدنی از میوه|apple juice; fruit juice|آب سیب; آبمیوه
+orange juice|noun|آب پرتقال|A glass of orange juice, please.|یک لیوان آب پرتقال، لطفاً.|/ˈɒrɪndʒ dʒuːs/|a drink made from oranges|نوشیدنی از پرتقال|fresh orange juice|آب پرتقال تازه
+wine|noun|شراب|They make wine in the south of France.|در جنوب فرانسه شراب درست می‌کنند.|/waɪn/|an alcoholic drink made from grapes|نوشیدنی الکلی از انگور|a glass of wine; red wine|یک گیلاس شراب; شراب قرمز
+beer|noun|آبجو|He doesn't drink beer.|او آبجو نمی‌خورد.|/bɪə/|a yellow or brown alcoholic drink|نوشیدنی الکلی زرد یا قهوه‌ای|a glass of beer|یک لیوان آبجو
+toast|noun|نان تست|I have toast and butter in the morning.|صبح‌ها نان تست و کره می‌خورم.|/təʊst/|hot brown bread|نان برشته و داغ|a piece of toast; toast and jam|یک تکه تست; تست و مربا
+soup|noun|سوپ|This tomato soup is delicious.|این سوپ گوجه خوشمزه است.|/suːp/|hot food that you eat with a spoon from a bowl|غذای گرم و آبکی که با قاشق می‌خوری|chicken soup; a bowl of soup|سوپ مرغ; یک کاسه سوپ
+croissant|noun|کروسان|Two croissants and a coffee, please.|دو کروسان و یک قهوه، لطفاً.|/ˈkwæsɒ̃/|a French breakfast bread|نان صبحانه‌ی فرانسوی|a chocolate croissant; a warm croissant|کروسان شکلاتی; کروسان گرم
+chips|noun|سیب‌زمینی سرخ‌کرده|Fish and chips is a British dish.|ماهی و سیب‌زمینی غذای بریتانیایی است.|/tʃɪps/|long pieces of hot fried potato|تکه‌های دراز سیب‌زمینی سرخ‌شده|a burger and chips; a bag of chips|برگر و سیب‌زمینی; یک بسته سیب‌زمینی|French fries (US)
+favourite|adjective|محبوب، مورد علاقه|My favourite day is Thursday.|روز محبوبم پنجشنبه است.|/ˈfeɪvərɪt/|that you like more than all the others|چیزی که از همه بیشتر دوست داری|my favourite food; favourite colour|غذای محبوبم; رنگ محبوب
+meal|noun|وعده‌ی غذا|Dinner is our big meal of the day.|شام وعده‌ی اصلی روز ماست.|/miːl/|breakfast, lunch or dinner|صبحانه، ناهار یا شام|have a meal; a hot meal|غذا خوردن; غذای گرم
+doctor|noun|پزشک، دکتر|The doctor can see you at ten.|دکتر ساعت ده می‌تواند شما را ببیند.|/ˈdɒktə/|you see this person when you are ill|وقتی بیماری پیش او می‌روی|go to the doctor; see a doctor|دکتر رفتن; پیش دکتر رفتن
+café|noun|کافه|Let's have a cake in this café.|بیا در این کافه کیک بخوریم.|/ˈkæfeɪ/|a place where you can have coffee and small meals|جایی برای قهوه و غذای سبک|in a café; a café near here|در کافه; کافه‌ای در این نزدیکی|coffee shop
+at home|phrase|در خانه|I'm at home this evening.|امروز عصر خانه‌ام.|/ət ˈhəʊm/|in your house or flat|در خانه یا آپارتمان خودت|stay at home; work at home|خانه ماندن; در خانه کار کردن
+at work|phrase|سر کار|My wife is at work now.|همسرم الان سر کار است.|/ət ˈwɜːk/|in the place where you work|در محل کارت|be at work; busy at work|سر کار بودن; سرِ کار مشغول بودن
+a lot of|phrase|خیلی، مقدار زیادی|I drink a lot of water.|خیلی آب می‌خورم.|/ə ˈlɒt əv/|many or much|تعداد یا مقدار زیاد|a lot of people; a lot of money|آدم‌های زیاد; پول زیاد|lots of
++ food; drink; bread; cereal; water; breakfast; dinner; eat; like; important; healthy; traditional; different; hungry; early; scientist; office
+
+= File 5 · B
+radio|noun|رادیو|I listen to the radio in the car.|در ماشین رادیو گوش می‌دهم.|/ˈreɪdiəʊ/|you listen to music and news on this|از آن موسیقی و خبر می‌شنوی|listen to the radio; on the radio|رادیو گوش دادن; در رادیو
+bank|noun|بانک|The bank closes at four.|بانک ساعت چهار می‌بندد.|/bæŋk/|a place for people's money|جایی برای پول مردم|go to the bank; a bank account|بانک رفتن; حساب بانکی
+flight|noun|پرواز|Our flight is at six in the morning.|پروازمان شش صبح است.|/flaɪt/|a journey by plane|سفر با هواپیما|a two-hour flight; have a good flight|پرواز دوساعته; پرواز خوبی داشته باشید||||fly (v)
+airport|noun|فرودگاه|I'm at the airport now.|الان فرودگاهم.|/ˈeəpɔːt/|planes leave from here|هواپیماها از اینجا می‌روند|at the airport; the airport bus|در فرودگاه; اتوبوس فرودگاه
+gate|noun|گیت، دروازه|Please go to gate 12.|لطفاً به گیت ۱۲ بروید.|/ɡeɪt/|the door in an airport where you get on the plane|دری در فرودگاه که از آن سوار هواپیما می‌شوی|gate number; the school gate|شماره‌ی گیت; در مدرسه
+taxi driver|noun|راننده تاکسی|The taxi driver knows every street.|راننده تاکسی همه‌ی خیابان‌ها را بلد است.|/ˈtæksi ˌdraɪvə/|a person who drives a taxi|کسی که تاکسی می‌راند|a friendly taxi driver|راننده تاکسی مهربان
+toilet|noun|توالت، دستشویی|Excuse me, where are the toilets?|ببخشید، دستشویی کجاست؟|/ˈtɔɪlət/|a small room that you use when you need to|اتاق کوچک دستشویی|go to the toilet; a public toilet|دستشویی رفتن; دستشویی عمومی
+surprise|noun|سورپرایز، شگفتی|Don't tell her. The party is a surprise!|به او نگو. مهمانی سورپرایز است!|/səˈpraɪz/|something that you don't know about before|چیزی که از قبل خبر نداری|a big surprise; a surprise party|سورپرایز بزرگ; مهمانی سورپرایز||||surprised (adj)
+finished|adjective|تمام‌شده|Are you finished with this newspaper?|کارت با این روزنامه تمام شد؟|/ˈfɪnɪʃt/|complete; at the end|کامل؛ به پایان رسیده|be finished; nearly finished|تمام شدن; تقریباً تمام||||finish (v)
+flat|noun|آپارتمان|They have a flat in the city centre.|در مرکز شهر آپارتمان دارند.|/flæt/|a home on one floor of a big building|خانه‌ای در یک طبقه‌ی ساختمان بزرگ|a small flat; live in a flat|آپارتمان کوچک; در آپارتمان زندگی کردن|apartment (US)
+gym|noun|باشگاه ورزشی|I go to the gym three times a week.|هفته‌ای سه بار باشگاه می‌روم.|/dʒɪm/|a place where people do exercise|جایی برای ورزش کردن|go to the gym; a hotel gym|باشگاه رفتن; باشگاه هتل
+cinema|noun|سینما|There are three good films at the cinema.|سه فیلم خوب در سینما هست.|/ˈsɪnəmə/|you watch films here on a big screen|اینجا فیلم را روی پرده‌ی بزرگ می‌بینی|go to the cinema; a cinema ticket|سینما رفتن; بلیت سینما
+seat|noun|صندلی، جا|Is this seat free?|این صندلی خالی است؟|/siːt/|a place to sit, for example on a plane|جای نشستن، مثلاً در هواپیما|a window seat; a free seat|صندلی کنار پنجره; صندلی خالی
+pop music|noun|موسیقی پاپ|My children like pop music.|بچه‌هایم موسیقی پاپ دوست دارند.|/ˈpɒp ˌmjuːzɪk/|modern music that many people like|موسیقی امروزی و پرطرفدار|listen to pop music|موسیقی پاپ گوش دادن
++ live; have; listen; read; watch; speak; want; work; study; need; traffic; boarding pass; company; university; writer; arrive; house; magazine; classical
+
+= File 5 · Practical English
+o'clock|adverb|ساعتِ … (سرِ ساعت)|It's nine o'clock.|ساعت نه است.|/əˈklɒk/|used after 1 to 12 to say the time exactly|بعد از ۱ تا ۱۲ برای گفتن ساعت کامل|at ten o'clock; six o'clock in the morning|سر ساعت ده; شش صبح
+half|noun|نیم، نصف|It's half past three.|ساعت سه و نیم است.|/hɑːf/|one of two equal parts; 30 minutes|یکی از دو قسمت مساوی؛ ۳۰ دقیقه|half past six; half an hour|شش و نیم; نیم ساعت|||halves
+quarter|noun|ربع، یک‌چهارم|It's quarter to eight.|یک ربع به هشت است.|/ˈkwɔːtə/|15 minutes; one of four equal parts|۱۵ دقیقه؛ یکی از چهار قسمت مساوی|quarter past two; quarter to nine|دو و ربع; یک ربع به نه
+past|preposition|گذشته از (ساعت)|It's ten past five.|ساعت پنج و ده دقیقه است.|/pɑːst/|after (in times)|بعد از (در ساعت)|half past four; quarter past ten|چهار و نیم; ده و ربع||to
+to|preposition|به؛ مانده به (ساعت)|It's five to seven.|پنج دقیقه به هفت است.|/tuː/|before (in times); also used for direction|پیش از (در ساعت)؛ و برای جهت|ten to six; go to school|ده دقیقه به شش; به مدرسه رفتن||past; from
+hour|noun|ساعت (۶۰ دقیقه)|The film is two hours long.|فیلم دو ساعت است.|/ˈaʊə/|60 minutes|شصت دقیقه|half an hour; an hour ago|نیم ساعت; یک ساعت پیش
+hurry|noun|عجله|I can't talk now. I'm in a hurry.|الان نمی‌توانم حرف بزنم. عجله دارم.|/ˈhʌri/|when you need to do something quickly|وقتی باید کاری را سریع انجام دهی|in a hurry; hurry up!|با عجله; عجله کن!||||hurry (v)
+thirsty|adjective|تشنه|I'm thirsty. Can I have some water?|تشنه‌ام. می‌شود کمی آب بخورم؟|/ˈθɜːsti/|when you want a drink|وقتی نوشیدنی می‌خواهی|hot and thirsty; very thirsty|گرمازده و تشنه; خیلی تشنه
+worry|verb|نگران بودن|Don't worry. We have time.|نگران نباش. وقت داریم.|/ˈwʌri/|to think that something bad can happen|فکر کردن به این‌که اتفاق بدی می‌افتد|don't worry; worry about money|نگران نباش; نگران پول بودن|||worried|worried (adj)
+bar|noun|بار؛ پیشخوان|The hotel bar is open until midnight.|بار هتل تا نیمه‌شب باز است.|/bɑː/|a place where you can buy drinks|جایی برای خرید نوشیدنی|a hotel bar; a coffee bar|بار هتل; کافه‌بار
+bed|noun|تخت، رختخواب|The children are in bed.|بچه‌ها در رختخواب‌اند.|/bed/|you sleep in this|در آن می‌خوابی|go to bed; a single bed|خوابیدن; تخت یک‌نفره
+really|adverb|واقعاً|This book is really good.|این کتاب واقعاً خوب است.|/ˈriːəli/|very; in fact|خیلی؛ در حقیقت|really nice; Really?|واقعاً خوب; واقعاً؟||||real (adj)
+clock|noun|ساعت دیواری یا رومیزی|The clock on the wall is wrong.|ساعت روی دیوار اشتباه است.|/klɒk/|it shows the time in a room or on a building|زمان را در اتاق یا روی ساختمان نشان می‌دهد|look at the clock; a kitchen clock|به ساعت نگاه کردن; ساعت آشپزخانه
++ time; tired; cold; hot; meeting; theatre; show – showed – shown
+
+= File 6 · A
+waiter|noun|گارسون (مرد)|The waiter has our food.|گارسون غذای ما را دارد.|/ˈweɪtə/|a man who brings your food in a restaurant|مردی که در رستوران غذایت را می‌آورد|call the waiter; a friendly waiter|گارسون را صدا زدن; گارسون خوش‌برخورد||||waitress (n)
+receptionist|noun|مسئول پذیرش|The receptionist gave me my room key.|مسئول پذیرش کلید اتاقم را داد.|/rɪˈsepʃənɪst/|a person who helps you when you arrive at a hotel or office|کسی که وقتی به هتل یا شرکت می‌رسی کمکت می‌کند|a hotel receptionist|پذیرش هتل||||reception (n)
+shop assistant|noun|فروشنده‌ی مغازه|The shop assistant is very helpful.|فروشنده خیلی کمک می‌کند.|/ˈʃɒp əˌsɪstənt/|a person who works in a shop|کسی که در مغازه کار می‌کند|ask a shop assistant|از فروشنده پرسیدن
+police officer|noun|افسر پلیس|My uncle is a police officer.|عمویم پلیس است.|/pəˈliːs ˌɒfɪsə/|a man or woman in the police|مرد یا زنی که در پلیس کار می‌کند|talk to a police officer|با پلیس حرف زدن|policeman; policewoman
+factory|noun|کارخانه|He works in a car factory.|در کارخانه‌ی ماشین‌سازی کار می‌کند.|/ˈfæktri/|a big building where people make things|ساختمان بزرگی که در آن چیز تولید می‌کنند|a car factory; work in a factory|کارخانه‌ی خودرو; در کارخانه کار کردن|||factories
+factory worker|noun|کارگر کارخانه|Factory workers often start very early.|کارگران کارخانه اغلب خیلی زود شروع می‌کنند.|/ˈfæktri ˌwɜːkə/|a person who works in a factory|کسی که در کارخانه کار می‌کند|a group of factory workers|گروهی از کارگران کارخانه
+retired|adjective|بازنشسته|My father is retired. He's 68.|پدرم بازنشسته است. ۶۸ سالش است.|/rɪˈtaɪəd/|old and not working any more|مسن و دیگر کار نمی‌کند|a retired teacher; be retired|معلم بازنشسته; بازنشسته بودن||||retire (v)
+economics|noun|اقتصاد (رشته)|She studies economics at university.|در دانشگاه اقتصاد می‌خواند.|/ˌiːkəˈnɒmɪks/|the subject about money and business|رشته‌ی مربوط به پول و تجارت|study economics; an economics teacher|اقتصاد خواندن; معلم اقتصاد
+barman|noun|متصدی بار|The barman makes good coffee.|متصدی بار قهوه‌ی خوبی درست می‌کند.|/ˈbɑːmən/|a man who works in a bar|مردی که در بار کار می‌کند|ask the barman|از متصدی بار پرسیدن|||barmen
+banker|noun|بانکدار|Her father is a rich banker.|پدرش بانکدار ثروتمندی است.|/ˈbæŋkə/|a person with an important job in a bank|کسی که در بانک شغل مهمی دارد|a successful banker|بانکدار موفق
+multinational|noun|شرکت چندملیتی|He works for a big multinational.|برای یک شرکت چندملیتی بزرگ کار می‌کند.|/ˌmʌltiˈnæʃnəl/|a big company with offices in many countries|شرکت بزرگی با دفتر در چند کشور|work for a multinational|برای شرکت چندملیتی کار کردن
+blonde|adjective|بور، بلوند|She has blonde hair and green eyes.|موی بور و چشم سبز دارد.|/blɒnd/|with yellow or light hair|با موی زرد یا روشن|blonde hair|موی بور||dark
+hair|noun|مو|Your hair looks great!|موهایت عالی شده!|/heə/|it grows on your head|روی سرت می‌روید|long hair; brown hair|موی بلند; موی قهوه‌ای
+intelligent|adjective|باهوش|Dolphins are very intelligent.|دلفین‌ها خیلی باهوش‌اند.|/ɪnˈtelɪdʒənt/|clever; good at learning|باهوش؛ خوب در یادگیری|an intelligent student; very intelligent|دانش‌آموز باهوش; خیلی باهوش|clever; smart
+why|adverb|چرا|Why are you late?|چرا دیر کردی؟|/waɪ/|for what reason|به چه دلیل|why not?; that's why|چرا که نه؟; برای همین
++ job; nurse; hospital; shop; unemployed; customer; dish; wear – wore – worn; sad; because; language; help; visit
+
+= File 6 · B
+shower|noun|دوش|The shower in my room is broken.|دوش اتاقم خراب است.|/ˈʃaʊə/|you stand under this to wash|زیر آن می‌ایستی و خودت را می‌شویی|a hot shower; in the shower|دوش آب گرم; زیر دوش
+bath|noun|وان؛ حمام کردن|There isn't a bath in this flat.|این آپارتمان وان ندارد.|/bɑːθ/|you sit or lie in this to wash|در آن می‌نشینی یا دراز می‌کشی و خودت را می‌شویی|have a bath; a hot bath|حمام کردن (وان); وان آب گرم
+have a shower|phrase|دوش گرفتن|I have a shower before breakfast.|قبل از صبحانه دوش می‌گیرم.|/ˌhæv ə ˈʃaʊə/|to wash under water when you stand|ایستاده زیر آب خود را شستن|have a quick shower|دوش سریع گرفتن|take a shower (US)||had a shower
+go to work|phrase|سر کار رفتن|I go to work by bus.|با اتوبوس سر کار می‌روم.|/ˌɡəʊ tə ˈwɜːk/|to travel to the place where you work|به محل کار رفتن|go to work early; go to work by car|زود سر کار رفتن; با ماشین سر کار رفتن||go home|went to work
+go home|phrase|به خانه رفتن|We go home at five o'clock.|ساعت پنج به خانه می‌رویم.|/ˌɡəʊ ˈhəʊm/|to return to your house (no 'to')|به خانه برگشتن (بدون to)|go home late; go home by train|دیر به خانه رفتن; با قطار به خانه رفتن||go out|went home
+shopping|noun|خرید|I hate shopping for clothes.|از خرید لباس متنفرم.|/ˈʃɒpɪŋ/|going to shops to buy things|رفتن به مغازه برای خرید|do the shopping; online shopping|خرید خانه را انجام دادن; خرید آنلاین
+go shopping|phrase|خرید رفتن|We go shopping on Saturdays.|شنبه‌ها خرید می‌رویم.|/ˌɡəʊ ˈʃɒpɪŋ/|to go to shops to buy things|برای خرید به مغازه‌ها رفتن|go shopping for shoes|برای خرید کفش رفتن|||went shopping
+go to bed|phrase|خوابیدن (به رختخواب رفتن)|What time do you go to bed?|چه ساعتی می‌خوابی؟|/ˌɡəʊ tə ˈbed/|to get into bed to sleep|برای خواب به تخت رفتن|go to bed late; go to bed at eleven|دیر خوابیدن; ساعت یازده خوابیدن||get up|went to bed
+afternoon|noun|بعدازظهر|I study in the afternoon.|بعدازظهر درس می‌خوانم.|/ˌɑːftəˈnuːn/|from 12 to about 6 p.m.|از ظهر تا حدود شش عصر|in the afternoon; on Friday afternoon|بعدازظهر; جمعه بعدازظهر||morning
+night|noun|شب|It's very cold at night.|شب‌ها خیلی سرد است.|/naɪt/|the time when it is dark and people sleep|وقتی هوا تاریک است و مردم می‌خوابند|at night; on Friday night|در شب; جمعه شب||day
+tour|noun|تور، گردش|The city tour is two hours long.|تور شهر دو ساعت است.|/tʊə/|a trip to see interesting places|گردشی برای دیدن جاهای جالب|a city tour; a bus tour|تور شهر; تور با اتوبوس||||tourist (n)
+tour guide|noun|راهنمای تور|Our tour guide speaks four languages.|راهنمای تورمان چهار زبان بلد است.|/ˈtʊə ɡaɪd/|a person who shows tourists a place|کسی که جایی را به گردشگرها نشان می‌دهد|work as a tour guide|به عنوان راهنمای تور کار کردن
+apartment|noun|آپارتمان (آمریکایی)|She has an apartment in New York.|در نیویورک آپارتمان دارد.|/əˈpɑːtmənt/|the American word for a flat|واژه‌ی آمریکایی برای flat|a small apartment; an apartment building|آپارتمان کوچک; ساختمان آپارتمانی|flat (UK)
+subway|noun|مترو (آمریکایی)|I take the subway to Manhattan.|با مترو به منهتن می‌روم.|/ˈsʌbweɪ/|the American word for an underground train|واژه‌ی آمریکایی برای قطار زیرزمینی|by subway; a subway station|با مترو; ایستگاه مترو|the underground; the Tube (London)
+omelette|noun|املت|I make an omelette with cheese.|املت پنیر درست می‌کنم.|/ˈɒmlət/|eggs cooked together in a pan|تخم‌مرغ هم‌زده که در تابه می‌پزند|a cheese omelette; make an omelette|املت پنیر; املت درست کردن
+start|verb|شروع کردن، شروع شدن|My class starts at eight.|کلاسم ساعت هشت شروع می‌شود.|/stɑːt/|to begin|آغاز کردن یا شدن|start work; start school|کار را شروع کردن; مدرسه را شروع کردن|begin|finish|started|start (n)
+then|adverb|بعد، سپس|I have lunch and then I go for a walk.|ناهار می‌خورم و بعد پیاده‌روی می‌روم.|/ðen/|after that; next|بعد از آن|and then; first… then…|و بعد; اول… بعد…
+after|preposition|بعد از|We go home after class.|بعد از کلاس به خانه می‌رویم.|/ˈɑːftə/|later than something|دیرتر از چیزی|after work; after that|بعد از کار; بعد از آن||before
++ get up; finish; housework; homework; make – made – made; do – did – done; always; usually; sometimes; never; morning; evening; delicious; relax; typical
+
+= File 7 · A
+go out|phrasal verb|بیرون رفتن (برای تفریح)|We go out on Thursday evenings.|پنجشنبه عصرها بیرون می‌رویم.|/ˌɡəʊ ˈaʊt/|to leave your home to do something fun|برای تفریح از خانه بیرون رفتن|go out with friends; go out for dinner|با دوستان بیرون رفتن; برای شام بیرون رفتن||stay at home|went out
+stay|verb|ماندن|I want to stay at home tonight.|می‌خواهم امشب خانه بمانم.|/steɪ/|to be in a place and not leave|در جایی بودن و نرفتن|stay at home; stay with friends|خانه ماندن; پیش دوستان ماندن||leave|stayed
+tennis|noun|تنیس|Do you play tennis?|تنیس بازی می‌کنی؟|/ˈtenɪs/|a game for two or four people with a ball and rackets|بازی دو یا چهار نفره با توپ و راکت|play tennis; a tennis lesson|تنیس بازی کردن; کلاس تنیس
+piano|noun|پیانو|She plays the piano very well.|خیلی خوب پیانو می‌زند.|/piˈænəʊ/|a big musical instrument with black and white keys|ساز بزرگی با کلیدهای سیاه و سفید|play the piano; a piano lesson|پیانو زدن; کلاس پیانو
+computer game|noun|بازی کامپیوتری|He plays computer games all day!|تمام روز بازی کامپیوتری می‌کند!|/kəmˈpjuːtə ɡeɪm/|a game you play on a computer|بازی‌ای که با کامپیوتر می‌کنی|play computer games|بازی کامپیوتری کردن|video game
+sport|noun|ورزش|My favourite sport is volleyball.|ورزش محبوبم والیبال است.|/spɔːt/|football and tennis are examples|فوتبال و تنیس نمونه‌اش هستند|do sport; a team sport|ورزش کردن; ورزش گروهی
+beach|noun|ساحل|The children love the beach.|بچه‌ها عاشق ساحل‌اند.|/biːtʃ/|the place next to the sea where people sit and play|جای کنار دریا برای نشستن و بازی|go to the beach; on the beach|ساحل رفتن; در ساحل|||beaches
+mountain|noun|کوه|Damavand is a very high mountain.|دماوند کوه خیلی بلندی است.|/ˈmaʊntən/|a very high hill|تپه‌ی خیلی بلند|in the mountains; a high mountain|در کوهستان; کوه بلند
+fun|noun|خوش‌گذرانی، تفریح|This game is great fun.|این بازی خیلی کیف دارد.|/fʌn/|something you enjoy|چیزی که از آن لذت می‌بری|have fun; it's fun|خوش گذراندن; باحال است
+exciting|adjective|هیجان‌انگیز|It was an exciting match.|مسابقه‌ی هیجان‌انگیزی بود.|/ɪkˈsaɪtɪŋ/|very interesting, not boring at all|خیلی جالب و اصلاً نه خسته‌کننده|an exciting film; exciting news|فیلم هیجان‌انگیز; خبر هیجان‌انگیز||boring||excited (adj)
+per cent|noun|درصد|Fifty per cent of the class are girls.|پنجاه درصد کلاس دخترند.|/pə ˈsent/|in every hundred (%)|از هر صد تا|ten per cent; a hundred per cent|ده درصد; صد درصد
+depend|verb|بستگی داشتن|Do you cook? – It depends.|آشپزی می‌کنی؟ – بستگی دارد.|/dɪˈpend/|to change because of something else|به چیز دیگری وابسته بودن|it depends on the weather; it depends|به هوا بستگی دارد; بستگی دارد
+except|preposition|به جز|We're open every day except Friday.|هر روز به جز جمعه بازیم.|/ɪkˈsept/|not this one|همه غیر از این یکی|everybody except me; every day except Monday|همه به جز من; هر روز جز دوشنبه
+definitely|adverb|قطعاً، حتماً|This is definitely the right street.|این قطعاً خیابان درست است.|/ˈdefɪnətli/|for sure; 100% yes|بدون شک؛ صد درصد|definitely not; definitely yes|قطعاً نه; قطعاً بله
+go for a walk|phrase|پیاده‌روی رفتن|Let's go for a walk after dinner.|بیا بعد از شام پیاده‌روی برویم.|/ˌɡəʊ fər ə ˈwɔːk/|to walk because you like it|برای لذت قدم زدن|go for a long walk; go for a walk in the park|پیاده‌روی طولانی رفتن; در پارک قدم زدن|||went for a walk
+more or less|phrase|کم‌وبیش، تقریباً|We finish at six, more or less.|تقریباً ساعت شش تمام می‌کنیم.|/ˌmɔːr ɔː ˈles/|nearly; not exactly|تقریباً؛ نه دقیقاً|more or less the same|کم‌وبیش مثل هم|about; nearly
+sure|adjective|مطمئن|Are you sure? – Yes, I am.|مطمئنی؟ – بله.|/ʃɔː/|when you know that something is true|وقتی می‌دانی چیزی درست است|I'm not sure; are you sure?|مطمئن نیستم; مطمئنی؟
++ play; exercise; walk; swim – swam – swum; travel; supermarket; fan; hairdresser
+
+= File 7 · B
+film|noun|فیلم|Let's watch a film tonight.|بیا امشب فیلم ببینیم.|/fɪlm/|a story in moving pictures|داستانی با تصویر متحرک|watch a film; a film star|فیلم دیدن; ستاره‌ی سینما|movie (US)
+scene|noun|صحنه|The last scene of the film is very sad.|آخرین صحنه‌ی فیلم خیلی غمگین است.|/siːn/|one part of a film or story in one place|بخشی از فیلم یا داستان در یک مکان|a love scene; the first scene|صحنه‌ی عاشقانه; صحنه‌ی اول
+action film|noun|فیلم اکشن|My brother only watches action films.|برادرم فقط فیلم اکشن می‌بیند.|/ˈækʃn fɪlm/|an exciting film with fast cars and fights|فیلم پرهیجان با ماشین و درگیری|a good action film|فیلم اکشن خوب
+comedy|noun|کمدی، طنز|This comedy is very funny.|این کمدی خیلی خنده‌دار است.|/ˈkɒmədi/|a film or play that makes you laugh|فیلم یا نمایشی که می‌خنداند|a romantic comedy; a TV comedy|کمدی عاشقانه; کمدی تلویزیونی|||comedies
+horror|noun|ترسناک (ژانر)|I can't sleep after horror films.|بعد از فیلم ترسناک خوابم نمی‌برد.|/ˈhɒrə/|a kind of film that makes you very afraid|نوعی فیلم که خیلی می‌ترساند|a horror film; a horror story|فیلم ترسناک; داستان ترسناک
+science fiction|noun|علمی‌تخیلی|She reads a lot of science fiction.|خیلی علمی‌تخیلی می‌خواند.|/ˌsaɪəns ˈfɪkʃn/|stories about the future or life in space|داستان‌های آینده یا زندگی در فضا|a science fiction film; science fiction books|فیلم علمی‌تخیلی; کتاب‌های علمی‌تخیلی|sci-fi
+western|noun|فیلم وسترن|My grandfather loves old westerns.|پدربزرگم عاشق وسترن‌های قدیمی است.|/ˈwestən/|a film about cowboys in America|فیلمی درباره‌ی گاوچران‌های آمریکا|an old western; watch a western|وسترن قدیمی; فیلم وسترن دیدن
+cry|verb|گریه کردن|Don't cry. It's only a film.|گریه نکن. فقط فیلم است.|/kraɪ/|to have water coming from your eyes when you're sad|وقتی ناراحتی از چشمت اشک می‌آید|start to cry; cry a lot|به گریه افتادن; زیاد گریه کردن||laugh|cried; cries
+move|verb|حرکت کردن؛ اسباب‌کشی کردن|Don't move! There's a bee on your arm.|تکان نخور! یک زنبور روی بازویت است.|/muːv/|to change place; to go to live in another house|جابه‌جا شدن؛ به خانه‌ی دیگری رفتن|don't move; move to London|تکان نخور; به لندن نقل مکان کردن|||moved
+talk|verb|حرف زدن|We talk on the phone every day.|هر روز تلفنی حرف می‌زنیم.|/tɔːk/|to speak to somebody|با کسی صحبت کردن|talk to a friend; talk about work|با دوستی حرف زدن; درباره‌ی کار حرف زدن|speak|listen|talked|talk (n)
+nothing|pronoun|هیچ‌چیز|What's in the box? – Nothing.|در جعبه چیست؟ – هیچی.|/ˈnʌθɪŋ/|not anything|هیچ چیز|nothing special; do nothing|چیز خاصی نه; هیچ کاری نکردن||everything
+hand|noun|دست (از مچ به پایین)|What's in your hand?|در دستت چیست؟|/hænd/|the part of your body with five fingers|قسمتی از بدن با پنج انگشت|left hand; wash your hands|دست چپ; دست شستن
+eye|noun|چشم|Close your eyes and listen.|چشم‌هایت را ببند و گوش کن.|/aɪ/|you see with this|با آن می‌بینی|blue eyes; open your eyes|چشم آبی; چشم باز کردن
+me|pronoun|مرا، به من|Can you help me, please?|می‌شود کمکم کنی؟|/miː/|the object form of I|شکل مفعولی I|call me; for me|به من زنگ بزن; برای من||||I; my
+him|pronoun|او را (مرد)|I know him from school.|از مدرسه می‌شناسمش.|/hɪm/|the object form of he|شکل مفعولی he|ask him; with him|از او بپرس; با او||||he; his
+us|pronoun|ما را، به ما|Come with us!|با ما بیا!|/ʌs/|the object form of we|شکل مفعولی we|tell us; help us|به ما بگو; کمکمان کن||||we; our
+them|pronoun|آن‌ها را، به آن‌ها|These are my keys. Don't lose them.|این‌ها کلیدهای من‌اند. گمشان نکن.|/ðem/|the object form of they|شکل مفعولی they|I like them; with them|دوستشان دارم; با آن‌ها||||they; their
++ actor; director; animation; drama; quiet; say – said – said; next to; come; take – took – taken
+
+= File 7 · Practical English
+month|noun|ماه (تقویم)|A year has twelve months.|سال دوازده ماه دارد.|/mʌnθ/|about 30 days; May and June are examples|حدود سی روز؛ مثل مه و ژوئن|next month; last month|ماه بعد; ماه گذشته
+January|noun|ژانویه|It's very cold in January.|ژانویه خیلی سرد است.|/ˈdʒænjuəri/|the first month of the year|ماه اول سال میلادی|in January; the fifth of January|در ژانویه; پنجم ژانویه
+February|noun|فوریه|February has 28 or 29 days.|فوریه ۲۸ یا ۲۹ روز دارد.|/ˈfebruəri/|the second month of the year|ماه دوم سال میلادی|in February; the tenth of February|در فوریه; دهم فوریه
+March|noun|مارس|Nowruz is in March.|نوروز در ماه مارس است.|/mɑːtʃ/|the third month of the year|ماه سوم سال میلادی|in March; the fifth of March|در مارس; پنجم مارس
+April|noun|آوریل|It often rains in April.|در آوریل اغلب باران می‌بارد.|/ˈeɪprəl/|the fourth month of the year|ماه چهارم سال میلادی|in April; the tenth of April|در آوریل; دهم آوریل
+May|noun|مه|My exams are in May.|امتحان‌هایم در ماه مه است.|/meɪ/|the fifth month of the year|ماه پنجم سال میلادی|in May; the fifth of May|در مه; پنجم مه
+June|noun|ژوئن|Summer starts in June.|تابستان از ژوئن شروع می‌شود.|/dʒuːn/|the sixth month of the year|ماه ششم سال میلادی|in June; the tenth of June|در ژوئن; دهم ژوئن
+July|noun|ژوئیه|We go to the sea in July.|در ژوئیه به دریا می‌رویم.|/dʒuˈlaɪ/|the seventh month of the year|ماه هفتم سال میلادی|in July; the fifth of July|در ژوئیه; پنجم ژوئیه
+August|noun|اوت|The office is closed in August.|شرکت در اوت تعطیل است.|/ˈɔːɡəst/|the eighth month of the year|ماه هشتم سال میلادی|in August; the tenth of August|در اوت; دهم اوت
+September|noun|سپتامبر|School starts in September.|مدرسه در سپتامبر شروع می‌شود.|/sepˈtembə/|the ninth month of the year|ماه نهم سال میلادی|in September; the fifth of September|در سپتامبر; پنجم سپتامبر
+October|noun|اکتبر|The trees are beautiful in October.|درخت‌ها در اکتبر زیبا هستند.|/ɒkˈtəʊbə/|the tenth month of the year|ماه دهم سال میلادی|in October; the tenth of October|در اکتبر; دهم اکتبر
+November|noun|نوامبر|It gets dark early in November.|در نوامبر زود تاریک می‌شود.|/nəʊˈvembə/|the eleventh month of the year|ماه یازدهم سال میلادی|in November; the fifth of November|در نوامبر; پنجم نوامبر
+December|noun|دسامبر|Christmas Day is in December.|روز کریسمس در دسامبر است.|/dɪˈsembə/|the last month of the year|ماه آخر سال میلادی|in December; the tenth of December|در دسامبر; دهم دسامبر
+date|noun|تاریخ (روز و ماه)|What's the date today?|امروز چندم است؟|/deɪt/|the day, month and year|روز، ماه و سال|today's date; date of birth|تاریخ امروز; تاریخ تولد
+first|number|اول، اولین|This is my first English book.|این اولین کتاب انگلیسی من است.|/fɜːst/|before all the others (1st)|پیش از همه|the first of May; the first time|اول مه; بار اول
+second|number|دوم، دومین|Turn left at the second street.|سر خیابان دوم بپیچ چپ.|/ˈsekənd/|number 2 in order (2nd)|شماره‌ی ۲ در ترتیب|the second of May; the second time|دوم مه; بار دوم
+third|number|سوم، سومین|My office is on the third floor.|دفترم در طبقه‌ی سوم است.|/θɜːd/|number 3 in order (3rd)|شماره‌ی ۳ در ترتیب|the third of May; the third time|سوم مه; بار سوم
+fourth|number|چهارم|Today is the fourth of May.|امروز چهارم مه است.|/fɔːθ/|number 4 in order (4th)|شماره‌ی ۴ در ترتیب|the fourth of May; the fourth time|چهارم مه; بار چهارم
+fifth|number|پنجم|She's their fifth child.|او پنجمین فرزندشان است.|/fɪfθ/|number 5 in order (5th)|شماره‌ی ۵ در ترتیب|the fifth of May; the fifth time|پنجم مه; بار پنجم
+ninth|number|نهم|September is the ninth month.|سپتامبر ماه نهم است.|/naɪnθ/|number 9 in order (9th)|شماره‌ی ۹ در ترتیب|the ninth of May; the ninth time|نهم مه; بار نهم
+twelfth|number|دوازدهم|Our flat is on the twelfth floor.|آپارتمان ما طبقه‌ی دوازدهم است.|/twelfθ/|number 12 in order (12th)|شماره‌ی ۱۲ در ترتیب|the twelfth of May; the twelfth time|دوازدهم مه; بار دوازدهم
+twentieth|number|بیستم|The party is on the twentieth of June.|مهمانی بیستم ژوئن است.|/ˈtwentiəθ/|number 20 in order (20th)|شماره‌ی ۲۰ در ترتیب|the twentieth of May; the twentieth time|بیستم مه; بار بیستم
+birthday|noun|روز تولد|Happy birthday, Mum!|تولدت مبارک مامان!|/ˈbɜːθdeɪ/|the day when you were born, every year|روزی از سال که به دنیا آمدی|a birthday present; happy birthday|هدیه‌ی تولد; تولدت مبارک
+Christmas|noun|کریسمس|They have a big dinner at Christmas.|در کریسمس شام مفصلی می‌خورند.|/ˈkrɪsməs/|a holiday on 25th December|جشنی در ۲۵ دسامبر|at Christmas; a Christmas present|در کریسمس; هدیه‌ی کریسمس
+call|verb|زنگ زدن؛ صدا زدن|I can call you after work.|بعد از کار می‌توانم به تو زنگ بزنم.|/kɔːl/|to phone somebody|به کسی تلفن کردن|call me later; call a taxi|بعداً به من زنگ بزن; تاکسی خبر کردن|phone||called|call (n)
++ trip; year; happy
+
+= File 8 · A
+driving licence|noun|گواهینامه‌ی رانندگی|I don't have a driving licence.|گواهینامه ندارم.|/ˈdraɪvɪŋ ˌlaɪsns/|a card that says you can drive|کارتی که اجازه‌ی رانندگی می‌دهد|get a driving licence; show your driving licence|گواهینامه گرفتن; گواهینامه نشان دادن|driver's license (US)
+test|noun|امتحان، آزمون|We have an English test tomorrow.|فردا امتحان انگلیسی داریم.|/test/|questions to find out what you know|سؤال‌هایی برای سنجیدن دانسته‌ها|take a test; a driving test|امتحان دادن; امتحان رانندگی|exam|||test (v)
+practical|adjective|عملی|The practical test is forty minutes.|امتحان عملی چهل دقیقه است.|/ˈpræktɪkl/|about doing things, not only thinking|مربوط به انجام دادن، نه فقط فکر کردن|a practical test; practical lessons|امتحان عملی; درس‌های عملی||theoretical
+pass|verb|قبول شدن (در امتحان)|I hope I pass the exam.|امیدوارم در امتحان قبول شوم.|/pɑːs/|to do well in a test|در امتحان موفق شدن|pass a test; pass an exam|در آزمون قبول شدن; در امتحان قبول شدن||fail|passed
+fail|verb|رد شدن (در امتحان)|Many people fail their first driving test.|خیلی‌ها در اولین امتحان رانندگی رد می‌شوند.|/feɪl/|to not pass a test|در امتحان قبول نشدن|fail a test; fail an exam|در آزمون رد شدن; در امتحان رد شدن||pass|failed
+use|verb|استفاده کردن|Can I use your laptop?|می‌توانم از لپ‌تاپت استفاده کنم؟|/juːz/|to do something with a thing|با چیزی کاری انجام دادن|use a phone; use the internet|از تلفن استفاده کردن; از اینترنت استفاده کردن|||used|use (n) /juːs/; useful (adj)
+cash|noun|پول نقد|I don't have any cash. Can I pay by card?|پول نقد ندارم. می‌توانم با کارت بدهم؟|/kæʃ/|money in coins and notes|پول به شکل سکه و اسکناس|pay cash; a cash machine|نقد پرداخت کردن; عابربانک
+internet|noun|اینترنت|The internet is very slow here.|اینترنت اینجا خیلی کند است.|/ˈɪntənet/|the system that connects computers around the world|شبکه‌ای که کامپیوترهای دنیا را وصل می‌کند|use the internet; on the internet|از اینترنت استفاده کردن; در اینترنت
+lesson|noun|درس، جلسه‌ی آموزشی|I have a guitar lesson at four.|ساعت چهار کلاس گیتار دارم.|/ˈlesn/|a time when somebody teaches you something|زمانی که کسی چیزی به تو یاد می‌دهد|a driving lesson; have a lesson|درس رانندگی; کلاس داشتن
+can|modal verb|توانستن، اجازه داشتن|Can you speak French?|فرانسوی بلدی؟|/kæn/|to be able to; to have permission|قادر بودن؛ اجازه داشتن|can swim; can I come in?|شنا بلد بودن; می‌شود بیایم تو؟||can't|could (past)
+swimming|noun|شنا|Swimming is good for your back.|شنا برای کمر خوب است.|/ˈswɪmɪŋ/|the sport of moving in water|ورزش حرکت در آب|go swimming; a swimming lesson|شنا رفتن; کلاس شنا||||swim (v)
+of course|phrase|البته، حتماً|Can I sit here? – Of course!|می‌شود اینجا بنشینم؟ – البته!|/əv ˈkɔːs/|yes, sure|بله، حتماً|of course not; yes, of course|البته که نه; بله، البته|sure
+take a photo|phrase|عکس گرفتن|Can you take a photo of us?|می‌شود از ما عکس بگیری؟|/ˌteɪk ə ˈfəʊtəʊ/|to use a camera to make a picture|با دوربین تصویر گرفتن|take a photo of the sea|از دریا عکس گرفتن|||took a photo
+left|noun|چپ|The bank is on the left.|بانک سمت چپ است.|/left/|the side of your body where your heart is|سمتی از بدن که قلب آنجاست|on the left; turn left|سمت چپ; به چپ پیچیدن||right
+right|noun|راست؛ (صفت) درست|My house is on the right.|خانه‌ام سمت راست است.|/raɪt/|the opposite of left; also: correct|مخالف چپ؛ همچنین: درست|on the right; that's right|سمت راست; درست است||left; wrong
+stop|verb|ایستادن، متوقف کردن|The bus stops near my house.|اتوبوس نزدیک خانه‌ام می‌ایستد.|/stɒp/|to not move any more; to finish doing something|دیگر حرکت نکردن؛ کاری را تمام کردن|stop here; stop talking|اینجا بایست; حرف نزدن||start|stopped
++ drive – drove – driven; theory; instructor; learn – learnt/learned – learnt/learned; nervous; disaster; pay – paid – paid
+
+= File 8 · B
+camping|noun|چادر زدن، کمپینگ|We go camping in the mountains.|در کوهستان چادر می‌زنیم.|/ˈkæmpɪŋ/|sleeping in a tent on holiday|خوابیدن در چادر در سفر|go camping; a camping holiday|به کمپینگ رفتن; سفر کمپینگ
+flying|noun|پرواز کردن، سفر با هواپیما|My mother is afraid of flying.|مادرم از پرواز می‌ترسد.|/ˈflaɪɪŋ/|travelling by plane|سفر با هواپیما|hate flying; afraid of flying|از پرواز بیزار بودن; ترس از پرواز||||fly (v)
+hate|verb|متنفر بودن|I hate getting up early.|از زود بیدار شدن متنفرم.|/heɪt/|to really not like something|چیزی را اصلاً دوست نداشتن|hate cooking; I hate it|از آشپزی متنفر بودن; متنفرم ازش||love|hated
+clothes|noun|لباس‌ها|I need some new clothes.|چند دست لباس نو لازم دارم.|/kləʊðz/|things you wear, like shirts and trousers|چیزهایی که می‌پوشی، مثل پیراهن و شلوار|buy clothes; a clothes shop|لباس خریدن; لباس‌فروشی
+TV series|noun|سریال تلویزیونی|What's your favourite TV series?|سریال محبوبت چیست؟|/ˌtiː ˈviː ˌsɪəriːz/|a story on TV in many parts|داستان تلویزیونی چندقسمتی|watch a TV series; a new TV series|سریال دیدن; سریال تازه|||TV series
+horrible|adjective|افتضاح، خیلی بد|The hotel food was horrible.|غذای هتل افتضاح بود.|/ˈhɒrəbl/|very bad; not nice|خیلی بد؛ ناخوشایند|a horrible day; horrible weather|روزی افتضاح; هوای خیلی بد|awful|lovely
+alone|adjective|تنها|She lives alone.|تنها زندگی می‌کند.|/əˈləʊn/|without other people|بدون آدم‌های دیگر|live alone; feel alone|تنها زندگی کردن; احساس تنهایی کردن||together
+party|noun|مهمانی، جشن|We're having a party on Saturday.|شنبه مهمانی داریم.|/ˈpɑːti/|people come together to eat, drink and have fun|مردم برای خوردن و خوش‌گذرانی جمع می‌شوند|a birthday party; go to a party|جشن تولد; به مهمانی رفتن|||parties
+loudly|adverb|با صدای بلند|Don't talk so loudly!|این‌قدر بلند حرف نزن!|/ˈlaʊdli/|with a lot of noise|با سروصدای زیاد|speak loudly; sing loudly|بلند حرف زدن; بلند آواز خواندن||quietly||loud (adj)
+choir|noun|گروه کُر|He sings in a choir.|در گروه کُر می‌خواند.|/ˈkwaɪə/|a group of people who sing together|گروهی که با هم آواز می‌خوانند|sing in a choir; a school choir|در گروه کر خواندن; گروه کر مدرسه
+dance|verb|رقصیدن|They dance at every party.|در هر مهمانی می‌رقصند.|/dɑːns/|to move your body to music|بدن را با موسیقی حرکت دادن|dance to music; learn to dance|با موسیقی رقصیدن; رقص یاد گرفتن|||danced|dance (n); dancer (n)
+dancer|noun|رقصنده|Her sister is a ballet dancer.|خواهرش رقصنده‌ی باله است.|/ˈdɑːnsə/|a person who dances|کسی که می‌رقصد|a good dancer; a ballet dancer|رقصنده‌ی خوب; رقصنده‌ی باله
++ cook; fly – flew – flown; run; sleep; cycle; peaceful; frightened; concentrate; sing – sang – sung; member
+
+= File 9 · A
+book tickets|phrase|بلیت رزرو کردن|We need to book tickets online.|باید بلیت را آنلاین رزرو کنیم.|/ˌbʊk ˈtɪkɪts/|to get tickets before you travel or go|پیش از رفتن بلیت گرفتن|book train tickets; book tickets early|بلیت قطار رزرو کردن; زود بلیت گرفتن|||booked tickets
+suitcase|noun|چمدان|My suitcase is very heavy.|چمدانم خیلی سنگین است.|/ˈsuːtkeɪs/|a big bag for your clothes when you travel|کیف بزرگی برای لباس در سفر|pack a suitcase; carry a suitcase|چمدان بستن; چمدان حمل کردن
+get a taxi|phrase|تاکسی گرفتن|It's late. Let's get a taxi.|دیر است. بیا تاکسی بگیریم.|/ˌɡet ə ˈtæksi/|to travel by taxi|با تاکسی رفتن|get a taxi home; get a taxi to the airport|با تاکسی خانه رفتن; با تاکسی به فرودگاه رفتن|take a taxi||got a taxi
+phone home|phrase|به خانه زنگ زدن|I phone home every Sunday.|هر یکشنبه به خانه زنگ می‌زنم.|/ˌfəʊn ˈhəʊm/|to call your family|به خانواده تلفن کردن|phone home every day|هر روز به خانه زنگ زدن|||phoned home
+living room|noun|اتاق نشیمن، پذیرایی|The TV is in the living room.|تلویزیون در اتاق نشیمن است.|/ˈlɪvɪŋ ruːm/|the room where you sit and relax|اتاقی برای نشستن و استراحت|in the living room; a small living room|در نشیمن; نشیمن کوچک
+box office|noun|گیشه، باجه‌ی بلیت|Meet me at the box office.|جلوی گیشه همدیگر را ببینیم.|/ˈbɒks ˌɒfɪs/|you buy cinema or theatre tickets here|بلیت سینما یا تئاتر را اینجا می‌خری|at the box office; the cinema box office|جلوی گیشه; گیشه‌ی سینما
+darling|noun|عزیزم|Good night, darling.|شب بخیر عزیزم.|/ˈdɑːlɪŋ/|you say this to a person you love|به کسی که دوستش داری می‌گویی|hello, darling|سلام عزیزم
+towards|preposition|به سمتِ|A dog is running towards us.|یک سگ دارد به سمت ما می‌دود.|/təˈwɔːdz/|in the direction of|در جهتِ|walk towards the door|به سمت در رفتن
+outside|adverb|بیرون|It's cold outside.|بیرون سرد است.|/ˌaʊtˈsaɪd/|not in a building|نه داخل ساختمان|wait outside; go outside|بیرون منتظر ماندن; بیرون رفتن||inside
+inside|adverb|داخل، تو|It's raining. Come inside!|باران می‌آید. بیا تو!|/ˌɪnˈsaɪd/|in a building or in something|داخل ساختمان یا چیزی|go inside; inside the box|تو رفتن; داخل جعبه||outside
+half an hour|phrase|نیم ساعت|The bus takes half an hour.|اتوبوس نیم ساعت طول می‌کشد.|/ˌhɑːf ən ˈaʊə/|30 minutes|سی دقیقه|in half an hour; half an hour ago|تا نیم ساعت دیگر; نیم ساعت پیش
+rain|verb|باران باریدن|It rains a lot in the north of Iran.|در شمال ایران زیاد باران می‌بارد.|/reɪn/|when water comes from the sky|وقتی از آسمان آب می‌آید|it's raining; rain all day|باران می‌آید; تمام روز باریدن|||rained|rain (n); rainy (adj)
+jacket|noun|کت، کاپشن|Take a jacket. It's cold in the evening.|کاپشن بردار. عصر سرد می‌شود.|/ˈdʒækɪt/|a short coat|پالتوی کوتاه|a leather jacket; a warm jacket|کت چرم; کاپشن گرم
+stay in a hotel|phrase|در هتل ماندن، اقامت کردن|We usually stay in a hotel near the station.|معمولاً در هتلی نزدیک ایستگاه می‌مانیم.|/ˌsteɪ ɪn ə həʊˈtel/|to sleep in a hotel on a trip|در سفر در هتل خوابیدن|stay in a cheap hotel|در هتل ارزان ماندن|||stayed in a hotel
++ pack; leave – left – left; carry; buy; present; noise; hear – heard – heard
+
+= File 9 · B
+sweater|noun|پلیور، ژاکت بافتنی|This sweater is very warm.|این پلیور خیلی گرم است.|/ˈswetə/|warm clothes for the top of your body, with no buttons|بالاپوش گرم بدون دکمه|a wool sweater; put on a sweater|پلیور پشمی; پلیور پوشیدن|jumper (UK)
+trousers|noun|شلوار|These trousers are too long.|این شلوار زیادی بلند است.|/ˈtraʊzəz/|clothes for your legs (always plural)|لباس پا (همیشه جمع)|black trousers; a pair of trousers|شلوار مشکی; یک شلوار|pants (US)
+jeans|noun|شلوار جین|I wear jeans at the weekend.|آخر هفته جین می‌پوشم.|/dʒiːnz/|strong blue trousers|شلوار آبی محکم|blue jeans; a pair of jeans|جین آبی; یک شلوار جین
+shorts|noun|شلوارک|He wears shorts in the summer.|تابستان شلوارک می‌پوشد.|/ʃɔːts/|short trousers|شلوار کوتاه|football shorts; a pair of shorts|شورت فوتبال; یک شلوارک
+suit|noun|کت‌وشلوار|He wears a suit to the office.|با کت‌وشلوار به شرکت می‌رود.|/suːt/|a jacket and trousers of the same colour|کت و شلوار هم‌رنگ|a black suit; wear a suit|کت‌وشلوار مشکی; کت‌وشلوار پوشیدن
+dress|noun|پیراهن زنانه، لباس یک‌تکه|She's wearing a long red dress.|لباس بلند قرمزی پوشیده.|/dres/|clothes for women: a top and skirt together|لباس زنانه: بالاتنه و دامن یک‌تکه|a summer dress; a wedding dress|لباس تابستانی; لباس عروس|||dresses
+skirt|noun|دامن|Her skirt is very colourful.|دامنش خیلی رنگارنگ است.|/skɜːt/|women's clothes from the middle of the body down|لباس زنانه از کمر به پایین|a long skirt; a short skirt|دامن بلند; دامن کوتاه
+sock|noun|جوراب|I can't find my other sock.|آن یکی جورابم را پیدا نمی‌کنم.|/sɒk/|you wear these on your feet inside your shoes|داخل کفش به پا می‌کنی|a pair of socks; warm socks|یک جفت جوراب; جوراب گرم
+trainers|noun|کفش ورزشی، کتانی|I need new trainers for the gym.|برای باشگاه کتانی نو لازم دارم.|/ˈtreɪnəz/|shoes for sport|کفش مخصوص ورزش|a pair of trainers; white trainers|یک جفت کتانی; کتانی سفید|sneakers (US)
+shoe|noun|کفش|Take off your shoes, please.|لطفاً کفش‌هایت را در بیاور.|/ʃuː/|you wear these on your feet to walk outside|برای راه رفتن بیرون به پا می‌کنی|a pair of shoes; a shoe shop|یک جفت کفش; کفش‌فروشی
+hat|noun|کلاه|It's sunny. Wear a hat.|آفتابی است. کلاه بگذار.|/hæt/|you wear this on your head|روی سرت می‌گذاری|a big hat; wear a hat|کلاه بزرگ; کلاه گذاشتن
+investigator|noun|کارآگاه، بازرس|The investigator is watching the house.|کارآگاه خانه را زیر نظر دارد.|/ɪnˈvestɪɡeɪtə/|a person who tries to find the truth about something|کسی که دنبال حقیقت می‌گردد|a private investigator|کارآگاه خصوصی||||investigate (v)
+private|adjective|خصوصی|This is a private beach.|این ساحل خصوصی است.|/ˈpraɪvət/|only for one person or group|فقط برای یک نفر یا گروه|a private school; private life|مدرسه‌ی خصوصی; زندگی خصوصی||public
+case|noun|پرونده (پلیس)؛ مورد|It's a difficult case for the police.|پرونده‌ی سختی برای پلیس است.|/keɪs/|a problem that the police or a detective works on|مسئله‌ای که پلیس یا کارآگاه رویش کار می‌کند|a police case; solve a case|پرونده‌ی پلیس; پرونده‌ای را حل کردن
+desk|noun|میز تحریر، میز کار|There's a computer on my desk.|روی میزم کامپیوتر هست.|/desk/|a table for working or writing|میز کار یا نوشتن|at my desk; an office desk|پشت میزم; میز اداری
+answer|verb|جواب دادن|Please answer the question.|لطفاً به سؤال جواب بده.|/ˈɑːnsə/|to say something after a question; to pick up the phone|بعد از سؤال چیزی گفتن؛ تلفن را برداشتن|answer the phone; answer a question|تلفن را جواب دادن; به سؤال جواب دادن||ask|answered|answer (n)
+follow|verb|دنبال کردن|Follow me, please. Your table is here.|لطفاً دنبالم بیایید. میزتان اینجاست.|/ˈfɒləʊ/|to go after somebody|پشت سر کسی رفتن|follow that car; follow somebody|آن ماشین را دنبال کن; کسی را تعقیب کردن|||followed
+awake|adjective|بیدار|The baby is awake.|بچه بیدار است.|/əˈweɪk/|not sleeping|در خواب نبودن|stay awake; wide awake|بیدار ماندن; کاملاً بیدار||asleep
+missing|adjective|گمشده|The police are looking for a missing boy.|پلیس دنبال پسر گمشده‌ای می‌گردد.|/ˈmɪsɪŋ/|when nobody knows where somebody or something is|وقتی کسی نمی‌داند کجاست|a missing person; missing keys|شخص گمشده; کلیدهای گمشده|lost
+boring|adjective|خسته‌کننده، حوصله‌سربر|This programme is boring.|این برنامه حوصله‌سربر است.|/ˈbɔːrɪŋ/|not interesting|جالب نبودن|a boring film; a boring job|فیلم خسته‌کننده; شغل خسته‌کننده||interesting||bored (adj)
+satisfying|adjective|رضایت‌بخش|Teaching is a satisfying job.|تدریس شغل رضایت‌بخشی است.|/ˈsætɪsfaɪɪŋ/|that makes you feel happy because you did something well|چون کاری را خوب کرده‌ای خوشحالت می‌کند|a satisfying job; very satisfying|شغل رضایت‌بخش; خیلی رضایت‌بخش
+summer|noun|تابستان|We go to the north in summer.|تابستان به شمال می‌رویم.|/ˈsʌmə/|the hot time of the year|فصل گرم سال|in the summer; summer holidays|در تابستان; تعطیلات تابستان||winter
+winter|noun|زمستان|It snows in winter.|زمستان برف می‌بارد.|/ˈwɪntə/|the cold time of the year|فصل سرد سال|in the winter; winter clothes|در زمستان; لباس زمستانی||summer
++ colleague; client; investigate; solve; work experience; employee
+
+= File 9 · Practical English
+match|noun|مسابقه|The match starts at eight.|مسابقه ساعت هشت شروع می‌شود.|/mætʃ/|a game between two teams or players|بازی بین دو تیم یا بازیکن|a football match; watch a match|مسابقه‌ی فوتبال; مسابقه دیدن|game||matches
+would like|phrase|مایل بودن، خواستن (مؤدبانه)|Would you like a cup of tea?|یک فنجان چای می‌خواهید؟|/ˌwʊd ˈlaɪk/|a polite way to say 'want'|راه مؤدبانه‌ی گفتن want|would like to go; I'd like a coffee|تمایل به رفتن داشتن; یک قهوه می‌خواهم|want
+team|noun|تیم|Which team do you like?|کدام تیم را دوست داری؟|/tiːm/|a group of people who play or work together|گروهی که با هم بازی یا کار می‌کنند|a football team; a good team|تیم فوتبال; تیم خوب
+come to a party|phrase|به مهمانی آمدن|Would you like to come to a party on Friday?|دوست داری جمعه به مهمانی بیایی؟|/ˌkʌm tə ə ˈpɑːti/|to visit somebody's party|در مهمانی کسی شرکت کردن|come to my birthday party|به جشن تولدم بیا|||came to a party
++ invite; offer; entrance; exhibition; busy; win; weather
+
+= File 10 · A
+bathroom|noun|حمام، سرویس بهداشتی|The bathroom is next to the bedroom.|حمام کنار اتاق خواب است.|/ˈbɑːθruːm/|the room with a shower or bath|اتاقی که دوش یا وان دارد|a clean bathroom; in the bathroom|حمام تمیز; در حمام
+towel|noun|حوله|There are clean towels in the cupboard.|حوله‌ی تمیز در کمد هست.|/ˈtaʊəl/|you dry yourself with this|با آن خودت را خشک می‌کنی|a clean towel; a beach towel|حوله‌ی تمیز; حوله‌ی ساحلی
+lamp|noun|چراغ (رومیزی)، آباژور|Turn off the lamp and sleep.|چراغ را خاموش کن و بخواب.|/læmp/|a small light on a table|چراغ کوچک روی میز|a desk lamp; a table lamp|چراغ مطالعه; چراغ رومیزی
+floor|noun|کف زمین؛ طبقه|Your socks are on the floor.|جوراب‌هایت روی زمین است.|/flɔː/|you walk on this in a room; also: one level of a building|در اتاق روی آن راه می‌روی؛ یا یک طبقه‌ی ساختمان|on the floor; the second floor|روی زمین; طبقه‌ی دوم
+pillow|noun|بالش|Can I have another pillow, please?|می‌شود یک بالش دیگر بدهید؟|/ˈpɪləʊ/|you put your head on this in bed|در تخت سرت را رویش می‌گذاری|a soft pillow; an extra pillow|بالش نرم; بالش اضافه
+swimming pool|noun|استخر|The hotel has a big swimming pool.|هتل استخر بزرگی دارد.|/ˈswɪmɪŋ puːl/|a place with water where people swim|جای پرآب برای شنا|an outdoor swimming pool; in the swimming pool|استخر روباز; در استخر|pool
+spa|noun|اسپا|You can have a massage in the spa.|در اسپا می‌توانی ماساژ بگیری.|/spɑː/|a place in a hotel to relax, with a sauna, etc.|جایی در هتل برای آرامش، با سونا و…|a hotel spa; a spa day|اسپای هتل; یک روز در اسپا
+gift|noun|هدیه|This is a gift from my students.|این هدیه‌ی شاگردانم است.|/ɡɪft/|a present|کادو|a wedding gift; a small gift|هدیه‌ی عروسی; هدیه‌ی کوچک|present
+gift shop|noun|فروشگاه هدیه و سوغاتی|I bought this mug in the museum gift shop.|این ماگ را از فروشگاه هدیه‌ی موزه خریدم.|/ˈɡɪft ʃɒp/|a shop that sells small presents and souvenirs|مغازه‌ی هدیه‌های کوچک و سوغاتی|the hotel gift shop|فروشگاه هدیه‌ی هتل|souvenir shop
+view|noun|چشم‌انداز، منظره|The view from our window is beautiful.|منظره‌ی پنجره‌ی ما زیباست.|/vjuː/|what you can see from a place|چیزی که از جایی دیده می‌شود|a sea view; a view of the lake|چشم‌انداز دریا; منظره‌ی دریاچه
+monster|noun|هیولا|There's a monster under my bed!|زیر تختم هیولا هست!|/ˈmɒnstə/|a big ugly animal in stories|موجود بزرگ و زشت داستان‌ها|a sea monster; a scary monster|هیولای دریا; هیولای ترسناک
+castle|noun|قلعه، دژ|There's an old castle on the hill.|یک قلعه‌ی قدیمی روی تپه هست.|/ˈkɑːsl/|a big strong old building where kings lived|ساختمان بزرگ و محکم قدیمی که شاهان در آن بودند|an old castle; visit a castle|قلعه‌ی قدیمی; بازدید از قلعه
+lake|noun|دریاچه|We swim in the lake in summer.|تابستان در دریاچه شنا می‌کنیم.|/leɪk/|a big area of water with land all around it|آب وسیعی که دورش خشکی است|by the lake; a deep lake|کنار دریاچه; دریاچه‌ی عمیق
+island|noun|جزیره|Qeshm is an island in the south of Iran.|قشم جزیره‌ای در جنوب ایران است.|/ˈaɪlənd/|land with water all around it|خشکی‌ای که دورش آب است|a small island; on an island|جزیره‌ی کوچک; در یک جزیره
+visitor|noun|بازدیدکننده، مهمان|The museum has thousands of visitors every day.|موزه هر روز هزاران بازدیدکننده دارد.|/ˈvɪzɪtə/|a person who goes to see a place or person|کسی که برای دیدن جا یا شخصی می‌رود|a visitor to London; welcome, visitors|بازدیدکننده‌ی لندن; بازدیدکنندگان خوش آمدید||||visit (v)
+boat|noun|قایق|We went to the island by boat.|با قایق به جزیره رفتیم.|/bəʊt/|you travel on water in this|با آن روی آب سفر می‌کنی|by boat; a fishing boat|با قایق; قایق ماهیگیری
+boat trip|noun|گردش با قایق|The boat trip is an hour long.|گردش با قایق یک ساعت است.|/ˈbəʊt trɪp/|a short journey on water for fun|سفر کوتاه تفریحی روی آب|go on a boat trip; take a boat trip|به قایق‌سواری رفتن; قایق‌سواری کردن
+day trip|noun|سفر یک‌روزه|We're going on a day trip to Kashan.|به سفر یک‌روزه‌ی کاشان می‌رویم.|/ˈdeɪ trɪp/|a trip when you come back the same day|سفری که همان روز برمی‌گردی|go on a day trip; a day trip to the sea|سفر یک‌روزه رفتن; سفر یک‌روزه به دریا
+in|preposition|در، داخلِ|The keys are in my bag.|کلیدها در کیفم است.|/ɪn/|inside something|داخل چیزی|in the kitchen; in the car|در آشپزخانه; در ماشین||out of
+on|preposition|رویِ|Your phone is on the table.|گوشی‌ات روی میز است.|/ɒn/|touching the top of something|چسبیده به روی چیزی|on the floor; on a bus|روی زمین; در اتوبوس||under
+under|preposition|زیرِ|The cat is sleeping under the bed.|گربه زیر تخت خوابیده.|/ˈʌndə/|below something|پایینِ چیزی|under the table; under a tree|زیر میز; زیر درخت||on
+wi-fi|noun|وای‌فای|Is there free wi-fi in this café?|این کافه وای‌فای رایگان دارد؟|/ˈwaɪ faɪ/|internet without a cable|اینترنت بدون سیم|free wi-fi; the wi-fi password|وای‌فای رایگان; رمز وای‌فای
+password|noun|رمز عبور|What's the wi-fi password?|رمز وای‌فای چیست؟|/ˈpɑːswɜːd/|a secret word that you need to use a computer or website|کلمه‌ی مخفی برای ورود به کامپیوتر یا سایت|a strong password; forget your password|رمز قوی; رمز را فراموش کردن
+tonight|adverb|امشب|What are you doing tonight?|امشب چه کار می‌کنی؟|/təˈnaɪt/|this evening or this night|این شب|see you tonight; at eight tonight|امشب می‌بینمت; امشب ساعت هشت
+some|determiner|چند تا، مقداری|There are some apples in the kitchen.|چند تا سیب در آشپزخانه هست.|/sʌm/|a number or amount, when you don't say exactly how many|تعداد یا مقداری نامشخص|some people; some water|بعضی آدم‌ها; کمی آب||any
+any|determiner|هیچ؛ (در سؤال) چیزی، چندتایی|Are there any good restaurants here?|اینجا رستوران خوبی هست؟|/ˈeni/|used like 'some' in questions and negatives|مثل some در سؤال و منفی|not any money; any questions?|بدون هیچ پولی; سؤالی هست؟||some
++ cupboard; light – lit – lit; remote control; lift; reception; car park; coast; destination; ground floor
+
+= File 10 · B
+suspect|noun|مظنون|The police are talking to a suspect.|پلیس دارد با یک مظنون حرف می‌زند.|/ˈsʌspekt/|a person the police think did something bad|کسی که پلیس فکر می‌کند کار بدی کرده|the main suspect; a police suspect|مظنون اصلی; مظنون پلیس||||suspect (v)
+detective|noun|کارآگاه|The detective asked a lot of questions.|کارآگاه سؤال‌های زیادی پرسید.|/dɪˈtektɪv/|a police officer who finds out who did something|پلیسی که می‌فهمد چه کسی کاری را کرده|a detective story; a police detective|داستان پلیسی; کارآگاه پلیس
+last night|phrase|دیشب|I didn't sleep well last night.|دیشب خوب نخوابیدم.|/ˌlɑːst ˈnaɪt/|the night before today|شب پیش از امروز|at ten o'clock last night|دیشب ساعت ده
+last week|phrase|هفته‌ی گذشته|We were in Rome last week.|هفته‌ی پیش رم بودیم.|/ˌlɑːst ˈwiːk/|the week before this one (no 'the')|هفته‌ی قبل از این (بدون the)|last week on Tuesday|سه‌شنبه‌ی هفته‌ی پیش||next week
+ago|adverb|پیش، قبل|I started this course two months ago.|دو ماه پیش این دوره را شروع کردم.|/əˈɡəʊ/|before now|پیش از الان|a week ago; ten minutes ago|یک هفته پیش; ده دقیقه پیش
+secret|noun|راز|Don't tell anybody. It's a secret.|به کسی نگو. راز است.|/ˈsiːkrət/|something that only you or a few people know|چیزی که فقط تو یا چند نفر می‌دانند|keep a secret; tell a secret|راز نگه داشتن; رازی را گفتن||||secret (adj)
+strong|adjective|قوی، محکم|You need to be strong to carry this.|برای حمل این باید قوی باشی.|/strɒŋ/|that can carry heavy things; not easy to break|که چیز سنگین می‌برد؛ سخت شکستنی|a strong man; strong coffee|مرد قوی; قهوه‌ی غلیظ||weak
+lock|verb|قفل کردن|Did you lock the door?|در را قفل کردی؟|/lɒk/|to close something with a key|چیزی را با کلید بستن|lock the door; lock the car|در را قفل کردن; ماشین را قفل کردن|||locked|lock (n)
+plane|noun|هواپیما|The plane arrives at noon.|هواپیما ظهر می‌رسد.|/pleɪn/|it flies and takes people to other countries|پرواز می‌کند و مردم را به کشورهای دیگر می‌برد|on a plane; by plane|در هواپیما; با هواپیما|aeroplane
+at|preposition|در، سرِ (نقطه یا ساعت)|I was at work at nine.|ساعت نه سر کار بودم.|/æt/|used for a place or an exact time|برای یک مکان یا ساعت دقیق|at home; at six o'clock|در خانه; ساعت شش
++ robbery; yesterday; century; building; luxury; prison; shopping centre; famous
+
+= File 11 · A
+designer|noun|طراح|She's a designer for a clothes company.|طراح یک شرکت لباس است.|/dɪˈzaɪnə/|a person who plans how things look|کسی که ظاهر چیزها را طراحی می‌کند|a web designer; a fashion designer|طراح وب; طراح مد||||design (v, n)
+national park|noun|پارک ملی|You can see wild animals in the national park.|در پارک ملی می‌توانی حیوان وحشی ببینی.|/ˌnæʃnəl ˈpɑːk/|a big area of nature that people look after|منطقه‌ی بزرگ طبیعی که از آن مراقبت می‌شود|visit a national park|بازدید از پارک ملی
+trumpet|noun|ترومپت|My neighbour plays the trumpet at night!|همسایه‌ام شب‌ها ترومپت می‌زند!|/ˈtrʌmpɪt/|a gold-coloured musical instrument that you blow|ساز بادی طلایی‌رنگ|play the trumpet|ترومپت زدن
+club|noun|باشگاه، کلوب|I'm in a chess club.|عضو باشگاه شطرنج هستم.|/klʌb/|a group of people who do something together|گروهی که با هم کاری می‌کنند|join a club; a sports club|عضو باشگاه شدن; باشگاه ورزشی
+blueberry|noun|بلوبری|I want a blueberry cake.|کیک بلوبری می‌خواهم.|/ˈbluːbəri/|a small dark blue fruit|میوه‌ی کوچک آبی تیره|fresh blueberries; a blueberry pie|بلوبری تازه; پای بلوبری|||blueberries
+pick|verb|چیدن؛ انتخاب کردن|We picked apples from the tree.|از درخت سیب چیدیم.|/pɪk/|to take fruit or flowers with your hand; to choose|میوه یا گل را با دست کندن؛ انتخاب کردن|pick fruit; pick a card|میوه چیدن; یک کارت انتخاب کردن|||picked
+fresh|adjective|تازه|This bread is fresh.|این نان تازه است.|/freʃ/|new; not old or from a tin|نو؛ نه کهنه یا کنسروی|fresh fruit; fresh air|میوه‌ی تازه; هوای تازه
+friendly|adjective|مهربان، خون‌گرم|Our new neighbours are very friendly.|همسایه‌های جدیدمان خیلی خون‌گرم‌اند.|/ˈfrendli/|nice and kind to people|خوش‌رفتار با مردم|a friendly person; friendly people|آدم خون‌گرم; مردم مهربان||unfriendly||friend (n)
+sign|noun|تابلو، علامت|The sign says 'No smoking'.|روی تابلو نوشته «سیگار کشیدن ممنوع».|/saɪn/|words or a picture that give information in a public place|نوشته یا عکسی که در جای عمومی اطلاعات می‌دهد|a road sign; a stop sign|تابلوی جاده; تابلوی ایست
+snake|noun|مار|I'm afraid of snakes.|از مار می‌ترسم.|/sneɪk/|a long animal with no legs|حیوان دراز بدون پا|a dangerous snake|مار خطرناک
+ask|verb|پرسیدن؛ خواستن|Can I ask you a question?|می‌توانم سؤالی بپرسم؟|/ɑːsk/|to say a question|سؤال کردن|ask a question; ask for help|سؤال پرسیدن; کمک خواستن||answer|asked
++ public transport; abroad; decide; miss (an opportunity); return; rent; want; journey; heavy; sleep; festival; close; change; finish
+
+= File 11 · B
+operation|noun|عمل جراحی|My father had an operation on his knee.|پدرم زانویش را عمل کرد.|/ˌɒpəˈreɪʃn/|when a doctor cuts your body to help you|وقتی دکتر برای درمان بدن را جراحی می‌کند|have an operation; a heart operation|عمل شدن; عمل قلب
+soldier|noun|سرباز|The soldiers came home at last.|سربازها بالاخره به خانه آمدند.|/ˈsəʊldʒə/|a person in an army|کسی که در ارتش است|a young soldier|سرباز جوان
+special|adjective|خاص، ویژه|Today is a special day for us.|امروز برای ما روز خاصی است.|/ˈspeʃl/|not usual; important|غیرمعمول؛ مهم|a special day; nothing special|روزی خاص; چیز خاصی نه
+pretty|adjective|قشنگ، خوشگل|What a pretty garden!|چه باغ قشنگی!|/ˈprɪti/|nice to look at|خوش‌منظر|a pretty girl; a pretty dress|دختر خوشگل; لباس قشنگ|beautiful|ugly
+shave|verb|اصلاح کردن صورت|My father shaves every morning.|پدرم هر صبح اصلاح می‌کند.|/ʃeɪv/|to cut the hair on your face|موی صورت را تراشیدن|have a shave; shave your head|اصلاح کردن; سر را تراشیدن|||shaved
+marry|verb|ازدواج کردن با|She wants to marry a doctor.|می‌خواهد با یک پزشک ازدواج کند.|/ˈmæri/|to become somebody's husband or wife|زن یا شوهر کسی شدن|marry somebody; will you marry me?|با کسی ازدواج کردن; با من ازدواج می‌کنی؟|||married|married (adj); marriage (n)
+get married|phrase|ازدواج کردن|They want to get married in June.|می‌خواهند در ژوئن ازدواج کنند.|/ˌɡet ˈmærid/|to become husband and wife|زن و شوهر شدن|get married in a hotel; get married young|در هتل عروسی گرفتن; جوان ازدواج کردن||get divorced|got married
+wash|verb|شستن|Wash your hands before dinner.|قبل از شام دست‌هایت را بشور.|/wɒʃ/|to clean with water|با آب تمیز کردن|wash the dishes; wash your hair|ظرف شستن; مو شستن|||washed
+yoga|noun|یوگا|I do yoga every morning.|هر صبح یوگا می‌کنم.|/ˈjəʊɡə/|slow exercises for body and mind|حرکت‌های آرام برای بدن و ذهن|do yoga; a yoga class|یوگا کردن; کلاس یوگا
+have a party|phrase|مهمانی گرفتن|Let's have a party for Mum.|بیا برای مامان مهمانی بگیریم.|/ˌhæv ə ˈpɑːti/|to invite people to your home for fun|مردم را برای خوش‌گذرانی دعوت کردن|have a big party; have a party at home|مهمانی بزرگ گرفتن; در خانه مهمانی گرفتن|||had a party
+back|adverb|برگشته، دوباره به جای اول|I'm back! What's for dinner?|برگشتم! شام چی داریم؟|/bæk/|in the place where you were before|در همان جای قبلی|come back; be back|برگشتن; برگشته بودن
+incredible|adjective|باورنکردنی|The view from the mountain was incredible.|منظره از بالای کوه باورنکردنی بود.|/ɪnˈkredəbl/|very good or very surprising|خیلی خوب یا خیلی عجیب|an incredible story; an incredible day|داستانی باورنکردنی; روزی شگفت‌انگیز|amazing
+skydive|noun|پرش با چتر|She did a skydive for her birthday.|برای تولدش با چتر پرید.|/ˈskaɪdaɪv/|a jump from a plane|پریدن از هواپیما|do a skydive|پرش با چتر انجام دادن||||skydiving (n)
+kiss|verb|بوسیدن|She kissed her son and went to work.|پسرش را بوسید و سر کار رفت.|/kɪs/|to touch somebody with your lips to show love|با لب به نشانه‌ی محبت لمس کردن|kiss the baby; kiss goodnight|بچه را بوسیدن; بوس شب‌بخیر|||kissed; kisses|kiss (n)
++ exam; enjoy; late; get – got – got (US: gotten); hospital
+
+= File 11 · Practical English
+between|preposition|بینِ|The bank is between the café and the gym.|بانک بین کافه و باشگاه است.|/bɪˈtwiːn/|in the middle of two things|وسط دو چیز|between two chairs; between you and me|بین دو صندلی; بین من و تو
+corner|noun|گوشه، نبش|There's a lamp in the corner of the room.|گوشه‌ی اتاق یک آباژور هست.|/ˈkɔːnə/|where two streets or two walls meet|جایی که دو خیابان یا دو دیوار به هم می‌رسند|a street corner; the corner of the room|نبش خیابان; گوشه‌ی اتاق
+on the corner|phrase|سرِ نبش|The chemist's is on the corner of King Street.|داروخانه سر نبش خیابان کینگ است.|/ɒn ðə ˈkɔːnə/|at the place where two streets meet|در محل برخورد دو خیابان|on the corner of my street|سر نبش خیابان ما
+straight on|phrase|مستقیم|Go straight on for five minutes.|پنج دقیقه مستقیم برو.|/ˌstreɪt ˈɒn/|not left or right|نه چپ و نه راست|go straight on; straight on, then left|مستقیم رفتن; مستقیم، بعد چپ|straight ahead
+turn|verb|پیچیدن، چرخیدن|Turn at the traffic lights.|سر چراغ بپیچ.|/tɜːn/|to change direction|تغییر جهت دادن|turn left; turn the page|به چپ پیچیدن; صفحه را ورق زدن|||turned
+directions|noun|نشانی، مسیر|Can you give me directions to the station?|می‌شود مسیر ایستگاه را بگویید؟|/dəˈrekʃnz/|words that tell you how to go to a place|جمله‌هایی که می‌گویند چطور به جایی بروی|ask for directions; give directions|نشانی پرسیدن; نشانی دادن
+cash machine|noun|عابربانک، خودپرداز|This cash machine isn't working.|این عابربانک کار نمی‌کند.|/ˈkæʃ məˌʃiːn/|a machine in the street that gives you money|دستگاهی در خیابان که پول می‌دهد|use a cash machine; the nearest cash machine|از عابربانک استفاده کردن; نزدیک‌ترین عابربانک|ATM
+station|noun|ایستگاه|The train is in the station.|قطار در ایستگاه است.|/ˈsteɪʃn/|trains or buses stop here|قطار یا اتوبوس اینجا می‌ایستد|a train station; a bus station|ایستگاه قطار; پایانه‌ی اتوبوس
+map|noun|نقشه|Can you show me on the map?|می‌شود روی نقشه نشانم بدهید؟|/mæp/|a picture of a town or country from above|تصویر شهر یا کشور از بالا|a city map; look at a map|نقشه‌ی شهر; به نقشه نگاه کردن
+chemist's|noun|داروخانه|I need to go to the chemist's.|باید بروم داروخانه.|/ˈkemɪsts/|a shop where you buy medicine|مغازه‌ی خرید دارو|at the chemist's|در داروخانه|pharmacy
+on the left|phrase|سمت چپ|The toilets are on the left.|دستشویی سمت چپ است.|/ɒn ðə ˈleft/|on the left side|در طرف چپ|the first door on the left|اولین در سمت چپ||on the right
+on the right|phrase|سمت راست|You can see the park on the right.|پارک را سمت راست می‌بینی.|/ɒn ðə ˈraɪt/|on the right side|در طرف راست|the second house on the right|دومین خانه سمت راست||on the left
+road|noun|جاده، خیابان|This road goes to the sea.|این جاده به دریا می‌رود.|/rəʊd/|cars drive on this|ماشین‌ها روی آن حرکت می‌کنند|a busy road; cross the road|خیابان شلوغ; از خیابان رد شدن|street
+post office|noun|اداره‌ی پست|The post office is opposite the bank.|اداره‌ی پست روبه‌روی بانک است.|/ˈpəʊst ˌɒfɪs/|you send letters from here|نامه را از اینجا می‌فرستی|go to the post office|به اداره‌ی پست رفتن
+bookshop|noun|کتاب‌فروشی|I love this old bookshop.|عاشق این کتاب‌فروشی قدیمی‌ام.|/ˈbʊkʃɒp/|a shop that sells books|مغازه‌ای که کتاب می‌فروشد|an online bookshop|کتاب‌فروشی آنلاین|bookstore (US)
++ opposite; turn left; bridge
+
+= File 12 · A
+stranger|noun|غریبه|A stranger said hello to me.|غریبه‌ای به من سلام کرد.|/ˈstreɪndʒə/|a person you don't know|کسی که نمی‌شناسی|talk to strangers; a complete stranger|با غریبه‌ها حرف زدن; کاملاً غریبه||friend
+message|noun|پیام|She sent me a message this morning.|امروز صبح به من پیام داد.|/ˈmesɪdʒ/|words that you send to somebody|نوشته‌ای که برای کسی می‌فرستی|send a message; a voice message|پیام فرستادن; پیام صوتی
+full|adjective|پر|The train was full, so I stood.|قطار پر بود، پس ایستادم.|/fʊl/|with no free space|بدون جای خالی|a full glass; full of people|لیوان پر; پر از آدم||empty
+exchange|verb|ردوبدل کردن، عوض کردن|We exchanged phone numbers.|شماره تلفن ردوبدل کردیم.|/ɪksˈtʃeɪndʒ/|to give something and get something back|چیزی دادن و چیزی گرفتن|exchange emails; exchange money|ایمیل ردوبدل کردن; پول تبدیل کردن|||exchanged
+property|noun|ملک، املاک|He buys and sells property.|او ملک می‌خرد و می‌فروشد.|/ˈprɒpəti/|houses, flats and land|خانه، آپارتمان و زمین|work in property; expensive property|در کار املاک بودن; ملک گران
+interesting|adjective|جالب|That's an interesting question.|سؤال جالبی است.|/ˈɪntrəstɪŋ/|not boring; you want to know more|خسته‌کننده نیست؛ می‌خواهی بیشتر بدانی|an interesting job; that's interesting|شغل جالب; جالب است||boring||interested (adj)
+concert hall|noun|تالار کنسرت|The concert hall was full.|تالار کنسرت پر بود.|/ˈkɒnsət hɔːl/|a big building for concerts|ساختمان بزرگی برای کنسرت|a new concert hall|تالار کنسرت تازه
+story|noun|داستان|This is a true story.|این داستان واقعی است.|/ˈstɔːri/|words about real or not real people and things|روایتی واقعی یا خیالی از آدم‌ها و اتفاق‌ها|tell a story; a true story|داستان تعریف کردن; داستان واقعی|||stories
++ platform; smell – smelt/smelled – smelt/smelled; tell – told – told; send – sent – sent; write; sit; perfume; light – lit – lit
+
+= File 12 · B
+game|noun|بازی|Let's play a game.|بیا یک بازی بکنیم.|/ɡeɪm/|something you play with rules|چیزی که با قانون بازی می‌کنی|a board game; win a game|بازی صفحه‌ای; بردن بازی
+dice|noun|تاس|Throw the dice and move.|تاس بینداز و حرکت کن.|/daɪs/|a small cube with numbers 1–6 for games|مکعب کوچکی با عددهای ۱ تا ۶ برای بازی|throw the dice|تاس انداختن|||dice
+question|noun|سؤال|That's a difficult question.|سؤال سختی است.|/ˈkwestʃən/|you ask this when you want information|وقتی اطلاعات می‌خواهی می‌پرسی|ask a question; answer a question|سؤال پرسیدن; به سؤال جواب دادن||answer
+verb|noun|فعل|'Go' is an irregular verb.|«go» یک فعل بی‌قاعده است.|/vɜːb/|a word for something you do, like eat or run|کلمه‌ای برای کار، مثل eat یا run|a regular verb; an irregular verb|فعل باقاعده; فعل بی‌قاعده
+last|adjective|آخرین؛ گذشته|This is the last page of the book.|این آخرین صفحه‌ی کتاب است.|/lɑːst/|after all the others; the one before now|بعد از همه؛ آن که پیش از الان بود|the last bus; last year|آخرین اتوبوس; سال گذشته||first; next
+winner|noun|برنده|The winner gets a gold cup.|برنده جام طلا می‌گیرد.|/ˈwɪnə/|the person who wins|کسی که می‌برد|the winner of the game|برنده‌ی بازی||loser||win (v)
+player|noun|بازیکن|He's the best player in the team.|بهترین بازیکن تیم است.|/ˈpleɪə/|a person who plays a game or sport|کسی که بازی یا ورزشی می‌کند|a football player; a tennis player|بازیکن فوتبال; تنیس‌باز||||play (v)
+group|noun|گروه|There's a big group of tourists outside.|گروه بزرگی از گردشگرها بیرون است.|/ɡruːp/|three or more people or things together|سه یا چند نفر یا چیز با هم|a small group; in groups|گروه کوچک; گروهی

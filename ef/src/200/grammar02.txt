@@ -1,0 +1,71 @@
+## eg2a | File 2 | be: we, you, they | 2A, Grammar Bank page 94
+en: For more than one person or thing, the verb is **are**.
+
+| | we | you | they |
+|---|---|---|---|
+| + | We**'re** | You**'re** | They**'re** |
+| − | We **aren't** | You **aren't** | They **aren't** |
+| ? | **Are we** …? | **Are you** …? | **Are they** …? |
+
+**you** is singular and plural. **they** = men, women, animals and things.
+*Tom and I* = we · *you and Tom* = you · *Tom and Ann* = they
+fa: برای بیشتر از یک نفر یا یک چیز، فعل **are** است: We**'re**، You**'re**، They**'re**.
+
+- مثبت: We're Iranian.
+- منفی: They **aren't** late.
+- سؤال: **Are** you tourists?
+- جواب کوتاه: Yes, we are. / No, they aren't.
+
+**you** هم مفرد است هم جمع. **they** برای آدم و چیز، هر دو، می‌آید: My keys? **They're** on the table.
+یک نکته‌ی مهم: ملیت در انگلیسی جمع بسته نمی‌شود: They're **Italian** (نه Italians در این جمله).
+x: **We're** from Tabriz. = ما اهل تبریزیم.
+x: **They aren't** in the hotel. = آن‌ها در هتل نیستند.
+x: **Are you** on holiday? – Yes, **we are**. = در تعطیلات هستید؟ – بله.
+x: Ben and I **are** friends. = من و بن دوستیم.
+x: Your glasses? **They're** in the car. = عینکت؟ در ماشین است.
+qi: Write or choose.
+q: Sam and I are students. ___ in class 3. ;; We're|We are ;; Sam and I = we.
+q: Rita and Leo aren't here. ___ on holiday. ;; They're|They are ;; دو نفر = they.
+q: You and Max ___ very good students. ;; are ;; you جمع.
+q: ___ they Swiss? – No, they're French. ;; Are ;; سؤال با they.
+q: Are you tourists? – No, we ___. ;; aren't|are not ;; جواب کوتاه.
+q: We ___ from Oxford. We're from Bath. ;; aren't|are not|'re not ;; منفی.
+q: Where are my pens? – ___ on the chair. ;; They're|They are ;; چیزهای جمع هم they.
+q: Make a question: They're Polish. ;; Are they Polish?|Are they Polish ;; are اول.
+q: Choose the correct sentence. ;; *My brother and I are Iranian. / My brother and I is Iranian. / My brother and I am Iranian. ;; = we → are.
+q: Are Jack and Lily English? – ___ ;; *Yes, they are. / Yes, they're. / Yes, we are. ;; شکل کامل و they.
+## eg2b | File 2 | Questions with What, Where, Who, When, How | 2B, Grammar Bank page 94
+en: **Question word + be + subject**
+
+| | we ask about | example |
+|---|---|---|
+| **What** | things, information | What's your name? |
+| **Where** | places | Where are you from? |
+| **Who** | people | Who's that man? |
+| **When** | time | When's the lesson? |
+| **How** | how you feel | How are you? |
+| **How old** | age | How old is she? |
+
+You can shorten **is** after a question word: *What's, Where's, Who's*. But not when the last word is a pronoun: ***Where is he?*** (not ~~Where's he?~~)
+fa: ترتیب: **کلمه‌ی پرسشی + be + فاعل**. در فارسی کلمه‌ی پرسشی وسط جمله است («اسمت **چیست**؟»)، در انگلیسی همیشه **اول** می‌آید.
+
+- **What** چه (اطلاعات، چیز) · **Where** کجا · **Who** چه کسی
+- **When** کی · **How** چطور · **How old** چند ساله
+
+بعد از کلمه‌ی پرسشی is کوتاه می‌شود: What's، Where's، Who's. ولی اگر جمله با he / she / it تمام شود، کوتاه نکن: Where **is** he?
+x: **What's** your address? = آدرست چیست؟
+x: **Where are** your friends? = دوستانت کجا هستند؟
+x: **Who's** that woman? – She's my boss. = آن خانم کیست؟ – رئیسم است.
+x: **When's** the English class? – On Tuesday. = کلاس انگلیسی کی است؟ – سه‌شنبه.
+x: **How old are** you? – I'm thirty-one. = چند سالت است؟ – سی و یک.
+qi: Write the question word(s), or choose.
+q: ___'s your name? – Bahar. ;; What ;; اطلاعات.
+q: ___ are your books? – In my bag. ;; Where ;; جا.
+q: ___'s that boy? – He's my brother. ;; Who ;; آدم.
+q: ___ is your birthday party? – On Saturday. ;; When ;; زمان.
+q: ___ is your sister? – She's 18. ;; How old ;; سن.
+q: ___ are your parents? – They're fine, thanks. ;; How ;; احوال.
+q: Put in order: number / your / What's / phone / ? ;; What's your phone number?|What's your phone number ;; phone number یک ترکیب است.
+q: Choose the correct question. ;; *Who is he? / Who's he is? / Who he is? ;; کلمه‌ی پرسشی + is + فاعل.
+q: Choose the correct question. ;; *Where are you from? / From where you are? / Where you are from? ;; are قبل از you.
+q: What day is the concert? = ___ is the concert? ;; When ;; زمان.

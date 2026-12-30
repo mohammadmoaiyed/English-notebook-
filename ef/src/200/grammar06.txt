@@ -1,0 +1,65 @@
+## eg6a | File 6 | Present simple: he, she, it | 6A, Grammar Bank page 102
+en: 
+| + | − | ? |
+|---|---|---|
+| He **works**. | He **doesn't work**. | **Does** he **work**? |
+
+**Spelling**: work → work**s** · watch, finish, teach → watch**es** · study → stud**ies**
+**Irregular**: have → **has** · do → **does** · go → **goes**
+Only one -s: after *does* and *doesn't* the verb is simple: *Does she **like**…?*
+fa: با **he, she, it** (و هر اسم مفرد: my brother، Sara، the shop) به فعل **s** اضافه می‌شود.
+
+- مثبت: She work**s**.
+- منفی: She **doesn't** work.
+- سؤال: **Does** she work? – Yes, she does. / No, she doesn't.
+
+املا: بعد از ch، sh، s، x: **es** (watches) · بی‌صدا + y: **ies** (studies)، ولی play → plays · سه بی‌قاعده: **has, does, goes**.
+قانون طلایی: فقط **یک s** در جمله. She doesn't work**s** غلط است.
+x: My brother **lives** in Berlin. = برادرم در برلین زندگی می‌کند.
+x: Sara **doesn't eat** meat. = سارا گوشت نمی‌خورد.
+x: **Does** your father **speak** English? = پدرت انگلیسی حرف می‌زند؟
+x: The shop **closes** at ten. = مغازه ساعت ده می‌بندد.
+x: What **does** she **do**? – She's a lawyer. = شغلش چیست؟ – وکیل است.
+qi: Write the correct form or choose.
+q: Ali ___ Spanish. (speak) ;; speaks ;; he + s.
+q: The film ___ at 10.30. (finish) ;; finishes ;; sh → es.
+q: She ___ history at university. (study) ;; studies ;; dy → dies.
+q: He ___ a new job. (have) ;; has ;; بی‌قاعده.
+q: My mother ___ tea with sugar. (not drink) ;; doesn't drink|does not drink ;; doesn't + فعل ساده.
+q: ___ it work? – No, it doesn't. ;; Does ;; it → Does.
+q: Where ___ your sister live? ;; does ;; sister = she.
+q: Where ___ your sisters live? ;; do ;; sisters = they.
+q: Choose the correct sentence. ;; *Does he like football? / Does he likes football? / Do he like football? ;; یک s کافی است.
+q: Make it negative: She plays the piano. ;; She doesn't play the piano.|She does not play the piano.|She doesn't play the piano ;; s از play برداشته می‌شود.
+## eg6b | File 6 | Adverbs of frequency: always, usually, sometimes, never | 6B, Grammar Bank page 102
+en: 
+| 100% | | | 0% |
+|---|---|---|---|
+| **always** | **usually** | **sometimes** | **never** |
+
+**Position**: before the main verb: *I **always** get up early.* In questions, after the subject: *Do you **usually** cook?*
+With **never** use a positive verb: *He **never eats** meat.*
+(After **be**: *She's **always** late.*)
+fa: این کلمه‌ها می‌گویند یک کار **چند وقت یک بار** اتفاق می‌افتد:
+
+- **always** همیشه (۱۰۰٪) · **usually** معمولاً · **sometimes** گاهی · **never** هیچ‌وقت (۰٪)
+
+**جا**: قبل از فعل اصلی: I **usually** have tea. در فارسی «معمولاً من چای می‌خورم» هم می‌گوییم؛ در انگلیسی always و never اول جمله نمی‌آیند.
+ولی **بعد از be**: He's **always** tired.
+**never خودش منفی است**: He never **eats** meat (نه doesn't never). در فارسی «هیچ‌وقت نمی‌خورد» دو منفی دارد؛ در انگلیسی فقط یکی.
+x: I **always** have tea in the morning. = صبح‌ها همیشه چای می‌خورم.
+x: She **usually** goes to work by bus. = معمولاً با اتوبوس سر کار می‌رود.
+x: We **sometimes** eat out on Fridays. = جمعه‌ها گاهی بیرون غذا می‌خوریم.
+x: He **never** watches the news. = هیچ‌وقت اخبار نمی‌بیند.
+x: Do you **usually** work at weekends? = معمولاً آخر هفته‌ها کار می‌کنی؟
+qi: Write or choose.
+q: Put in order: late / I / go to bed / always ;; I always go to bed late.|I always go to bed late ;; always قبل از go.
+q: Put in order: never / TV / watches / she ;; She never watches TV.|She never watches TV ;; never قبل از watches.
+q: 50% = I ___ go by taxi. ;; sometimes ;; گاهی.
+q: He ___ drinks coffee. He hates it. ;; never ;; ۰٪.
+q: I ___ have breakfast. Every day! ;; always ;; ۱۰۰٪.
+q: Choose the correct sentence. ;; *He usually gets up at 6. / He gets usually up at 6. / Usually he get up at 6. ;; قید قبل از فعل و s یادت نرود.
+q: Choose the correct sentence. ;; *They never eat fish. / They don't never eat fish. / Never they eat fish. ;; never منفی است.
+q: Choose the correct sentence. ;; *She's always happy. / She always is happy. / Always she's happy. ;; بعد از be.
+q: Do you ___ have lunch at work? ;; *usually / never / then ;; در سؤال معمولاً usually می‌آید.
+q: She never ___ housework. (do) ;; does ;; she + does.

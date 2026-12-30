@@ -1,0 +1,270 @@
+# 1 | Hello! Names, countries, spelling | سلام؛ اسم، کشور، هجی کردن
+## A | 1A Nice to meet you | خودت را معرفی کن | 7
+aims: say hello and say your name ; use I'm / you're and ask Are you…? ; count from 0 to 10 ; say the days of the week and goodbye
+en: Welcome! In your first lesson you meet people. You need only two small words: **I'm** and **you're**.
+fa: خوش آمدی! در درس اول با آدم‌ها آشنا می‌شوی. فقط دو چیز کوچک لازم داری: **I'm** (من هستم) و **you're** (تو هستی / شما هستید). در فارسی می‌گوییم «هلن‌ام»؛ در انگلیسی فاعل را همیشه می‌گوییم: **I'm** Helen.
+@ 1 | 7 | Listening and speaking: in a coffee shop
+en: Four short conversations in a café. First look at the photos: who is a customer? Who is a barista? Then match.
+When you meet a new person, say your name and **Nice to meet you**. The answer is the same: **Nice to meet you** (or *Nice to meet you, too*).
+fa: چهار گفت‌وگوی کوتاه در کافه. اول عکس‌ها را ببین: مشتری کیست، فروشنده (barista) کیست؟ بعد وصل کن.
+وقتی با کسی تازه آشنا می‌شوی، اسمت را بگو و بعد **Nice to meet you** یعنی «از آشنایی‌ات خوش‌وقتم». جواب هم همان است.
+**Just a minute** یعنی «یک لحظه صبر کن». **A tea, please** یعنی «یک چای لطفاً»؛ برای سفارش دادن همین کافی است.
+x: Hi, I'm Omid. = سلام، من امیدم.
+x: Hello, I'm Lucy. Nice to meet you. = سلام، من لوسی‌ام. از آشنایی‌ات خوش‌وقتم.
+x: What's your name? = اسمت چیست؟
+x: A coffee, please. = یک قهوه، لطفاً.
+x: Sorry, I'm not Tina. I'm Dina. = ببخشید، من تینا نیستم. دینا هستم.
+ans: **b** عکس‌ها به ترتیب گفت‌وگوها: 3, 1, 4, 2
+**d** در تمرین گفت‌وگو نقش هر دو نفر را بازی کن و اسم خودت را بگذار.
+@ 2 | 7 | Grammar: I and you
+gr: eg1a
+ans: **2a** زیر هر عکس نگاه کن چه کسی حرف می‌زند: دست به طرف خودش = **I**؛ دست به طرف نفر دیگر = **You**.
+**2c** I am → I'm · you are → you're · I am not → I'm not · you are not → you aren't
+@ GB 1A | 94 | Grammar Bank 1A: the exercises (page 93)
+en: Now do exercises a–d on page 93. Write short forms (I'm, you're).
+fa: حالا تمرین‌های a تا d صفحه‌ی ۹۳ را بنویس. هر جا شد شکل کوتاه (I'm / you're) را بنویس.
+ans: **a** 1 I'm · 2 I'm / You're · 3 I'm · 4 You're
+**b** 1 You aren't · 2 You aren't · 3 I'm not
+**c** 1 Am I in room 4? · 2 Are you Silvia? · 3 Am I in class 3?
+**d** 1 Am / aren't · 2 Are / 'm not · 3 Are / am · 4 Am / are / 'm
+نکته: در جواب کوتاه مثبت کوتاه نمی‌کنیم: Yes, **I am** (نه Yes, I'm).
+@ 3 | 8 | Vocabulary: numbers 0–10
+en: Learn the numbers in small groups: 0–3, 4–6, 7–10. In a phone number, 0 is usually **oh**.
+fa: عددها را دسته‌دسته یاد بگیر: ۰ تا ۳، ۴ تا ۶، ۷ تا ۱۰. در شماره‌ی تلفن صفر را معمولاً **oh** می‌گویند.
+تلفظ: **three** با زبان بین دندان‌ها؛ **five** با /v/ آخر؛ **eight** را /eɪt/ می‌گوییم و gh خوانده نمی‌شود.
+say: zero, one, two, three, four, five, six, seven, eight, nine, ten
+ans: **d** برای هر عددی که می‌شنوی عدد بعدی را بگو: one, two → **three**
+تمرین: از صفر تا ده و از ده تا صفر بلند بشمار. لغت‌ها در صفحه‌ی ۱۱۶ کتاب هم هست.
+@ 4 | 8 | Pronunciation: /h/, /aɪ/, /iː/
+en: **/h/** is only air: *hi, hello, house*. **/aɪ/** starts open and closes: *I, my, five*. **/iː/** is long, and you smile: *tea, meet, three*.
+fa: **/h/** مثل «ه» فارسی ولی نرم: hi، hello. **/aɪ/** شبیه «آی» است: I، five. **/iː/** یعنی «ایـــ» کشیده: tea، meet، three.
+مواظب باش: صدای کشیده‌ی /iː/ را کوتاه نکن.
+say: hi, hello, house, I, nine, five, bike, tea, meet, three, please
+x: Hi, I'm in room five. = سلام، من در اتاق پنج هستم.
+x: Three coffees and nine teas, please. = سه قهوه و نه چای، لطفاً.
+@ 5 | 8 | Speaking: meet people
+en: No partner? Play both people. Say it once slowly, once fast, and once without looking.
+fa: هم‌تمرین نداری؟ هر دو نقش را خودت بازی کن. یک بار آهسته، یک بار تند، یک بار بدون نگاه کردن. صدای خودت را ضبط کن و گوش بده.
+x: Are you Mark? = تو مارک هستی؟
+x: Yes, I am. Nice to meet you. = بله، هستم. خوش‌وقتم.
+x: No, I'm not. I'm Matt. = نه، نیستم. من مت هستم.
+@ 6 | 8 | Vocabulary: days of the week, goodbye
+en: Days start with a **capital letter**. The /d/ in *Wednesday* is silent: /ˈwenzdeɪ/. We say **on** Monday, **on** Friday.
+**See you on Friday** = goodbye, we meet again on Friday.
+fa: اسم روزها همیشه با **حرف بزرگ** شروع می‌شود. در Wednesday حرف d اول خوانده نمی‌شود: «وِنزدی». با روزها **on** می‌آید: on Monday.
+**See you…** یعنی «می‌بینمت»: See you tomorrow (تا فردا)، See you on Friday (تا جمعه).
+say: Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday, today, tomorrow, the weekend
+ans: **b** امروز و فردا به روز خودت بستگی دارد. the weekend در انگلستان = **Saturday and Sunday**
+@w 1b–c | 5 | Workbook: make sentences negative, make questions
+en: The best exercise in this unit: change + to − and to ?. In a question, the verb comes first.
+fa: بهترین تمرین این درس: جمله‌ی مثبت را منفی و سؤالی کن. در سؤال فعل اول می‌آید: You're Dom. → **Are you** Dom?
+ans: **a** 3 I'm not Helen. 4 You aren't a teacher. 5 I'm Pablo. 6 You're in my class. 7 I'm in room 4. 8 You aren't Diana.
+**b** 3 I'm not Anita. 4 I'm not in class 2. 5 Am I in room 4? 6 Are you Dom? 7 I'm not a student. 8 Are you in class 7?
+**c** 2 Are you / I am · 3 I'm / I'm · 4 I'm / I'm not · 5 Are you / I am · 6 I'm / I'm · 7 Am I in / you aren't · 8 Are you / I am
+@w 2, 4 | 6 | Workbook: numbers, days, useful phrases
+fa: عددها را با حروف کامل بنویس، روز بعد را پیدا کن و عبارت‌ها را در گفت‌وگو بگذار. قسمت d را درباره‌ی خودت بنویس.
+ans: **2a** 3 nine · 4 one · 5 three · 6 two · 7 eight · 8 six · 9 seven · 10 zero · 11 five
+**2c** 2 Wednesday · 3 Saturday · 4 Tuesday · 5 Sunday · 6 Thursday · 7 Friday
+**4** 2 Nice to meet you · 3 What's your name · 4 See you tomorrow · 5 Sorry · 6 Thanks
+@o Listening: the first day at an English class
+ctx: Sara meets her teacher and a new student. Listen twice, then answer.
+l: Teacher: Good morning! What's your name? = صبح بخیر! اسمت چیست؟
+l: Sara: Hello. I'm Sara. = سلام. من سارا هستم.
+l: Teacher: Nice to meet you, Sara. I'm David. You're in room seven. = خوش‌وقتم سارا. من دیوید هستم. تو در اتاق هفتی.
+l: Sara: Room seven? Thanks. = اتاق هفت؟ ممنون.
+l: Leo: Hi. Are you Emma? = سلام. تو اِما هستی؟
+l: Sara: No, I'm not. I'm Sara. = نه، نیستم. من سارا هستم.
+l: Leo: Sorry! I'm Leo. Nice to meet you. = ببخشید! من لئو هستم. خوش‌وقتم.
+l: Sara: Nice to meet you, too. Are you in room seven? = من هم خوش‌وقتم. تو در اتاق هفتی؟
+l: Leo: No, I'm in room three. = نه، من در اتاق سه هستم.
+l: Sara: OK. Bye, Leo! See you on Thursday. = باشه. خداحافظ لئو! تا پنج‌شنبه.
+q: The teacher's name is… ;; *David / Leo / Daniel ;; معلم می‌گوید I'm David.
+q: Sara is in room… (write the number in letters) ;; seven ;; You're in room seven.
+q: Is Leo in room seven? ;; Yes, he is / *No, he isn't ;; او در اتاق سه است.
+q: Sara says 'See you on…' ;; *Thursday / Tuesday / Saturday ;; دقت کن: Thursday با /θ/ و Tuesday با /tjuː/.
+@o New practice: I'm, you're, numbers, days
+qi: Choose or write the missing word. Use short forms (I'm, aren't…).
+q: Hello. ___ Nina. What's your name? ;; I'm|I am ;; گوینده درباره‌ی خودش می‌گوید: I'm.
+q: ___ you a student? – Yes, I am. ;; Are ;; سؤال با you: Are you…?
+q: Are you Peter? – Yes, ___ ;; *I am. / I'm. / you are. ;; جواب کوتاه مثبت کوتاه نمی‌شود.
+q: Are you in class 5? – No, ___ ;; *I'm not. / I amn't. / you aren't. ;; I am not = I'm not؛ شکل amn't نداریم.
+q: You ___ in room 2. You're in room 3. ;; aren't|are not|'re not ;; منفی you are: you aren't.
+q: Am I late? – Yes, ___ ;; *you are. / I am. / you're. ;; سؤال درباره‌ی «من» است، جواب درباره‌ی «تو».
+q: two, four, six, ___ ;; eight|8 ;; دو تا دو تا می‌رود بالا.
+q: ten, nine, eight, ___ ;; seven|7 ;; شمارش برعکس.
+q: Tuesday, ___, Thursday ;; Wednesday ;; روز وسط هفته؛ املای آن را حفظ کن: Wed-nes-day.
+q: See you ___ Monday. ;; on ;; با روزها on می‌آید.
+q: Which is correct? ;; *See you on Friday. / See you on friday. / See you in Friday. ;; روزها با حرف بزرگ و با on.
+q: Put in order: name / your / What's / ? ;; What's your name?|What's your name ;; What's + your name.
+## B | 1B Music round the world | اهل کجاست؟ | 9
+aims: say 15 countries ; use he's / she's / it's ; ask Where's he from? ; say I don't know
+en: In this lesson you talk about **other people and things**: he, she, it.
+fa: در این درس درباره‌ی **دیگران** حرف می‌زنی. در فارسی فقط «او» داریم؛ در انگلیسی برای مرد **he**، برای زن **she** و برای چیزها و شهرها **it**.
+@ 1 | 9 | Vocabulary: countries
+en: Learn the countries with the stress: **Bra**zil has the stress at the end: bra**ZIL**, ja**PAN**, but **GER**many, **MEX**ico, **PO**land.
+Say **in** + country (It's **in** Spain) and **from** + country (I'm **from** Spain).
+fa: کشورها را با **تکیه** یاد بگیر: braZIL و jaPAN آخرشان محکم است، ولی GERmany و MEXico و POland اولشان.
+**in** یعنی «در»: It's in Spain. **from** یعنی «اهلِ / از»: I'm from Spain.
+the UK و the United States با **the** می‌آیند.
+say: Brazil, China, Egypt, England, France, Germany, Italy, Japan, Mexico, Nigeria, Poland, Russia, Spain, Switzerland, Türkiye, the United Kingdom, the United States
+x: Where are you from? – I'm from Shiraz. = اهل کجایی؟ – اهل شیرازم.
+x: Where's Shiraz? – It's in Iran. = شیراز کجاست؟ – در ایران است.
+ans: **a** این تمرین فقط با فایل موسیقی کتاب جواب دارد؛ از آن بگذر و به جایش اسم کشورها را بلند بگو.
+**f** جای شهر و کشور خودت را بگذار: I'm from … It's in …
+@ 1g | 79 | Communication: Where is it?
+en: Cover the answers and test yourself: *Where's Lagos? – I think it's in Nigeria.*
+fa: جواب‌ها را بپوشان و از خودت بپرس. اگر مطمئن نیستی **I think it's in…** (فکر کنم در … است) و اگر نمی‌دانی **I don't know** (نمی‌دانم).
+ans: Lagos: Nigeria · Atlanta: the United States · Geneva: Switzerland · São Paulo: Brazil
+نقش B (صفحه‌ی ۸۲): Acapulco: Mexico · Las Vegas: the United States · Manchester: England · Milan: Italy · Osaka: Japan · Rostov: Russia · Toulouse: France · Valencia: Spain
+@ 2 | 9 | Grammar: he, she, it
+gr: eg1b
+ans: **a** 1 Brazil · 2 Mexico (Lila Downs) – در متن دو نفر هستند؛ یکی از برزیل و یکی از مکزیک.
+**d** he = عکس 1 · she = عکس 2 · it = عکس 3
+**e** he is = he**'s** · she is = she**'s** · it is = it**'s** · he is not = he **isn't** · she is not = she **isn't** · it is not = it **isn't**
+@ GB 1B | 94 | Grammar Bank 1B: the exercises (page 93)
+en: Look at the name first. Man → he, woman → she, city or thing → it.
+fa: اول ببین اسم مال کیست. مرد: he، زن: she، شهر یا چیز: it.
+ans: **a** Lisa: **She's** · Ankara: **It's** · Mario: **He's** · St Petersburg: **It's** · Charles: **He's** · Anne: **She's** · Benidorm: **It's** · Carlos: **He's**
+**b** 2 's / Is / is · 3 Is / isn't / 's · 4 's / 's · 5 Is / isn't / 's · 6 Is / isn't / 's
+**c** 2 's / Is / is · 3 's / Is / isn't / 's · 4 are / 'm · 5 's / 's / 'm / 're / 'm / 's
+@ 3 | 10 | Pronunciation: /ɪ/, /əʊ/, /s/, /ʃ/; he or she?
+en: **/ɪ/** is short: *it, six, Italy*. **/əʊ/**: *no, don't, Poland*. **/s/** = snake: *say, city*. **/ʃ/** = *sh*: *she, Russia*.
+*He* has only air /h/; *she* has /ʃ/. Listen well: this sound changes the person!
+fa: **/ɪ/** کوتاه است، بین «ای» و «اِ»: it، six. **/əʊ/** شبیه «اُو»: no، Poland. **/s/**: city (c قبل از i و e صدای «س» می‌دهد). **/ʃ/** همان «ش»: she، Russia.
+قبل از s اول کلمه «اِ» نگذار: **Spain** نه «اِسپِین»؛ مستقیم از s شروع کن: Ssspain.
+say: it, six, Italy, England, no, phone, Poland, Mexico, Spain, city, nice, she, Russia, shower
+x: Is she from Russia? = او (زن) اهل روسیه است؟
+x: He's from Spain. = او (مرد) اهل اسپانیاست.
+@ 4 | 10 | Listening and speaking: people and instruments
+en: Ask and answer about photos 1–12. Then test yourself with a yes/no question.
+fa: درباره‌ی عکس‌های ۱ تا ۱۲ بپرس و جواب بده؛ لباس و ساز کمک می‌کند. بعد با سؤال بله/خیر خودت را امتحان کن.
+x: Where's he from? – I think he's from Nigeria. = او اهل کجاست؟ – فکر کنم اهل نیجریه است.
+x: Is it from Japan? – No, it isn't. It's from China. = مال ژاپن است؟ – نه. مال چین است.
+@w 1, 2 | 7 | Workbook: countries, he / she / it
+fa: اسم کشورها را کامل کن. از شهر به کشور برس: کسی که اهل Rome است اهل Italy است.
+ans: **1a** 2 England · 3 China · 4 Spain · 5 Brazil · 6 Japan · 7 Egypt · 8 Nigeria
+**1b** 2 France · 3 Italy · 4 the United States · 5 Russia · 6 Türkiye · 7 Poland · 8 Egypt · 9 Germany
+**2a** 3 She's · 4 He's · 5 It's · 6 She's · 7 He's · 8 It's
+@w 2b–c, 4 | 8 | Workbook: is or isn't, full questions
+en: Exercise c is excellent: a question, a short answer and the correct information.
+fa: تمرین c خیلی خوب است: سؤال کامل، جواب کوتاه و بعد اطلاعات درست را بنویس.
+ans: **2b** 1 's · 2 's / Is / is · 3 Is / isn't / 's · 4 Is / isn't / 's
+**2c** 3 Is Salma Hayek from Mexico? Yes, she is. She's from Veracruz. · 4 Is Naples in Türkiye? No, it isn't. It's in Italy. · 5 Is Copacabana in Brazil? Yes, it is. It's in Rio. · 6 Is Lublin in Nigeria? No, it isn't. It's in Poland. · 7 Is Idris Elba from England? Yes, he is. He's from London. · 8 Is Geneva in France? No, it isn't. It's in Switzerland. · 9 Is Javier Bardem from Spain? Yes, he is. He's from Las Palmas. · 10 Is the Louvre in Italy? No, it isn't. It's in France.
+**3a** 2 two (/uː/) · 3 classroom (c اولش /k/ است) · 4 Spain (/s/، نه /ʃ/)
+**4** 1 It's a nice city · 2 I think she's from Spain · 3 I don't know · 4 Where's Basel
+@o Listening: a music festival on the radio
+ctx: A radio presenter talks about three singers.
+l: Presenter: Good evening! Welcome to World Music on Friday. = عصر بخیر! به «موسیقی جهان» در روز جمعه خوش آمدید.
+l: Presenter: Number one is Mateo. He's from Mexico. He's very good! = شماره‌ی یک ماتئو است. اهل مکزیک است. خیلی خوب است!
+l: Guest: Is Number two from Italy? = شماره‌ی دو اهل ایتالیاست؟
+l: Presenter: Number two is Zofia. No, she isn't from Italy. She's from Poland. = شماره‌ی دو زوفیاست. نه، اهل ایتالیا نیست. اهل لهستان است.
+l: Guest: And Haru? Where's he from? = و هارو؟ او اهل کجاست؟
+l: Presenter: He's from Osaka. = اهل اوزاکاست.
+l: Guest: Where's Osaka? Is it in China? = اوزاکا کجاست؟ در چین است؟
+l: Presenter: No, it isn't. It's in Japan. = نه. در ژاپن است.
+q: Mateo is from… ;; *Mexico / Spain / Brazil ;; He's from Mexico.
+q: Zofia is from… ;; Poland ;; She's from Poland.
+q: Osaka is in… ;; *Japan / China / Egypt ;; It's in Japan.
+q: Is Zofia from Italy? – No, she ___ ;; isn't|is not ;; جواب کوتاه منفی برای she.
+@o New practice: he's, she's, it's and countries
+qi: Choose or write the missing word.
+q: This is Maria. ___ from Spain. ;; She's|She is ;; Maria زن است: she.
+q: This is Tom. ___ from England. ;; He's|He is ;; Tom مرد است: he.
+q: Where's Cairo? – ___ in Egypt. ;; It's|It is ;; شهر = it.
+q: ___ she from Japan? – Yes, she is. ;; Is ;; سؤال با she: Is she…?
+q: Is he from Russia? – No, he ___. He's from Poland. ;; isn't|is not ;; منفی he is: he isn't.
+q: Is it good? – Yes, ___ ;; *it is. / it's. / he is. ;; در جواب کوتاه مثبت it's نمی‌گوییم.
+q: ___ are you from? – I'm from Tehran. ;; Where ;; پرسیدن از جا: Where.
+q: Where ___ he from? ;; *'s / are / am ;; he + is.
+q: Berlin is in ___. ;; Germany ;; پایتخت آلمان.
+q: Rome is in ___. ;; Italy ;; پایتخت ایتالیا.
+q: Which is correct? ;; *She's from the United States. / She's from United States. / She from the United States. ;; the لازم است و فعل is هم لازم است.
+q: Put in order: from / Where's / she / ? ;; Where's she from?|Where's she from ;; در سؤال is قبل از she و from آخر جمله می‌آید.
+## P | Practical English 1: How do you spell it? | هجی کردن، هتل، رزرو میز | 11
+aims: say the English alphabet and spell your name ; use classroom phrases ; check into a hotel ; book a table
+en: Real-life English: spelling, a hotel reception and a restaurant.
+fa: انگلیسی برای زندگی واقعی: هجی کردن اسم، پذیرش هتل و رزرو میز رستوران.
+@ 1 | 11 | Pronunciation: the alphabet
+en: Learn the letters **by sound**, not in ABC order:
+- /iː/ tree: B C D E G P T V
+- /e/ egg: F L M N S X Z
+- /eɪ/ train: A H J K
+- /aɪ/ bike: I Y · /uː/ boot: Q U W · /əʊ/ phone: O · /ɑː/ car: R
+Difficult pairs: **E/I**, **G/J**, **A/E**, **B/V**, **K/Q**.
+fa: حرف‌ها را **بر اساس صدا** یاد بگیر، نه به ترتیب الفبا:
+- /iː/: B C D E G P T V
+- /e/: F L M N S X Z
+- /eɪ/: A H J K
+- /aɪ/: I Y · /uː/: Q U W · /əʊ/: O · /ɑː/: R
+جفت‌های سخت: **E** (ای) و **I** (آی)؛ **G** (جی) و **J** (جِی)؛ **A** (اِی) و **E** (ای). **Z** در بریتانیا **zed** و در آمریکا zee است. دو حرف یکسان را **double** می‌گوییم: double L.
+say: A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T, U, V, W, X, Y, zed
+ans: **e** نام‌ها را حرف به حرف بگو: U-S-A, B-B-C, … هر حرف را جدا بخوان و تکیه را روی حرف آخر بگذار.
+@ 2 | 11 | Vocabulary: the classroom
+en: These phrases save you in every class: *How do you spell it? Can you repeat that, please? What's … in English? I don't understand. I don't know. Sorry I'm late.*
+fa: این جمله‌ها در هر کلاسی نجاتت می‌دهند:
+- **How do you spell it?** چطور هجی می‌شود؟
+- **Can you repeat that, please?** می‌شود تکرار کنید؟
+- **What's «کتاب» in English?** «کتاب» به انگلیسی چه می‌شود؟
+- **I don't understand.** نمی‌فهمم. **I don't know.** نمی‌دانم.
+- **Sorry I'm late.** ببخشید دیر کردم.
+**Excuse me** وقتی توجه کسی را می‌خواهی؛ **Sorry** وقتی عذرخواهی می‌کنی یا نشنیدی.
+say: Open your books; Close your books; Go to page ten; Look at the board; Stand up; Sit down; Excuse me; Sorry?
+ans: **a** 1 What · 2 English · 3 Book · 4 spell
+**c** 1 Open / Go / repeat · 2 Excuse / How · 3 Sorry / sit down
+@ VB | 119 | Vocabulary Bank: the classroom (page 118)
+en: Cover the words, look at the picture and say each thing. Then say what the teacher says and do the action.
+fa: کلمه‌ها را بپوشان، به عکس نگاه کن و اسم هر چیز را بگو. بعد جمله‌های معلم را بگو و خودت انجامش بده (بلند شو، بنشین، کتاب را باز کن).
+**a** = یک: a pen. **the** = همان که می‌دانیم: the board, the door.
+say: a coat, the door, a window, the board, a chair, a table, a laptop, a dictionary, a bag, a piece of paper, a pen
+@ 3 | 12 | Checking into a hotel
+en: At reception you say: **I have a reservation.** They ask your **surname** and **How do you spell it?**
+first name + surname (= family name): *Rob Walker*. After 12.00 say **Good afternoon**; after 6 p.m. **Good evening**.
+fa: در پذیرش هتل می‌گویی **I have a reservation** (رزرو دارم). **surname** را می‌پرسند (نام خانوادگی) و **How do you spell it?**
+سلام‌ها: تا ۱۲ ظهر Good morning، از ۱۲ تا ۶ عصر Good afternoon، بعد از ۶ Good evening. (Good night فقط موقع خداحافظی و خواب است.)
+x: Good evening. I have a reservation. = عصر بخیر. من رزرو دارم.
+x: My surname's Karimi. K-A-R-I-M-I. = نام خانوادگی‌ام کریمی است.
+x: You're in room 208. = اتاق شما ۲۰۸ است.
+ans: **a** 1 a · 2 b · 3 b (راب روزنامه‌نگار انگلیسی است و برای کار در لهستان است)
+**b** ترتیب جمله‌ها: Hello. → Good afternoon. My name's Rob Walker. I have a reservation. → Sorry, what's your surname? → Walker. → How do you spell it? → W-A-L-K-E-R. → Sorry? → W-A-L-K-E-R. → Thank you. OK, Mr Walker. You're in room 321. → Thanks.
+@ 4 | 12 | Booking a table; useful phrases
+en: To book a table say the **day**, the **time**, **how many people** and your **name**.
+fa: برای رزرو میز چهار چیز لازم است: **روز**، **ساعت**، **چند نفر** و **اسم**.
+**That's right.** درست است. **How can I help you?** چه کمکی از من برمی‌آید؟
+x: A table for four on Saturday, please. = یک میز چهار نفره برای شنبه، لطفاً.
+x: What time? – Eight o'clock. = چه ساعتی؟ – ساعت هشت.
+ans: **a** 1 a · 2 b (فردا تولدش است؛ پس برای فردا میز رزرو می‌کند) · 3 a
+**b** این قسمت از روی ویدیو پر می‌شود. اگر ویدیو را نداری، با شنیداری تازه‌ی پایین همین کار را تمرین کن.
+@w 2b, 3, 4, 5 | 10 | Workbook: classroom phrases, hotel, restaurant
+fa: گفت‌وگوی هتل و رستوران را کامل کن و بعد از رو بلند بخوان. این‌ها دقیقاً همان جمله‌های سفرند.
+ans: **2b** 2 repeat · 3 Look · 4 Open · 5 understand · 6 spell · 7 Go · 8 books · 9 Stand · 10 Sit · 11 Excuse · 12 late
+**3** 2 reservation · 3 name · 4 spell · 5 surname · 6 room
+**4** 2 e · 3 d · 4 a · 5 c
+**5** 2 I have a reservation · 3 How do you spell it · 4 That's right · 5 Good morning · 6 A table for tomorrow, please · 7 Sorry · 8 Thank you
+@o Listening: book a table
+ctx: Mr Rahimi phones a restaurant. Write the information.
+l: Waiter: Good afternoon, The Blue Door. How can I help you? = عصر بخیر، رستوران «در آبی». چه کمکی می‌کنم؟
+l: Reza: Hello. A table for Wednesday, please. = سلام. یک میز برای چهارشنبه، لطفاً.
+l: Waiter: What time? = چه ساعتی؟
+l: Reza: Seven o'clock. = ساعت هفت.
+l: Waiter: How many people? = چند نفر؟
+l: Reza: Five. = پنج نفر.
+l: Waiter: OK. What's your surname, please? = باشه. نام خانوادگی‌تان؟
+l: Reza: Rahimi. = رحیمی.
+l: Waiter: Sorry? How do you spell it? = ببخشید؟ چطور هجی می‌شود؟
+l: Reza: R, A, H, I, M, I. = ر، ا، ح، ی، م، ی
+l: Waiter: Thank you, Mr Rahimi. See you on Wednesday. = ممنون آقای رحیمی. چهارشنبه می‌بینیمتان.
+q: The table is for… (day) ;; Wednesday ;; A table for Wednesday.
+q: What time? ;; seven|7|seven o'clock|7 o'clock ;; Seven o'clock.
+q: How many people? ;; *five / four / nine ;; five و nine هر دو /aɪ/ دارند؛ به اول کلمه گوش کن.
+q: Write his surname. ;; Rahimi ;; R-A-H-I-M-I.
+@o New practice: spelling and survival phrases
+q: Which letter has the same sound as B, D and T? ;; *G / J / A ;; G هم /iː/ دارد: جی.
+q: Which letter has the same sound as A and K? ;; *H / E / I ;; H = /eɪtʃ/.
+q: In British English, Z is… ;; *zed / zee ;; zee آمریکایی است.
+q: You don't hear the teacher. You say: ;; *Sorry? Can you repeat that, please? / Excuse me, sit down. / That's right. ;; درخواست تکرار.
+q: It's 7 p.m. You say: ;; *Good evening. / Good night. / Good afternoon. ;; Good night موقع خداحافظی شب است.
+q: How do you ___ your name? – A-L-I. ;; spell ;; هجی کردن.
+q: I have a ___. My name's Moradi. (hotel) ;; reservation ;; رزرو.
+q: ___ me. What's 'میز' in English? ;; Excuse ;; برای جلب توجه.
+q: Emma is her first name. Green is her ___. ;; surname|family name ;; نام خانوادگی.
+q: ___ your books, please. Go to page 12. ;; *Open / Close / Stand ;; برای رفتن به صفحه‌ی ۱۲ باید کتاب باز باشد.

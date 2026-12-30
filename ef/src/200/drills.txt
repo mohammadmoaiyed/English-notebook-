@@ -1,0 +1,192 @@
+## ed1 | فایل به فایل | File 1: be (I, you, he, she, it), numbers, days, countries | فایل ۱
+qi: Complete or choose.
+q: Hello. My name ___ Karim. ;; 's|is ;; name مفرد است: is.
+q: ___ you a new student? – Yes, I am. ;; Are ;; سؤال با you: Are.
+q: Where ___ she from? ;; 's|is ;; she + is.
+q: He ___ from Spain. He's from Mexico. ;; isn't|is not|'s not ;; جمله‌ی دوم نشان می‌دهد اولی منفی است.
+q: 'Is it good?' 'Yes, ___.' ;; *it is / it's / is it ;; در جواب کوتاه مثبت، شکل کوتاه نمی‌آید.
+q: Which day comes after Tuesday? ;; Wednesday ;; املا: d خوانده نمی‌شود.
+q: six + three = ___ ;; nine ;; ۶ + ۳ = ۹
+q: Tokyo is in ___. ;; Japan ;; توکیو در ژاپن است.
+q: Anna is from Italy. ___ 's a teacher. ;; She ;; برای زن: She.
+q: Which is correct? ;; *I'm not from Egypt. / I amn't from Egypt. / I not from Egypt. ;; I am not فقط یک شکل کوتاه دارد: I'm not.
+q: 'Nice to meet you.' '___' ;; *Nice to meet you too. / I'm fine. / Goodbye. ;; جواب معمول آشنایی.
+q: 'Where's Cairo?' ' ___ in Egypt.' ;; *It's / He's / Is ;; برای شهر: It، و فاعل حذف نمی‌شود.
+
+## ed2 | فایل به فایل | File 2: be (we, you, they), nationalities, Wh- questions | فایل ۲
+qi: Complete or choose.
+q: We ___ Brazilian. We're Mexican. ;; aren't|are not|'re not ;; we + aren't.
+q: ___ they on holiday? ;; Are ;; they + are.
+q: She's from Poland. She's ___. ;; Polish ;; Poland → Polish
+q: They're from China. They're ___. ;; Chinese ;; China → Chinese
+q: He's from Türkiye. He's ___. ;; Turkish ;; Türkiye → Turkish
+q: '___ is your birthday?' 'In May.' ;; *When / Where / Who ;; زمان: When.
+q: '___ old are you?' 'Twenty-six.' ;; How ;; سن: How old.
+q: '___ is that man?' 'He's my doctor.' ;; Who ;; شخص: Who.
+q: I ___ 31 years old. ;; *am / have / – ;; سن در انگلیسی با be گفته می‌شود، نه have.
+q: twenty + thirty-five = ___ ;; fifty-five|fifty five ;; بین دهگان و یکان خط تیره می‌آید.
+q: Which is correct? ;; *Are Ali and Sara married? / Is Ali and Sara married? / Ali and Sara are married? ;; دو نفر = they → Are.
+q: He isn't single. He's ___. ;; married|divorced ;; مخالف single.
+q: Which number has the stress at the end? ;; *thirteen / thirty / forty ;; -teen تکیه‌ی آخر دارد.
+
+## ed3 | فایل به فایل | File 3: a/an, plurals, this/that/these/those | فایل ۳
+qi: Complete or choose.
+q: It's ___ umbrella. ;; an ;; صدای اول صدادار است.
+q: It's ___ passport. ;; a ;; صدای اول بی‌صداست.
+q: one watch, two ___ ;; watches ;; بعد از ch: -es
+q: one key, three ___ ;; keys ;; قبل از y حرف صدادار است، پس فقط s.
+q: one dictionary, two ___ ;; dictionaries ;; بی‌صدا + y → ies
+q: They're ___. ;; *phones / a phones / phone ;; جمع a نمی‌گیرد.
+q: (near, one) ___ is my bag. ;; This ;; نزدیک و مفرد.
+q: (near, many) ___ are my glasses. ;; These ;; glasses جمع است.
+q: (far, one) What's ___ over there? ;; that ;; دور و مفرد.
+q: (far, many) Are ___ your children over there? ;; those ;; دور و جمع.
+q: How much ___ these mugs? ;; are ;; mugs جمع است.
+q: 'How much is it?' 'It's £4.50.' Say it: ;; *four pounds fifty / four fifty pound / four and fifty pounds ;; اول پوند، بعد عدد پنس.
+q: Can I ___ a coffee, please? ;; have ;; Can I have…? برای سفارش.
+
+## ed4 | فایل به فایل | File 4: possessives, 's, adjectives | فایل ۴
+qi: Complete or choose.
+q: I'm Reza and this is ___ wife. ;; my ;; I → my
+q: She's a teacher. ___ name's Lucy. ;; Her ;; she → her
+q: He's from York. ___ job is in London. ;; His ;; he → his
+q: We have a dog. ___ name is Rex. ;; Its|His ;; it → its (بدون آپاستروف)
+q: They're here, but ___ car isn't. ;; their ;; they → their
+q: the phone of my brother = my ___ phone ;; brother's ;; شخص + 's
+q: Which is correct? ;; *It's Tom's car. / It's the car Tom. / It's Toms car. ;; مالکیت شخص با 's.
+q: Which is correct? ;; *She has a red car. / She has a car red. / She has red a car. ;; صفت قبل از اسم می‌آید.
+q: They're ___. ;; *fast cars / fasts cars / cars fast ;; صفت s جمع نمی‌گیرد.
+q: My mother's father is my ___. ;; grandfather ;; پدرِ مادر.
+q: The opposite of 'clean' is ___. ;; dirty ;; clean – dirty
+q: The plural of 'child' is ___. ;; children ;; جمع بی‌قاعده.
+q: In "Anna's here", 's means ___. ;; *is / of Anna / has ;; بعدش here آمده، پس is است.
+
+## ed5 | فایل به فایل | File 5: present simple (I, you, we, they), food, time | فایل ۵
+qi: Complete or choose.
+q: I ___ meat. I'm a vegetarian. ;; don't eat|do not eat ;; منفی با don't.
+q: ___ you like cheese? ;; Do ;; سؤال: Do.
+q: 'Do they live here?' 'No, ___.' ;; *they don't / they aren't / they not ;; سؤال با do، جواب با don't.
+q: What ___ you have for breakfast? ;; do ;; Wh + do + فاعل + فعل
+q: Which is correct? ;; *Where do you work? / Where you work? / Where are you work? ;; do لازم است.
+q: It's 7.30. It's half ___ seven. ;; past ;; نیم = half past
+q: It's 8.45. It's quarter ___ nine. ;; to ;; مانده به: to
+q: It's 4.15. It's ___ past four. ;; quarter|a quarter ;; ۱۵ دقیقه = quarter
+q: We ___ breakfast at seven. ;; *have / eat a / make eat ;; برای وعده‌ها have.
+q: Which one is a drink? ;; *juice / rice / butter ;; juice آبمیوه است.
+q: Which one is a vegetable? ;; *potato / egg / cheese ;; سیب‌زمینی.
+q: Do you want tea ___ coffee? ;; or ;; انتخاب: or
+q: I live ___ a flat ___ Tehran. (same word) ;; in ;; شهر و خانه: in
+
+## ed6 | فایل به فایل | File 6: present simple (he, she, it), jobs, adverbs of frequency | فایل ۶
+qi: Complete or choose.
+q: My sister ___ (work) in a hospital. ;; works ;; سوم شخص + s
+q: He ___ (watch) TV every evening. ;; watches ;; بعد از ch: -es
+q: She ___ (study) French. ;; studies ;; y → ies
+q: He ___ (have) two jobs. ;; has ;; have → has
+q: ___ your father speak English? ;; Does ;; سوم شخص: Does
+q: She ___ (not / like) her job. ;; doesn't like|does not like ;; بعد از doesn't فعل s ندارد.
+q: Which is correct? ;; *Does he live here? / Does he lives here? / Do he live here? ;; s روی does آمده، نه فعل.
+q: Which is correct? ;; *I always get up early. / I get up always early. / Always I get up early. ;; قید تکرار قبل از فعل اصلی.
+q: Which is correct? ;; *She's never late. / She never is late. / She doesn't never late. ;; بعد از be می‌آید.
+q: He helps people in a restaurant. He's a ___. ;; waiter ;; گارسون.
+q: What ___ she do? – She's a nurse. ;; does ;; شغل: What does she do?
+q: 100% = ___, 0% = never ;; always ;; همیشه.
+q: She's ___ engineer. ;; an ;; قبل از شغل مفرد a/an می‌آید.
+
+## ed7 | فایل به فایل | File 7: questions, object pronouns, free time, months | فایل ۷
+qi: Complete or choose.
+q: Put in order: do / weekend / what / at / you / the / do ;; *What do you do at the weekend? / What you do do at the weekend? / Do what you do at the weekend? ;; Wh + do + فاعل + فعل
+q: '___ do you go on holiday with?' 'My family.' ;; *Who / Where / How ;; جواب شخص است.
+q: How ___ do you go to the gym? – Twice a week. ;; often ;; تکرار: How often
+q: ___ he from Spain? – Yes, he is. ;; Is ;; از جواب بفهم: is
+q: ___ he like tennis? – Yes, he does. ;; Does ;; از جواب بفهم: does
+q: I love Anna, but she doesn't love ___. ;; me ;; بعد از فعل: me
+q: That's Tom. Do you know ___? ;; him ;; he → him
+q: These shoes are nice. I want ___. ;; them ;; they → them
+q: Where's your sister? I want to speak to ___. ;; her ;; she → her
+q: We're here! Can you see ___? ;; us ;; we → us
+q: The month after July is ___. ;; August ;; با حرف بزرگ.
+q: My birthday is ___ 3rd June. ;; on ;; روز و تاریخ: on
+q: School starts ___ September. ;; in ;; ماه: in
+q: 5th = ___ ;; fifth ;; five → fifth
+
+## ed8 | فایل به فایل | File 8: can / can't, like + verb-ing | فایل ۸
+qi: Complete or choose.
+q: She can ___ very well. ;; *sing / sings / to sing ;; بعد از can فعل ساده بدون to.
+q: ___ you help me, please? ;; Can|Could ;; درخواست.
+q: You ___ park here. Look at the 'No parking' sign. ;; can't|cannot|can not ;; ممنوع است.
+q: Which is correct? ;; *Can he drive? / Does he can drive? / Cans he drive? ;; can خودش اول می‌آید.
+q: 'Can they swim?' 'No, ___.' ;; *they can't / they don't / they aren't ;; سؤال با can، جواب با can't.
+q: I like ___ (read) in bed. ;; reading ;; like + -ing
+q: He hates ___ (get) up early. ;; getting ;; تک‌صدادار + بی‌صدا: دوبل t
+q: We love ___ (dance). ;; dancing ;; e حذف می‌شود.
+q: Do you like ___ (cook)? ;; cooking ;; like + -ing
+q: The opposite of 'love' is ___. ;; hate ;; love – hate
+q: Can I pay ___ card? ;; *by / with a / on ;; pay by card
+q: Turn left. No, not left! Turn ___! ;; right ;; left – right
+q: My son doesn't like ___ his room. ;; *cleaning / clean / to cleaning ;; like + -ing
+
+## ed9 | فایل به فایل | File 9: present continuous or present simple, clothes, invitations | فایل ۹
+qi: Complete or choose.
+q: Look! It ___ (rain). ;; 's raining|is raining ;; همین حالا: be + -ing
+q: They ___ (have) lunch at the moment. ;; 're having|are having ;; at the moment
+q: I ___ (not / work) today. I'm on holiday. ;; 'm not working|am not working ;; امروز: حال استمراری
+q: What ___ you doing? ;; are ;; سؤال استمراری با are
+q: She usually ___ (wear) jeans, but today she's in a dress. ;; wears ;; usually: حال ساده
+q: He ___ (sit) in the kitchen now. ;; 's sitting|is sitting ;; sit → sitting (دوبل t)
+q: Which is correct? ;; *I like this song. / I'm liking this song. / I liking this song. ;; like معمولاً ing نمی‌گیرد.
+q: Which question is about a job? ;; *What do you do? / What are you doing? ;; شغل: حال ساده.
+q: These trousers ___ too short. ;; are ;; trousers همیشه جمع است.
+q: You wear them on your feet inside shoes. ;; socks ;; جوراب.
+q: Would you like ___ to the cinema? ;; *to go / going / go ;; would like + to
+q: 'Would you like to come?' 'Yes, I'd ___ to.' ;; love|like ;; I'd love to.
+q: ___ she sleeping? ;; Is ;; she + is
+
+## ed10 | فایل به فایل | File 10: there is / there are, was / were, hotels | فایل ۱۰
+qi: Complete or choose.
+q: There ___ a lamp on the desk. ;; 's|is ;; مفرد: is
+q: There ___ two beds in the room. ;; are ;; جمع: are
+q: Are there ___ towels? ;; any ;; سؤال: any
+q: There are ___ good cafés near here. ;; some ;; جمله‌ی مثبت: some
+q: There aren't ___ chairs. ;; any ;; منفی: any
+q: 'Is there a pool?' 'Yes, ___.' ;; *there is / it is / there's ;; جواب کوتاه بدون شکل کوتاه.
+q: The cat is ___ the table, on the floor. ;; *under / on / in ;; زیر میز.
+q: I ___ at work yesterday. ;; was ;; I was
+q: They ___ at home last night. They were at the cinema. ;; weren't|were not ;; منفی جمع
+q: Where ___ you on Sunday? ;; were ;; you were
+q: ___ she at school yesterday? ;; Was ;; she was
+q: Which is correct? ;; *I was there two days ago. / I was there ago two days. / I was there before two days. ;; ago بعد از مدت می‌آید.
+q: You dry yourself with a ___. ;; towel ;; حوله.
+
+## ed11 | فایل به فایل | File 11: past simple, regular and irregular | فایل ۱۱
+qi: Complete or choose.
+q: We ___ (watch) a film last night. ;; watched ;; + ed
+q: She ___ (live) in Rome for a year. ;; lived ;; e دارد، فقط d
+q: The car ___ (stop) at the corner. ;; stopped ;; دوبل p
+q: He ___ (study) all night. ;; studied ;; y → ied
+q: I ___ (go) to bed at two. ;; went ;; go – went
+q: They ___ (have) a big party. ;; had ;; have – had
+q: ___ you sleep well? ;; Did ;; سؤال گذشته: Did
+q: I didn't ___ (go) out. ;; go ;; بعد از didn't شکل ساده
+q: Which is correct? ;; *Did she phone you? / Did she phoned you? / Was she phone you? ;; بعد از did شکل ساده.
+q: 'Did they get married?' 'Yes, they ___.' ;; did ;; جواب کوتاه با did
+q: What time ___ you get home? ;; did ;; Wh + did + فاعل
+q: The bank is ___ the café and the school. (in the middle) ;; between ;; بین دو چیز
+q: Go straight ___ and turn left. ;; on ;; straight on
+
+## ed12 | فایل به فایل | File 12: all tenses together | فایل ۱۲
+qi: Choose the right tense or complete.
+q: She ___ (go) to the gym every Monday. ;; goes ;; every: حال ساده
+q: She ___ (go) to the gym last Monday. ;; went ;; last: گذشته
+q: Look! She ___ (go) to the gym now. ;; 's going|is going ;; now: حال استمراری
+q: Where ___ you born? ;; were ;; be born در گذشته: were
+q: ___ you speak German? – Yes, but not very well. ;; *Can / Are / Were ;; توانایی: Can (یا Do)
+q: ___ there any milk in the fridge? ;; Is ;; milk شمارش‌ناپذیر است.
+q: I ___ (meet) my wife in 2015. ;; met ;; meet – met
+q: He sat next ___ me on the train. ;; to ;; next to
+q: We ___ (not / be) hungry, so we didn't eat. ;; weren't|were not ;; so و didn't: گذشته
+q: How ___ did your ticket cost? ;; much ;; قیمت: How much
+q: They exchanged phone ___. ;; numbers ;; شماره‌ی تلفن
+q: Which is correct? ;; *What did you do yesterday? / What did you yesterday? / What you did yesterday? ;; did کمکی + do اصلی
+q: My brother ___ like football, but he likes tennis. ;; doesn't|does not ;; but: منفی
+q: Can you help ___? I don't understand. ;; me ;; بعد از فعل: me

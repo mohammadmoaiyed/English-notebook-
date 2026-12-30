@@ -1,0 +1,66 @@
+## eg9a | File 9 | Present continuous | 9A, Grammar Bank page 108
+en: Use the **present continuous** for things happening **now**: **am / is / are + verb + -ing**.
+
+| + | − | ? | short answers |
+|---|---|---|---|
+| I'm working | I'm not working | Am I working? | Yes, I am. / No, I'm not. |
+| She's working | She isn't working | Is she working? | Yes, she is. / No, she isn't. |
+| They're working | They aren't working | Are they working? | Yes, they are. / No, they aren't. |
+
+*What are you doing? Where's he going?*
+fa: معادل «دارم … می‌کنم». فرمول: **be + فعل + ing**. هر دو تکه لازم است:
+
+- I'm **working** ✓ · ~~I working~~ · ~~I'm work~~
+- منفی: not بعد از be: She **isn't** sleeping.
+- سؤال: be قبل از فاعل: **Are you** listening? What **is he** doing?
+
+در این زمان do / does **نداریم**. (~~Do you working?~~)
+نکته: در فارسی گاهی «نشسته‌ام / پوشیده‌ام» می‌گوییم؛ انگلیسی باز هم ing: I'm sitting / I'm wearing.
+x: I can't talk now. **I'm driving**. = الان نمی‌توانم حرف بزنم. دارم رانندگی می‌کنم.
+x: She **isn't watching** TV. She**'s reading**. = تلویزیون نمی‌بیند. کتاب می‌خواند.
+x: **Are** they **having** dinner? – Yes, they **are**. = دارند شام می‌خورند؟ – بله.
+x: What **are** you **doing** here? = اینجا چه کار می‌کنی؟
+x: It**'s raining**. = باران می‌بارد.
+qi: Write the correct form or choose.
+q: They ___ football in the park. (play) ;; are playing|'re playing ;; they are.
+q: I ___ a letter. (write) ;; am writing|'m writing ;; e حذف می‌شود.
+q: He ___. He's in bed. (not work) ;; isn't working|is not working|'s not working ;; منفی.
+q: ___ she studying? – Yes, she is. ;; Is ;; سؤال.
+q: What ___ they doing? ;; are ;; جمع.
+q: Where ___ your brother going? ;; is|'s ;; مفرد.
+q: Are you listening to me? – Yes, I ___. ;; am ;; کامل.
+q: The dog ___ in the river. (swim) ;; is swimming|'s swimming ;; m دو برابر.
+q: Choose the correct question. ;; *Are you working? / Do you working? / You are working? ;; be اول.
+q: Choose the correct sentence. ;; *We're having lunch. / We having lunch. / We're have lunch. ;; be + ing.
+## eg9b | File 9 | Present simple or present continuous? | 9B, Grammar Bank page 108
+en: **Present simple** = usually, every day, always true: *I work in an office.*
+
+**Present continuous** = now, at the moment, today: *Today I'm working at home.*
+
+| simple | continuous |
+|---|---|
+| always, usually, often, sometimes, never, every day | now, at the moment, today, Look!, Listen! |
+
+fa: فقط بپرس «**معمولاً** یا **الان**؟»
+
+- معمولاً، همیشه، هیچ‌وقت → حال ساده: She **wears** jeans.
+- الان، امروز، Look! → استمراری: She**'s wearing** a dress today.
+
+دو سؤال شبیه: **What do you do?** = شغلت چیست؟ · **What are you doing?** = الان چه کار می‌کنی؟
+فعل‌هایی مثل **like, love, want, need, know** معمولاً ing نمی‌گیرند: I **want** a coffee (نه I'm wanting).
+x: I usually **have** toast, but today I**'m having** eggs. = معمولاً نان تست می‌خورم، ولی امروز تخم‌مرغ.
+x: What **do** you **do**? – I'm a nurse. = شغلت چیست؟ – پرستارم.
+x: What **are** you **doing**? – I'm waiting for a friend. = داری چه کار می‌کنی؟ – منتظر دوستی هستم.
+x: Look! It**'s snowing**. = نگاه کن! برف می‌آید.
+x: It never **snows** here. = اینجا هیچ‌وقت برف نمی‌آید.
+qi: Write the correct form or choose.
+q: He always ___ to work by bus. (go) ;; goes ;; always.
+q: He ___ to work by taxi today. (go) ;; is going|'s going ;; today.
+q: Listen! Someone ___. (sing) ;; is singing|'s singing ;; Listen!
+q: We ___ in the garden every weekend. (work) ;; work ;; every.
+q: At the moment I ___ in London. (stay) ;; am staying|'m staying ;; at the moment.
+q: My children never ___ vegetables! (eat) ;; eat ;; never.
+q: 'What do you do?' asks about… ;; *your job / this moment ;; شغل.
+q: 'What are you doing?' asks about… ;; *this moment / your job ;; الان.
+q: Choose the correct sentence. ;; *I want a coffee. / I'm wanting a coffee. ;; want بدون ing.
+q: Choose the correct sentence. ;; *She usually works at home. / She's usually working at home. / She usually work at home. ;; usually با حال ساده.

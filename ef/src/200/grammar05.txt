@@ -1,0 +1,65 @@
+## eg5a | File 5 | Present simple + and −: I, you, we, they | 5A, Grammar Bank page 100
+en: Use the present simple for **habits** (things you usually do) and things that are **always true**.
+
+| + | − |
+|---|---|
+| I / You / We / They **have** tea. | I / You / We / They **don't have** tea. |
+
+**don't = do not**. The verb after *don't* doesn't change.
+Don't mix **be** and other verbs: *I like tea* (not ~~I'm like tea~~); *I don't like tea* (not ~~I'm not like tea~~).
+fa: حال ساده برای **عادت‌ها** و **چیزهای همیشه درست** است: «هر روز چای می‌خورم»، «در ایران برنج می‌خورند».
+
+- مثبت: فاعل + فعل: I **drink** tea.
+- منفی: فاعل + **don't** + فعل: I **don't drink** coffee.
+
+با I، you، we و they فعل هیچ تغییری نمی‌کند (در فارسی «می‌خورم، می‌خوری، می‌خورند» عوض می‌شود؛ برای همین در انگلیسی فاعل را همیشه می‌گوییم).
+اشتباه رایج: I'm like tea غلط است. یا be یا فعل اصلی، نه هر دو.
+x: We **have** dinner at nine. = ما ساعت نه شام می‌خوریم.
+x: I **don't eat** a lot of meat. = من زیاد گوشت نمی‌خورم.
+x: They **like** Italian food. = آن‌ها غذای ایتالیایی دوست دارند.
+x: You **don't need** a coat today. = امروز کت لازم نداری.
+x: My parents **live** in Rasht. = پدر و مادرم در رشت زندگی می‌کنند.
+qi: Write the verb in the correct form (+ or −), or choose.
+q: I ___ breakfast every day. (have, +) ;; have ;; با I فعل ساده.
+q: We ___ wine. (drink, −) ;; don't drink|do not drink ;; don't + فعل.
+q: My friends ___ pizza. (love, +) ;; love ;; friends = they.
+q: You ___ fast food. (eat, −) ;; don't eat|do not eat ;; منفی.
+q: They ___ in a big house. (live, +) ;; live ;; they + فعل ساده.
+q: Make it negative: I like eggs. ;; I don't like eggs.|I do not like eggs.|I don't like eggs ;; don't قبل از like.
+q: Choose the correct sentence. ;; *I don't like fish. / I'm not like fish. / I not like fish. ;; با like از don't استفاده می‌کنیم.
+q: Choose the correct sentence. ;; *I agree with you. / I'm agree with you. / I agree you. ;; agree فعل است؛ be نمی‌خواهد.
+q: My wife and I ___ coffee, but not tea. (drink) ;; drink ;; = we.
+q: I ___ hungry. ;; 'm|am ;; hungry صفت است؛ اینجا be لازم است.
+## eg5b | File 5 | Present simple questions: Do you…? | 5B, Grammar Bank page 100
+en: **ASI**: **A**uxiliary + **S**ubject + **I**nfinitive
+
+| Do | you | like | jazz? |
+|---|---|---|---|
+| What time **do** | they | arrive? | |
+
+Short answers: **Yes, I do. / No, I don't.** (not ~~Yes, I like~~)
+With **be** there is no *do*: *Are you married?* but *Do you have children?*
+fa: فرمول **ASI**: اول **Do**، بعد **فاعل**، بعد **فعل ساده**:
+
+- **Do** you **like** jazz?
+- با کلمه‌ی پرسشی: **Where do** you **live**? **What time do** we **arrive**?
+- جواب کوتاه: Yes, I **do**. / No, I **don't**.
+
+کی do و کی are؟ اگر بعد از فاعل **فعل** داری: Do you **work**…? اگر **صفت، اسم یا جا** داری: Are you **tired**? Are you **a student**? Are you **at home**?
+در حرف زدن /dʒə/ شنیده می‌شود: Do you = «جُیو / جِه».
+x: **Do** you **speak** Persian? – Yes, I **do**. = فارسی حرف می‌زنی؟ – بله.
+x: **Do** they **have** a car? – No, they **don't**. = ماشین دارند؟ – نه.
+x: What **do** you **want** for lunch? = ناهار چه می‌خواهی؟
+x: Where **do** your friends **work**? = دوستانت کجا کار می‌کنند؟
+x: **Do** we **need** tickets? = بلیت لازم داریم؟
+qi: Write one word, a question, or choose.
+q: ___ you like tea? ;; Do ;; Do + you.
+q: Do they work here? – Yes, they ___. ;; do ;; جواب کوتاه.
+q: What music ___ you listen to? ;; do ;; کلمه‌ی پرسشی + do.
+q: ___ you hungry? ;; Are ;; hungry صفت است.
+q: ___ you want a sandwich? ;; Do ;; want فعل است.
+q: ___ you from Spain? ;; Are ;; be + from.
+q: Make a question: You live near here. ;; Do you live near here?|Do you live near here ;; Do اول.
+q: Put in order: do / where / you / study / ? ;; Where do you study?|Where do you study ;; Where + ASI.
+q: Do you have a brother? – ___ ;; *No, I don't. / No, I haven't got. / No, I'm not. ;; do در سؤال، don't در جواب.
+q: Choose the correct question. ;; *What time do you get up? / What time you get up? / What time you do get up? ;; do قبل از فاعل.

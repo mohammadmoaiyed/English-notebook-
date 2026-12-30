@@ -134,6 +134,7 @@ nav.tabs.five button{font-size:14px;padding:8px 2px}
 mark{background:color-mix(in srgb,var(--dn) 30%,transparent);color:inherit;border-radius:3px}
 
 /* ---- Cambridge section ---- */
+body[data-app=f]{--ac:#0b7285;--acs:#e0f5f8;--ac:light-dark(#0b7285,#66d9e8);--acs:light-dark(#e0f5f8,#12353b)}
 body[data-app=c]{--ac:#c2410c;--acs:#fdeee4;--ac:light-dark(#c2410c,#fb9a64);--acs:light-dark(#fdeee4,#3a2216)}
 body[data-sc=gfi]{--ac:#c0367a;--acs:#fbe7f0;--ac:light-dark(#c0367a,#f59ac4);--acs:light-dark(#fbe7f0,#3a1b2b)}
 body[data-sc=vfi]{--ac:#0f6f8a;--acs:#dff1f6;--ac:light-dark(#0f6f8a,#72cbe3);--acs:light-dark(#dff1f6,#163440)}
@@ -211,6 +212,9 @@ nav.tabs button.on{background:var(--ac);color:var(--on)}
 .tile .bar{height:6px;margin-top:auto}
 .tile .bar i{background:var(--tc,var(--ac))}
 .crumb{display:flex;align-items:center;gap:8px;margin:0 0 10px;flex-wrap:wrap}
+nav.camtabs button{font-size:13px;padding:6px 1px}
+html[data-bg=on] .crumb>span:not(:empty){background:color-mix(in srgb,var(--card) 88%,transparent);padding:4px 10px;border-radius:10px}
+.en p,p.en,.why{unicode-bidi:plaintext}
 .crumb button{border:0;background:var(--card);color:var(--ac);border-radius:12px;padding:6px 12px;font:inherit;font-size:14px;cursor:pointer;min-height:40px;box-shadow:0 1px 3px rgba(20,33,61,.08)}
 .crumb span{color:var(--mu);font-size:14px}
 .wl{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 4px;border-top:1px solid color-mix(in srgb,var(--bd) 60%,transparent);cursor:pointer}
@@ -277,6 +281,9 @@ body[data-app=k]{--ac:#3f51b5;--acs:#e8eaf8;--ac:light-dark(#3949ab,#9fb0ff);--a
 <!-- ============ CAMBRIDGE ============ -->
 <section id="app-c" class="hide">
 <div id="c-main"></div>
+</section>
+<section id="app-f" class="hide">
+<div id="f-main"></div>
 </section>
 <section id="app-m" class="hide">
 <div id="m-main"></div>
@@ -398,7 +405,6 @@ body[data-app=k]{--ac:#3f51b5;--acs:#e8eaf8;--ac:light-dark(#3949ab,#9fb0ff);--a
 <div class="row3">
 <div><label for="xl-mode">مرحله</label><select id="xl-mode"><option value="1">۱. فقط گوش بده (بدون متن)</option><option value="2">۲. گوش بده و متن را ببین</option><option value="3">۳. Shadowing جمله به جمله</option><option value="d">دیکته</option></select></div>
 <div><label for="xl-rate">سرعت</label><select id="xl-rate"><option value="0.6">آهسته</option><option value="0.75">کمی آهسته</option><option value="0.9" selected>معمولی</option><option value="1.05">سریع</option></select></div>
-<div><label for="xl-acc">لهجه</label><select id="xl-acc"><option value="uk">بریتانیایی</option><option value="us">آمریکایی</option></select></div>
 </div>
 <button class="btn" data-a="xplay">▶ پخش کامل</button><button class="btn alt" data-a="xstop">⏹ توقف</button>
 <p class="hint" id="xl-hint"></p>
@@ -586,7 +592,7 @@ body[data-app=k]{--ac:#3f51b5;--acs:#e8eaf8;--ac:light-dark(#3949ab,#9fb0ff);--a
 <div class="box">
 <h3>کارت‌های واژگان</h3>
 <div class="k"><span>نوع پیش‌فرض مرور</span><select data-set="vmode"><option value="f">انگلیسی ← فارسی</option><option value="r">فارسی ← انگلیسی</option><option value="t">تایپی</option><option value="a">شنیداری</option><option value="b">جای‌خالی</option><option value="mix">ترکیبی</option></select></div>
-<div class="k"><span>لهجه پیش‌فرض صدا در کارت شنیداری</span><select data-set="acc"><option value="uk">بریتانیایی</option><option value="us">آمریکایی</option></select></div>
+<div class="k"><span>صدای همه‌ی برنامه: بریتانیایی 🇬🇧</span><button class="btn alt sm" data-a="say" data-acc="uk" data-w="Good morning. This is a British voice.">🔊 امتحان صدا</button></div><p class="hint" id="gb-st" style="margin:4px 0 8px"></p>
 <div class="k"><span>جمله جای‌خالی از کجا بیاید</span><select data-set="bl.src"><option value="ex">جمله مثال</option><option value="mine">جمله خودم</option><option value="both">هر دو (تصادفی)</option></select></div>
 <div class="k"><span>همه تکرارهای کلمه در جمله خالی شود</span><input type="checkbox" data-set="bl.all"></div>
 <div class="k"><span>در جای‌خالی و تایپی فقط شکل پایه قبول شود</span><input type="checkbox" data-set="bl.strict"></div>
@@ -642,6 +648,7 @@ body[data-app=k]{--ac:#3f51b5;--acs:#e8eaf8;--ac:light-dark(#3949ab,#9fb0ff);--a
 <script src="grammar-book.js"></script>
 <script src="grammar-more.js"></script><script src="grammar-deep.js"></script><script src="grammar-fa.js"></script>
 <script src="cambridge.js"></script>
+<script src="ef/200.js"></script>
 <script src="mind/100.js"></script>
 <script src="mind/101.js"></script>
 <script src="mind/102.js"></script>
@@ -881,7 +888,7 @@ function nextCard(k){
   const w=id!=null&&D[k].find(x=>x.id==id);
   s.mode=w?pickMode(k,w):"f";
   renderRev(k);
-  if(w&&isV(k)&&s.mode==="a")speakText(w.word,SET.acc,SET.acc==="us"?w.aus:w.auk);
+  if(w&&isV(k)&&s.mode==="a")speakText(w.word,"uk",w.auk);
   const nx=isV(k)&&(s.rev[0]||s.nw[0]);if(nx){const n=D[k].find(x=>x.id==nx);if(n)prefetchAudio(n.word)}
 }
 function pickMode(k,w){
@@ -929,7 +936,7 @@ function renderRev(k){
     if(s.shown)h+=back()+rateBtns(k,w);
     else h+='<button class="btn" data-a="show" data-k="'+k+'">نمایش جواب</button>';
   }else if(m==="a"){
-    h+='<div class="hint">گوش کن؛ کلمه و معنی‌اش را بگو.</div><div class="pr"><button class="spk" data-a="say" data-acc="'+esc(SET.acc)+'" data-w="'+esc(w.word)+'"'+(/^https:/.test((SET.acc==="us"?w.aus:w.auk)||"")?' data-au="'+esc(SET.acc==="us"?w.aus:w.auk)+'"':'')+'>🔊 دوباره پخش کن</button><button class="spk" data-a="say" data-acc="uk" data-w="'+esc(w.word)+'"'+(/^https:/.test(w.auk||"")?' data-au="'+esc(w.auk)+'"':'')+'>UK</button><button class="spk" data-a="say" data-acc="us" data-w="'+esc(w.word)+'"'+(/^https:/.test(w.aus||"")?' data-au="'+esc(w.aus)+'"':'')+'>US</button></div>';
+    h+='<div class="hint">گوش کن؛ کلمه و معنی‌اش را بگو.</div><div class="pr"><button class="spk" data-a="say" data-acc="uk" data-w="'+esc(w.word)+'"'+(/^https:/.test(w.auk||"")?' data-au="'+esc(w.auk)+'"':'')+'>🔊 دوباره پخش کن</button></div>';
     if(s.shown)h+=back()+rateBtns(k,w);
     else h+='<button class="btn" data-a="show" data-k="'+k+'">نمایش جواب</button>';
   }else if(m==="t"||m==="b"){
@@ -1012,13 +1019,14 @@ function setTab(a,t){
   if(t==="pr")epRender();
 }
 let app="t";
-const HASH={t:"today",v:"vocab",p:"packs",g:"grammar",x:"practice",e:"errors",s:"study",o:"settings",c:"cambridge",m:"mindset",b:"notebook",k:"computer",l:"english"};
+const isCam=a=>a==="c"||a==="m"||a==="f",camApp=n=>({m:"m",e:"f"})[(CAMB.get(n)||{}).series]||"c";
+const HASH={t:"today",v:"vocab",p:"packs",g:"grammar",x:"practice",e:"errors",s:"study",o:"settings",c:"cambridge",m:"mindset",f:"english-file",b:"notebook",k:"computer",l:"english"};
 /* parts of the English section, in the order they are shown; the top menu has only t, l, k, b, o */
-const ENP=[["لغت",[["v","✍️","لغت‌های من"],["p","📦","بسته لغت"],["vf","📙","Vocabulary for IELTS"]]],["گرامر",[["g","📘","گرامر"],["gf","📗","Grammar for IELTS"]]],["تمرین و کتاب‌ها",[["x","🎯","تمرین"],["c","🏆","Cambridge IELTS 11–21"],["m","🧠","Mindset for IELTS"]]],["اشتباه‌ها",[["e","⚠️","اشتباه‌های زبان"]]]];
+const ENP=[["لغت",[["v","✍️","لغت‌های من"],["p","📦","بسته لغت"],["vf","📙","Vocabulary for IELTS"]]],["گرامر",[["g","📘","گرامر"],["gf","📗","Grammar for IELTS"]]],["تمرین و کتاب‌ها",[["x","🎯","تمرین"],["f","📔","کتاب‌های English File"],["c","🏆","Cambridge IELTS 11–21"],["m","🧠","Mindset for IELTS"]]],["اشتباه‌ها",[["e","⚠️","اشتباه‌های زبان"]]]];
 const ENN={};ENP.forEach(g=>g[1].forEach(x=>ENN[x[0]]=x));
-const ENC={v:"#2b4bbd",p:"#0f6f8a",vf:"#7a3fa0",g:"#1f7a5c",gf:"#15803d",x:"#9a3366",c:"#c2410c",m:"#7c3aed",e:"#b4501a"};
+const ENC={v:"#2b4bbd",p:"#0f6f8a",vf:"#7a3fa0",g:"#1f7a5c",gf:"#15803d",x:"#9a3366",c:"#c2410c",m:"#7c3aed",f:"#0b7285",e:"#b4501a"};
 function lRender(){
-  const n=k=>fan(dueN(k)+newN(k)),sub={v:()=>n("v")+" مرور امروز",p:()=>n("p")+" مرور امروز",g:()=>n("g")+" مرور امروز",e:()=>fan(D.e.filter(w=>!w.arch).length)+" اشتباه",vf:()=>"کتاب لغت، یونیت به یونیت",gf:()=>"۲۵ یونیت با تمرین",x:()=>"Writing، Speaking، Reading، Listening",c:()=>"درس، تمرین و آزمون",m:()=>"چهار کتاب، قدم به قدم"};
+  const n=k=>fan(dueN(k)+newN(k)),sub={v:()=>n("v")+" مرور امروز",p:()=>n("p")+" مرور امروز",g:()=>n("g")+" مرور امروز",e:()=>fan(D.e.filter(w=>!w.arch).length)+" اشتباه",vf:()=>"کتاب لغت، یونیت به یونیت",gf:()=>"۲۵ یونیت با تمرین",x:()=>"Writing، Speaking، Reading، Listening",c:()=>"درس، تمرین و آزمون",m:()=>"چهار کتاب، قدم به قدم",f:()=>"از صفر، درس به درس با ورک‌بوک"};
   $("l-main").innerHTML=ENP.map(([t,a])=>'<h3 class="lh">'+t+'</h3><div class="tiles">'+a.map(([k,i,nm])=>'<button class="tile" style="--tc:'+ENC[k]+'" data-a="app" data-v="'+k+'"><b><span aria-hidden="true">'+i+'</span> <bdi>'+nm+'</bdi></b><small>'+esc(sub[k]())+'</small></button>').join("")+'</div>').join("");
 }
 let SC="";const SCH={gf:"grammar-for-ielts",vf:"vocabulary-for-ielts",db:"database",ke:"computer-mistakes"};
@@ -1031,7 +1039,7 @@ function setApp(a){
   $("p-sc").innerHTML='<b dir="ltr">Vocabulary for IELTS</b><p class="hint" style="margin:4px 0 0">بخش جدای دو کتاب Vocabulary for IELTS (پایه و Advanced)، یونیت به یونیت. پیشرفت و یادداشت‌هایت همان قبلی است.</p>';
   const fsel=$("gr-f").closest(".row");if(fsel)fsel.querySelector("div").classList.toggle("hide",SC==="gfi");
   if(!SC&&a==="g"&&$("gr-f").value==="gfi")$("gr-f").value="";
-  if(a!=="x"){try{ttsStop();lookClose()}catch(e){}}if(a!=="c"&&a!=="m"&&MK){clearInterval(MKT)}if(MK&&(a==="c"||a==="m")&&((CAMB.get(MK.b)||{}).series==="m"?"m":"c")!==a){clearInterval(MKT);MK=null}
+  if(a!=="x"){try{ttsStop();lookClose()}catch(e){}}if(!isCam(a)&&MK){clearInterval(MKT)}if(MK&&isCam(a)&&camApp(MK.b)!==a){clearInterval(MKT);MK=null}
   const from=app;if(app==="k"&&a!=="k"&&window.ENB_COMP)ENB_COMP.leave();
   app=a;document.body.dataset.app=a;
   for(const k in HASH)$("app-"+k).classList.toggle("hide",k!==a);
@@ -1040,7 +1048,7 @@ function setApp(a){
   $("l-crumb").classList.toggle("hide",!ENN[on]);$("l-name").innerHTML=ENN[on]?'<bdi>'+ENN[on][2]+'</bdi>':"";
   /* a part opened from the English page is one step deeper, so the phone's back button returns to that page */
   const hh=SCH[course==="e"?"ke":course]||SCH[on]||HASH[a];if(location.hash!=="#"+hh){if(from==="l"&&ENN[on])history.pushState({en:1},"","#"+hh);else history.replaceState(null,"","#"+hh)}
-  if(a==="t"){tRender();sRender()}else if(a==="c"||a==="m"){camNav=NAVS[a];camRender()}else if(a==="b")nbRender();else if(a==="l")lRender();else if(a==="k"){if(window.ENB_COMP)ENB_COMP.render()}else if(a==="x")xTab(xtab);else if(a==="s")sRender();else if(a==="o"){setUI();growAll()}else setTab(a,tabs[a]);
+  if(a==="t"){tRender();sRender()}else if(isCam(a)){camNav=NAVS[a];camRender()}else if(a==="b")nbRender();else if(a==="l")lRender();else if(a==="k"){if(window.ENB_COMP)ENB_COMP.render()}else if(a==="x")xTab(xtab);else if(a==="s")sRender();else if(a==="o"){setUI();growAll();gbState()}else setTab(a,tabs[a]);
   window.scrollTo(0,0);
 }
 function fromHash(){const h=location.hash.slice(1);for(const k in SCH)if(SCH[k]===h)return k;for(const k in HASH)if(HASH[k]===h)return k;return"t"}
@@ -1093,10 +1101,15 @@ let voices=[];
 function loadVoices(){try{voices=speechSynthesis.getVoices()}catch(e){voices=[]}}
 if(window.speechSynthesis){loadVoices();try{speechSynthesis.addEventListener("voiceschanged",loadVoices)}catch(e){}}
 function bestVoice(lang){const L=lang.toLowerCase(),vs=voices.filter(v=>(v.lang||"").replace("_","-").toLowerCase()===L),pref=/natural|neural|premium|enhanced|google|siri/i;return vs.find(v=>pref.test(v.name))||vs.find(v=>!v.localService)||vs[0]||null}
-function synth(text,acc){
+let gbW=0;
+const hasGB=()=>{loadVoices();return voices.some(v=>/^en[-_]gb/i.test(v.lang||""))};
+/* no en-GB voice in the list: the browser may still use one because lang is en-GB, so only tell once per visit */
+function gbWarn(){if(gbW||!voices.length||hasGB())return;gbW=1;toast("صدای بریتانیایی روی این دستگاه پیدا نشد. راه نصبش در «تنظیمات ← کارت‌های واژگان» نوشته شده.")}
+function gbState(){const e=$("gb-st");if(!e)return;loadVoices();e.innerHTML=!window.speechSynthesis?"این مرورگر صدای متن ندارد.":hasGB()?"✅ صدای بریتانیایی روی این دستگاه هست.":"⚠️ صدای بریتانیایی روی این دستگاه پیدا نشد. در گوشی اندروید: <b>Settings</b> را باز کن و <b>Text-to-speech</b> را جست‌وجو کن، موتور را روی <b>Speech Services by Google</b> بگذار، چرخ‌دنده‌ی کنارش را بزن، بعد <b>Install voice data ← English (United Kingdom)</b> را دانلود کن. بعد این برنامه را ببند و دوباره باز کن."}
+function synth(text){
   if(!window.speechSynthesis){toast("صدای ضبط‌شده پیدا نشد و این مرورگر تلفظ صوتی ندارد. از لینک‌های YouGlish یا دیکشنری استفاده کن.");return}
-  loadVoices();speechSynthesis.cancel();
-  const lang=acc==="us"?"en-US":"en-GB",u=new SpeechSynthesisUtterance(text);u.lang=lang;
+  loadVoices();gbWarn();speechSynthesis.cancel();
+  const lang="en-GB",u=new SpeechSynthesisUtterance(text);u.lang=lang;
   const v=bestVoice(lang);if(v)u.voice=v;u.rate=.85;speechSynthesis.speak(u);
 }
 /* real recordings from the free dictionary, cached per word */
@@ -1117,17 +1130,17 @@ function playUrl(url){return new Promise((res,rej)=>{try{const a=new Audio(url);
 async function speakText(text,acc,au){
   const w=String(text||"").trim();if(!w)return;
   let url=au||"";
-  if(!url&&!/\s/.test(w)){const r=await prefetchAudio(w);if(r)url=(acc==="us"?r.us:r.uk)||""}
+  if(!url&&!/\s/.test(w)){const r=await prefetchAudio(w);if(r)url=r.uk||""}
   if(url){try{await playUrl(url);return}catch(e){}}
-  synth(w,acc);
+  synth(w);
 }
 function pron(word,it){
   const w=String(word||"").trim();if(!w)return"";
   prefetchAudio(w);
   const q=encodeURIComponent(w),slug=encodeURIComponent(w.toLowerCase().replace(/\s+/g,"-")),d=esc(w);
-  const uk=it&&/^https:\/\//.test(it.auk||"")?' data-au="'+esc(it.auk)+'"':'',us=it&&/^https:\/\//.test(it.aus||"")?' data-au="'+esc(it.aus)+'"':'';
-  return '<div class="pr"><button class="spk" data-a="say" data-acc="uk" data-w="'+d+'"'+uk+' title="تلفظ بریتانیایی">🔊 UK</button><button class="spk" data-a="say" data-acc="us" data-w="'+d+'"'+us+' title="تلفظ آمریکایی">🔊 US</button>'+
-    '<a class="yg" target="_blank" rel="noopener" href="https://youglish.com/pronounce/'+q+'/english/uk">YouGlish UK</a><a class="yg" target="_blank" rel="noopener" href="https://youglish.com/pronounce/'+q+'/english/us">YouGlish US</a>'+
+  const uk=it&&/^https:\/\//.test(it.auk||"")?' data-au="'+esc(it.auk)+'"':'';
+  return '<div class="pr"><button class="spk" data-a="say" data-acc="uk" data-w="'+d+'"'+uk+' title="تلفظ بریتانیایی">🔊 UK</button>'+
+    '<a class="yg" target="_blank" rel="noopener" href="https://youglish.com/pronounce/'+q+'/english/uk">YouGlish UK</a>'+
     '<a target="_blank" rel="noopener" href="https://dictionary.cambridge.org/dictionary/english/'+slug+'">Cambridge</a><a target="_blank" rel="noopener" href="https://www.oxfordlearnersdictionaries.com/search/english/?q='+q+'">Oxford</a><a target="_blank" rel="noopener" href="https://www.ldoceonline.com/dictionary/'+slug+'">Longman</a></div>';
 }
 function prevPron(){
@@ -1588,7 +1601,7 @@ function pkSet(id,act){
   else if(act==="read"){if(!w)w=pkMake(it);Object.assign(w,{st:"review",step:0,ivl:1,ease:+SET.srs.ease||2.5,due:dayStart()+DAY,arch:0});toast("✓ خوانده شد؛ از فردا در «مرور» می‌آید.")}
   else if(act==="learn"){if(!w)w=pkMake(it);w.arch=0;w.pri=1;w.due=0;toast("به اول صف یادگیری امروز رفت.")}
   else if(act==="reset"){if(!w)return;for(const k of Object.keys(w))if(!["id","pk","word","pos","fa","ex"].includes(k))delete w[k];w.st="new";w.due=0;toast("این کلمه از اول یاد گرفته می‌شود.")}
-  D.p.sort(byId);write("p",w);SES.p=null;counts();pkRender();if(app==="c"||app==="m")camRender();
+  D.p.sort(byId);write("p",w);SES.p=null;counts();pkRender();if(isCam(app))camRender();
 }
 function toMine(o,silent){
   const key=lw(o.word);if(!key)return null;
@@ -1605,9 +1618,9 @@ function pkRow(it,w,bare){
   const s=w?(w.arch?"آرشیو":st(w)==="new"?"در صف یادگیری":stateText(w)):"شروع نشده";
   const n=D.n.find(x=>x.id==="pn-"+it.id)||{},op=pkWOpen.has(it.id);
   const more=PKX.filter(k=>it[k]).length;
-  if(bare)return '<div><div class="pr" style="margin-top:0"><button class="spk" data-a="say" data-acc="uk" data-w="'+esc(it.word)+'">🔊 UK</button><button class="spk" data-a="say" data-acc="us" data-w="'+esc(it.word)+'">🔊 US</button><span class="cnt">'+esc(s)+'</span>'+(it.pos?'<span class="hint">'+esc(it.pos)+'</span>':'')+'</div>'+pkNotes(it,n)+'</div>';
+  if(bare)return '<div><div class="pr" style="margin-top:0"><button class="spk" data-a="say" data-acc="uk" data-w="'+esc(it.word)+'">🔊 UK</button><span class="cnt">'+esc(s)+'</span>'+(it.pos?'<span class="hint">'+esc(it.pos)+'</span>':'')+'</div>'+pkNotes(it,n)+'</div>';
   return '<div class="it" style="display:block"><div><b dir="ltr" class="en" style="display:block">'+esc(it.word)+' <span class="pos" style="display:inline;font-weight:normal">'+esc(it.pos)+'</span>'+(it.ipa?' <span class="hint" style="font-weight:normal">'+esc(it.ipa)+'</span>':'')+'</b><div>'+esc(it.fa)+'</div><div class="hint en">'+esc(it.ex)+'</div>'+(it.ex&&faLine("ex",it)?'<div class="hint" dir="rtl">'+esc(faLine("ex",it))+'</div>':'')+'<span class="cnt">'+esc(s)+'</span>'+((n.ex||n.note)?'<span class="cnt">یادداشت من ✓</span>':'')+
-    '<button class="spk" data-a="say" data-acc="uk" data-w="'+esc(it.word)+'">🔊 UK</button><button class="spk" data-a="say" data-acc="us" data-w="'+esc(it.word)+'">US</button>'+
+    '<button class="spk" data-a="say" data-acc="uk" data-w="'+esc(it.word)+'">🔊 UK</button>'+
     ((!w||(st(w)==="new"&&!w.arch))?'<button class="btn sm" style="margin-top:6px;margin-inline-end:6px" data-a="pkset" data-id="'+it.id+'" data-v="read">✓ خواندم، برود مرور</button>':'')+
     '<button class="btn alt sm" style="margin-top:6px" data-a="pkwopen" data-v="'+it.id+'">'+(op?'بستن':'همه‌ی جزئیات و یادداشت من')+'</button></div>'+
     (op?'<div>'+vDetails(Object.assign({},it,{mine:"",note:""}),"")+'<div class="f"><b>جمله‌ها و یادداشت‌های خودم (فقط در داده‌های خودت)</b><textarea id="pn-ex-'+it.id+'" class="en" rows="2" placeholder="My own sentences">'+esc(n.ex||"")+'</textarea><textarea id="pn-no-'+it.id+'" rows="2" style="margin-top:6px" placeholder="یادداشت من">'+esc(n.note||"")+'</textarea><div style="display:flex;gap:8px;align-items:center;margin-top:6px"><button class="btn alt sm" data-a="pknote" data-v="'+it.id+'">ذخیره‌ی یادداشت</button><span id="pn-ok-'+it.id+'" style="color:var(--mu);font-size:13px"></span></div></div></div>':'')+'</div>';
@@ -1687,7 +1700,7 @@ const CAMB=new Map(CAM.books.map(b=>[b.n,b]));
 const CAMN=[11,12,13,14,15,16,17,18,19,20,21];
 const CAMC={11:"#4d7c0f",12:"#15803d",13:"#b45309",14:"#be185d",15:"#a21caf",16:"#1d4ed8",17:"#0369a1",18:"#b91c1c",19:"#c2410c",20:"#0f766e",21:"#7c3aed"};
 const CAMT=[["v","لغت","📚"],["g","گرامر","✏️"],["t","تدریس","🎓"],["d","تمرین","🎯"],["m","آزمون","⏱️"]];
-const CSKN={L:"Listening",R:"Reading",W:"Writing",S:"Speaking"};
+const CSKN={G:"Grammar & Vocabulary",L:"Listening",R:"Reading",W:"Writing",S:"Speaking"};
 let camNav={b:null,t:"v",u:null,o:null};
 let MK=null,MKT=null;
 /* ================= Mindset for IELTS (separate section) ================= */
@@ -1696,9 +1709,23 @@ const MINDC={100:"#0e7490",101:"#7c3aed",102:"#c2410c",103:"#be123c"};
 const MINDNM={100:"Foundation",101:"Level 1",102:"Level 2",103:"Level 3"};
 const MINDBAND={100:"زیر ۵",101:"۵٫۵",102:"۶٫۵",103:"۷٫۵"};
 const MINDT=[["u","کلاس","👩‍🏫"],["v","لغت","📚"],["g","گرامر","✏️"],["t","تدریس","🎓"],["d","تمرین","🎯"],["m","آزمون","⏱️"]];
-const MSK={R:["Reading","خواندن","📖"],W:["Writing","نوشتن","✍️"],L:["Listening","شنیدن","🎧"],S:["Speaking","صحبت کردن","🗣️"],V:["Vocabulary","لغت","📚"],G:["Grammar","گرامر","✏️"],X:["Review","مرور و تمرین یونیت","🔁"]};
+const MSK={R:["Reading","خواندن","📖"],W:["Writing","نوشتن","✍️"],L:["Listening","شنیدن","🎧"],S:["Speaking","صحبت کردن","🗣️"],V:["Vocabulary","لغت","📚"],G:["Grammar","گرامر","✏️"],X:["Review","مرور و تمرین یونیت","🔁"],A:["Lesson A","درس A","🅰️"],B:["Lesson B","درس B","🅱️"],P:["Practical English","انگلیسی کاربردی","💬"],C:["Revise and Check","مرور و سنجش","🔁"]};
 const bkName=b=>b.title||("Cambridge IELTS "+b.n);
-const NAVS={c:camNav,m:{b:null,t:"u",u:null,o:null}};
+const NAVS={c:camNav,m:{b:null,t:"u",u:null,o:null},f:{b:null,t:"u",u:null,o:null}};
+/* ================= English File (separate section): 8 books, n=200..207; each has a Student Book PDF (key n) and a Workbook PDF (key 1000+n) ================= */
+const EFN=[[200,"Beginner","A1"],[201,"Elementary","A1–A2"],[202,"Pre-intermediate","A2–B1"],[203,"Intermediate","B1"],[204,"Intermediate Plus","B1–B2"],[205,"Upper-intermediate","B2"],[206,"Advanced","C1"],[207,"Advanced Plus","C1+"]];
+const EFC=["#6d28d9","#0b7285","#2f6f3e","#b45309","#be185d","#1d4ed8","#9f1239","#374151"];
+const isWb=n=>n>1000;
+const bkMeta=n=>{if(!isWb(n))return CAMB.get(n)||{};const b=CAMB.get(n-1000)||{},w=b.wb||{};return {n,series:b.series,pdfOff:w.off||0,pdfPages:w.pages,wb:1}};
+const bkWord=n=>isWb(n)?"ورک‌بوک":"کتاب";
+const uWord=b=>b.series==="e"?"File":"Unit";
+function efLanding(){
+  return '<div class="box"><p style="margin:0">کتاب‌های <b>English File</b> (ویرایش ۵، انتشارات Oxford University Press)، هشت کتاب از صفر تا پیشرفته. هر درس به ترتیب خود کتاب، مثل معلم خصوصی به انگلیسی و فارسی تدریس می‌شود؛ بعد تمرین‌های خوب ورک‌بوک و تمرین و شنیداری تازه می‌آید. لغت، گرامر، تمرین اضافه و آزمون هم دارد.</p><p class="hint">صفحه‌های Student Book و Workbook از فایل PDF خودت نشان داده می‌شوند که فقط روی گوشی خودت می‌ماند. توضیح‌ها، تمرین‌های اضافه، شنیداری‌ها و آزمون‌ها تازه نوشته شده‌اند.</p></div><div class="tiles">'+
+    EFN.map(([n,nm,lv],i)=>{const bk=CAMB.get(n);
+      if(!bk)return '<button class="tile" style="--tc:'+EFC[i]+';opacity:.55" data-a="mindsoon"><b dir="ltr" style="text-align:start">'+(i+1)+'. English File '+nm+'</b><small>سطح '+lv+' · به‌زودی</small></button>';
+      const [a,t]=mBookProg(bk);
+      return '<button class="tile" style="--tc:'+EFC[i]+'" data-a="camgo" data-v="'+n+'"><b dir="ltr" style="text-align:start">'+(i+1)+'. English File '+nm+'</b><small>سطح '+lv+' · '+fan((bk.units||[]).length)+' فایل · '+fan(t)+' قدم درس · '+fan((bk.mocks||[]).length)+' آزمون</small><span class="bar"><i style="width:'+(t?Math.round(a/t*100):0)+'%"></i></span></button>'}).join("")+'</div>';
+}
 const fan=n=>Number(n).toLocaleString("fa-IR");
 function mLS(k,d){try{const v=localStorage.getItem(LK+k);return v==null?d:JSON.parse(v)}catch(e){return d}}
 function mLSset(k,v){try{localStorage.setItem(LK+k,JSON.stringify(v))}catch(e){toast("جا برای ذخیره نیست.")}}
@@ -1727,20 +1754,20 @@ async function mpdfDoc(n){
 async function mpdfPick(n,file){
   if(!file)return;
   if(!/pdf/i.test(file.type)&&!/\.pdf$/i.test(file.name)){toast("این فایل PDF نیست.");return}
-  toast("در حال ذخیره‌ی کتاب روی گوشی…");
+  toast("در حال ذخیره‌ی "+bkWord(n)+" روی گوشی…");
   try{
     try{navigator.storage&&navigator.storage.persist&&await navigator.storage.persist()}catch(_){}
     await mdbDo("readwrite",s=>s.put(file,n));MPDF.has[n]=true;delete MPDF.docs[n];
-    const doc=await mpdfDoc(n),b=CAMB.get(n);
+    const doc=await mpdfDoc(n),b=bkMeta(n);
     toast(b&&b.pdfPages&&doc.numPages!==b.pdfPages?"کتاب ذخیره شد، ولی تعداد صفحه‌هایش ("+fan(doc.numPages)+") با نسخه‌ی من فرق دارد؛ اگر صفحه جابه‌جا بود، از دکمه‌ی «تنظیم صفحه» استفاده کن.":"کتاب ذخیره شد ✓ از این به بعد صفحه‌ها کنار درس نشان داده می‌شوند.");
   }catch(e){MPDF.has[n]=false;toast("ذخیره نشد: "+(e&&e.message||e))}
   camRender();
 }
 async function mpdfFill(){
   for(const el of document.querySelectorAll(".mpv[data-mpg]")){
-    const n=+el.dataset.bk,b=CAMB.get(n)||{},pg=+el.dataset.mpg+mShift(n),box=el.querySelector(".mpc"),lab=el.querySelector(".mpn");
+    const n=+el.dataset.bk,b=bkMeta(n),pg=+el.dataset.mpg+mShift(n),box=el.querySelector(".mpc"),lab=el.querySelector(".mpn");
     const tok=pg+"|"+MPDF.zoom+"|"+el.classList.contains("full");if(el.dataset.done===tok)continue;el.dataset.done=tok;
-    if(lab)lab.textContent="صفحه‌ی "+fan(pg-(b.pdfOff||0))+" کتاب";
+    if(lab)lab.textContent="صفحه‌ی "+fan(pg-(b.pdfOff||0))+" "+bkWord(n);
     if(!(await mpdfHas(n))){box.innerHTML=mPickBox(n,true);continue}
     box.innerHTML='<div class="hint" style="padding:12px;direction:rtl">در حال باز کردن صفحه…</div>';
     try{
@@ -1756,10 +1783,10 @@ async function mpdfFill(){
   }
 }
 function mPickBox(n,small){
-  return '<div style="padding:12px;direction:rtl;text-align:start"><p style="margin:0 0 6px">'+(small?'برای دیدن صفحه‌ی کتاب اینجا، یک بار فایل PDF کتاب را از گوشی‌ات انتخاب کن.':'')+'</p><label class="btn" style="display:inline-flex;align-items:center;margin:0">📂 انتخاب فایل PDF کتاب<input type="file" accept="application/pdf,.pdf" data-mpick="'+n+'" hidden></label><p class="hint" style="margin:6px 0 0">فایل فقط روی همین گوشی (داخل مرورگر) ذخیره می‌شود؛ جایی آپلود نمی‌شود و با همگام‌سازی هم نمی‌رود.</p></div>';
+  return '<div style="padding:12px;direction:rtl;text-align:start"><p style="margin:0 0 6px">'+(small?'برای دیدن صفحه‌ی '+bkWord(n)+' اینجا، یک بار فایل PDF '+bkWord(n)+' را از گوشی‌ات انتخاب کن.':'')+'</p><label class="btn" style="display:inline-flex;align-items:center;margin:0">📂 انتخاب فایل PDF '+bkWord(n)+'<input type="file" accept="application/pdf,.pdf" data-mpick="'+n+'" hidden></label><p class="hint" style="margin:6px 0 0">فایل فقط روی همین گوشی (داخل مرورگر) ذخیره می‌شود؛ جایی آپلود نمی‌شود و با همگام‌سازی هم نمی‌رود.</p></div>';
 }
 function mViewer(b,p){
-  return '<div class="mpv" data-bk="'+b.n+'" data-mpg="'+p+'"><div class="mpbar"><button data-a="mpg" data-v="-1">› قبلی</button><span class="mpn">صفحه‌ی '+mPage(b,p+mShift(b.n))+' کتاب</span><button data-a="mpg" data-v="1">بعدی ‹</button><button data-a="mzoom" data-v="1" aria-label="بزرگ‌تر">🔍+</button><button data-a="mzoom" data-v="-1" aria-label="کوچک‌تر">🔍−</button><button data-a="mfull" aria-label="تمام صفحه">⛶</button></div><div class="mpc"></div><div class="hint" style="padding:4px 8px">صفحه با درس نمی‌خواند؟ <button class="linkb" data-a="mshift" data-v="-1">یک صفحه عقب</button> · <button class="linkb" data-a="mshift" data-v="1">یک صفحه جلو</button></div></div>';
+  return '<div class="mpv" data-bk="'+b.n+'" data-mpg="'+p+'"><div class="mpbar"><button data-a="mpg" data-v="-1">› قبلی</button><span class="mpn">صفحه‌ی '+mPage(b,p+mShift(b.n))+' '+bkWord(b.n)+'</span><button data-a="mpg" data-v="1">بعدی ‹</button><button data-a="mzoom" data-v="1" aria-label="بزرگ‌تر">🔍+</button><button data-a="mzoom" data-v="-1" aria-label="کوچک‌تر">🔍−</button><button data-a="mfull" aria-label="تمام صفحه">⛶</button></div><div class="mpc"></div><div class="hint" style="padding:4px 8px">صفحه با درس نمی‌خواند؟ <button class="linkb" data-a="mshift" data-v="-1">یک صفحه عقب</button> · <button class="linkb" data-a="mshift" data-v="1">یک صفحه جلو</button></div></div>';
 }
 
 function mindLanding(){
@@ -1776,43 +1803,52 @@ function mindUnits(b,tc){
   const [a,t]=mBookProg(b),src=b.src||{};
   if(MPDF.has[b.n]===undefined)mpdfHas(b.n).then(()=>{if(camNav.u==null&&camNav.t==="u")camRender()});
   let h='<div class="box msrc" style="border-top:4px solid '+tc+'"><b>📕 '+esc(bkName(b))+'</b><br>منبع: '+esc(src.pub||"")+(src.year?' ('+esc(src.year)+')':'')+'<br>نویسندگان: <span dir="ltr">'+esc(src.authors||"")+'</span><br>سطح: '+esc(src.level||"")+'<div class="k" style="margin-top:6px"><span>قدم‌های خوانده‌شده: '+fan(a)+' از '+fan(t)+'</span></div><div class="bar"><i style="width:'+(t?Math.round(a/t*100):0)+'%;background:'+tc+'"></i></div></div>';
-  h+='<div class="box">'+(MPDF.has[b.n]?'<p style="margin:0">✅ فایل PDF کتاب روی این گوشی ذخیره است و صفحه‌ها کنار هر درس دیده می‌شوند.</p><div class="tools" style="margin-top:8px"><label class="btn" style="display:inline-flex;align-items:center;margin:0;background:transparent;color:var(--ac)">عوض کردن فایل<input type="file" accept="application/pdf,.pdf" data-mpick="'+b.n+'" hidden></label><button class="btn" style="margin:0;background:transparent;color:var(--dn);border-color:var(--dn)" data-a="mpdel" data-v="'+b.n+'">پاک کردن فایل از گوشی</button></div>':'<p style="margin:0"><b>قدم اول:</b> فایل PDF همین کتاب را یک بار انتخاب کن تا هر درس، صفحه‌ی خود کتاب را نشان بدهد.</p>'+mPickBox(b.n,false))+'</div>';
+  const pickBox=(n,first)=>'<div class="box">'+(MPDF.has[n]?'<p style="margin:0">✅ فایل PDF '+bkWord(n)+' روی این گوشی ذخیره است و صفحه‌ها کنار هر درس دیده می‌شوند.</p><div class="tools" style="margin-top:8px"><label class="btn" style="display:inline-flex;align-items:center;margin:0;background:transparent;color:var(--ac)">عوض کردن فایل<input type="file" accept="application/pdf,.pdf" data-mpick="'+n+'" hidden></label><button class="btn" style="margin:0;background:transparent;color:var(--dn);border-color:var(--dn)" data-a="mpdel" data-v="'+n+'">پاک کردن فایل از گوشی</button></div>':'<p style="margin:0"><b>'+first+':</b> فایل PDF '+(b.wb?(isWb(n)?'Workbook':'Student Book'):'همین کتاب')+' را یک بار انتخاب کن تا هر درس، صفحه‌ی خود '+bkWord(n)+' را نشان بدهد.</p>'+mPickBox(n,false))+'</div>';
+  if(b.wb&&MPDF.has[1000+b.n]===undefined)mpdfHas(1000+b.n).then(()=>{if(camNav.u==null&&camNav.t==="u")camRender()});
+  h+=pickBox(b.n,"قدم اول");if(b.wb)h+=pickBox(1000+b.n,"قدم دوم");
   if(b.how)h+='<details class="box"><summary>این کتاب را چطور بخوانم؟ (راهنمای مطالعه)</summary><div class="lsn en" dir="ltr"><div class="lbl">English</div>'+md(b.how.en)+'</div><div class="lsn"><div class="lbl">فارسی</div>'+md(b.how.fa)+'</div></details>';
   (b.units||[]).forEach(u=>{
-    h+='<div class="box" style="border-top:4px solid '+tc+'"><h3 style="margin-top:0"><span dir="ltr">Unit '+u.n+' · '+esc(u.t)+'</span> <small class="hint">'+esc(u.fa||"")+'</small></h3>'+
+    h+='<div class="box" style="border-top:4px solid '+tc+'"><h3 style="margin-top:0"><span dir="ltr">'+uWord(b)+' '+u.n+' · '+esc(u.t)+'</span> <small class="hint">'+esc(u.fa||"")+'</small></h3>'+
       (u.skills||[]).map(s=>{const [x,y]=mSecProg(b,u,s),K=MSK[s.k[0]];return '<div class="mskill" data-a="camunit" data-v="'+u.n+s.k+'"><i>'+K[2]+'</i><b><span dir="ltr">'+(s.t?esc(s.t):K[0])+'</span> · '+K[1]+'<br><small class="hint">صفحه‌ی '+mPage(b,s.p)+' کتاب · '+fan(y)+' قدم</small></b><span class="fa">'+(y&&x===y?'✅':fan(x)+'/'+fan(y))+' ›</span></div>'}).join("")+'</div>';
   });
   return h;
 }
 function mindSection(b,sec,tc){
   const {u,s,key}=sec,K=MSK[s.k[0]],d=mDone(b.n),st=s.steps||[];
-  let h='<div class="crumb"><button data-a="camunit" data-v="">→ همه‌ی یونیت‌ها</button><span dir="ltr">Unit '+u.n+' · '+K[0]+'</span></div>';
-  h+='<div class="box" style="border-top:4px solid '+tc+'"><h3 style="margin-top:0"><span dir="ltr">Unit '+u.n+': '+esc(u.t)+' — '+K[0]+'</span><br><small class="hint">'+esc(u.fa||"")+' · '+K[1]+' · از صفحه‌ی '+mPage(b,s.p)+' کتاب</small></h3>';
-  if(s.aims&&s.aims.length)h+='<div class="lsn en" dir="ltr"><div class="lbl">In this unit you will learn how to</div><ul>'+s.aims.map(x=>'<li>'+mdi(x)+'</li>').join("")+'</ul></div>';
+  let h='<div class="crumb"><button data-a="camunit" data-v="">→ همه‌ی '+(b.series==="e"?'فایل‌ها':'یونیت‌ها')+'</button><span dir="ltr">'+uWord(b)+' '+u.n+' · '+K[0]+'</span></div>';
+  h+='<div class="box" style="border-top:4px solid '+tc+'"><h3 style="margin-top:0"><span dir="ltr">'+(b.series==="e"?esc(s.t||u.t):'Unit '+u.n+': '+esc(u.t)+' — '+K[0])+'</span><br><small class="hint">'+esc(u.fa||"")+' · '+K[1]+' · از صفحه‌ی '+mPage(b,s.p)+' کتاب</small></h3>';
+  if(s.aims&&s.aims.length)h+='<div class="lsn en" dir="ltr"><div class="lbl">'+(b.series==="e"?'In this lesson you learn to':'In this unit you will learn how to')+'</div><ul>'+s.aims.map(x=>'<li>'+mdi(x)+'</li>').join("")+'</ul></div>';
   if(s.en)h+='<div class="lsn en" dir="ltr"><div class="lbl">Your teacher says (English)</div>'+md(s.en)+'</div>';
   if(s.fa)h+='<div class="lsn"><div class="lbl">معلمت می‌گوید (فارسی)</div>'+md(s.fa)+'</div>';
   h+=(st.length?'<button class="btn" style="width:100%" data-a="camopen" data-v="'+Math.max(0,st.findIndex((x,i)=>!d[mSid(key,x,i)]))+'">'+(st.some((x,i)=>d[mSid(key,x,i)])?'ادامه‌ی درس ‹':'شروع درس ‹')+'</button>':'')+'</div>';
-  if(st.length)h+='<div class="box"><h3 style="margin-top:0">قدم‌های این درس (به ترتیب کتاب)</h3>'+st.map((x,i)=>{const ok=d[mSid(key,x,i)];return '<div class="mstep'+(ok?' ok':'')+'" data-a="camopen" data-v="'+i+'"><span class="no">'+(ok?'✅':'⬜')+' '+(x.ex?'تمرین '+esc(x.ex):'نکته')+'</span><span class="tt" dir="'+(isFa(x.t)?"rtl":"ltr")+'">'+esc(x.t||"")+'</span><small class="hint">ص '+mPage(b,x.p||s.p)+'</small></div>'}).join("")+'</div>';
+  if(st.length)h+='<div class="box"><h3 style="margin-top:0">قدم‌های این درس (به ترتیب کتاب)</h3>'+st.map((x,i)=>{const ok=d[mSid(key,x,i)];return '<div class="mstep'+(ok?' ok':'')+'" data-a="camopen" data-v="'+i+'"><span class="no">'+(ok?'✅':'⬜')+' '+(x.ex?'تمرین '+esc(x.ex):'نکته')+'</span><span class="tt" dir="'+(isFa(x.t)?"rtl":"ltr")+'">'+esc(x.t||"")+'</span><small class="hint">'+(x.w?'📒 ورک‌بوک ص '+mPage(bkMeta(1000+b.n),x.w):x.own?'✨ تازه':'ص '+mPage(b,x.p||s.p))+'</small></div>'}).join("")+'</div>';
   return h;
 }
 function mindStep(b,sec,i,tc){
   const {u,s,key}=sec,st=s.steps||[],x=st[i];if(!x){camNav.o=null;return mindSection(b,sec,tc)}
   const id=mSid(key,x,i),ok=mDone(b.n)[id],note=mLS("mnote-"+b.n+"-"+id,"");
-  let h='<div class="crumb"><button data-a="camopen" data-v="">→ فهرست درس</button><span dir="ltr">Unit '+u.n+' · '+(s.t?esc(s.t):MSK[s.k[0]][0])+'</span><span class="hint">قدم '+fan(i+1)+' از '+fan(st.length)+'</span></div>';
-  h+=mViewer(b,x.p||s.p);
-  h+='<div class="box" style="border-top:4px solid '+tc+'"><h3 style="margin-top:0">'+(x.ex?'تمرین '+esc(x.ex)+' · ':'')+'<span dir="'+(isFa(x.t)?"rtl":"ltr")+'">'+esc(x.t||"")+'</span></h3><p class="hint" style="margin-top:0">📍 صفحه‌ی '+mPage(b,x.p||s.p)+' کتاب'+(x.ex?' · تمرین '+esc(x.ex):'')+'</p>';
+  let h='<div class="crumb"><button data-a="camopen" data-v="">→ فهرست درس</button><span dir="ltr">'+uWord(b)+' '+u.n+' · '+(s.t?esc(s.t):MSK[s.k[0]][0])+'</span><span class="hint">قدم '+fan(i+1)+' از '+fan(st.length)+'</span></div>';
+  if(!x.own)h+=x.w?mViewer(bkMeta(1000+b.n),x.w):mViewer(b,x.p||s.p);
+  h+='<div class="box" style="border-top:4px solid '+tc+'"><h3 style="margin-top:0">'+(x.ex?'تمرین '+esc(x.ex)+' · ':'')+'<span dir="'+(isFa(x.t)?"rtl":"ltr")+'">'+esc(x.t||"")+'</span></h3><p class="hint" style="margin-top:0">'+(x.own?'✨ تمرین تازه (در کتاب نیست)':'📍 صفحه‌ی '+(x.w?mPage(bkMeta(1000+b.n),x.w)+' ورک‌بوک':mPage(b,x.p||s.p)+' کتاب')+(x.ex?' · تمرین '+esc(x.ex):''))+'</p>';
   if(x.en)h+='<div class="lsn en" dir="ltr"><div class="lbl">Teacher (English)</div>'+md(x.en)+'</div>';
   if(x.fa)h+='<div class="lsn"><div class="lbl">معلم (فارسی)</div>'+md(x.fa)+'</div>';
+  if(x.x)h+='<div class="lsn"><div class="lbl">مثال‌ها (بزن و بشنو)</div>'+x.x.map(exLine).join("")+'</div>';
+  if(x.say)h+='<div class="lsn"><div class="lbl">بشنو و بلند تکرار کن 🇬🇧</div><div class="pr" dir="ltr">'+x.say.map(w=>'<button class="spk" data-a="say" data-acc="uk" data-w="'+esc(w)+'">🔊 '+esc(w)+'</button>').join("")+'</div></div>';
+  if(x.script)h+='<div class="lsn"><div class="lbl">🎧 شنیداری (صدای بریتانیایی)</div>'+(x.ctx?'<p class="en" dir="ltr">'+mdi(x.ctx)+'</p>':'')+'<div class="pr"><button class="btn sm" data-a="efplay" data-v="0.92">▶ پخش</button><button class="btn alt sm" data-a="efplay" data-v="0.7">🐢 آهسته</button><button class="btn alt sm" data-a="mkstop">⏹</button></div><details class="mans"><summary>متن و ترجمه (اول دو بار فقط گوش بده)</summary>'+x.script.map(l=>exLine([(l[0]?"**"+l[0]+":** ":"")+l[1],l[2]],l[1])).join("")+'</details></div>';
+  if(x.q&&x.q.length){const st=CQS["s-"+b.n+"-"+id]||{};h+='<div class="lsn"><div class="lbl">تمرین</div>'+(x.qi?'<p class="en" dir="ltr">'+mdi(x.qi)+'</p>':'')+x.q.map((q,i)=>qItem(q,i,"cq",st)).join("")+'<button class="btn" data-a="cqcheck" data-v="s-'+b.n+'-'+esc(id)+'">بررسی</button><button class="btn alt" data-a="cqreset" data-v="s-'+b.n+'-'+esc(id)+'">از نو</button><div id="cq-res"></div></div>'}
   if(x.ans)h+='<details class="mans"><summary>✅ جواب و دلیلش (اول خودت حل کن)</summary>'+md(x.ans)+'</details>';
   h+='<details class="adv"'+(note?' open':'')+'><summary>📝 یادداشت خودت برای این قدم'+(note?' ✓':'')+'</summary><textarea class="mnote" data-mnote="'+b.n+'-'+id+'" placeholder="جمله‌های کتاب، لغت‌ها، جواب‌های خودت… فقط روی همین گوشی ذخیره می‌شود.">'+esc(note)+'</textarea></details>';
   h+='<label class="chk" style="margin-top:10px"><input type="checkbox" data-mdone="'+b.n+'|'+id+'"'+(ok?' checked':'')+'> این قدم را خواندم و فهمیدم</label>';
   h+='<div class="mnav">'+(i>0?'<button class="btn" style="background:transparent;color:var(--ac)" data-a="mstep" data-v="'+(i-1)+'">› قدم قبل</button>':'<span></span>')+(i<st.length-1?'<button class="btn" data-a="mnext" data-v="'+b.n+'|'+id+'|'+(i+1)+'">قدم بعد ‹</button>':'<button class="btn" data-a="mnext" data-v="'+b.n+'|'+id+'|end">پایان این درس ✓</button>')+'</div></div>';
   return h;
 }
+function exLine(e,say){const s=typeof say==="string"?say:String(e[0]).replace(/\*\*|__|\*/g,"");return '<div class="exl"><div class="en" dir="ltr">'+mdi(e[0])+' <button class="spk" data-a="say" data-acc="uk" data-w="'+esc(s)+'">🔊</button></div>'+(e[1]?'<div class="hint">'+esc(e[1])+'</div>':'')+'</div>'}
+function curStep(){const b=CAMB.get(camNav.b),sec=b&&camNav.t==="u"&&b.units&&mSec(b,camNav.u);if(!sec||camNav.o==null)return null;const x=(sec.s.steps||[])[+camNav.o];return x?{b,x,id:mSid(sec.key,x,+camNav.o),t:(sec.s.t||"")+" · "+(x.t||"")}:null}
 function mSetDone(n,id,on){const d=mDone(n);if(on)d[id]=1;else delete d[id];mLSset("mdone-"+n,d)}
 const MACT={
-  mstep(v){camNav.o=v;camRender();window.scrollTo(0,0)},
-  mnext(v){const [n,id,nx]=v.split("|");mSetDone(+n,id,true);if(nx==="end"){camNav.o=null;toast("آفرین! این درس تمام شد ✓")}else camNav.o=nx;camRender();window.scrollTo(0,0)},
+  efplay(v){const c=curStep();if(c&&c.x.script)playScript(c.x.script,+v)},
+  mstep(v){ttsStop();camNav.o=v;camRender();window.scrollTo(0,0)},
+  mnext(v){ttsStop();const [n,id,nx]=v.split("|");mSetDone(+n,id,true);if(nx==="end"){camNav.o=null;toast("آفرین! این درس تمام شد ✓")}else camNav.o=nx;camRender();window.scrollTo(0,0)},
   mpg(v,btn){const el=btn.closest(".mpv");if(!el)return;el.dataset.mpg=Math.max(1,+el.dataset.mpg+(+v));mpdfFill()},
   mzoom(v){MPDF.zoom=Math.min(3,Math.max(1,Math.round((MPDF.zoom+(+v)*.5)*10)/10));mLSset("mzoom",MPDF.zoom);mpdfFill()},
   mfull(v,btn){const el=btn.closest(".mpv");if(!el)return;el.classList.toggle("full");document.body.style.overflow=el.classList.contains("full")?"hidden":"";mpdfFill()},
@@ -1907,10 +1943,11 @@ const band=(t,s)=>{for(const [m,b] of t)if(s>=m)return b;return 0};
 const camLim={L:30,R:60,W:60,S:14};
 
 function camRender(){
-  const el=$(app==="m"?"m-main":"c-main");if(!el||(app!=="c"&&app!=="m"))return;
+  const el=isCam(app)?$(app+"-main"):null;if(!el)return;
   if(MK){el.innerHTML=mkView();mkTick();return}
   const b=CAMB.get(camNav.b);
   if(app==="m"&&!b){el.innerHTML=mindLanding();return}
+  if(app==="f"&&!b){el.innerHTML=efLanding();return}
   if(!b){
     el.innerHTML='<div class="box"><p style="margin:0">این بخش جداست: برای هر کتاب Cambridge IELTS، لغت‌ها، گرامر، تدریس مهارت‌ها (انگلیسی و فارسی)، تمرین و آزمون‌های شبیه‌ساز کامل خودش را دارد.</p><p class="hint">آزمون‌ها و متن‌ها تازه نوشته شده‌اند و از کتاب کپی نشده‌اند؛ نوع سؤال، موضوع، طول، سختی و زمان مثل کتاب است. لغتی که در جای دیگر دفتر هست اینجا هم دیده می‌شود ولی به همان کارت قبلی وصل است و دوباره مرور نمی‌شود.</p></div><div class="tiles">'+
       CAMN.map(n=>{const bk=CAMB.get(n);if(!bk)return '<button class="tile" style="--tc:'+CAMC[n]+';opacity:.55" data-a="camsoon" data-v="'+n+'"><b>Cambridge IELTS '+n+'</b><small>به‌زودی</small></button>';
@@ -1934,7 +1971,7 @@ function camVocab(b,tc){
   if(!p)return '<div class="empty">لغت‌های این کتاب هنوز اضافه نشده.</div>';
   const gs=camGroups(p);
   links.forEach(x=>{if(!gs.some(g=>g.k===x.u))gs.push({k:x.u,items:[]})});
-  const gk=k=>{const m=/^(?:Test|Unit) (\d+) · (.*)$/.exec(k);return m?(+m[1])*10+(b.units?["Reading","Writing","Listening","Speaking"]:["Listening","Reading","Writing & Speaking"]).indexOf(m[2]):999};
+  const gk=k=>{const f=/^File (\d+) · (.*)$/.exec(k);if(f)return +f[1]*10+["A","B","Practical English"].indexOf(f[2]);const m=/^(?:Test|Unit) (\d+) · (.*)$/.exec(k);return m?(+m[1])*10+(b.units?["Reading","Writing","Listening","Speaking"]:["Listening","Reading","Writing & Speaking"]).indexOf(m[2]):999};
   gs.sort((a,b)=>gk(a.k)-gk(b.k));
   if(camNav.u==null){
     const n=p.items.length,seen=pkProg(p.items,cards);
@@ -1953,7 +1990,7 @@ function camLessons(b,t,tc){
   const o=L.find(x=>x.id===camNav.o);
   if(o)return '<div class="crumb"><button data-a="camopen" data-v="">→ فهرست</button><span>'+esc(o.t)+'</span></div>'+lessonView(o,tc);
   const groups=[];L.forEach(x=>{const g=x.g||"";let G=groups.find(y=>y.g===g);if(!G){G={g,items:[]};groups.push(G)}G.items.push(x)});
-  const intro=t==="g"?"گرامرهایی که برای این کتاب لازم است، با توضیح انگلیسی و فارسی، مثال و تمرین. جای هر کدام در کتاب هم گفته شده.":t==="t"?"هر نوع سؤال و هر بخش آزمون: چه می‌خواهد، چطور جواب بدهی، دام‌های رایج، و ارجاع به سؤال‌های همین کتاب.":"تمرین کوتاه برای هر مهارت و نوع سؤال؛ جواب و توضیح بعد از «بررسی» دیده می‌شود.";
+  const intro=b.series==="e"&&t==="t"?"درس‌های مهارتی این سطح: روش خواندن کتاب، تلفظ بریتانیایی، جمله‌های کاربردی، یادگیری لغت، شنیدن، حرف زدن و نوشتن، و فعل‌های بی‌قاعده.":b.series==="e"&&t==="d"?"برای هر فایل یک دسته تمرین تازه‌ی مرور. بعد از تمام کردن فایل بزن؛ اشتباه‌ها به «اشتباه‌های زبان» می‌روند.":t==="g"?"گرامرهایی که برای این کتاب لازم است، با توضیح انگلیسی و فارسی، مثال و تمرین. جای هر کدام در کتاب هم گفته شده.":t==="t"?"هر نوع سؤال و هر بخش آزمون: چه می‌خواهد، چطور جواب بدهی، دام‌های رایج، و ارجاع به سؤال‌های همین کتاب.":"تمرین کوتاه برای هر مهارت و نوع سؤال؛ جواب و توضیح بعد از «بررسی» دیده می‌شود.";
   return '<p class="hint" style="margin:0 0 8px">'+intro+'</p>'+groups.map(G=>'<div class="box" style="border-top:4px solid '+tc+'">'+(G.g?'<h3 style="margin-top:0">'+esc(G.g)+'</h3>':'')+G.items.map(x=>{const r=camRes(b.n+"-"+x.id)[0];return '<div class="wl" data-a="camopen" data-v="'+esc(x.id)+'"><span class="en" dir="'+(isFa(x.t)?"rtl":"ltr")+'">'+esc(x.t)+'</span><span class="fa">'+(x.q&&x.q.length?(r?'✓ '+r.sc+'/'+r.tot:x.q.length+' سؤال'):'')+' ›</span></div>'}).join("")+'</div>').join("");
 }
 function lessonView(o,tc){
@@ -1984,17 +2021,18 @@ const normA=s=>String(s||"").toLowerCase().replace(/[’']/g,"'").replace(/[.,!?
 function okAns(given,a){const g=normA(given);if(!g)return false;return String(a).split("|").some(x=>{const y=normA(x);return y===g||y.replace(/,/g,"")===g.replace(/,/g,"")})}
 function cqRead(o){const a={};o.q.forEach((q,i)=>{if(q.o){const r=document.querySelector('input[name="cq'+i+'"]:checked');a[i]=r?r.value:""}else a[i]=(($("cq"+i)||{}).value||"").trim()});return a}
 function cqCheck(id){
-  const b=CAMB.get(camNav.b),L=[...(b.grammar||[]),...(b.teach||[]),...(b.drills||[])],o=L.find(x=>x.id===id);if(!o)return;
+  const b=CAMB.get(camNav.b),L=[...(b.grammar||[]),...(b.teach||[]),...(b.drills||[])],cs=curStep(),o=/^s-/.test(id)?(cs&&"s-"+cs.b.n+"-"+cs.id===id?{q:cs.x.q,t:cs.t}:null):L.find(x=>x.id===id);if(!o)return;
   const a=cqRead(o),ok={};let sc=0;o.q.forEach((q,i)=>{ok[i]=okAns(a[i],q.a);if(ok[i])sc++});
   CQS[id]={a,ok,done:1};
-  {let ne=0;o.q.forEach((q,i)=>{if(!ok[i]&&a[i])ne+=autoErr({q:q.q,given:a[i],right:String(q.a).split("|")[0],why:q.why,type:(b.series==="m"?"Mindset ":"Cambridge ")+b.n+" · "+(o.t||o.title||""),skill:"Exercise"})});autoErrDone(ne)}
+  {let ne=0;o.q.forEach((q,i)=>{if(!ok[i]&&a[i])ne+=autoErr({q:q.q,given:a[i],right:String(q.a).split("|")[0],why:q.why,type:(b.series==="e"?bkName(b):(b.series==="m"?"Mindset ":"Cambridge ")+b.n)+" · "+(o.t||o.title||""),skill:"Exercise"})});autoErrDone(ne)}
   const r={id:"cr-"+b.n+"-"+id,ref:b.n+"-"+id,sc,tot:o.q.length,d:dkey()};const old=D.c.find(x=>x.id===r.id);if(old)Object.assign(old,r);else D.c.unshift(r);write("c",old||r);
   camRender();const e=$("cq-res");if(e){e.innerHTML='<div class="k" style="margin-top:10px"><b>'+sc+' از '+o.q.length+'</b><span>'+(sc===o.q.length?'عالی 🎉':'جواب‌های اشتباه را با توضیحشان بخوان و دوباره امتحان کن.')+'</span></div>';e.scrollIntoView({block:"center"})}
 }
+const secLim=(P,s)=>(P&&P.min)||camLim[s];
 function camMocks(b,tc){
   const M=b.mocks||[];if(!M.length)return '<div class="empty">آزمون‌های این کتاب هنوز آماده نشده.</div>';
-  return '<div class="box"><p style="margin:0">هر آزمون شبیه‌ساز چهار بخش دارد. می‌توانی هر بخش را جدا و با زمان واقعی بزنی.</p><ul class="hint" style="margin:6px 0 0;padding-inline-start:18px"><li><b>Listening</b>: متن با صدای مرورگر خوانده می‌شود (نه فایل صوتی ضبط‌شده). در آزمون واقعی لهجه‌ها طبیعی‌ترند، سرعت ثابت است و فقط یک بار پخش می‌شود؛ اینجا گزینه‌ی «فقط یک بار» را روشن بگذار تا شبیه واقعی باشد. ۳۰ دقیقه.</li><li><b>Reading</b>: ۳ متن، ۴۰ سؤال، ۶۰ دقیقه.</li><li><b>Writing</b>: Task 1 و Task 2، ۶۰ دقیقه، با شمارش کلمه، نمونه‌جواب و چک‌لیست خودارزیابی.</li><li><b>Speaking</b>: سه بخش با زمان‌سنج و ضبط صدای خودت (فقط روی همین گوشی)، با نمونه‌جواب.</li></ul><p class="hint">نمره‌ی Listening و Reading تقریبی است (از جدول تبدیل رایج).</p></div>'+
-    M.map(m=>'<div class="box" style="border-top:4px solid '+tc+'"><h3 style="margin-top:0">'+esc(m.t)+'</h3><div class="tiles">'+["L","R","W","S"].filter(s=>m[s]).map(s=>{const r=camRes(b.n+"-"+m.id+"-"+s)[0];return '<button class="tile" style="--tc:'+tc+'" data-a="mkstart" data-v="'+m.id+'|'+s+'"><b>'+CSKN[s]+'</b><small>'+camLim[s]+' دقیقه'+(r?(r.tot?' · آخرین: '+r.sc+'/'+r.tot+(r.band?' (≈'+r.band+')':''):' · ذخیره‌شده ✓'):'')+'</small></button>'}).join("")+'</div></div>').join("");
+  return (b.series==="e"?'<div class="box"><p style="margin:0">بعد از هر دو فایل یک آزمون پیشرفت داری و آخر کتاب یک آزمون پایانی. هر آزمون پنج بخش دارد: گرامر و لغت، شنیداری، خواندن، نوشتن و صحبت کردن.</p><ul class="hint" style="margin:6px 0 0;padding-inline-start:18px"><li>۸۰٪ یا بیشتر: برو فایل بعد. ۶۰ تا ۸۰٪: اشتباه‌ها را مرور کن. کمتر از ۶۰٪: درس‌های همان دو فایل را دوباره بخوان.</li><li>شنیداری با صدای بریتانیایی خود گوشی خوانده می‌شود. تیک «فقط یک بار» را اگر سخت بود بردار.</li><li>جواب‌های اشتباه خودکار به «اشتباه‌های زبان» می‌روند.</li></ul></div>':'<div class="box"><p style="margin:0">هر آزمون شبیه‌ساز چهار بخش دارد. می‌توانی هر بخش را جدا و با زمان واقعی بزنی.</p><ul class="hint" style="margin:6px 0 0;padding-inline-start:18px"><li><b>Listening</b>: متن با صدای مرورگر خوانده می‌شود (نه فایل صوتی ضبط‌شده). در آزمون واقعی لهجه‌ها طبیعی‌ترند، سرعت ثابت است و فقط یک بار پخش می‌شود؛ اینجا گزینه‌ی «فقط یک بار» را روشن بگذار تا شبیه واقعی باشد. ۳۰ دقیقه.</li><li><b>Reading</b>: ۳ متن، ۴۰ سؤال، ۶۰ دقیقه.</li><li><b>Writing</b>: Task 1 و Task 2، ۶۰ دقیقه، با شمارش کلمه، نمونه‌جواب و چک‌لیست خودارزیابی.</li><li><b>Speaking</b>: سه بخش با زمان‌سنج و ضبط صدای خودت (فقط روی همین گوشی)، با نمونه‌جواب.</li></ul><p class="hint">نمره‌ی Listening و Reading تقریبی است (از جدول تبدیل رایج).</p></div>')+
+    M.map(m=>'<div class="box" style="border-top:4px solid '+tc+'"><h3 style="margin-top:0">'+esc(m.t)+'</h3><div class="tiles">'+["G","L","R","W","S"].filter(s=>m[s]).map(s=>{const r=camRes(b.n+"-"+m.id+"-"+s)[0];return '<button class="tile" style="--tc:'+tc+'" data-a="mkstart" data-v="'+m.id+'|'+s+'"><b>'+CSKN[s]+'</b><small>'+secLim(m[s],s)+' دقیقه'+(r?(r.tot?' · آخرین: '+r.sc+'/'+r.tot+(r.band?' (≈'+r.band+')':''):' · ذخیره‌شده ✓'):'')+'</small></button>'}).join("")+'</div></div>').join("");
 }
 
 /* ---- mock test runner ---- */
@@ -2009,16 +2047,16 @@ function mkSaveDraft(){if(!MK||MK.done)return;try{localStorage.setItem(LK+"mk-"+
 function mkQuit(){ttsStop();clearInterval(MKT);MKT=null;MK=null;camRender();window.scrollTo(0,0)}
 function mkTick(){
   clearInterval(MKT);if(!MK||MK.done)return;
-  const lim=camLim[MK.s]*60000;
+  const lim=secLim(mkObj()[MK.s],MK.s)*60000;
   const f=()=>{const e=$("mk-time");if(!e||!MK){clearInterval(MKT);return}const left=MK.start+lim-Date.now();e.textContent=left>0?"⏱ "+mmss(left/1000):"⏱ وقت تمام شد";e.classList.toggle("late",left<=5*60000)};
   f();MKT=setInterval(f,1000);
 }
 function mkObj(){const b=CAMB.get(MK.b);return (b.mocks||[]).find(x=>x.id===MK.m)}
 function mkView(){
-  const m=mkObj(),s=MK.s,P=m[s],tc=CAMC[MK.b];
+  const m=mkObj(),s=MK.s,P=m[s],EB=CAMB.get(MK.b)||{},ef=EB.series==="e",tc=CAMC[MK.b]||EB.color||"#7c3aed";
   let h='<div class="mkbar" style="--tc:'+tc+'"><button class="btn alt sm" data-a="mkquit">✕ خروج</button><b>'+esc(m.t)+' · '+CSKN[s]+'</b><span id="mk-time"></span></div>';
-  if(MK.done&&MK.done.tot)h+='<div class="box" style="border-top:4px solid '+tc+'"><h3 style="margin-top:0">نتیجه: '+MK.done.sc+' از '+MK.done.tot+'</h3><p>نمره‌ی تقریبی: <b>'+MK.done.band+'</b></p><p class="hint">جواب درست و توضیح هر سؤال پایین آمده است. '+(s==="L"?'متن کامل هر Part هم باز شده است.':'')+'</p></div>';
-  if(s==="L"||s==="R"){
+  if(MK.done&&MK.done.tot)h+='<div class="box" style="border-top:4px solid '+tc+'"><h3 style="margin-top:0">نتیجه: '+MK.done.sc+' از '+MK.done.tot+'</h3>'+(ef?'<p>درصد: <b>'+fan(Math.round(MK.done.sc/MK.done.tot*100))+'٪</b> · '+(MK.done.sc/MK.done.tot>=.8?'عالی، برو جلو 🎉':MK.done.sc/MK.done.tot>=.6?'خوب است؛ اشتباه‌ها را مرور کن.':'درس‌های این فایل‌ها را یک بار دیگر بخوان و دوباره امتحان بده.')+'</p>':'<p>نمره‌ی تقریبی: <b>'+MK.done.band+'</b></p>')+'<p class="hint">جواب درست و توضیح هر سؤال پایین آمده است. '+(s==="L"?'متن کامل هر Part هم باز شده است.':'')+'</p></div>';
+  if(s==="L"||s==="R"||s==="G"){
     let qn=0;
     (P.parts||[]).forEach((pt,pi)=>{
       h+='<div class="box" style="border-top:4px solid '+tc+'"><h3 style="margin-top:0" dir="ltr" class="en">'+esc(pt.t)+'</h3>';
@@ -2026,9 +2064,9 @@ function mkView(){
         h+=(pt.ctx?'<p class="hint en" dir="ltr" style="margin-top:0">'+esc(pt.ctx)+'</p>':'')+
           '<div class="pr"><button class="btn sm" data-a="mkplay" data-v="'+pi+'"'+(MK.once&&MK.played[pi]&&!MK.done?' disabled':'')+'>▶ پخش Part '+(pi+1)+'</button><button class="btn alt sm" data-a="mkstop">⏹</button></div>'+
           (pi===0?'<label class="chk"><input type="checkbox" id="mk-once"'+(MK.once?' checked':'')+'> فقط یک بار پخش شود (مثل آزمون واقعی)</label>':'')+
-          (MK.done||MK.showS[pi]?'<details class="lsn"'+(MK.done?' open':'')+'><summary>متن (Audioscript)</summary>'+pt.script.map(l=>'<p class="en" dir="ltr"><b>'+esc(l[0])+':</b> '+esc(l[1])+'</p>').join("")+'</details>':'');
-      }else{
-        h+=(pt.sub?'<p class="hint en" dir="ltr" style="margin-top:0">'+esc(pt.sub)+'</p>':'')+'<details class="psg" open><summary>متن Passage '+(pi+1)+'</summary><div class="en" dir="ltr">'+(pt.title?'<h4>'+esc(pt.title)+'</h4>':'')+(pt.intro?'<p><i>'+esc(pt.intro)+'</i></p>':'')+pt.text.map(p=>Array.isArray(p)?'<p><b>'+esc(p[0])+'</b> '+mdi(p[1])+'</p>':'<p>'+mdi(p)+'</p>').join("")+'</div></details>';
+          (MK.done||MK.showS[pi]?'<details class="lsn"'+(MK.done?' open':'')+'><summary>متن (Audioscript)</summary>'+pt.script.map(l=>'<p class="en" dir="ltr"><b>'+esc(l[0])+':</b> '+esc(l[1])+'</p>'+(l[2]?'<p class="hint" style="margin-top:-6px">'+esc(l[2])+'</p>':'')).join("")+'</details>':'');
+      }else if(s==="R"){
+        h+=(pt.sub?'<p class="hint en" dir="ltr" style="margin-top:0">'+esc(pt.sub)+'</p>':'')+'<details class="psg" open><summary>متن Passage '+(pi+1)+'</summary><div class="en" dir="ltr">'+(pt.title?'<h4>'+esc(pt.title)+'</h4>':'')+(pt.intro?'<p><i>'+esc(pt.intro)+'</i></p>':'')+pt.text.map(p=>Array.isArray(p)?'<p><b>'+esc(p[0])+'</b> '+mdi(p[1])+'</p>':'<p>'+mdi(p)+'</p>').join("")+'</div></details>'+(MK.done&&pt.fa?'<details class="lsn" open><summary>ترجمه‌ی متن</summary>'+md(pt.fa)+'</details>':'');
       }
       h+='</div>';
       (pt.g||[]).forEach(G=>{h+=grpView(G,tc);G.items.forEach(it=>{qn+=Array.isArray(it.n)?it.n.length:1})});
@@ -2036,24 +2074,26 @@ function mkView(){
     if(!MK.done)h+='<div class="box"><button class="btn" data-a="mkcheck">پایان و تصحیح</button><p class="hint">جواب‌هایت خودکار روی همین گوشی نگه داشته می‌شود؛ اگر از صفحه بیرون بروی، از همان‌جا ادامه می‌دهی.</p></div>';
     else h+='<div class="box"><button class="btn alt" data-a="mkagain">دوباره از اول</button></div>';
   }else if(s==="W"){
-    ["t1","t2"].forEach((k,i)=>{const T=P[k];if(!T)return;const v=i?MK.w2:MK.w1,wc=(v.trim().match(/\S+/g)||[]).length,min=i?250:150;
-      h+='<div class="box" style="border-top:4px solid '+tc+'"><h3 style="margin-top:0">Writing Task '+(i+1)+' <span class="cnt">'+(i?40:20)+' دقیقه · حداقل '+min+' کلمه</span></h3><div class="en lsn" dir="ltr">'+md(T.prompt)+(T.chart?chartView(T.chart):'')+'</div>'+
-        '<textarea id="mk-w'+(i+1)+'" class="en" dir="ltr" rows="12" placeholder="Write your answer here…">'+esc(v)+'</textarea><div class="k"><span id="mk-wc'+(i+1)+'" class="'+(wc<min?"late":"")+'">'+wc+' کلمه</span></div>'+
+    ["t1","t2"].forEach((k,i)=>{const T=P[k];if(!T)return;const v=i?MK.w2:MK.w1,wc=(v.trim().match(/\S+/g)||[]).length,min=T.minw||(i?250:150);
+      h+='<div class="box" style="border-top:4px solid '+tc+'"><h3 style="margin-top:0">'+(ef?'Writing':'Writing Task '+(i+1))+' <span class="cnt">'+(T.mins||(i?40:20))+' دقیقه · حداقل '+min+' کلمه</span></h3><div class="en lsn" dir="ltr">'+md(T.prompt)+(T.chart?chartView(T.chart):'')+'</div>'+
+        '<textarea id="mk-w'+(i+1)+'" class="en" dir="ltr" rows="12" placeholder="Write your answer here…">'+esc(v)+'</textarea><div class="k"><span id="mk-wc'+(i+1)+'" data-min="'+min+'" class="'+(wc<min?"late":"")+'">'+wc+' کلمه</span></div>'+
         '<details class="lsn"><summary>نمونه‌جواب (بعد از نوشتن خودت ببین)</summary><div class="en" dir="ltr">'+md(T.model)+'</div>'+(T.note?'<div>'+md(T.note)+'</div>':'')+'</details>'+
-        '<details class="lsn"><summary>چک‌لیست خودارزیابی</summary>'+(T.crit||CRIT_W[i]).map((c,j)=>'<label class="chk"><input type="checkbox"> '+esc(c)+'</label>').join("")+'</details></div>'});
+        '<details class="lsn"><summary>چک‌لیست خودارزیابی</summary>'+(T.crit||(ef?CRIT_WE:CRIT_W[i])).map((c,j)=>'<label class="chk"><input type="checkbox"> '+esc(c)+'</label>').join("")+'</details></div>'});
     h+='<div class="box"><button class="btn" data-a="mkwsave">ذخیره در دفتر (همگام می‌شود)</button></div>';
   }else if(s==="S"){
     h+='<div class="box"><p class="hint" style="margin-top:0">سؤال‌ها را با 🔊 بشنو (مثل ممتحن)، بعد بلند جواب بده. با «ضبط» صدای خودت را ضبط کن و گوش بده؛ صدا فقط تا وقتی این صفحه باز است روی همین گوشی می‌ماند و جایی فرستاده نمی‌شود.</p><div class="pr"><button class="btn sm" data-a="mkrec" id="mk-rec">⏺ ضبط</button><span id="mk-recst" class="hint"></span></div><div id="mk-recs"></div></div>';
     [["p1","Part 1 · 4–5 دقیقه"],["p2","Part 2 · ۱ دقیقه آماده‌سازی، ۱ تا ۲ دقیقه صحبت"],["p3","Part 3 · 4–5 دقیقه"]].forEach(([k,n])=>{const X=P[k];if(!X)return;
-      h+='<div class="box" style="border-top:4px solid '+tc+'"><h3 style="margin-top:0">'+n+'</h3>';
+      h+='<div class="box" style="border-top:4px solid '+tc+'"><h3 style="margin-top:0">'+(X.name||n)+'</h3>';
       if(k==="p2")h+='<div class="card2 en" dir="ltr">'+md(X.card)+'</div><div class="pr"><button class="btn sm" data-a="mkcd" data-v="60">۱ دقیقه آماده‌سازی</button><button class="btn sm" data-a="mkcd" data-v="120">۲ دقیقه صحبت</button><b id="mk-cd" class="cnt"></b></div>'+(X.follow?'<p class="en" dir="ltr">'+esc(X.follow)+'</p>':'');
       else h+=(X.topic?'<p class="hint en" dir="ltr" style="margin-top:0">'+esc(X.topic)+'</p>':'')+X.q.map(q=>'<div class="qq en" dir="ltr">'+esc(q)+' <button class="spk" data-a="say" data-acc="uk" data-w="'+esc(q)+'">🔊</button></div>').join("");
       h+='<details class="lsn"><summary>نمونه‌جواب و نکته‌ها</summary><div class="en" dir="ltr">'+md(X.model)+'</div>'+(X.note?md(X.note):'')+'</details></div>'});
-    h+='<div class="box"><h3 style="margin-top:0">چک‌لیست خودارزیابی</h3>'+CRIT_S.map(c=>'<label class="chk"><input type="checkbox"> '+esc(c)+'</label>').join("")+'<button class="btn" data-a="mkssave">ثبت تمرین Speaking</button></div>';
+    h+='<div class="box"><h3 style="margin-top:0">چک‌لیست خودارزیابی</h3>'+(ef?CRIT_SE:CRIT_S).map(c=>'<label class="chk"><input type="checkbox"> '+esc(c)+'</label>').join("")+'<button class="btn" data-a="mkssave">ثبت تمرین Speaking</button></div>';
   }
   return h;
 }
 const CRIT_W=[["Overview: یک جمله‌ی کلی از مهم‌ترین روندها یا تفاوت‌ها نوشتم (بدون نظر شخصی).","مهم‌ترین ارقام و مقایسه‌ها را آوردم، نه همه‌ی اعداد را.","پاراگراف‌بندی روشن دارم (مقدمه، Overview، دو پاراگراف جزئیات).","زبان مقایسه و روند را درست به کار بردم (rose sharply, twice as many as, whereas…).","زمان فعل‌ها درست است (گذشته برای سال‌های گذشته، حال برای نقشه یا فرایند فعلی).","حداقل ۱۵۰ کلمه و حدود ۲۰ دقیقه."],["دقیقاً به همان سؤال جواب دادم (همه‌ی بخش‌های سؤال).","نظرم در مقدمه و نتیجه روشن و یکسان است.","هر پاراگراف بدنه یک ایده‌ی اصلی، توضیح و مثال دارد.","از کلمه‌های ربط متنوع و درست استفاده کردم، نه زیاد و تکراری.","واژگان مرتبط با موضوع و collocation درست به کار بردم.","جمله‌های ساده و پیچیده را با گرامر درست ترکیب کردم.","حداقل ۲۵۰ کلمه و حدود ۴۰ دقیقه."]];
+const CRIT_WE=["به همه‌ی نکته‌های خواسته‌شده جواب دادم.","هر جمله با حرف بزرگ شروع و با نقطه تمام شده؛ اسم آدم‌ها، شهرها، روزها و ماه‌ها و I بزرگ است.","هر جمله فاعل و فعل دارد (It is…، نه Is…).","s سوم‌شخص، am / is / are و زمان فعل درست است.","با and, but, so, because جمله‌ها را به هم وصل کردم.","املای کلمه‌ها را یک بار دیگر نگاه کردم."];
+const CRIT_SE=["با جمله‌ی کامل جواب دادم، نه فقط یک کلمه.","زمان فعل درست بود (حال ساده، حال استمراری، گذشته).","s سوم‌شخص و do / does / did را درست گفتم.","تکیه‌ی کلمه‌ها درست بود و کلمه‌ها را به هم وصل کردم.","وقتی نفهمیدم یا یادم نیامد، از Sorry? Can you repeat that? استفاده کردم."];
 const CRIT_S=["جواب‌ها را گسترش دادم (دلیل، مثال)، نه فقط بله یا خیر.","در Part 2 تقریباً ۲ دقیقه بدون توقف طولانی حرف زدم.","از واژگان موضوع و چند اصطلاح طبیعی استفاده کردم.","زمان‌ها و ساختارهای متنوع (شرطی، مقایسه، حال کامل) به کار بردم.","تلفظ و تکیه‌ی کلمه‌ها واضح بود و با سرعت طبیعی صحبت کردم.","وقتی کلمه‌ای یادم نیامد، با توضیح دادن (paraphrase) ادامه دادم."];
 function grpView(G,tc){
   const done=MK.done;
@@ -2091,9 +2131,9 @@ function mkCheck(){
   const m=mkObj(),P=m[MK.s];let sc=0,tot=0;const MKE=[];
   (P.parts||[]).forEach(pt=>(pt.g||[]).forEach(G=>G.items.forEach(it=>{
     if(G.k==="multi"){const g=String(MK.ans[it.n[0]]||"").split("");let hit=g.filter(x=>it.a.includes(x)).length;if(g.length>it.a.length)hit=Math.max(0,hit-(g.length-it.a.length));sc+=hit;tot+=it.n.length}
-    else{tot++;if(mqOk(it,MK.ans[it.n]))sc++;else if(MK.ans[it.n])MKE.push({q:(it.q?it.q+" ":"")+"(سؤال "+it.n+" · "+MK.ref+")",given:MK.ans[it.n],right:String(it.a).split("|")[0],why:it.why,type:"Mock "+(MK.s==="L"?"Listening":"Reading"),skill:MK.s==="L"?"Listening":"Reading"})}
+    else{tot++;if(mqOk(it,MK.ans[it.n]))sc++;else if(MK.ans[it.n])MKE.push({q:(it.q?it.q+" ":"")+"(سؤال "+it.n+" · "+MK.ref+")",given:MK.ans[it.n],right:String(it.a).split("|")[0],why:it.why,type:"Mock "+CSKN[MK.s],skill:MK.s==="G"?"Exercise":CSKN[MK.s]})}
   })));
-  const bd=band(MK.s==="L"?LBAND:RBAND,Math.round(sc*40/Math.max(tot,1)));
+  const bd=(CAMB.get(MK.b)||{}).series==="e"?null:band(MK.s==="L"?LBAND:RBAND,Math.round(sc*40/Math.max(tot,1)));
   {let ne=0;MKE.forEach(x=>ne+=autoErr(x));autoErrDone(ne)}
   MK.done={sc,tot,band:bd};ttsStop();clearInterval(MKT);
   const r={id:"cm-"+MK.ref+"-"+Date.now(),ref:MK.ref,sc,tot,band:bd,ans:MK.ans,d:dkey(),min:Math.round((Date.now()-MK.start)/60000)};D.c.unshift(r);write("c",r);
@@ -2106,16 +2146,23 @@ function mkWSave(){
 }
 function mkSSave(){const r={id:"cs-"+MK.ref+"-"+Date.now(),ref:MK.ref,d:dkey(),min:Math.round((Date.now()-MK.start)/60000)};D.c.unshift(r);write("c",r);toast("تمرین Speaking ثبت شد ✓")}
 /* listening: browser voices, one per speaker */
-function camVoices(){loadVoices();const en=voices.filter(v=>/^en[-_]/i.test(v.lang||""));const pick=l=>en.filter(v=>(v.lang||"").replace("_","-").toLowerCase().startsWith(l));return [...pick("en-gb"),...pick("en-au"),...pick("en-us"),...pick("en-ie"),...pick("en-nz"),...en].filter((v,i,a)=>a.indexOf(v)===i)}
-function mkPlay(pi){
-  const m=mkObj(),pt=m.L.parts[pi];if(!pt||!window.speechSynthesis){toast("این مرورگر صدای متن ندارد.");return}
-  ttsStop();const gen=++ttsGen;ttsOn=true;MK.played[pi]=1;MK.showS[pi]=MK.showS[pi]||0;
-  const vs=camVoices(),spk=[...new Set(pt.script.map(l=>l[0]))],base=[1,0.9,1.1,0.95];
+/* the owner wants British audio everywhere: only en-GB voices; several speakers differ by voice, then by pitch */
+function camVoices(){loadVoices();const gb=voices.filter(v=>/^en[-_]gb/i.test(v.lang||""));return [...gb.filter(v=>v.localService),...gb.filter(v=>!v.localService)]}
+function playScript(script,rate,onend){
+  if(!window.speechSynthesis){toast("این مرورگر صدای متن ندارد.");return}
+  ttsStop();const gen=++ttsGen;ttsOn=true;gbWarn();
+  const vs=camVoices(),spk=[...new Set(script.map(l=>l[0]))],base=vs.length>1?[1,1,.9,1.12]:[1,.72,1.25,.88];
   const plan=spk.map((s,i)=>({v:vs.length?vs[i%vs.length]:null,p:base[i%base.length]}));
-  let i=0;const next=()=>{if(gen!==ttsGen||i>=pt.script.length){ttsOn=false;if(i>=pt.script.length&&!MK.once)MK.showS[pi]=1;return}
-    const [s,t]=pt.script[i++],k=spk.indexOf(s),u=new SpeechSynthesisUtterance(t);u.lang=plan[k].v?plan[k].v.lang:"en-GB";if(plan[k].v)u.voice=plan[k].v;u.pitch=plan[k].p;u.rate=.92;
-    u.onend=()=>setTimeout(next,s===spk[0]&&pt.script[i]&&pt.script[i][0]!==s?350:250);u.onerror=()=>setTimeout(next,200);speechSynthesis.speak(u)};
-  next();const b=document.querySelector('[data-a="mkplay"][data-v="'+pi+'"]');if(b&&MK.once)b.disabled=true;
+  let i=0;const next=()=>{if(gen!==ttsGen)return;if(i>=script.length){ttsOn=false;if(onend)onend();return}
+    const [s,t]=script[i++],k=spk.indexOf(s),u=new SpeechSynthesisUtterance(t);u.lang="en-GB";if(plan[k].v)u.voice=plan[k].v;u.pitch=plan[k].p;u.rate=rate||.92;
+    u.onend=()=>setTimeout(next,script[i]&&script[i][0]!==s?400:250);u.onerror=()=>{if(gen===ttsGen)setTimeout(next,200)};speechSynthesis.speak(u)};
+  setTimeout(next,80);
+}
+function mkPlay(pi){
+  const m=mkObj(),pt=m.L.parts[pi];if(!pt)return;
+  MK.played[pi]=1;MK.showS[pi]=MK.showS[pi]||0;
+  playScript(pt.script,.92,()=>{if(MK&&!MK.once)MK.showS[pi]=1});
+  const b=document.querySelector('[data-a="mkplay"][data-v="'+pi+'"]');if(b&&MK.once)b.disabled=true;
 }
 let CREC=null,RECS=[];
 async function mkRec(){
@@ -2171,7 +2218,7 @@ function confirmLike(){const n=document.querySelectorAll("[data-mq]").length,f=[
 document.addEventListener("input",e=>{
   if(!MK||MK.done)return;const t=e.target;
   if(t.dataset.mq&&t.type!=="radio"){MK.ans[t.dataset.mq]=t.value;mkSaveDraft()}
-  if(t.id==="mk-w1"||t.id==="mk-w2"){const i=t.id.slice(-1);MK["w"+i]=t.value;const wc=(t.value.trim().match(/\S+/g)||[]).length,c=$("mk-wc"+i);if(c){c.textContent=wc+" کلمه";c.classList.toggle("late",wc<(i==="2"?250:150))}mkSaveDraft()}
+  if(t.id==="mk-w1"||t.id==="mk-w2"){const i=t.id.slice(-1);MK["w"+i]=t.value;const wc=(t.value.trim().match(/\S+/g)||[]).length,c=$("mk-wc"+i);if(c){c.textContent=wc+" کلمه";c.classList.toggle("late",wc<(+c.dataset.min||(i==="2"?250:150)))}mkSaveDraft()}
 });
 document.addEventListener("change",e=>{
   if(!MK)return;const t=e.target;
@@ -2463,7 +2510,7 @@ function xRec(){
   if(recOn){recOn=false;xsDur+=Date.now()-recT0;try{REC.stop()}catch(e){}xsRecUI();xsCount();return}
   if(MR&&MR.state==="recording"){toast("اول ضبط صدا را متوقف کن؛ هر دو میکروفن را لازم دارند.");return}
   const ta=$("xs-text");let base=ta.value.trim(),fin="";
-  REC=new SR();REC.lang=SET.acc==="us"?"en-US":"en-GB";REC.continuous=true;REC.interimResults=true;
+  REC=new SR();REC.lang="en-GB";REC.continuous=true;REC.interimResults=true;
   REC.onresult=e=>{let interim="";for(let i=e.resultIndex;i<e.results.length;i++){const r=e.results[i];if(r.isFinal)fin+=r[0].transcript.trim()+" ";else interim+=r[0].transcript}ta.value=((base?base+" ":"")+fin+interim).replace(/\s+/g," ");grow(ta);xsCount();xDraft("s")};
   REC.onerror=e=>{if(/not-allowed|service-not-allowed/.test(e.error)){if(recOn)xsDur+=Date.now()-recT0;recOn=false;toast("اجازه‌ی میکروفن داده نشد؛ در تنظیمات مرورگر برای این سایت اجازه بده.")}else if(e.error==="network"){if(recOn)xsDur+=Date.now()-recT0;recOn=false;toast("تبدیل گفتار به متن اینترنت لازم دارد.")}};
   REC.onend=()=>{if(recOn){base=ta.value.trim();fin="";try{REC.start();return}catch(e){xsDur+=Date.now()-recT0;recOn=false}}xsRecUI();xsCount()};
@@ -2559,7 +2606,7 @@ function ttsStop(){ttsGen++;ttsOn=false;try{if(window.speechSynthesis)speechSynt
 function ttsSay(list){
   if(!window.speechSynthesis){toast("این مرورگر خواندن متن ندارد.");return}
   ttsStop();const g=ttsGen;ttsOn=true;loadVoices();
-  const acc=$("xl-acc").value,lang=acc==="us"?"en-US":"en-GB",v=bestVoice(lang),rate=+$("xl-rate").value||0.9;let k=0;
+  gbWarn();const lang="en-GB",v=bestVoice(lang),rate=+$("xl-rate").value||0.9;let k=0;
   const next=()=>{if(g!==ttsGen)return;document.querySelectorAll(".sn.cur").forEach(e=>e.classList.remove("cur"));if(k>=list.length){ttsOn=false;return}
     const it=list[k++],el=$("xl-s"+it.i);if(el){el.classList.add("cur");if(el.scrollIntoView)el.scrollIntoView({block:"nearest"})}
     const u=new SpeechSynthesisUtterance(it.t);u.lang=lang;if(v)u.voice=v;u.rate=rate;u.onend=()=>setTimeout(next,it.gap||250);u.onerror=()=>{if(g===ttsGen)setTimeout(next,100)};speechSynthesis.speak(u)};
@@ -2610,13 +2657,13 @@ document.addEventListener("click",e=>{
     case "pkset":pkSet(id,v);if(app==="t")tRender();break;
     case "pk2v":{const it=PITEM.get(+id);if(it){toMine(it);pkRender()}break}
     case "rp2v":{const s=SES.p,w=s&&D.p.find(x=>x.id==s.cur);if(w)toMine(w);break}
-    case "pkwopen":{const n=+v;pkWOpen.has(n)?pkWOpen.delete(n):pkWOpen.add(n);(app==="c"||app==="m")?camRender():pkRender();break}
+    case "pkwopen":{const n=+v;pkWOpen.has(n)?pkWOpen.delete(n):pkWOpen.add(n);isCam(app)?camRender():pkRender();break}
     case "pknote":pkNoteSave(v);break;
     case "pkopen":pkOpen.has(v)?pkOpen.delete(v):pkOpen.add(v);pkRender();break;
     case "grlvl":$("gr-f").value=v;$("gr-q").value="";grOpen.clear();grRender();window.scrollTo(0,0);break;
     case "pkgo":pkNav={p:v||null,u:null};pkWOpen.clear();pkRender();window.scrollTo(0,0);break;
     case "pkquiz":pkQuiz();break;
-    case "pkread":pkRead(v,b.dataset.i);(app==="c"||app==="m")?camRender():pkRender();break;
+    case "pkread":pkRead(v,b.dataset.i);isCam(app)?camRender():pkRender();break;
     case "pkqa":pkQAns(+v,+b.dataset.i);break;
     case "pkunit":pkNav.u=v||null;pkWOpen.clear();pkRender();window.scrollTo(0,0);break;
     case "tgo":tGo(v);break;
@@ -2641,7 +2688,7 @@ document.addEventListener("click",e=>{
     case "lterr":ltErr(v,i);break;
     case "aierr":aiErr(v,i);break;
     case "xsq":xsNew();break;
-    case "xsayq":speakText($("xs-q").textContent.split("\n")[0],SET.acc);break;
+    case "xsayq":speakText($("xs-q").textContent.split("\n")[0]);break;
     case "xrec":xRec();break;
     case "xaud":xAud();break;
     case "rw":rwTap(b);break;
@@ -2667,7 +2714,7 @@ document.addEventListener("input",e=>{
 });
 document.addEventListener("change",e=>{
   const t=e.target;
-  if(t.dataset.pkon){SET.pk.on=SET.pk.on||{};SET.pk.on[t.dataset.pkon]=t.checked;saveSet();if(!t.checked){const b0=D.p.length;D.p=D.p.filter(w=>!(w.pk===t.dataset.pkon&&st(w)==="new"&&!w.pri&&!w.arch));if(D.p.length!==b0){localSave("p");dirty()}toast("لغت‌هایی که هنوز نخوانده بودی از صف برداشته شد. لغت‌های خوانده‌شده و پیشرفتت سر جایشان هستند.")}SES.p=null;pkRender();if(app==="c"||app==="m")camRender();counts()}
+  if(t.dataset.pkon){SET.pk.on=SET.pk.on||{};SET.pk.on[t.dataset.pkon]=t.checked;saveSet();if(!t.checked){const b0=D.p.length;D.p=D.p.filter(w=>!(w.pk===t.dataset.pkon&&st(w)==="new"&&!w.pri&&!w.arch));if(D.p.length!==b0){localSave("p");dirty()}toast("لغت‌هایی که هنوز نخوانده بودی از صف برداشته شد. لغت‌های خوانده‌شده و پیشرفتت سر جایشان هستند.")}SES.p=null;pkRender();if(isCam(app))camRender();counts()}
   if(t.dataset.set==="pk.mode"&&SES.p&&SES.p.cur!=null){const w=D.p.find(x=>x.id==SES.p.cur);SES.p.mode=w?pickMode("p",w):"f";SES.p.shown=false;SES.p.bl=null;renderRev("p")}
   if(t.dataset.set==="pk.newDay"){SES.p=null;counts()}
   if(t.dataset.tk!=null)tToggle(+t.dataset.tk,t.checked);

@@ -1,0 +1,286 @@
+## et1 | شروع | How to use this book alone | کل کتاب
+en: You don't need a class. You need a **small plan** and **your voice**.
+
+**One lesson = three short days**
+
+| Day | What to do | Time |
+|---|---|---|
+| 1 | Read the steps, listen and repeat, learn half of the words | 45 min |
+| 2 | Grammar, the book exercises, the other half of the words | 45 min |
+| 3 | Workbook page, new practice, speak for two minutes | 45 min |
+
+**Before a new lesson**, look at the old lesson for five minutes. After every two Files, do the progress test. Is your score under 70%? Look at your mistakes, do the drills again, then go on.
+fa: به کلاس نیاز نداری؛ یک **برنامه‌ی کوچک** و **صدای خودت** کافی است.
+
+- **روز ۱:** قدم‌ها را بخوان، گوش کن و تکرار کن، نصف لغت‌ها را یاد بگیر.
+- **روز ۲:** گرامر، تمرین‌های کتاب، نصف دیگر لغت‌ها.
+- **روز ۳:** صفحه‌ی ورک‌بوک، تمرین تازه، دو دقیقه حرف زدن.
+
+**قبل از هر درس تازه** پنج دقیقه درس قبل را ببین. بعد از هر دو فایل، آزمون پیشرفت را بزن. اگر زیر ۷۰٪ شدی، اشتباه‌هایت را ببین، دسته‌تمرین همان فایل را دوباره بزن و بعد جلو برو.
+
+مهم‌ترین قانون: **هر جمله را بلند بگو.** زبانی که فقط با چشم خوانده شود، موقع حرف زدن نمی‌آید.
+x: Listen first, then read. = اول گوش کن، بعد بخوان.
+x: Say every sentence aloud. = هر جمله را بلند بگو.
+x: Ten minutes every day is better than two hours on Friday. = روزی ده دقیقه بهتر از دو ساعت در جمعه است.
+qi: Choose the best study habit.
+q: You learn ten new words today. What is best? ;; *look at them again tomorrow and next week / never look at them again / learn fifty more tonight ;; مرور با فاصله، لغت را در حافظه‌ی بلندمدت نگه می‌دارد.
+q: You don't understand a listening text. What do you do first? ;; *listen again, slowly / read the Persian first / go to the next lesson ;; اول گوش را تمرین بده؛ متن و ترجمه آخرین مرحله است.
+q: Your progress test is 55%. What next? ;; *look at the mistakes and do the drills again / start the next book / forget it ;; اشتباه‌ها دقیقاً نشان می‌دهند چه چیزی را مرور کنی.
+
+## et2 | تلفظ بریتانیایی | Sounds that are difficult for Persian speakers | Sound Bank
+en: Your book teaches **British** pronunciation. These sounds are not in Persian, or are different:
+
+| Sound | Example | What to do |
+|---|---|---|
+| /θ/ | **th**ree, **th**ink | tongue between the teeth, only air |
+| /ð/ | **th**is, mo**th**er | the same place, with voice |
+| /w/ | **w**ater, **w**here | round lips, no teeth |
+| /v/ | **v**ery, ha**v**e | top teeth on the bottom lip |
+| /ɪ/ – /iː/ | s**i**t – s**ea**t | short – long |
+| /æ/ – /e/ | m**a**n – m**e**n | mouth open – mouth less open |
+| /ɜː/ | w**or**k, g**ir**l | long, flat lips, no *r* |
+| /ŋ/ | si**ng**, morni**ng** | no hard *g* at the end |
+
+**British r:** say *r* only before a vowel sound: **r**ed, ve**r**y. In *car, four, teacher* there is no *r* sound.
+
+**No extra vowel at the start:** say *sport, street, Spain*, not ~~esport~~, ~~estreet~~, ~~Espain~~.
+fa: این کتاب تلفظ **بریتانیایی** یاد می‌دهد. این صداها در فارسی نیست یا فرق دارد:
+
+- **/θ/** در three و think: نوک زبان بین دندان‌ها، فقط هوا. «س» یا «ت» نگو.
+- **/ð/** در this و mother: همان جا، ولی با صدا. «ز» یا «د» نگو.
+- **/w/** در water: لب‌ها گرد، بدون تماس دندان. **/v/** در very: دندان بالا روی لب پایین.
+- **/ɪ/** کوتاه (sit) و **/iː/** کشیده (seat) دو کلمه‌ی متفاوت می‌سازند.
+- **/æ/** در man دهان بازتر از **/e/** در men است.
+- **/ɜː/** در work و girl: کشیده، لب‌ها صاف و بدون «ر».
+- **/ŋ/** در sing: صدای g آخرش شنیده نمی‌شود.
+
+**r بریتانیایی:** فقط قبل از صدادار گفته می‌شود. در car، four و teacher صدای «ر» نداریم.
+
+**بدون «اِ» در اول:** بگو Spain و street، نه «اِسپین» و «اِستریت».
+x: Three things for my mother. = سه چیز برای مادرم.
+x: We live in a very warm village. = ما در روستای خیلی گرمی زندگی می‌کنیم.
+x: Please sit in this seat. = لطفاً روی این صندلی بنشین.
+x: The girl works in Spain. = دختر در اسپانیا کار می‌کند.
+qi: Choose the word with the same vowel or consonant sound.
+q: work – same vowel sound: ;; *girl / fork / car ;; work و girl هر دو /ɜː/ دارند؛ fork صدای /ɔː/ دارد.
+q: three – same first sound: ;; *think / this / tree ;; /θ/ بی‌صداست؛ this با /ð/ شروع می‌شود.
+q: seat – same vowel sound: ;; *meet / sit / set ;; seat و meet صدای کشیده‌ی /iː/ دارند.
+q: man – same vowel sound: ;; *bag / men / name ;; man و bag صدای /æ/ دارند.
+q: In which word do you hear an r sound in British English? ;; *very / car / teacher ;; r فقط قبل از صدای صدادار گفته می‌شود.
+q: Which word starts with /w/? ;; *one / who / write ;; one را /wʌn/ می‌گوییم؛ who با /h/ و write با /r/ شروع می‌شود.
+
+## et3 | تلفظ بریتانیایی | Word stress, -s and -ed endings | فایل‌های ۲، ۶، ۷، ۱۱
+en: **Word stress.** In longer words, one part is stronger: **TEA**cher, ho**TEL**, after**NOON**, Japa**NESE**. Compare **THIR**ty (30) and thir**TEEN** (13).
+
+**The -s ending** (plurals and he/she/it verbs)
+
+- /s/ after p, t, k, f: *books, works*
+- /z/ after other sounds: *pens, lives*
+- /ɪz/ after s, z, sh, ch, x, ge: *watches, finishes, buses*
+
+**The -ed ending** (past)
+
+- /t/ after k, p, s, sh, ch, f: *worked, watched*
+- /d/ after other sounds: *played, lived*
+- /ɪd/ only after t and d: *wanted, needed*
+fa: **تکیه‌ی کلمه:** در کلمه‌های بلندتر یک بخش قوی‌تر گفته می‌شود: **TEA**cher، ho**TEL**، after**NOON**. فرق ۳۰ و ۱۳ در همین است: **THIR**ty و thir**TEEN**.
+
+**پایان -s** (جمع و فعل سوم شخص)
+
+- بعد از p، t، k، f صدای /s/: books، works
+- بعد از صداهای دیگر /z/: pens، lives
+- بعد از s، z، sh، ch، x، ge یک بخش اضافه می‌شود /ɪz/: watches، buses
+
+**پایان -ed** (گذشته)
+
+- /t/ در worked و watched
+- /d/ در played و lived
+- /ɪd/ فقط بعد از t و d: wanted و needed
+
+پس worked را «وُرکِد» نگو؛ یک بخش است: /wɜːkt/.
+x: She watches TV and finishes work at six. = تلویزیون می‌بیند و ساعت شش کارش تمام می‌شود.
+x: I worked, watched a film and cooked dinner. = کار کردم، فیلم دیدم و شام پختم.
+x: We wanted a taxi and waited an hour. = تاکسی می‌خواستیم و یک ساعت منتظر ماندیم.
+qi: Choose the ending sound or the correct stress.
+q: works ;; */s/ / /z/ / /ɪz/ ;; بعد از k صدای /s/.
+q: lives ;; */z/ / /s/ / /ɪz/ ;; بعد از v (صدادار) صدای /z/.
+q: watches ;; */ɪz/ / /s/ / /z/ ;; بعد از ch یک بخش اضافه می‌شود.
+q: needed ;; */ɪd/ / /t/ / /d/ ;; فقط بعد از t و d.
+q: stopped ;; */t/ / /d/ / /ɪd/ ;; بعد از p صدای /t/.
+q: Where is the stress in "hotel"? ;; *hoTEL / HOtel ;; تکیه روی بخش دوم است.
+
+## et4 | جمله‌های نجات | Phrases to use every day | Classroom language و Practical English
+en: Learn these as **whole sentences**. Don't translate word by word.
+
+**When you don't understand:** Sorry, can you repeat that, please? · Can you speak more slowly, please? · How do you spell it? · What does … mean? · How do you say … in English?
+
+**In a shop or café:** Can I have …, please? · How much is it? · Here you are. · Anything else? – No, thanks.
+
+**Time and dates:** What time is it? · What time does it open? · What's the date today?
+
+**Directions:** Excuse me, where's the …? · Is there a … near here? · Go straight on. Turn left.
+
+**Invitations:** Would you like to …? · Yes, I'd love to. · I'm sorry, I can't.
+fa: این‌ها را **جمله‌ی کامل** حفظ کن، نه کلمه به کلمه.
+
+- **وقتی نفهمیدی:** Can you repeat that, please? یعنی «می‌شود تکرار کنید؟» · How do you spell it? یعنی «چطور نوشته می‌شود؟» · What does … mean? یعنی «… یعنی چه؟»
+- **در مغازه و کافه:** Can I have …, please? مؤدبانه‌تر از I want است. Here you are یعنی «بفرمایید».
+- **ساعت و تاریخ:** What time is it? و What's the date today?
+- **مسیر:** Is there a … near here? یعنی «این نزدیکی … هست؟»
+- **دعوت:** Would you like to …? جواب مثبت: I'd love to. جواب منفی مؤدبانه: I'm sorry, I can't + دلیل.
+
+دام فارسی‌زبان‌ها: برای «بفرمایید» همیشه please نگو. موقع دادن چیزی: **Here you are**. موقع تعارف جلو رفتن: **After you**.
+x: Sorry, can you speak more slowly, please? = ببخشید، می‌شود آهسته‌تر حرف بزنید؟
+x: Can I have a tea and a cheese sandwich, please? = یک چای و یک ساندویچ پنیر لطفاً.
+x: Excuse me, is there a chemist's near here? = ببخشید، این نزدیکی داروخانه هست؟
+x: Would you like to go for a walk? – I'd love to. = دوست داری قدم بزنیم؟ – با کمال میل.
+qi: What do you say?
+q: You give somebody their coffee. ;; *Here you are. / Please. / You're welcome. ;; موقع دادن چیزی Here you are می‌گوییم.
+q: Somebody says 'Thank you'. ;; *You're welcome. / Please. / Thank you too much. ;; جواب تشکر: You're welcome.
+q: You don't know the meaning of 'castle'. ;; *What does 'castle' mean? / What means 'castle'? / What is mean 'castle'? ;; سؤال با does و فعل ساده.
+q: You want to know the price of two mugs. ;; *How much are they? / How much is it? / How many are they? ;; دو ماگ جمع است و قیمت با how much پرسیده می‌شود.
+q: You don't know a person and want to ask the way. ;; *Excuse me, … / Sorry me, … / Hey you, … ;; برای جلب توجه مؤدبانه Excuse me.
+q: 'Would you like to come to dinner?' You are busy. ;; *I'm sorry, I can't. I'm working. / No, I don't. / I not like. ;; مؤدبانه رد کن و دلیل بیاور.
+
+## et5 | لغت | How to learn words and keep them | Vocabulary Banks
+en: **Seven to ten words a day** is enough. For every word learn five things: the **sound**, the **meaning**, the **spelling**, the **plural or past form**, and **one sentence about you**.
+
+**Learn words in groups:** *breakfast, lunch, dinner* · *hot – cold, big – small* · *have breakfast, have a shower, have lunch*.
+
+**Learn words with their partners:** *go **to** work* but *go **home*** · *play tennis* but *do yoga* · *listen **to** music* but *watch TV*.
+
+**When to look again:** after 1 day, 3 days, 7 days and 30 days.
+fa: روزی **۷ تا ۱۰ لغت** کافی است. برای هر لغت پنج چیز را یاد بگیر: **صدا**، **معنی**، **املا**، **شکل جمع یا گذشته**، و **یک جمله درباره‌ی خودت**.
+
+- **گروهی یاد بگیر:** breakfast، lunch، dinner؛ یا جفت‌های متضاد hot – cold.
+- **با همراهش یاد بگیر:** go **to** work ولی go **home** (بدون to)؛ play tennis ولی do yoga؛ listen **to** music.
+- **زمان مرور:** ۱ روز، ۳ روز، ۷ روز و ۳۰ روز بعد.
+
+کارت‌های هر فایل در بخش «لغت‌ها» است. اول انگلیسی را بشنو، معنی را حدس بزن، بعد کارت را ببین.
+x: I have breakfast at seven. = ساعت هفت صبحانه می‌خورم.
+x: I listen to music on the bus. = در اتوبوس موسیقی گوش می‌دهم.
+x: She goes home at five. = ساعت پنج به خانه می‌رود.
+qi: Choose the correct partner.
+q: I ___ a shower in the morning. ;; *have / do / make ;; have a shower ترکیب ثابت است.
+q: They ___ yoga on Mondays. ;; *do / play / go ;; ورزش‌های بدون توپ و تمرینی: do.
+q: We ___ football after school. ;; *play / do / go ;; بازی با توپ: play.
+q: He goes ___ at six. ;; *home / to home / at home ;; go home بدون to.
+q: Do you listen ___ the radio? ;; *to / – / at ;; listen همیشه to می‌خواهد.
+q: The plural of 'woman' is ___. ;; women ;; جمع بی‌قاعده: women /ˈwɪmɪn/
+
+## et6 | شنیدن | Listen better in four steps | همه‌ی فایل‌ها
+en: Real English is fast because small words are **weak**: *a, to, of, and, can, are*. You hear only the strong words. That is normal.
+
+**Step 1.** Read the question first. What do you need: a name, a number, a place, a time?
+**Step 2.** Listen once for the main idea: *Who? Where? What about?*
+**Step 3.** Listen again and write the answers.
+**Step 4.** Read the text and listen a third time. Repeat after each line.
+
+**Listen carefully for:** *thirteen / thirty* · *can /kən/ / can't /kɑːnt/* · *he's / she's* · *15 / 50*.
+fa: انگلیسی واقعی تند به نظر می‌آید چون کلمه‌های کوچک (a، to، of، and، can) **ضعیف** گفته می‌شوند. فقط کلمه‌های قوی را می‌شنوی و این طبیعی است.
+
+- **قدم ۱:** اول سؤال را بخوان. دنبال چه هستی: اسم، عدد، جا، ساعت؟
+- **قدم ۲:** یک بار برای فهم کلی گوش کن: چه کسی؟ کجا؟ درباره‌ی چه؟
+- **قدم ۳:** دوباره گوش کن و جواب‌ها را بنویس.
+- **قدم ۴:** متن را ببین، بار سوم گوش کن و بعد از هر خط تکرار کن.
+
+**خیلی دقت کن:** thirteen و thirty؛ can (کوتاه: /kən/) و can't (کشیده: /kɑːnt/)؛ fifteen و fifty.
+x: I can swim, but I can't drive. = شنا بلدم، ولی رانندگی بلد نیستم.
+x: It's fifteen pounds, not fifty. = پانزده پوند است، نه پنجاه.
+x: A cup of tea and a piece of cake. = یک فنجان چای و یک تکه کیک.
+l: Woman: Hello. How much is this blue scarf? = سلام. این شال آبی چند است؟
+l: Man: It's fifteen pounds. = پانزده پوند.
+l: Woman: Sorry, fifty? = ببخشید، پنجاه؟
+l: Man: No, fifteen. One, five. And the black one is thirty. = نه، پانزده. یک، پنج. و آن مشکی سی پوند است.
+l: Woman: Can I pay by card? = می‌توانم با کارت بدهم؟
+l: Man: I'm sorry, you can't. The machine isn't working today. = متأسفم، نمی‌شود. دستگاه امروز کار نمی‌کند.
+qi: Listen and choose.
+q: How much is the blue scarf? ;; *£15 / £50 / £30 ;; خود فروشنده گفت: One, five.
+q: How much is the black scarf? ;; *£30 / £13 / £15 ;; thirty با تکیه‌ی اول یعنی ۳۰.
+q: Can she pay by card? ;; *No, she can't. / Yes, she can. ;; you can't؛ دستگاه کار نمی‌کند.
+
+## et7 | حرف زدن و نوشتن | Speak and write from day one | Writing Bank و Speaking
+en: **Speaking alone.** Use the *Answer + 1* rule: don't stop after yes or no; add one more fact. *Do you like coffee? – Yes, I do. **I have two cups every day.***
+
+**Two-minute talk:** choose a topic (my family, my day, my town, last weekend). Record your voice, listen, correct one thing, record again.
+
+**Writing: five checks**
+
+1. Capital letter: *I, Monday, July, Iran, English*.
+2. Full stop at the end; question mark after a question.
+3. Every sentence has a subject: *It is cold.* not ~~Is cold.~~
+4. he / she / it + **-s**.
+5. Join ideas with **and, but, because, so, then**.
+fa: **تنها حرف زدن:** قانون «جواب + ۱». بعد از yes یا no نایست و یک اطلاع دیگر اضافه کن.
+
+**حرف زدن دو دقیقه‌ای:** یک موضوع بردار (خانواده، روز من، شهرم، آخر هفته‌ی گذشته). صدایت را ضبط کن، گوش کن، یک چیز را درست کن و دوباره ضبط کن.
+
+**نوشتن، پنج نکته‌ی آخر:**
+
+- حرف بزرگ: I، Monday، July، Iran، English.
+- نقطه در آخر جمله و علامت سؤال بعد از سؤال.
+- هر جمله فاعل دارد: *It is cold.* نه ~~Is cold.~~ (در فارسی «سرد است» کافی است، در انگلیسی نه.)
+- بعد از he، she، it فعل **-s** می‌گیرد.
+- جمله‌ها را با **and، but، because، so، then** وصل کن.
+x: Do you have any brothers? – Yes, I have two. They live in Isfahan. = برادر داری؟ – بله، دو تا. در اصفهان زندگی می‌کنند.
+x: I got up late, so I went to work by taxi. = دیر بیدار شدم، پس با تاکسی سر کار رفتم.
+x: My flat is small, but it is very nice. = آپارتمانم کوچک است، ولی خیلی قشنگ است.
+qi: Choose the correct sentence, or complete.
+q: Which is correct? ;; *It is very hot in July. / Is very hot in july. / It very hot in July. ;; فاعل It، فعل is و حرف بزرگ July لازم است.
+q: Which is correct? ;; *She works on Mondays. / She work on Mondays. / she works on mondays. ;; -s سوم شخص و حرف بزرگ.
+q: I like my job, ___ I don't like my boss. ;; *but / because / so ;; دو فکر مخالف: but.
+q: I'm tired ___ I got up at five. ;; *because / so / but ;; دلیل: because.
+q: It was late, ___ we went home. ;; *so / because / but ;; نتیجه: so.
+q: Do you like football? Choose the better answer. ;; *Yes, I do. I watch it every Friday. / Yes. / Yes, I like. ;; قانون جواب + ۱.
+
+## et8 | فعل‌ها | Past simple: the irregular verbs you need | فایل‌های ۱۰ تا ۱۲
+en: Most verbs add **-ed**. These common verbs change. Learn them in small groups and say them aloud.
+
+| Verb | Past | Meaning |
+|---|---|---|
+| be | was / were | بودن |
+| have | had | داشتن |
+| do | did | انجام دادن |
+| go | went | رفتن |
+| get | got | گرفتن، شدن |
+| come | came | آمدن |
+| see | saw | دیدن |
+| say | said /sed/ | گفتن |
+| tell | told | گفتن به کسی |
+| take | took | بردن، گرفتن |
+| make | made | ساختن |
+| give | gave | دادن |
+| buy | bought | خریدن |
+| think | thought | فکر کردن |
+| eat | ate | خوردن |
+| drink | drank | نوشیدن |
+| read | read /red/ | خواندن |
+| write | wrote | نوشتن |
+| speak | spoke | حرف زدن |
+| meet | met | ملاقات کردن |
+| leave | left | ترک کردن |
+| find | found | پیدا کردن |
+| sit | sat | نشستن |
+| stand | stood | ایستادن |
+| sleep | slept | خوابیدن |
+| drive | drove | رانندگی کردن |
+
+**After did or didn't use the first form:** *Did you **go**? I didn't **go**.* Only the positive sentence has *went*.
+fa: بیشتر فعل‌ها **-ed** می‌گیرند، ولی فعل‌های پرکاربرد جدول بالا شکلشان عوض می‌شود. روزی پنج تا یاد بگیر و بلند بگو: go – went، see – saw.
+
+- در منفی و سؤال، شکل اول فعل می‌آید: *I didn't **see** her.* نه ~~didn't saw~~
+- شکل گذشته برای همه یکی است: I went، she went، they went.
+- **read** در گذشته همان‌طور نوشته ولی /red/ خوانده می‌شود.
+- **said** را /sed/ بخوان، نه «سِید».
+x: We went to Shiraz and stayed for a week. = به شیراز رفتیم و یک هفته ماندیم.
+x: I didn't see the film, but I read the book. = فیلم را ندیدم، ولی کتاب را خواندم.
+x: Did you buy anything? – Yes, I bought a hat. = چیزی خریدی؟ – بله، یک کلاه خریدم.
+qi: Write the past form or complete.
+q: go → ___ ;; went ;; بی‌قاعده.
+q: buy → ___ ;; bought ;; buy – bought.
+q: take → ___ ;; took ;; take – took.
+q: I ___ (see) Sara yesterday. ;; saw ;; جمله‌ی مثبت: شکل گذشته.
+q: Did you ___ (see) Sara yesterday? ;; see ;; بعد از did شکل ساده.
+q: We didn't ___ (have) breakfast. ;; have ;; بعد از didn't شکل ساده.
+q: She ___ (leave) at ten. ;; left ;; leave – left.
+q: They ___ (be) at home last night. ;; were ;; they were.

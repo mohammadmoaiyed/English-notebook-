@@ -1,0 +1,327 @@
+## m6 | آزمون پیشرفت ۶ · Files 11 & 12
+--G 20
+@ Grammar
+[mc] Choose the correct answer.
+q: We ___ a new car last month. ;; *bought / buyed / buy ;; buy – bought
+q: ___ your keys? ;; *Did you find / Did you found / Do you found ;; بعد از did شکل ساده
+q: I ___ TV last night. ;; *didn't watch / didn't watched / don't watched ;; بعد از didn't شکل ساده
+q: What time ___? ;; *did the film start / the film started / did the film started ;; Wh + did + فاعل + فعل
+q: 'Did it rain?' 'No, it ___.' ;; *didn't / wasn't / doesn't ;; جواب با did
+q: She ___ in Paris in 1999. ;; *was born / born / is born ;; متولد شدن: was born
+q: He ___ his arm when he was ten. ;; *broke / breaked / break ;; break – broke
+q: They ___ happy because they didn't win. ;; *weren't / didn't / not were ;; happy صفت است: be
+q: Look! It ___. ;; *'s snowing / snows / snowed ;; Look! همین حالا
+q: She ___ yoga every morning. ;; *does / did / is doing ;; every morning: حال ساده
+@ Grammar: write one word
+[gap] Complete the sentences with ONE word.
+q: Yesterday I ___ (get) up at five. ;; got ;; get – got
+q: We ___ (stay) with friends in York. ;; stayed ;; صدادار + y: فقط ed
+q: He ___ (cry) at the end of the film. ;; cried ;; y → ied
+q: How did you ___ (meet) your husband? ;; meet ;; بعد از did شکل ساده
+q: Where ___ you born? ;; were ;; were you born
+@ Vocabulary
+[gap] Write the words.
+q: You buy books in a ___. ;; bookshop|bookstore ;; کتاب‌فروشی
+q: You buy medicine at the ___. ;; chemist's|chemist|pharmacy ;; داروخانه
+q: The café is ___ the bank and the hotel. (in the middle) ;; between ;; بین دو چیز
+q: Go straight ___ for ten minutes. ;; on ;; straight on
+q: I don't know him. He's a ___. ;; stranger ;; غریبه
+[match] Match the questions (21–25) with the answers (A–F). There is one extra answer.
+opts: A = Two hours ago. ; B = By train. ; C = It was incredible! ; D = On the left, next to the bank. ; E = Because I was tired. ; F = With my cousin.
+q: How did you get there? ;; B ;; وسیله
+q: When did she leave? ;; A ;; زمان
+q: Why did you go home? ;; E ;; دلیل
+q: Who did you go with? ;; F ;; شخص
+q: Where's the post office? ;; D ;; مکان
+--L 12
+@ Part 1 · Excuse me!
+ctx: توریستی در خیابان مسیر می‌پرسد.
+l: Tourist: Excuse me. Is there a cash machine near here? = ببخشید. این نزدیکی عابربانک هست؟
+l: Woman: Yes, there's one in the station. = بله، یکی در ایستگاه هست.
+l: Tourist: Where's the station? = ایستگاه کجاست؟
+l: Woman: Go straight on to the traffic lights and turn left. It's on the right, opposite the museum. = مستقیم تا چراغ بروید و بپیچید چپ. سمت راست است، روبه‌روی موزه.
+l: Tourist: Is it far? = دور است؟
+l: Woman: No, it's about five minutes. = نه، حدود پنج دقیقه.
+l: Tourist: Great. And I'm looking for a chemist's too. = عالی. دنبال داروخانه هم هستم.
+l: Woman: There's one on the corner of Mill Road, next to the post office. = یکی سر نبش خیابان میل هست، کنار اداره‌ی پست.
+l: Tourist: Thank you very much. = خیلی ممنون.
+l: Woman: You're welcome. But be quick, the chemist's closes at six! = خواهش می‌کنم. ولی عجله کنید، داروخانه ساعت شش می‌بندد!
+[gap] Complete the notes. Write ONE word for each gap.
+q: Cash machine: in the ___ ;; station ;; in the station
+q: At the traffic lights turn ___. ;; left ;; turn left
+q: The station is opposite the ___. ;; museum ;; opposite the museum
+q: The chemist's is on the ___ of Mill Road. ;; corner ;; on the corner of Mill Road
+q: The chemist's closes at ___. (write the word) ;; six ;; closes at six
+@ Part 2 · A special birthday
+ctx: دو دوست درباره‌ی جشن تولد حرف می‌زنند.
+l: Ella: Hi, Max. How was your birthday? = سلام مکس. تولدت چطور بود؟
+l: Max: It was fantastic! My wife organized a surprise trip. = فوق‌العاده! همسرم یک سفر سورپرایز ترتیب داد.
+l: Ella: Really? Where did you go? = واقعاً؟ کجا رفتید؟
+l: Max: To Edinburgh, by train. We stayed in a small hotel near the castle. = ادینبرا، با قطار. در هتل کوچکی نزدیک قلعه ماندیم.
+l: Ella: How long did you stay? = چقدر ماندید؟
+l: Max: Three days. On the first night we went to a concert, and my brother was there too. He came from Canada! = سه روز. شب اول به کنسرت رفتیم و برادرم هم آنجا بود. از کانادا آمده بود!
+l: Ella: Wow! Did you know about it? = وای! خبر داشتی؟
+l: Max: No, I didn't! I cried when I saw him. = نه! وقتی دیدمش گریه کردم.
+l: Ella: What did you do on the last day? = روز آخر چه کردید؟
+l: Max: We didn't do much. It rained, so we had a long lunch and bought some presents for the kids. = کار زیادی نکردیم. باران آمد، پس ناهار مفصلی خوردیم و برای بچه‌ها هدیه خریدیم.
+[mc] Choose the correct answer.
+q: Who organized the trip? ;; *Max's wife / Max's brother / Ella ;; My wife organized…
+q: They travelled ___. ;; *by train / by plane / by car ;; by train
+q: Max's brother lives in ___. ;; *Canada / Edinburgh / London ;; He came from Canada!
+q: Max cried because ___. ;; *he saw his brother / the concert was sad / it rained ;; I cried when I saw him.
+q: On the last day they ___. ;; *had a long lunch / went to a concert / visited the castle ;; we had a long lunch
+--R 15
+@ Text 1 · The wrong suitcase
+p: Last March, Nadia Karam flew from Cairo to London for a job interview. At the airport she took her black suitcase, got a taxi and went to her hotel. She was tired, so she had a shower and opened the suitcase. There weren't any clothes in it. There were twenty teddies!
+p: She phoned the airport, but nobody answered. Then she saw a piece of paper with a phone number. She called it and a man called Ben answered. 'I'm a teacher,' he said. 'The teddies are presents for the children in my class. And I think your suit is very nice, but it isn't my size!'
+p: They met in a café the next morning and exchanged suitcases. Ben was funny and friendly, and they talked for two hours. Nadia was late for her interview and she didn't get the job.
+p: But the story has a happy ending. She found another job in London in May, and last week Nadia and Ben got married. There was a teddy on every table!
+pfa: مارس گذشته نادیا کَرَم برای مصاحبه‌ی کاری از قاهره به لندن پرواز کرد. در فرودگاه چمدان مشکی‌اش را برداشت، تاکسی گرفت و به هتل رفت. خسته بود، پس دوش گرفت و چمدان را باز کرد. لباسی داخلش نبود. بیست خرس عروسکی بود!
+pfa: به فرودگاه زنگ زد، ولی کسی جواب نداد. بعد تکه کاغذی با یک شماره دید. زنگ زد و مردی به اسم بن جواب داد. گفت: «من معلمم. خرس‌ها هدیه‌ی بچه‌های کلاسم است. کت‌وشلوارت هم خیلی قشنگ است، ولی اندازه‌ام نیست!»
+pfa: صبح بعد در کافه‌ای همدیگر را دیدند و چمدان‌ها را عوض کردند. بن بامزه و خون‌گرم بود و دو ساعت حرف زدند. نادیا دیر به مصاحبه رسید و آن کار را نگرفت.
+pfa: ولی داستان پایان خوشی دارد. در ماه مه کار دیگری در لندن پیدا کرد و هفته‌ی گذشته نادیا و بن ازدواج کردند. روی هر میز یک خرس بود!
+[tf] Write TRUE or FALSE.
+q: Nadia went to London on holiday. ;; FALSE ;; for a job interview
+q: She opened the suitcase at the airport. ;; FALSE ;; در هتل، بعد از دوش
+q: Ben is a teacher. ;; TRUE ;; I'm a teacher
+q: Nadia got the first job. ;; FALSE ;; she didn't get the job
+q: Nadia and Ben are married now. ;; TRUE ;; last week … got married
+[gap] Complete with ONE word from the text.
+q: There were twenty ___ in the suitcase. ;; teddies ;; twenty teddies
+q: They met in a ___. ;; café|cafe ;; They met in a café
+q: They ___ suitcases. ;; exchanged ;; exchanged suitcases
+@ Text 2 · What happened first?
+p: Yesterday was a terrible day for Leo. He didn't hear his alarm and he got up at half past eight. He didn't have time for breakfast. He ran to the station, but the train was full, so he waited for the next one.
+p: When he arrived at the office, the door was locked and there weren't any people there. He phoned his boss. 'Leo,' she said, 'it's Sunday!'
+pfa: دیروز برای لئو روز افتضاحی بود. صدای ساعت را نشنید و هشت و نیم بیدار شد. وقت صبحانه نداشت. تا ایستگاه دوید، ولی قطار پر بود، پس منتظر بعدی ماند.
+pfa: وقتی به شرکت رسید در قفل بود و کسی آنجا نبود. به رئیسش زنگ زد. رئیسش گفت: «لئو، امروز یکشنبه است!»
+[mc] Choose the correct answer.
+q: Leo got up late because ___. ;; *he didn't hear his alarm / he was ill / it was Sunday ;; He didn't hear his alarm
+q: Before he left home, he ___. ;; *didn't eat / had breakfast / phoned his boss ;; didn't have time for breakfast
+q: He didn't get the first train because ___. ;; *it was full / it was late / he didn't have a ticket ;; the train was full
+q: There weren't any people in the office because ___. ;; *it was Sunday / they were late / the train was full ;; it's Sunday!
+--W 20
+@ task
+prompt: **Give directions.** Write a message to a friend. Tell them how to go from a station or bus stop to your home. Use *straight on, turn, on the left/right, next to, opposite* or *between*.\n\nمسیر ایستگاه تا خانه‌ات را برای دوستت بنویس (نشانی واقعی ننویس).
+model: Hi Neda! It's easy. Come out of the station and turn right. Go straight on for five minutes. You can see a big park on the left. Turn left after the park. My flat is on the right, between a chemist's and a café, opposite the school. See you at seven!
+note: دستور دادن با شکل ساده‌ی فعل است: Go، Turn، Come. فاعل نمی‌خواهد.
+minw: 35
+mins: 8
+@ task
+prompt: **Write about a day you remember.** When was it? Where were you? What happened? How did you feel? Use at least eight past verbs.\n\nیک روز به‌یادماندنی را با گذشته‌ی ساده تعریف کن.
+model: I remember my first day at university. It was in September 2015. I got up very early because I was nervous. My father took me there by car. I didn't know anybody, so I sat alone. Then a girl came and said hello. Her name was Mina. We had lunch together and talked for hours. She became my best friend. In the evening I went home tired but very happy.
+note: ترتیب داستان: کِی و کجا، بعد اتفاق‌ها با then / so / but / because، و آخر احساس. بعد از didn't فعل ساده: didn't know.
+minw: 55
+mins: 12
+--S 10
+* p1 | Questions about you
+topic: The past
+ask: What did you do last night?
+ask: What time did you get up today?
+ask: Where did you go on your last holiday?
+ask: What was your favourite subject at school?
+ask: Where were you born?
+model: I stayed at home and watched a series. I got up at half past seven. I went to the north of Iran with my family. It was English! I was born in Shiraz in 1998.
+note: زمان سؤال و جواب یکی باشد: did → گذشته.
+* p2 | One-minute talk
+topic: A special day
+card: Talk about a special day.\n\n- when it was\n- where you went and who was with you\n- what you did\n- why it was special
+model: Last year on my birthday I went to the desert with four friends. We drove for five hours. In the evening we made dinner and played music. We didn't sleep in a hotel; we slept outside. At night we saw thousands of stars. It was special because it was my first time in the desert. It was incredible.
+note: از فعل‌های بی‌قاعده استفاده کن: went, drove, made, slept, saw.
+* p3 | Directions
+topic: Help a tourist
+ask: Excuse me, is there a bank near here?
+ask: Sorry, can you repeat that, please?
+ask: Is it far?
+ask: Thank you very much.
+model: Yes, there's one in Green Street. Go straight on and turn right at the corner. It's on the left, next to the bookshop. No, it isn't. It's five minutes. You're welcome.
+note: آهسته و تکه‌تکه بگو؛ اول جهت، بعد نشانه.
+
+## m7 | آزمون پایانی · کل کتاب
+--G 35
+@ Grammar
+[mc] Choose the correct answer.
+q: Lena and Max ___ from Germany. ;; *are / is / be ;; دو نفر = they
+q: Is ___ your umbrella over there? ;; *that / this / these ;; دور و مفرد
+q: ___ dog is very old. ;; *My sister's / My sister / Sister my ;; مالکیت با 's
+q: My father ___ in a factory. ;; *works / work / is work ;; سوم شخص s
+q: ___ tea or coffee in the morning? ;; *Do you drink / Are you drink / Drink you ;; سؤال با do
+q: Sara ___ sugar in her coffee. ;; *doesn't have / don't have / hasn't ;; doesn't + شکل ساده
+q: He ___ tired on Mondays. ;; *is always / always is / does always ;; قید بعد از be
+q: How many hours ___ every night? ;; *do you sleep / you sleep / are you sleep ;; Wh + do
+q: I like him, but he doesn't like ___. ;; *me / I / my ;; ضمیر مفعولی
+q: My son can ___ to a hundred. ;; *count / counts / to count ;; بعد از can شکل ساده
+q: Do you like ___ in the garden? ;; *working / work / works ;; like + -ing
+q: Sh! The baby ___. ;; *is sleeping / sleeps / slept ;; همین حالا
+q: I ___ this song! It's my favourite. ;; *love / 'm loving / loving ;; فعل حسی: حال ساده
+q: ___ any eggs in the fridge? ;; *Are there / Is there / There are ;; جمع
+q: Where ___ yesterday morning? ;; *was Tina / were Tina / Tina was ;; مفرد: was
+q: I ___ to the party because I was ill. ;; *didn't go / didn't went / don't went ;; بعد از didn't شکل ساده
+q: When ___ to London? ;; *did you move / you moved / did you moved ;; did + فاعل + شکل ساده
+q: They got married ten years ___. ;; *ago / before / last ;; ago بعد از مدت
+@ Grammar: write one word
+[gap] Complete the sentences with ONE word.
+q: She's ___ actress. ;; an ;; صدای صدادار
+q: We love ___ new house. It has a big garden. ;; our ;; we → our
+q: He ___ (finish) work at five every day. ;; finishes ;; بعد از sh: -es
+q: ___ is that woman? – She's my aunt. ;; Who ;; شخص
+q: Can you see Paul and Ann? I can't see ___. ;; them ;; they → them
+q: What are you ___ (make)? It looks great! ;; making ;; e حذف می‌شود
+q: Would you like ___ have dinner with us? ;; to ;; would like + to
+q: There ___ a lot of people at the concert last night. ;; were ;; people جمع و گذشته
+q: I ___ (take) this photo last summer. ;; took ;; take – took
+q: ___ you enjoy the film yesterday? ;; Did ;; گذشته
+@ Vocabulary
+[gap] Write the words.
+q: He's from Spain. He's ___. ;; Spanish ;; Spain → Spanish
+q: 80 = ___ ;; eighty ;; یک t
+q: The third month is ___. ;; March ;; مارس
+q: 3.45 is quarter to ___. ;; four ;; ساعت بعدی
+q: Breakfast, lunch and dinner are ___. ;; meals ;; وعده‌های غذا
+q: Your mother's sister's son is your ___. ;; cousin ;; پسرخاله
+q: The opposite of 'cheap' is ___. ;; expensive ;; گران
+q: You wear ___ on your feet. (inside shoes) ;; socks ;; جوراب
+q: You dry your hands with a ___. ;; towel ;; حوله
+[match] Match the questions (38–42) with the answers (A–F). There is one extra answer.
+opts: A = It's half past two. ; B = It's the fifth of June. ; C = Go straight on and turn left. ; D = It's £3.20. ; E = I'm sorry, I can't. ; F = No, thanks. That's all.
+q: Anything else? ;; F ;; در کافه
+q: What's the date today? ;; B ;; تاریخ
+q: Excuse me, where's the station? ;; C ;; مسیر
+q: What time is it, please? ;; A ;; ساعت
+q: Would you like to come to the cinema? ;; E ;; رد دعوت
+--L 18
+@ Part 1 · Booking a room
+ctx: مردی تلفنی اتاق رزرو می‌کند.
+l: Receptionist: Good evening, Park Hotel. = عصر بخیر، هتل پارک.
+l: Guest: Hello. I'd like a room for two people, please. = سلام. اتاقی برای دو نفر می‌خواهم.
+l: Receptionist: When would you like to come? = کی می‌خواهید بیایید؟
+l: Guest: On the twelfth of July, for three nights. = دوازدهم ژوئیه، برای سه شب.
+l: Receptionist: OK. That's ninety pounds a night, with breakfast. = خوب. شبی نود پوند با صبحانه.
+l: Guest: Is there a car park? = پارکینگ هست؟
+l: Receptionist: Yes, there is, and it's free. What's your surname, please? = بله، و رایگان است. نام خانوادگی‌تان چیست؟
+l: Guest: Baxter. B, A, X, T, E, R. = بَکستر. بی، اِی، اِکس، تی، ای، آر.
+l: Receptionist: Thank you, Mr Baxter. And your phone number? = ممنون آقای بکستر. و شماره تلفن؟
+l: Guest: 07700 900 615. Can we have a room with a view of the lake? = ۰۷۷۰۰ ۹۰۰ ۶۱۵. می‌شود اتاقی با منظره‌ی دریاچه باشد؟
+l: Receptionist: Yes, of course. Room 30 has a beautiful view. = بله، حتماً. اتاق ۳۰ منظره‌ی زیبایی دارد.
+[gap] Complete the booking. Write ONE word for each gap.
+q: Month: ___ ;; July ;; the twelfth of July
+q: Number of nights (write the word): ___ ;; three ;; for three nights
+q: Price for one night: ___ pounds (write the word) ;; ninety ;; ninety نه nineteen
+q: Surname: ___ ;; Baxter ;; هجی شد
+q: The room has a view of the ___. ;; lake ;; a view of the lake
+@ Part 2 · A job interview
+ctx: مصاحبه برای کار در یک موزه.
+l: Manager: So, Lily, you'd like to work in our museum. Do you have a job now? = خوب لیلی، می‌خواهید در موزه‌ی ما کار کنید. الان شغلی دارید؟
+l: Lily: Yes, I work in a bookshop, but only in the morning. = بله، در کتاب‌فروشی کار می‌کنم، ولی فقط صبح‌ها.
+l: Manager: What languages can you speak? = چه زبان‌هایی بلدید؟
+l: Lily: English and French. And I'm learning Spanish at the moment. = انگلیسی و فرانسوی. و الان دارم اسپانیایی یاد می‌گیرم.
+l: Manager: Good. Did you study art? = خوب. هنر خوانده‌اید؟
+l: Lily: No, I studied history, at Leeds University. I finished two years ago. = نه، در دانشگاه لیدز تاریخ خواندم. دو سال پیش تمام کردم.
+l: Manager: Can you work at the weekend? = آخر هفته می‌توانید کار کنید؟
+l: Lily: I can work on Sunday, but on Saturday I look after my grandmother. = یکشنبه می‌توانم، ولی شنبه از مادربزرگم مراقبت می‌کنم.
+l: Manager: That's fine. Can you start on Monday? = اشکالی ندارد. دوشنبه می‌توانید شروع کنید؟
+l: Lily: Monday? Yes! Thank you very much! = دوشنبه؟ بله! خیلی ممنون!
+[mc] Choose the correct answer.
+q: Lily works in a bookshop ___. ;; *in the morning / all day / at the weekend ;; only in the morning
+q: She can speak ___ well. ;; *English and French / French and Spanish / only English ;; Spanish را تازه یاد می‌گیرد.
+q: At university she studied ___. ;; *history / art / languages ;; I studied history
+q: She finished university ___. ;; *two years ago / last year / at two ;; two years ago
+q: She can't work on ___. ;; *Saturday / Sunday / Monday ;; on Saturday I look after my grandmother
+@ Part 3 · Four short messages
+ctx: چهار پیام کوتاه تلفنی. هر پیام درباره‌ی چیست؟
+l: Speaker 1: Hi, it's me. I'm at the station. The train's late, so start dinner without me. = سلام، منم. در ایستگاهم. قطار تأخیر دارد، شام را بدون من شروع کنید.
+l: Speaker 2: Hello, Mr Reed. This is the school. Your son isn't well. Can you come and take him home? = سلام آقای رید. از مدرسه زنگ می‌زنم. حال پسرتان خوب نیست. می‌توانید بیایید ببریدش خانه؟
+l: Speaker 3: Hi, Kim. Did you leave your glasses at my flat? There's a pair on the kitchen table. = سلام کیم. عینکت را خانه‌ی من جا گذاشتی؟ یکی روی میز آشپزخانه هست.
+l: Speaker 4: Hello! It was a great party. The food was fantastic and we loved the music. Thank you! = سلام! مهمانی عالی بود. غذا فوق‌العاده بود و عاشق موسیقی شدیم. ممنون!
+[match] Match the speakers with the messages (A–E). There is one extra answer.
+opts: A = says thank you ; B = found something ; C = can't be home on time ; D = invites somebody ; E = talks about a child who is ill
+q: Speaker 1 ;; C ;; The train's late
+q: Speaker 2 ;; E ;; Your son isn't well.
+q: Speaker 3 ;; B ;; عینک جا مانده
+q: Speaker 4 ;; A ;; Thank you!
+--R 25
+@ Text 1 · My first year in London
+p: My name's Jin and I'm from a small town in the south of China. I came to London a year ago because my wife got a job here in a hospital. I'm a chef.
+p: The first month was difficult. It rained every day, I didn't know anybody and I didn't understand people on the bus! I stayed at home and watched British TV with a dictionary. Then I saw a sign in a café window: 'Cook needed'. I went in, made them a noodle soup, and they gave me the job.
+p: Now I work there five days a week. I start at ten and I finish at six. The other people in the café are from Poland, Brazil and Nigeria, so we all speak English together. I'm not shy now! On Sundays my wife and I usually go for a long walk, and in the evening we phone our parents.
+p: At the moment I'm learning to drive. I failed my first test last week because I drove on the right! But I'm having another lesson tomorrow.
+pfa: اسمم جین است و اهل شهر کوچکی در جنوب چینم. یک سال پیش به لندن آمدم چون همسرم در بیمارستانی اینجا کار پیدا کرد. من آشپزم.
+pfa: ماه اول سخت بود. هر روز باران می‌آمد، کسی را نمی‌شناختم و حرف مردم را در اتوبوس نمی‌فهمیدم! خانه می‌ماندم و با دیکشنری تلویزیون بریتانیا می‌دیدم. بعد در پنجره‌ی کافه‌ای نوشته‌ای دیدم: «به آشپز نیازمندیم». رفتم تو، برایشان سوپ نودل درست کردم و کار را به من دادند.
+pfa: حالا هفته‌ای پنج روز آنجا کار می‌کنم. ده شروع می‌کنم و شش تمام می‌شود. بقیه‌ی کارکنان اهل لهستان، برزیل و نیجریه‌اند، پس همه با هم انگلیسی حرف می‌زنیم. دیگر خجالتی نیستم! یکشنبه‌ها با همسرم معمولاً پیاده‌روی طولانی می‌رویم و عصر به پدر و مادرهایمان زنگ می‌زنیم.
+pfa: الان دارم رانندگی یاد می‌گیرم. هفته‌ی پیش در امتحان اول رد شدم چون از سمت راست راندم! ولی فردا یک جلسه‌ی دیگر دارم.
+[tf] Write TRUE or FALSE.
+q: Jin came to London because of his wife's job. ;; TRUE ;; my wife got a job here
+q: He was very happy in the first month. ;; FALSE ;; The first month was difficult.
+q: He found the job on the internet. ;; FALSE ;; a sign in a café window
+q: The people in the café are all from London. ;; FALSE ;; Poland, Brazil and Nigeria
+q: He has a driving licence now. ;; FALSE ;; I failed my first test
+[gap] Complete with ONE word from the text.
+q: Jin made a noodle ___ in the café. ;; soup ;; a noodle soup
+q: He finishes work at ___. ;; six ;; I finish at six
+q: On Sunday evenings they phone their ___. ;; parents ;; we phone our parents
+q: He failed his test because he drove on the ___. ;; right ;; در بریتانیا از چپ می‌رانند.
+@ Text 2 · What's on this weekend?
+p: **A · Jazz in the Park.** Saturday, 7 p.m. Free music by the lake. Bring your own food and a chair. No tickets.
+p: **B · The Last Train.** City Cinema, every night at 8.30. An exciting action film. Tickets £9. Not for children under 12.
+p: **C · Market Day.** Sunday, 9 a.m. – 2 p.m., Station Road. Fresh fruit, cheese and bread from local farms.
+p: **D · Learn to Dance!** Sunday, 3 p.m., Town Hall. You don't need a partner. First lesson free.
+pfa: **الف · جاز در پارک.** شنبه ۷ عصر. موسیقی رایگان کنار دریاچه. غذا و صندلی خودتان را بیاورید. بلیت نمی‌خواهد.
+pfa: **ب · آخرین قطار.** سینما سیتی، هر شب ساعت ۸:۳۰. فیلم اکشن هیجان‌انگیز. بلیت ۹ پوند. مناسب زیر ۱۲ سال نیست.
+pfa: **ج · روز بازار.** یکشنبه ۹ صبح تا ۲ بعدازظهر، خیابان استیشن. میوه‌ی تازه، پنیر و نان از مزرعه‌های محلی.
+pfa: **د · رقص یاد بگیر!** یکشنبه ۳ بعدازظهر، تالار شهر. لازم نیست همراه داشته باشید. جلسه‌ی اول رایگان.
+[match] Match the people with the events (A–D).
+opts: A = Jazz in the Park ; B = The Last Train ; C = Market Day ; D = Learn to Dance!
+q: 'I need some things for a healthy lunch.' ;; C ;; Fresh fruit
+q: 'I'd like to do something new, but all my friends are busy.' ;; D ;; You don't need a partner.
+q: 'I work all day on Saturday and Sunday. I'm free on Friday evening.' ;; B ;; every night
+q: 'We don't have any money, but we love being outside.' ;; A ;; Free music
+@ Text 3 · A short email
+p: Dear Mr Collins,
+p: Thank you for the lovely room in your hotel last weekend. We had a great time. But I think I left my blue jacket there. It was on the chair next to the window. My phone number is in the pocket, on an old bus ticket.
+p: Can you send it to my office, please? I'm working in Paris this week, but my assistant can pay for the post.
+p: Best wishes, Diana Frost
+pfa: آقای کالینز عزیز،
+pfa: بابت اتاق دلپذیر هتلتان در آخر هفته ممنونم. خیلی خوش گذشت. ولی فکر می‌کنم کاپشن آبی‌ام را آنجا جا گذاشته‌ام. روی صندلی کنار پنجره بود. شماره‌ی تلفنم داخل جیبش روی یک بلیت قدیمی اتوبوس است.
+pfa: می‌شود لطفاً آن را به دفترم بفرستید؟ این هفته در پاریس کار می‌کنم، ولی دستیارم می‌تواند هزینه‌ی پست را بدهد.
+pfa: با احترام، دیانا فراست
+[mc] Choose the correct answer.
+q: Why is Diana writing? ;; *She wants her jacket. / She wants a room. / She didn't like the hotel. ;; I left my blue jacket there
+q: Where was the jacket? ;; *on a chair / on the bed / in the window ;; on the chair next to the window
+q: Diana's phone number is on ___. ;; *a bus ticket / a chair / her assistant's desk ;; on an old bus ticket
+q: This week Diana is ___. ;; *in Paris / at the hotel / in her office ;; I'm working in Paris this week
+--W 30
+@ task
+prompt: **Write an email to a hotel.** You want to stay there for two nights. Say who you are, when you want to come and how many people. Ask three questions about the hotel (use *Is there…? / Are there…? / Can we…? / How much…?*).\n\nایمیلی به یک هتل بنویس و سه سؤال بپرس.
+model: Dear Sir or Madam,\n\nMy name's Sahar Rahimi. I'd like a room for two people for two nights, from the tenth to the twelfth of August. I have three questions. Is there a swimming pool? Are there any restaurants near the hotel? And how much is a room with a view of the sea?\n\nThank you for your help.\n\nBest wishes,\n\nSahar Rahimi
+note: ایمیل رسمی‌تر: Dear Sir or Madam و Best wishes. خواسته: I'd like… نه I want….
+minw: 45
+mins: 12
+@ task
+prompt: **Write about you: past, present and now.** Write three short paragraphs: 1) where you were born and something important in your past; 2) your usual week, your family and your free time; 3) what you are doing these days and what you can do in English now.\n\nسه پاراگراف درباره‌ی خودت: گذشته، زندگی معمول، و این روزها.
+model: I was born in Shiraz in 1998. When I was ten, we moved to Tehran. I didn't like it at first, but then I met my best friend at school.\n\nNow I live with my parents and my brother. I work in an office from Saturday to Wednesday. I usually get up at half past six. In my free time I like reading and going to the cinema, but I hate shopping.\n\nThese days I'm learning English. I'm reading a short book and I'm watching British films. I can order food, ask for directions and write an email. I'm very happy!
+note: سه زمان: گذشته (was, moved, met)، حال ساده (live, get up)، حال استمراری (I'm learning). قبل از پایان، فعل‌های هر پاراگراف را جدا چک کن.
+minw: 80
+mins: 18
+--S 14
+* p1 | Questions about you
+topic: You, your life, your past
+ask: Where are you from? Is it a nice place?
+ask: What do you do? What time do you start?
+ask: What do you like doing in your free time?
+ask: What are you wearing today?
+ask: What did you do last weekend?
+model: I'm from Shiraz. Yes, it's beautiful and the people are friendly. I'm a nurse. I start at eight. I like cooking and listening to music. I'm wearing a blue shirt and jeans. Last weekend I visited my grandparents and we had lunch in the garden.
+note: هر سؤال زمان خودش را دارد؛ به فعل کمکی سؤال گوش بده (do / are / did).
+* p2 | Two-minute talk
+topic: An important person in my life
+card: Talk about a person.\n\n- who he/she is and how you met\n- what he/she is like and does\n- what he/she likes doing\n- a day you remember with him/her
+model: I'd like to talk about my aunt Laleh. She's my mother's sister and she's fifty-one. She's tall, with short grey hair, and she's very funny. She's a teacher and she lives in Yazd. She likes gardening and she can play the piano very well, but she hates cooking! I remember a day three years ago. We went to the mountains, but it started to rain. We didn't have a car, so we sat in a small café and talked for four hours. It was a perfect day. I phone her every Friday. I love her very much.
+note: در دو دقیقه از هر سه زمان استفاده کن. اول یک بار آرام، بعد بدون نگاه کردن.
+* p3 | In town
+topic: Shop, café, street, invitation
+ask: Hello. Can I help you?
+ask: That's £11.50. Anything else?
+ask: Excuse me, is there a post office near here?
+ask: Would you like to go for a coffee this afternoon?
+model: Yes, please. How much are these mugs? OK, two mugs, please. No, thanks. Here you are. Yes, go straight on. It's on the right, opposite the bank. I'd love to! What time?
+note: چهار موقعیت Practical English پشت سر هم؛ جمله‌های آماده را بدون مکث بگو.

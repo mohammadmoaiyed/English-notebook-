@@ -1,0 +1,64 @@
+## eg12a | File 12 | Past simple: be, regular and irregular verbs | 12A, Grammar Bank page 114
+en: Three groups:
+
+| | + | − | ? |
+|---|---|---|---|
+| **be** | I was / You were | wasn't / weren't | Was he…? Were you…? |
+| **regular** | played, stopped, cried | didn't play | Did you play? |
+| **irregular** | bought, left, said, saw, sat, sent, told, wrote | didn't buy | Did you buy? |
+
+**be** never uses *did*. All other verbs do.
+fa: جمع‌بندی گذشته؛ سه گروه:
+
+- **be**: was / were؛ منفی و سؤال **بدون did**: He **wasn't** late. **Were** you tired?
+- **باقاعده**: ed؛ منفی و سؤال با did
+- **بی‌قاعده**: باید حفظ شود؛ منفی و سؤال با did + فعل ساده
+
+کمک برای تصمیم: در جمله فعل اصلی هست؟ (go, buy, like) → **did**. فقط صفت، اسم یا جا هست؟ (tired, a doctor, at home) → **was / were**.
+هشت فعل این درس: buy **bought** · leave **left** · say **said** · see **saw** · send **sent** · sit **sat** · tell **told** · write **wrote**
+x: She **was** tired, so she **went** to bed. = خسته بود، پس خوابید.
+x: I **bought** some flowers for my mum. = برای مادرم گل خریدم.
+x: He **didn't say** goodbye. = خداحافظی نکرد.
+x: **Were** you at the concert? **Did** you **like** it? = در کنسرت بودی؟ خوشت آمد؟
+x: They **left** the hotel at nine. = ساعت نه از هتل رفتند.
+qi: Write the past form, was / were / did, or choose.
+q: I ___ a letter to my aunt. (write) ;; wrote ;; بی‌قاعده.
+q: He ___ the police everything. (tell) ;; told ;; بی‌قاعده.
+q: We ___ in the front row. (sit) ;; sat ;; بی‌قاعده.
+q: ___ you at home yesterday? ;; Were ;; جا: be.
+q: ___ you see the news yesterday? ;; Did ;; فعل اصلی see.
+q: The exam ___ difficult. (not be) ;; wasn't|was not ;; be منفی.
+q: She ___ the message. (not send) ;; didn't send|did not send ;; didn't + ساده.
+q: Why ___ he angry? ;; was ;; صفت: be.
+q: Why ___ he leave early? ;; did ;; فعل: did.
+q: Choose the correct sentence. ;; *I didn't buy it. / I didn't bought it. / I wasn't buy it. ;; didn't + فعل ساده.
+## eg12b | File 12 | The four tenses of this book together | revision
+en: | time | tense | example |
+|---|---|---|
+| usually, every day | present simple | I **work** in a bank. |
+| now, today | present continuous | I**'m working** at home today. |
+| yesterday, last week | past simple | I **worked** late yesterday. |
+| a state in the past | was / were | I **was** tired last night. |
+
+fa: اول به **زمان جمله** نگاه کن، بعد فعل را بساز:
+
+- every day, usually, always → **I work / she works**
+- now, at the moment, Look! → **I'm working**
+- yesterday, last…, in 2020 → **I worked / I went / I was**
+
+و فعل کمکی هر زمان: حال ساده **do / does** · استمراری **am / is / are** · گذشته **did** · برای be خودش.
+x: He **works** in a hospital, but today he**'s working** at home. = در بیمارستان کار می‌کند، ولی امروز از خانه.
+x: She **goes** to the gym every day, but yesterday she **didn't go**. = هر روز باشگاه می‌رود، ولی دیروز نرفت.
+x: **Are** you **listening**? – Sorry, what **did** you **say**? = گوش می‌دهی؟ – ببخشید، چه گفتی؟
+x: What **do** you usually **have** for lunch? = معمولاً ناهار چه می‌خوری؟
+qi: Put the verb in the correct form.
+q: I ___ coffee every morning. (drink) ;; drink ;; هر صبح.
+q: I ___ three coffees yesterday morning. (have) ;; had ;; دیروز.
+q: Look! She ___ a coffee with my brother! (have) ;; is having|'s having ;; الان.
+q: My sister ___ in Paris. She loves it. (live) ;; lives ;; همیشه.
+q: It ___ last night. The streets are wet. (rain) ;; rained ;; دیشب.
+q: Take an umbrella. It ___. (rain) ;; is raining|'s raining ;; الان.
+q: ___ you go out last weekend? ;; Did ;; گذشته.
+q: ___ you usually go out at the weekend? ;; Do ;; معمولاً.
+q: What ___ you doing at the moment? ;; are ;; استمراری.
+q: Where ___ you yesterday at five? ;; were ;; گذشته‌ی be.

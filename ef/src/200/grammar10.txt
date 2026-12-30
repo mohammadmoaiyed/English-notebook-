@@ -1,0 +1,69 @@
+## eg10a | File 10 | there is / there are; some and any | 10A, Grammar Bank page 110
+en: Use **there is / there are** to say that something is in a place.
+
+| | singular | plural |
+|---|---|---|
+| + | **There's a** TV. | **There are some** pictures. |
+| − | **There isn't a** bath. | **There aren't any** towels. |
+| ? | **Is there a** lift? | **Are there any** shops? |
+| short | Yes, there is. / No, there isn't. | Yes, there are. / No, there aren't. |
+
+fa: برای «هست / وجود دارد»:
+
+- یکی: **There's a**… · چندتا: **There are some**…
+- منفی: There **isn't a**… / There **aren't any**…
+- سؤال: **Is there a**…? / **Are there any**…?
+
+**some** («چند تا، مقداری») در مثبت؛ **any** در منفی و سؤال.
+فرق **There's** و **It's**: اول معرفی می‌کنیم، بعد توضیح می‌دهیم: **There's** a café here. **It's** very good.
+فهرست با یک اسم مفرد شروع شود، There's: There**'s** a bed and two chairs.
+x: **There's** a swimming pool. = یک استخر هست.
+x: **There are some** towels in the bathroom. = چند حوله در حمام هست.
+x: **There isn't** a lift. = آسانسور ندارد.
+x: **Are there any** restaurants near here? = این نزدیکی رستوران هست؟
+x: **Is there** wi-fi? – Yes, **there is**. = وای‌فای دارد؟ – بله.
+qi: Write one or two words, or choose.
+q: ___ a man at the door. ;; There's|There is ;; مفرد.
+q: ___ some eggs in the fridge. ;; There are ;; جمع.
+q: ___ there a bank in this street? ;; Is ;; مفرد.
+q: ___ there any good films on TV? ;; Are ;; جمع.
+q: There ___ a TV in my room. I'm reading a book. ;; isn't|is not ;; منفی مفرد.
+q: There aren't ___ chairs. We can't sit down. ;; any ;; منفی جمع.
+q: There are ___ nice shops here. ;; some ;; مثبت.
+q: Is there a garden? – No, there ___. ;; isn't|is not ;; جواب کوتاه.
+q: There's a new café in my street. ___ very nice. ;; *It's / There's / Is ;; توضیح دادن: It's.
+q: Choose the correct sentence. ;; *There are two beds. / There is two beds. / Are two beds. ;; جمع با there are.
+## eg10b | File 10 | Past simple of be: was / were | 10B, Grammar Bank page 110
+en: The past of **am / is** is **was**. The past of **are** is **were**.
+
+| + | − | ? |
+|---|---|---|
+| I / he / she / it **was** late. | … **wasn't** late. | **Was** I / he / she / it late? |
+| you / we / they **were** late. | … **weren't** late. | **Were** you / we / they late? |
+
+Past times: *yesterday, last night, last week, last year, this morning, in 2020.*
+**There was** a party. **There were** a lot of people.
+fa: گذشته‌ی be:
+
+- I / he / she / it → **was** · you / we / they → **were**
+- منفی: **wasn't / weren't** · سؤال: **Was he**…? **Were you**…? (بدون did)
+
+زمان‌ها: **yesterday** دیروز، **last night** دیشب (نه yesterday night)، **last week** هفته‌ی گذشته (بدون the).
+گذشته‌ی there is / there are می‌شود **there was / there were**.
+I **was born** in 1998 = متولد ۱۹۹۸ هستم (در انگلیسی گذشته است).
+x: I **was** at home last night. = دیشب خانه بودم.
+x: They **weren't** at school yesterday. = دیروز مدرسه نبودند.
+x: **Was** the film good? – Yes, it **was**. = فیلم خوب بود؟ – بله.
+x: Where **were** you at six o'clock? = ساعت شش کجا بودی؟
+x: **There was** a robbery last week. = هفته‌ی گذشته سرقتی شد.
+qi: Write was, wasn't, were or weren't, or choose.
+q: We ___ in Spain last summer. ;; were ;; we.
+q: My phone ___ very expensive: only £50. ;; wasn't|was not ;; ارزان بود.
+q: ___ your mother a teacher? ;; Was ;; she.
+q: Where ___ you last night? ;; were ;; you.
+q: Were they late? – No, they ___. ;; weren't|were not ;; منفی.
+q: It ___ my birthday yesterday. ;; was ;; it.
+q: There ___ a lot of people at the concert. ;; were ;; people جمع است.
+q: I ___ born in Tehran. ;; was ;; I was born.
+q: Choose the correct question. ;; *Were you at work? / Did you were at work? / Was you at work? ;; be بدون did.
+q: Choose the correct phrase. ;; *last week / the last week / yesterday week ;; بدون the.

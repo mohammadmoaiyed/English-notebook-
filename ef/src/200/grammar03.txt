@@ -1,0 +1,70 @@
+## eg3a | File 3 | Singular and plural nouns; a / an, the | 3A, Grammar Bank page 96
+en: One thing: **a / an + noun**. Two or more: **noun + s**, without a / an.
+
+| | singular | plural |
+|---|---|---|
+| most nouns | a book, a key | book**s**, key**s** |
+| after ch, sh, s, x | a watch, a class | watch**es**, class**es** |
+| consonant + y | a country | countr**ies** |
+
+**a** before a consonant sound: *a bag*. **an** before a vowel sound (a, e, i, o, u): *an email, an ID card*.
+Questions: ***What is it?** It's a pen. **What are they?** They're pens.*
+**the** = we know which one: *Open **the** door.*
+fa: برای یک چیز **a** یا **an** می‌آید؛ برای چند چیز **s** و بدون a.
+
+- قبل از صدای بی‌صدا **a**: a bag، a phone
+- قبل از صدای صدادار **an**: an umbrella، an email، an ID card
+- جمع معمولی: **s** (books) · بعد از ch، sh، s، x: **es** (watches) · بی‌صدا + y: **ies** (country → countries)، ولی key → keys
+
+در فارسی می‌گوییم «این کتاب است»؛ در انگلیسی a لازم است: It's **a** book.
+**the** یعنی «همان که هر دو می‌دانیم»: Close **the** window.
+x: It's **an** old photo. = یک عکس قدیمی است.
+x: They're my **keys**. = کلیدهای من هستند.
+x: I have two **dictionaries**. = من دو دیکشنری دارم.
+x: What are they? – They're **watches**. = چه هستند؟ – ساعت‌اند.
+x: Close **the** door, please. = لطفاً در را ببند.
+qi: Write a / an, the plural, or choose.
+q: She's ___ artist. ;; an ;; artist با صدای /ɑː/ شروع می‌شود.
+q: It's ___ camera. ;; a ;; صدای /k/.
+q: one address, two ___ ;; addresses ;; بعد از ss: es.
+q: one dictionary, two ___ ;; dictionaries ;; ry → ries.
+q: one boy, five ___ ;; boys ;; صدادار + y → s.
+q: one bus, ten ___ ;; buses ;; بعد از s: es.
+q: What ___ they? – They're tickets. ;; are|'re ;; جمع.
+q: Look at ___ board, please. ;; *the / a / an ;; همان تخته‌ی کلاس.
+q: Choose the correct sentence. ;; *It's a book. / It's book. / They're a book. ;; مفرد حتماً a/an می‌خواهد.
+q: Choose the correct sentence. ;; *They're umbrellas. / They're an umbrellas. / They're umbrella. ;; جمع بدون an و با s.
+## eg3b | File 3 | this, that, these, those | 3B, Grammar Bank page 96
+en: 
+| | near (here) | not near (there) |
+|---|---|---|
+| singular | **this** | **that** |
+| plural | **these** | **those** |
+
+They can stand alone (***This** is my bag*) or before a noun (***this bag***).
+Answer with **it** or **they**: *What's that? – **It's** a mug. What are those? – **They're** plates.*
+Use **this** to introduce people: ***This is** my wife, Mona.*
+fa: دو سؤال: نزدیک یا دور؟ یکی یا چندتا؟
+
+- نزدیک: **this** (این) و **these** (این‌ها / این …ها)
+- دور: **that** (آن) و **those** (آن‌ها / آن …ها)
+
+فرق با فارسی: ما می‌گوییم «**این** کتاب‌ها»، ولی در انگلیسی خود this هم جمع می‌شود: **these** books (نه this books).
+در جواب this و that را تکرار نکن: What's this? – **It's** a key.
+برای معرفی آدم‌ها: **This is** my friend, Ali.
+x: **This** is my new watch. = این ساعت تازه‌ی من است.
+x: **These** photos are fantastic. = این عکس‌ها فوق‌العاده‌اند.
+x: Who's **that** man over there? = آن مرد آن طرف کیست؟
+x: How much are **those** glasses? = آن عینک چند است؟
+x: Mum, **this is** Emma. = مامان، این اِماست.
+qi: Write this, that, these, those, or choose.
+q: (here, singular) ___ is my phone number. ;; This ;; نزدیک و مفرد.
+q: (there, plural) Are ___ your children? ;; those ;; دور و جمع.
+q: (here, plural) ___ sunglasses are Italian. ;; These ;; نزدیک و جمع.
+q: (there, singular) What's ___ over there? ;; that ;; over there → دور.
+q: What are those? – ___ caps. ;; They're|They are ;; جواب جمع.
+q: What's this? – ___ an umbrella. ;; It's|It is ;; جواب مفرد.
+q: These ___ my keys. ;; are ;; these + are.
+q: That ___ my bus! ;; is|'s ;; that + is.
+q: Choose the correct phrase. ;; *these books / this books / these book ;; هر دو جمع.
+q: You introduce your friend. You say: ;; *This is Pedro. / He is this Pedro. / These is Pedro. ;; This is + اسم.

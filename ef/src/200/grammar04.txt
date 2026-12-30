@@ -1,0 +1,69 @@
+## eg4a | File 4 | my, your, his, her…; possessive 's | 4A, Grammar Bank page 98
+en: 
+| I | you | he | she | it | we | they |
+|---|---|---|---|---|---|---|
+| **my** | **your** | **his** | **her** | **its** | **our** | **their** |
+
+They come before a noun and never change: *my book, my books*.
+**Person + 's + thing**: *Anna**'s** car, my brother**'s** wife*. After a plural with -s, only **'**: *my parents**'** house*.
+**it's** = it is · **its** = possessive. ***'s*** can be *is* (*She's here*) or possessive (*Sara's bag*).
+fa: این کلمه‌ها قبل از اسم می‌آیند و جمع نمی‌شوند: my book، my books (نه mys).
+
+- I → **my** · you → **your** · he → **his** · she → **her**
+- it → **its** · we → **our** · they → **their**
+
+**his یا her؟** به صاحب نگاه کن: خواهرِ علی = **his** sister؛ برادرِ سارا = **her** brother.
+**مالکیت با 's**: ترتیبش برعکس فارسی است: «ماشینِ علی» = Ali**'s** car. برای جمعِ s‌دار فقط آپاستروف: my parents**'** car.
+**it's** = it is ولی **its** = مالِ آن.
+x: **My** brother and **his** wife are here. = برادرم و زنش اینجا هستند.
+x: What's **her** name? = اسمش (زن) چیست؟
+x: This is **Mina's** laptop. = این لپ‌تاپ میناست.
+x: **Our** teacher is from Leeds. = معلم ما اهل لیدز است.
+x: My **parents'** house is in Karaj. = خانه‌ی پدر و مادرم در کرج است.
+x: I love this café. **Its** coffee is great. = این کافه را دوست دارم. قهوه‌اش عالی است.
+qi: Write one word or choose.
+q: Are you Diego? Is this ___ passport? ;; your ;; you → your.
+q: Emma's here with ___ husband. ;; her ;; صاحب Emma است.
+q: Paul and Kim love ___ dog. ;; their ;; دو نفر → their.
+q: My brother has a new car. ___ car is red. ;; His ;; برادر = he.
+q: We're students and this is ___ classroom. ;; our ;; we → our.
+q: London is famous for ___ red buses. ;; its ;; شهر = it → its.
+q: (Peter) ___ sister is a doctor. ;; Peter's ;; صاحب + 's.
+q: Choose the correct sentence. ;; *This is Ali's phone. / This is the phone Ali. / This is Alis phone. ;; صاحب اول و با 's.
+q: Choose the correct sentence. ;; *It's a dog. Its name is Rex. / Its a dog. It's name is Rex. / It's a dog. It's name is Rex. ;; it's = it is؛ its = مالِ آن.
+q: 'Maria's daughter is six.' Here 's = ;; *possessive / is ;; بعدش اسم daughter است.
+## eg4b | File 4 | Adjectives | 4B, Grammar Bank page 98
+en: Two places for an adjective:
+- after **be**: *The car is **fast**.*
+- before a **noun**: *It's a **fast** car.*
+
+Adjectives never have -s: *a new phone → new phone**s***.
+**very** comes before the adjective: *a **very old** house*. **a / an** depends on the next word: ***an** old car, **a** very old car*.
+fa: صفت دو جا می‌آید:
+
+- بعد از be: The car is **fast**.
+- قبل از اسم: It's a **fast** car.
+
+سه اشتباه رایج فارسی‌زبان‌ها:
+
+- «ماشین قرمز» = a **red car** (نه a car red)
+- صفت جمع نمی‌شود: **good** photos (نه goods photos)
+- در جمله‌ی It's … car حرف a را جا نینداز: It's **a** good car.
+
+**very** (خیلی) قبل از صفت: a **very** nice city. انتخاب a / an به کلمه‌ی بعدی بستگی دارد: **an** easy test، **a** very easy test.
+x: It's **a beautiful city**. = شهر قشنگی است.
+x: These shoes are **expensive**. = این کفش‌ها گران‌اند.
+x: She has **long black hair**. = موهای مشکی بلندی دارد.
+x: It isn't **a very good film**. = فیلم خیلی خوبی نیست.
+x: They're **difficult questions**. = سؤال‌های سختی‌اند.
+qi: Order the words, write a / an, or choose.
+q: Put in order: a / day / it's / nice ;; It's a nice day.|It's a nice day|It is a nice day. ;; a + صفت + اسم.
+q: Put in order: very / is / house / their / big ;; Their house is very big.|Their house is very big ;; very قبل از صفت.
+q: It's ___ easy exercise. ;; an ;; easy با صدای /iː/.
+q: It's ___ very easy exercise. ;; a ;; کلمه‌ی بعدی very است.
+q: Choose the correct phrase. ;; *a black coat / a coat black / black a coat ;; صفت قبل از اسم.
+q: Choose the correct phrase. ;; *old cars / olds cars / olds car ;; صفت s نمی‌گیرد.
+q: The bag is new. = It's ___ bag. ;; a new ;; مفرد است: a.
+q: The books are cheap. = They're ___ books. ;; cheap ;; جمع: بدون a.
+q: Choose the correct sentence. ;; *My teacher is very good. / My teacher is good very. / My teacher very is good. ;; be + very + صفت.
+q: Her eyes ___ blue. ;; are ;; eyes جمع است.

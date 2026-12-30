@@ -1,0 +1,203 @@
+# 4 | Family and the right car | خانواده؛ صفت‌ها و رنگ‌ها
+## A | 4A This is my family | خانواده و مالکیت | 25
+aims: say family words ; use my, your, his, her, its, our, their ; use 's (Ali's car)
+en: Whose is it? In English the owner comes **first**: *my brother, Sara's phone*.
+fa: مال کیست؟ در فارسی می‌گوییم «برادرِ من»، «گوشیِ سارا»؛ در انگلیسی صاحب چیز **اول** می‌آید: **my** brother، **Sara's** phone.
+@ 1 | 25 | Vocabulary: people and family
+en: Learn people in singular and plural. Four plurals are irregular: man → **men**, woman → **women** /ˈwɪmɪn/, child → **children**, person → **people**.
+fa: چهار جمع بی‌قاعده را حفظ کن: man → **men**، woman → **women** (تلفظ: ویمین)، child → **children**، person → **people**.
+**parents** یعنی پدر و مادر (نه فامیل)؛ **grandparents** پدربزرگ و مادربزرگ؛ **partner** همسر یا شریک زندگی.
+say: a boy, a girl, a man, a woman, children, friends, husband, wife, mother, father, son, daughter, brother, sister, grandfather, grandmother, parents, grandparents
+x: I have two sisters and a brother. = من دو خواهر و یک برادر دارم.
+ans: **a** a boy 2 · a girl 3 · a man 4 · a woman 1
+@ VB | 121 | Vocabulary Bank: people and family (page 120)
+en: Draw your own family tree and say one sentence for every person.
+fa: شجره‌نامه‌ی خودت را بکش و برای هر نفر یک جمله بگو. جواب تصویرها همان‌جا کنار کلمه‌هاست؛ کلمه‌ها را بپوشان و خودت را امتحان کن.
+x: This is my mother. Her name's Zahra. = این مادرم است. اسمش زهراست.
+x: My grandparents are from Yazd. = پدربزرگ و مادربزرگم اهل یزدند.
+@ 2 | 25 | Pronunciation: /ʌ/, /æ/, /ə/
+en: **/ʌ/** up: *son, brother, husband*. **/æ/** cat: *man, family, bag*. **/ə/** is the most common sound in English. It is short and weak: *mothER, sistER, wOmAn, cOmputER*.
+fa: **/ʌ/** «آ»ی کوتاه: son، brother، husband (با o یا u نوشته می‌شود). **/æ/** «اَ»ی باز: man، family. **/ə/** پرتکرارترین صدای انگلیسی است: خیلی کوتاه و بی‌حال، در بخش‌های بدون تکیه: sist**er**، comput**er**، wom**a**n. در لهجه‌ی بریتانیایی **r** آخر خوانده نمی‌شود: sister = «سیستِ».
+say: son, brother, husband, Sunday, man, family, bag, thanks, sister, mother, daughter, woman, children
+@ 3a–b | 25 | Reading and listening: a new babysitter
+en: Read and find: my, our, their, her, his, its. The mother says *Her name is Princess* because the cat is a girl; for an animal you can say **its**, or **his / her** if you know.
+fa: بخوان و این کلمه‌ها را پیدا کن: my، our، their، her، his، its. برای حیوان its می‌گوییم، ولی صاحبش معمولاً his یا her می‌گوید.
+**Come in** بیا تو. **Be good** بچه‌های خوبی باشید.
+ans: **a** Sarah = b) a new babysitter
+**b** در عکس، مادر Maria، پدر Mark، دختر Emma، پسر Oliver و گربه Princess است.
+@ 3c–e | 26 | Grammar: possessive adjectives and 's
+gr: eg4a
+ans: **c** (متن در صفحه‌ی ۸۸) نه، پرستار خیلی خوبی نیست: مادر گفته نه پیتزا و نه تلویزیون، ولی سارا هر دو را پیشنهاد می‌دهد.
+**جدول** you: your · he: his · she: her · we: our · you (جمع): your · they: their
+**d** 1 Mario's · 2 husband's
+@ GB 4A | 100 | Grammar Bank 4A: the exercises (page 99)
+fa: برای his و her به **صاحب** نگاه کن، نه به چیز: Tom و خواهرش → **his** sister. Sara و برادرش → **her** brother.
+ans: **a** 1 Their · 2 your · 3 His · 4 its · 5 Their · 6 Its · 7 Her · 8 their · 9 your · 10 our · 11 my · 12 Our
+**b** 1 Peter is Karen's father. · 2 Diana is Sam's mother. · 3 Karen is Peter's daughter. · 4 Peter is Diana's husband. · 5 Sam is Peter's son. · 6 Diana is Peter's wife. · 7 Sam is Karen's brother.
+@ 4–5 | 26 | Listening and writing: a birthday card, a family photo
+en: Listen (script on page 88) and draw lines between the people. Then write 5–6 sentences about a photo of your family (page 86, Writing Bank 2).
+fa: متن شنیداری در صفحه‌ی ۸۸ است. بعد نوبت نوشتن است: Writing Bank 2 (صفحه‌ی ۸۶) را بخوان و ۵ تا ۶ جمله درباره‌ی یک عکس خانوادگی بنویس.
+علامت‌ها: آخر جمله نقطه (.)، سؤال (?)، بین اسم‌ها ویرگول (,) و برای کوتاه کردن یا مالکیت آپاستروف (').
+x: This is a photo of my family. My father's name is Hassan. = این عکس خانواده‌ی من است. اسم پدرم حسن است.
+ans: **4a** 2 Kat: Matt's girlfriend · 3 Leila: Tom's wife · 4 Silvia: Barbara's sister · 5 Luke: Silvia's boyfriend
+**4b** 1 Matt 30, Silvia 26 · 2 Aisha دختر Tom و Leila است؛ Max سگ Barbara است.
+@w 1, 2a–b | 21 | Workbook: a family tree
+en: A very good exercise: one family, fourteen sentences.
+fa: تمرین عالی: یک خانواده و چهارده جمله. از زبان Amy بخوان.
+ans: **1a** 2 girl · 3 women · 4 men · 5 friend · 6 children · 7 people
+**1b** 2 father · 3 husband · 4 mother · 5 parents · 6 daughter · 7 brother · 8 son · 9 girlfriend · 10 sister · 11 boyfriend · 12 grandfather · 13 grandmother · 14 grandparents
+**2a** 3 his · 4 she · 5 its · 6 we · 7 your · 8 they
+**2b** 2 our · 3 his · 4 her · 5 your · 6 our · 7 Its · 8 Their
+@w 2c–d, 4 | 22 | Workbook: 's = is or possessive?
+fa: فرق دو 's: اگر بعدش اسم چیز یا آدم است → **مالکیت** (Amy's cats). اگر بعدش صفت، جا یا a است → **is** (Jennifer's in Paris).
+ans: **2c** 2 Peter is Charlotte's husband. · 3 Angelina is Mark's sister. · 4 Maria is Richard's daughter. · 5 Paulo is Ana's son. · 6 Megan is Josh's wife. · 7 Michael is Sarah's father. · 8 Luisa is Roberto's mother.
+**2d** 3 Possessive · 4 is · 5 Possessive · 6 is · 7 is · 8 Possessive
+**3a** 2 Thursday · 3 name · 4 men
+**4** 2 on the table · 3 in my phone · 4 Be good · 5 Let's order pizza · 6 What a lovely card
+@o Listening: who's who in the photo?
+ctx: Leyla shows a family photo to her friend Jack.
+l: Jack: Is this your family? = این خانواده‌ی توست؟
+l: Leyla: Yes. These are my parents, Karim and Maryam. = بله. این‌ها پدر و مادرم هستند، کریم و مریم.
+l: Jack: Who's this man? Is he your brother? = این مرد کیست؟ برادرت است؟
+l: Leyla: No, he's my sister's husband. His name's Babak. = نه، شوهر خواهرم است. اسمش بابک است.
+l: Jack: And is this your sister? = و این خواهرت است؟
+l: Leyla: Yes, that's Mina. She's thirty-five. And these are their children, Sam and Tara. = بله، این میناست. سی و پنج سالش است. و این‌ها بچه‌هایشان هستند، سام و تارا.
+l: Jack: They're beautiful! How old are they? = خیلی قشنگ‌اند! چند ساله‌اند؟
+l: Leyla: Sam's six and Tara's four. = سام شش و تارا چهار سالش است.
+l: Jack: And whose cat is this? = و این گربه‌ی کیست؟
+l: Leyla: It's my grandmother's cat. Its name is Gol. = گربه‌ی مادربزرگم است. اسمش گل است.
+q: Babak is Mina's… ;; *husband / brother / son ;; my sister's husband.
+q: Mina is ___ years old. ;; 35|thirty-five ;; She's thirty-five.
+q: Tara is… ;; *four / six / five ;; Tara's four.
+q: The cat is… ;; *Leyla's grandmother's / Mina's / Jack's ;; my grandmother's cat.
+@o New practice: my, his, her, 's
+qi: Write or choose the missing word.
+q: I'm Iranian. ___ name is Arash. ;; My ;; I → my.
+q: She's my friend. ___ name's Lucy. ;; Her ;; she → her.
+q: He's our teacher. ___ name's Mr Green. ;; His ;; he → his.
+q: We're the Smiths. This is ___ house. ;; our ;; we → our.
+q: They're from Paris. ___ surname is Dubois. ;; Their ;; they → their.
+q: It's a small hotel. ___ restaurant is very good. ;; Its ;; چیز → its (بدون آپاستروف).
+q: Reza and ___ wife are doctors. ;; *his / her / their ;; صاحب Reza است: his.
+q: This is ___ phone. (Sara) ;; Sara's ;; صاحب + 's.
+q: My ___ car is old. (my mother and father) ;; *parents' / parent's / parents ;; جمعِ s‌دار فقط ' می‌گیرد.
+q: one child, two ___ ;; children ;; جمع بی‌قاعده.
+q: one woman, two ___ ;; women ;; جمع بی‌قاعده.
+q: My mother's brother's name is Ali. Ali is my mother's ___. ;; brother ;; رابطه را بخوان.
+q: 'Tom's late.' Here 's = ;; *is / possessive ;; بعدش صفت است.
+## B | 4B The right car for me | رنگ‌ها و صفت‌ها | 27
+aims: say colours ; use 20 common adjectives with their opposites ; put the adjective in the right place
+en: Adjectives make your English colourful: *a car* → *a fast red car*.
+fa: صفت‌ها جمله را رنگی می‌کنند. تفاوت بزرگ با فارسی: ما می‌گوییم «ماشینِ قرمز»؛ انگلیسی می‌گوید **red car**: صفت **قبل از** اسم.
+@ 1a–b | 27 | Listening and vocabulary: cars and countries
+en: Revise nationalities: *Peugeot is French. I think it's…*
+fa: مرور ملیت‌ها با ماشین‌ها. قبل از دیدن جواب، حدس بزن: I think it's German.
+ans: **b** Jaguar English · Mercedes German · Ferrari Italian · Tesla American · Peugeot French · Honda Japanese
+@ 1c–e | 27 | Reading: buying a car
+en: Read it as a small comedy. Whose opinion is it? **in her opinion** = she thinks. **I prefer…** = I like this more.
+fa: مثل یک نمایش کوتاه بخوان: پسر چه می‌خواهد و مادر چه می‌خواهد؟ **in my opinion** به نظر من؛ **I prefer** ترجیح می‌دهم؛ **sir / madam** آقا / خانم (خطاب مؤدبانه)؛ **It's easy to park** پارک کردنش راحت است.
+ans: **c** a ماشین قرمز اسپورت · b ماشین آبی کوچک برقی
+**d** رنگ‌ها: blue, red · صفت‌ها: small, easy, perfect, slow, ugly, electric, eco-friendly, good, fast, expensive, beautiful
+@ 1f–g | 122 | Vocabulary Bank: adjectives (page 121)
+en: Learn adjectives in pairs of opposites. Positive: good → very good → great / fantastic. Negative: bad → very bad → awful / terrible.
+We don't say ~~very fantastic~~ or ~~very terrible~~.
+fa: صفت‌ها را **جفت‌جفت** یاد بگیر: big/small، old/new، fast/slow، beautiful/ugly، cheap/expensive، long/short، tall/short، clean/dirty، easy/difficult.
+خوب‌ها: good → very good → **great, fantastic**. بدها: bad → very bad → **awful, terrible**. با fantastic و terrible کلمه‌ی very نمی‌آید.
+**tall** برای آدم و ساختمان؛ **long** برای مو، نام و خیابان. متضاد هر دو **short**.
+say: black, blue, brown, green, grey, orange, pink, red, white, yellow, big, small, old, new, fast, slow, beautiful, ugly, cheap, expensive, clean, dirty, easy, difficult, awful, fantastic
+x: What colour is your bag? – It's grey. = کیفت چه رنگی است؟ – خاکستری.
+@ 2 | 28 | Grammar: adjectives
+gr: eg4b
+ans: **a** 1 a · 2 b
+@ GB 4B | 100 | Grammar Bank 4B: the exercises (page 99)
+fa: قبل از a / an به **صفت** نگاه کن، نه به اسم: **an** old car، **a** new umbrella.
+ans: **a** 1 It's an old car. · 2 They're black coats. · 3 It's a new phone. · 4 They're big houses. · 5 They're expensive sunglasses. · 6 It's a good book.
+**b** 1 It's a beautiful day. · 2 Amy's husband is very nice. · 3 They're very difficult questions. · 4 Is this a cheap phone? / This is a cheap phone. · 5 It's a terrible photo. · 6 Maggie is a fantastic teacher. · 7 Our cat is very old. · 8 This isn't a very good restaurant. · 9 It's a very long exercise. · 10 Their dog is very ugly. · 11 Italian bags are very expensive. · 12 This is a very small room.
+@ 3 | 28 | Pronunciation: /ɑː/, /ɔː/ and linking
+en: **/ɑː/** car, fast, park (long). **/ɔː/** horse, tall, short, small, awful (long, round lips).
+Linking: a consonant at the end + a vowel at the start = one word: *an‿old‿umbrella*.
+fa: **/ɑː/** «آ»ی کشیده: car، fast. **/ɔː/** «اُ»ی کشیده با لب گرد: tall، small، short.
+**وصل کردن**: وقتی کلمه با صدای بی‌صدا تمام و بعدی با صدادار شروع می‌شود، به هم بچسبان: an‿old‿email = «اَنولدیمیل». این کار هم گفتارت را روان می‌کند و هم شنیدنت را بهتر.
+say: car, fast, park, father, tall, short, small, awful, an old email, a big orange umbrella
+@ 4 | 28 | Speaking: I prefer…
+en: Say what you like and why: *I prefer small cars. They're cheap and easy to park.* **Me too** = I think the same.
+fa: بگو کدام را ترجیح می‌دهی و چرا. **Me too** یعنی «من هم همین‌طور».
+x: I prefer old houses. They're beautiful. = من خانه‌های قدیمی را ترجیح می‌دهم. قشنگ‌اند.
+x: Me too. / Really? I prefer new houses. = من هم. / واقعاً؟ من خانه‌ی نو را ترجیح می‌دهم.
+@ 5 | 28 | Listening: a car museum (video)
+en: This part uses the course video. Read the eight sentences and guess true or false; you can decide some from what you know.
+fa: این قسمت با ویدیوی کتاب است. اگر نداری، جمله‌ها را بخوان و با دانسته‌هایت حدس بزن.
+ans: **b** جمله‌هایی که بدون ویدیو هم روشن است: 1 F (Beaulieu در انگلستان است) · 2 T · 6 F (فورد آنگلیا ساخت بریتانیاست) · 7 F (از فیلم‌های هری پاتر معروف است، نه Star Wars)
+@w 1 | 23 | Workbook: colours and opposites
+fa: در b متضاد کلمه‌ی پررنگ را بنویس. هر جفت را با هم حفظ کن.
+ans: **a** 2 black · 3 brown · 4 red · 5 white · 6 green · 7 yellow · 8 orange
+**b** 2 slow · 3 expensive · 4 old · 5 short · 6 good · 7 dirty · 8 beautiful · 9 difficult
+**c** 2 expensive · 3 long · 4 difficult · 5 clean · 6 cheap
+@w 2, 4 | 24 | Workbook: word order with adjectives
+en: Exercise b is the best one: *The car is slow* → *It's a slow car*.
+fa: تمرین b بهترین است: جای صفت را عوض می‌کنی. وقتی اسم بعد از صفت می‌آید و مفرد است، a / an یادت نرود.
+ans: **2a** 2 It's a very expensive camera. · 3 They're very good children. · 4 That's a cheap phone. · 5 My house has a red door. · 6 It's a beautiful day. · 7 I have a new tablet. · 8 This is a nice watch.
+**2b** 2 They're very easy exercises. · 3 It's a very long film. · 4 They're green windows. · 5 They're very big umbrellas. · 6 It's an old phone. · 7 They're nice people. · 8 It's a Spanish dictionary.
+**3a** 2 old · 3 family · 4 brown
+**4** 1 Is the car for you · 2 easy to park · 3 in my opinion · 4 I prefer that red car · 5 I love it · 6 Come with me
+@o Listening: a second-hand bike
+ctx: A customer looks at two bikes in a shop.
+l: Woman: Good morning, sir. Can I help you? = صبح بخیر آقا. کمکی از من برمی‌آید؟
+l: Kian: Yes. How much is this blue bike? = بله. این دوچرخه‌ی آبی چند است؟
+l: Woman: It's eighty pounds. It's old, but it's a very good bike. = هشتاد پوند. قدیمی است ولی دوچرخه‌ی خیلی خوبی است.
+l: Kian: Hmm. It's small. And that black bike? = هوم. کوچک است. و آن دوچرخه‌ی مشکی؟
+l: Woman: That's new. It's fast and it's Italian. = آن نو است. سریع است و ایتالیایی.
+l: Kian: It's beautiful! Is it expensive? = قشنگ است! گران است؟
+l: Woman: It's four hundred pounds. = چهارصد پوند.
+l: Kian: Oh no, that's very expensive. I prefer the blue bike! = وای نه، خیلی گران است. دوچرخه‌ی آبی را ترجیح می‌دهم!
+q: The blue bike is old and… ;; *small / fast / dirty ;; It's small.
+q: The black bike is… (nationality) ;; Italian ;; It's fast and it's Italian.
+q: The blue bike is £… ;; 80|eighty|£80 ;; eighty pounds.
+q: Which bike is right for Kian? ;; *the blue bike / the black bike ;; I prefer the blue bike.
+@o New practice: adjectives
+qi: Write or choose.
+q: The opposite of cheap is ___. ;; expensive ;; گران.
+q: The opposite of clean is ___. ;; dirty ;; کثیف.
+q: The opposite of fast is ___. ;; slow ;; آهسته.
+q: The opposite of long is ___. ;; short ;; کوتاه.
+q: Choose the correct sentence. ;; *It's a white car. / It's a car white. / It's white a car. ;; صفت قبل از اسم.
+q: Choose the correct sentence. ;; *They're new phones. / They're news phones. / They're phones new. ;; صفت جمع نمی‌شود.
+q: It's ___ old house. ;; an ;; به صفت نگاه کن: old.
+q: It's ___ big umbrella. ;; a ;; big با /b/.
+q: The film is ___! It's fantastic! ;; *great / awful / terrible ;; مثبت.
+q: Yellow + blue = ___ ;; green ;; رنگ‌ها.
+q: He's 1.95 m. He's very ___. ;; tall ;; قد آدم: tall.
+q: What ___ is your car? – It's grey. ;; colour|color ;; املای بریتانیایی: colour.
+## C | Revise and Check 3 & 4 | مرور فایل ۳ و ۴ | 29
+aims: check Files 3 and 4 ; read two short texts about families
+en: Pages 28 and 29. No notes, then check.
+fa: صفحه‌ی ۲۸ و ۲۹. بدون نگاه کردن به درس‌ها حل کن، بعد جواب‌ها را ببین.
+@ Grammar | 29 | Grammar: choose a or b
+fa: اگر در شماره‌های ۵ تا ۷ غلط داشتی، درس 3B را مرور کن؛ در ۹ تا ۱۲، درس 4A؛ در ۱۳ تا ۱۵، درس 4B.
+ans: 1 a · 2 b · 3 b · 4 b · 5 a · 6 a · 7 b · 8 b · 9 a · 10 a · 11 b · 12 b · 13 a · 14 b · 15 a
+@ Vocabulary | 29 | Vocabulary and pronunciation
+fa: آخر کار فهرست فایل ۳ و ۴ در صفحه‌ی ۱۳۱ را بلند بخوان.
+ans: **a** 1 a bank card · 2 a teddy · 3 an umbrella · 4 a key · 5 a cap
+**b** 1 mother · 2 husband · 3 daughter · 4 brother · 5 girlfriend
+**c** 1 women · 2 children · 3 men · 4 people
+**d** 1 blue · 2 green · 3 red · 4 yellow · 5 black · 6 pink
+**e** 1 small · 2 cheap · 3 short · 4 old · 5 beautiful
+**Pronunciation a** 1 computer · 2 up · 3 horse · 4 car · 5 cat
+**c** 1 **wo**man · 2 **fa**mily · 3 **o**range · 4 ex**pen**sive · 5 **sis**ter
+@ Reading | 30 | Can you understand this text?
+en: Two people describe their families. Find the names, ages and adjectives.
+fa: دو نفر خانواده‌شان را معرفی می‌کنند. اسم، سن و صفت‌ها را پیدا کن. **dark hair** موی تیره، **long blonde hair** موی بلند بور، **probably** احتمالاً.
+ans: **b** 1 His surname's Fisher. · 2 He's from Liverpool. · 3 His son's name is Brandon. · 4 She's 19. · 5 She's French. · 6 She's Claire's sister. · 7 No, she isn't. · 8 She's 26.
+@o New practice: Files 3 and 4 together
+q: Look at ___ man over there. ;; that ;; مفرد و دور.
+q: ___ are my new sunglasses. Look! ;; These ;; جمع و نزدیک (در دستم).
+q: It's ___ Italian restaurant. ;; an ;; Italian با صدای صدادار.
+q: two scarves, one ___ ;; scarf ;; scarf → scarves.
+q: Anna is ___ sister. (Tom) ;; Tom's ;; صاحب + 's.
+q: We're in room 5. ___ key is here. ;; Our ;; we → our.
+q: My brother has a daughter. ___ name's Nina. ;; Her ;; دختر → her.
+q: How much ___ those mugs? ;; are ;; جمع.
+q: Choose the correct sentence. ;; *Those are very good photos. / Those are goods photos. / That are good photos. ;; صفت جمع نمی‌شود؛ those + are.
+q: £15.50 = fifteen ___ fifty ;; pounds ;; اسم پول وسط.
+q: My mother's mother is my ___. ;; grandmother ;; مادربزرگ.
+q: 'Is this seat free?' – 'Yes, sit ___.' ;; down ;; sit down.
